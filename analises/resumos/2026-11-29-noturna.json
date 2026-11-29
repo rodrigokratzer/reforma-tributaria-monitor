@@ -1,0 +1,93 @@
+{
+ "data": "2026-11-29",
+ "turno": "noturna",
+ "manchete": "Vazamento na Pluxee expõe CPF e número de cartão de usuários de vale-refeição, e a regra da aposentadoria do INSS endurece em 1º de janeiro",
+ "em_30_segundos": [
+  "Pluxee (ex-Sodexo): nome, CPF e número do cartão de usuários vazaram. Cartões virtuais foram cancelados, e é hora de redobrar o cuidado com golpes.",
+  "Aposentadoria: em 1º de janeiro sobem a idade e os pontos de duas regras de transição do INSS. Quem completa os requisitos até 31/12 garante a regra atual.",
+  "Dívidas: amanhã (30) começa a semana de mutirão dos cartórios de protesto, e termina o prazo para renegociar multas do Ibama de até R$ 97 mil.",
+  "Inflação: economistas preveem o pico em quatro anos, com alimentos, energia, combustível e novos custos das empresas.",
+  "Reforma tributária: nenhuma publicação oficial nova hoje. Os prazos continuam os mesmos."
+ ],
+ "noticias": [
+  {
+   "chave": "2e54b9e792ba7a39",
+   "tema": "pessoas",
+   "titulo": "Pluxee cancela cartões virtuais após acesso indevido aos sistemas",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/empresas/noticia/2026/11/29/pluxee-cancela-cartes-virtuais-aps-acesso-indevido-aos-sistemas.ghtml",
+   "publicado_em": "2026-11-29T16:04:36-03:00",
+   "linha": "A Pluxee (ex-Sodexo) teve nome, CPF e número de cartão de usuários expostos e cancelou cartões virtuais de vale-refeição e alimentação.",
+   "trecho": "Segundo o informativo, o acesso envolveu os dados pessoais dos usuários: nome do titular, CPF e número do cartão. Ainda de acordo com a empresa, não houve acesso a biometria nem às senhas.",
+   "por_que_importa": "Quem recebe benefício pela Pluxee pode ficar sem o cartão virtual por alguns dias e passa a ser alvo fácil de golpe, porque o golpista já tem nome, CPF e número do cartão. A empresa ainda não sabe quantos usuários foram afetados.",
+   "ideia_post": "Seu vale-refeição vazou: o que fazer agora e qual mensagem de 'suporte da Pluxee' você nunca deve responder.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8e015d89fe1bbe09",
+   "tema": "pessoas",
+   "titulo": "Aposentadoria do INSS: veja o que muda nas regras a partir de 2027",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/aposentadoria-do-inss-veja-o-que-muda-nas-regras-a-partir-de-2027/",
+   "publicado_em": "2026-11-29T12:40:54-03:00",
+   "linha": "Em 1º de janeiro sobe a idade mínima e a pontuação de duas regras de transição da aposentadoria. Quem completa os requisitos até 31/12 garante a regra de 2026.",
+   "trecho": "Para os homens, a exigência será de 65 anos de idade e 35 anos de contribuição. Em 2026, a exigência era de 59 anos e seis meses para mulheres e 64 anos e seis meses para homens.",
+   "por_que_importa": "Afeta quem já contribuía antes da Reforma da Previdência de 2019. Na regra dos pontos, a exigência passa a 94 pontos para mulheres e 104 para homens, segundo a matéria. Quem fecha os requisitos até 31/12/2026 tem direito adquirido e pode pedir depois.",
+   "ideia_post": "Faltam 32 dias: você está a um passo de se aposentar pela regra de 2026? Como conferir no Meu INSS antes da virada.",
+   "origem": "rss"
+  },
+  {
+   "chave": "438bd95462192825",
+   "tema": "pessoas",
+   "titulo": "Mutirões para renegociar dívidas oferecem descontos nesta semana",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/mutiroes-para-renegociar-dividas-oferecem-descontos-nesta-semana/",
+   "publicado_em": "2026-11-29",
+   "linha": "Nesta semana há três frentes para limpar o nome: Feirão Serasa, mutirão dos cartórios de protesto e campanhas das distribuidoras de luz para conta atrasada.",
+   "trecho": "Já a Semana Nome Limpo no Cartório começa nesta segunda-feira (30) e vai até sábado (5).",
+   "por_que_importa": "Pessoa física e empresa com título protestado podem consultar de graça e quitar. O Feirão Serasa vai até 6/12, e Enel, Energisa, Neoenergia, Equatorial e EDP têm condições especiais para conta de luz vencida até o fim do ano, sempre nos canais oficiais.",
+   "ideia_post": "Seu CNPJ tem protesto em cartório? A semana para resolver começa amanhã, e é de graça consultar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "12e7cb199690786b",
+   "tema": "empreendedor",
+   "titulo": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
+   "publicado_em": "2026-11-29T07:30:00-03:00",
+   "linha": "Termina nesta segunda (30) a renegociação de multas do Ibama de até R$ 97 mil, com até 50% de desconto ou parcelamento em 60 meses.",
+   "trecho": "A medida vale para débitos de até R$ 97 mil — o equivalente a 60 salários mínimos — e oferece descontos de até 50% ou parcelamento em até 60 meses. Podem aderir ao programa pessoas físicas, microempresas e empresas de pequeno porte.",
+   "por_que_importa": "Vale para multas ambientais e cobranças já inscritas em dívida ativa (PGF). Microempresa, EPP ou produtor rural com débito desse tipo tem só até amanhã para aderir.",
+   "ideia_post": "Último dia: multa do Ibama de até R$ 97 mil pode sair pela metade. Quem pode aderir.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1faa4d4e0953cedb",
+   "tema": "empreendedor",
+   "titulo": "Choques de preços em série devem levar inflação a pico em quatro anos",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos/",
+   "publicado_em": "2026-11-29T12:15:43-03:00",
+   "linha": "Economistas esperam a inflação mais alta desde 2023, com El Niño nos alimentos e na energia, fim de subsídio aos combustíveis e novos custos das empresas.",
+   "trecho": "As empresas, por sua vez, terão de lidar com novos custos associados ao fim da escala 6x1 e à reforma tributária.",
+   "por_que_importa": "Segundo economistas ouvidos pela matéria, os choques somados podem acrescentar entre 0,9 e 1,3 ponto à inflação do consumidor. É projeção de mercado, não dado oficial, mas pede margem no preço e no caixa de 2027.",
+   "ideia_post": "2027 vai ser mais caro? Os três choques que podem chegar à sua conta, e o que o pequeno negócio já pode fazer no preço.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f92f60440f1d0bed",
+   "tema": "reforma",
+   "titulo": "Serpro vai construir dois data centers a R$ 3 bi para processar informações da reforma tributária, diz presidente",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml",
+   "publicado_em": "2026-11-29T11:00:00-03:00",
+   "linha": "O sistema do IBS/CBS deve processar mais transações por ano que o Pix, e o Serpro vai erguer dois data centers até 2028 para dar conta.",
+   "trecho": "O Serpro, empresa pública que opera sistemas digitais do governo federal, vai construir dois novos data centers até 2028 para atender ao processamento de informações da reforma tributária, que deve registrar 110 bilhões de transações ao ano — volume maior do que o do Pix.",
+   "por_que_importa": "Mostra o tamanho do que começa em 1º/01/2027: cada nota fiscal passa a alimentar o novo sistema de IBS/CBS. Para o pequeno negócio, o recado é ter o emissor de nota atualizado já em janeiro. É reportagem, não muda prazo.",
+   "ideia_post": "Mais transações que o Pix: por que a sua nota fiscal vai ser o centro da reforma a partir de janeiro.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 89
+}
