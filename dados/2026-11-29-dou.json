@@ -4,10 +4,16 @@
   {
    "fonte": "DOU (INLABS)",
    "url": "https://inlabs.in.gov.br/",
-   "metodo": null,
+   "metodo": "inlabs",
+   "http_status": null,
+   "erro": null,
    "total": 0,
    "itens": [],
-   "erro": "INLABS: INLABS em manutencao programada | Leitura do Jornal: RuntimeError: Leitura do Jornal indisponivel: 2026-11-28 DO1: HTTPError: HTTP Error 502: Bad Gateway; 2026-11-28 DO3: HTTPError: HTTP Error 502: Bad Gateway; 2026-1"
+   "diagnostico": {
+    "lidas": 0,
+    "forte": 0,
+    "revisar": 0
+   }
   }
  ]
 }
