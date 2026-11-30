@@ -1,0 +1,119 @@
+{
+ "data": "2026-11-30",
+ "turno": "matinal",
+ "manchete": "Hoje é o último dia para o patrão pagar a 1ª parcela do 13º, e a Pluxee volta a liberar cartões virtuais depois da invasão",
+ "em_30_segundos": [
+  "13º salário: a primeira parcela, ou a parcela única, tem que cair na conta até hoje (30).",
+  "Pluxee (ex-Sodexo): já dá para criar um cartão virtual novo, mas por enquanto ele só funciona em alguns apps. Cuidado com o falso suporte.",
+  "Empresas: com a CBS começando em janeiro, sobra um mês para rever contratos, preços e fornecedores.",
+  "Reforma tributária: nenhuma publicação oficial nova. Amanhã (1º/12) começa a NF-e obrigatória para quem não é contribuinte do ICMS.",
+  "Cyber Monday hoje: pesquisa estima R$ 1,8 bilhão em vendas online."
+ ],
+ "noticias": [
+  {
+   "chave": "857766f2eeba690b",
+   "tema": "pessoas",
+   "titulo": "13º salário: prazo para receber 1ª parcela ou parcela única termina nesta segunda-feira",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
+   "publicado_em": "2026-11-30T00:00:01-03:00",
+   "linha": "Hoje (30) é o último dia para o patrão pagar a primeira parcela, ou a parcela única, do 13º salário.",
+   "trecho": "O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30).",
+   "por_que_importa": "Vale para todo trabalhador com carteira assinada. Para o dono de pequeno negócio, é dia de ter o dinheiro em caixa: a segunda parcela, com os descontos de INSS e IR, vem em dezembro.",
+   "ideia_post": "Seu 13º não caiu hoje? O que o trabalhador pode fazer, e o que o pequeno empresário precisa saber para não atrasar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "dde56c3c9349b33d",
+   "tema": "pessoas",
+   "titulo": "Pluxee libera criação de novos cartões virtuais após cancelamentos por invasão de sistema",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/pluxee-libera-criacao-de-novos-cartoes-virtuais-apos-cancelamentos-por-invasao-de-sistema/",
+   "publicado_em": "2026-11-29T19:14:08-03:00",
+   "linha": "Depois de cancelar todos os cartões digitais por causa da invasão, a Pluxee (ex-Sodexo) voltou a deixar o usuário criar um cartão virtual novo.",
+   "trecho": "A Pluxee afirmou, na noite deste domingo, que o novo cartão virtual já pode ser usado nas plataformas 99Food e Keeta. A empresa disse estar trabalhando com os demais apps para normalizar o serviço “o quanto antes”.",
+   "por_que_importa": "Quem usa vale-refeição ou vale-alimentação da Pluxee pelo celular precisa gerar um cartão virtual novo, e por enquanto ele só funciona em parte dos aplicativos de entrega. Como nome, CPF e número do cartão vazaram, a mensagem de 'suporte' pedindo dados segue sendo o golpe mais provável.",
+   "ideia_post": "Seu vale-refeição foi cancelado: como gerar o cartão novo sem cair no golpe do falso suporte.",
+   "origem": "rss"
+  },
+  {
+   "chave": "140de4ff3b1ef9fe",
+   "tema": "pessoas",
+   "titulo": "Com juros altos, veja quando vale a pena usar o 13º para amortizar financiamento da casa ou investir",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/11/com-juros-altos-veja-quando-vale-a-pena-usar-o-13o-para-amortizar-financiamento-da-casa-ou-investir.shtml",
+   "publicado_em": "2026-11-29T23:00:00-03:00",
+   "linha": "Com juros altos, a decisão entre usar o 13º para abater o financiamento da casa ou investir depende dos juros do contrato.",
+   "trecho": "O pagamento do 13º salário, cuja primeira parcela tem de ser depositada até esta segunda-feira (30), pode ajudar a reduzir a dívida da casa própria ou reforçar os investimentos. A escolha depende dos juros do contrato imobiliário.",
+   "por_que_importa": "Quem tem financiamento imobiliário e recebe o 13º agora pode comparar a taxa do próprio contrato com o que o dinheiro renderia aplicado antes de decidir.",
+   "ideia_post": "13º na mão: abato o financiamento ou invisto? A conta que você faz olhando só o seu contrato.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5790396822e26bff",
+   "tema": "reforma",
+   "titulo": "Reforma tributária exige revisão de contratos, preços e fornecedores ainda em 2026",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/11/29/reforma-tributaria-exige-revisao-de-contratos-precos-e-fornecedores-ainda-em-2026.ghtml",
+   "publicado_em": "2026-11-29T17:49:58-03:00",
+   "linha": "Com a CBS começando em janeiro, as empresas têm até o fim de 2026 para rever contratos, preços, fornecedores e créditos de PIS/Cofins.",
+   "trecho": "Diante da entrada em vigor da CBS, em janeiro, as empresas ainda precisam tomar algumas importantes decisões para se adaptarem à reforma tributária até o fim deste ano. Entre os temas abordados estão: a preservação dos créditos de PIS/Cofins, a revisão de contratos e preços, a escolha de fornecedores, o fim de benefícios fiscais e as oportunidades relacionadas às receitas financeiras.",
+   "por_que_importa": "É orientação de um advogado tributarista, não norma nova. Mas o recado vale para o pequeno negócio: contrato longo assinado hoje vai atravessar a transição, e o preço e o fornecedor escolhidos agora pesam no crédito de IBS/CBS.",
+   "ideia_post": "Faltam 31 dias: as 5 coisas que o dono de empresa precisa revisar antes da CBS começar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "996115a1de391f31",
+   "tema": "empreendedor",
+   "titulo": "'Muita gente vai deixar a atividade', diz federação de médias e pequenas empresas do agro com fim da 6x1",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/11/muita-gente-vai-deixar-a-atividade-diz-federacao-de-medias-e-pequenas-empresas-do-agro-com-fim-da-6x1.shtml",
+   "publicado_em": "2026-11-30T04:00:00-03:00",
+   "linha": "Pequenos e médios produtores rurais dizem não ter fôlego financeiro para se adaptar ao fim da escala 6x1.",
+   "trecho": "Pequenos e médios produtores rurais, pecuaristas e consultores de empresas do setor afirmam ainda buscar soluções para o fim da escala 6x1. A reclamação é por estarem sujeitos às mesmas regras de grandes produtores, mas sem o mesmo poder financeiro.",
+   "por_que_importa": "O fim da 6x1 vale para o pequeno empregador igual ao grande. Quem tem poucos funcionários e opera todos os dias da semana precisa refazer escala e custo de folha, num momento de crédito apertado e endividamento, segundo o setor.",
+   "ideia_post": "Tenho 3 funcionários e abro todo dia: como fica minha escala com o fim da 6x1?",
+   "origem": "rss"
+  },
+  {
+   "chave": "bf48de9a4e012531",
+   "tema": "pessoas",
+   "titulo": "Cyber Monday, a 'xepa' da Black Friday, deve girar R$ 1,8 bi em vendas online, diz pesquisa",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/11/cyber-monday-a-xepa-da-black-friday-deve-girar-r-18-bi-em-vendas-online-diz-pesquisa.shtml",
+   "publicado_em": "2026-11-29T23:00:00-03:00",
+   "linha": "A Cyber Monday de hoje deve movimentar cerca de R$ 1,8 bilhão nas vendas online, segundo estimativa de pesquisa.",
+   "trecho": "A Cyber Monday desta segunda-feira (30) deve movimentar cerca de R$ 1,8 bilhão em vendas nos canais digitais do país, estima um levantamento da empresa Confi por meio da plataforma Neotrust feito a pedido da Folha. A projeção aponta para um crescimento nominal de 14% sobre o faturamento do mesmo dia de 2025.",
+   "por_que_importa": "A estimativa é da Confi/Neotrust. Para o consumidor, é mais um dia de oferta depois de uma Black Friday fraca; para o pequeno lojista online, é a última chance da temporada de desconto.",
+   "ideia_post": "Cyber Monday: a 'xepa' da Black Friday compensa? Como saber se o desconto é real antes de pagar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1dd20c117be14b7d",
+   "tema": "pessoas",
+   "titulo": "Trabuco diz que enfrentar juro alto é central para reduzir o Custo Brasil",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/economia/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil/",
+   "publicado_em": "2026-11-29T20:59:23-03:00",
+   "linha": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, colocou o juro alto como problema central da economia.",
+   "trecho": "Em coluna no jornal O Estado de S. Paulo, futuro ministro da Fazenda afirma que os juros do país estão entre os maiores do mundo e cita estudo que estima entraves em 27,5% do PIB",
+   "por_que_importa": "É sinal de prioridade, não medida. O juro alto encarece o cartão, o cheque especial e o capital de giro do pequeno negócio; vale acompanhar o que o novo ministro faz de concreto.",
+   "ideia_post": "O novo ministro diz que o juro é o problema. O que isso pode mudar (e o que não muda) na sua parcela.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a2ee738404267bc0",
+   "tema": "pessoas",
+   "titulo": "Após prorrogação, inscrições para concurso do IBGE com 27 mil vagas terminam nesta segunda",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
+   "publicado_em": "2026-11-30T00:00:02-03:00",
+   "linha": "Terminam hoje, às 23h59, as inscrições para as vagas temporárias do IBGE no Censo Agropecuário de 2027; a taxa é de R$ 70.",
+   "trecho": "Após terem sido prorrogadas, as inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profissionais para atuar no 12º Censo Agropecuário, Florestal e Aquícola de 2027, terminam nesta segunda-feira (30), às 23h59.",
+   "por_que_importa": "Oportunidade de renda para quem procura trabalho: o prazo já foi prorrogado uma vez e acaba hoje.",
+   "ideia_post": null,
+   "origem": "rss"
+  }
+ ],
+ "lidas": 66
+}
