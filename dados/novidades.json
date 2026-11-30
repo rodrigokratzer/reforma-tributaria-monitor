@@ -1,7 +1,38 @@
 {
  "data": "2026-11-30",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 3,
+ "itens": [
+  {
+   "primeira_vez": "2026-11-30",
+   "fonte": "CGIBS - Noticias",
+   "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
+   "url": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-11-30T20:01:40Z"
+  },
+  {
+   "primeira_vez": "2026-11-30",
+   "fonte": "CGIBS - Resolucoes",
+   "titulo": "Resolucao 21 2026 CGIBS Comissao de Etica (.pdf 814,32 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-11",
+   "alerta": null,
+   "visto_em": "2026-11-30T20:01:40Z"
+  },
+  {
+   "primeira_vez": "2026-11-30",
+   "fonte": "CGIBS - Resolucoes",
+   "titulo": "Resolucao 22 2026 CGIBS Alterações Orçamentárias v2 (.pdf 531,23 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-11",
+   "alerta": null,
+   "visto_em": "2026-11-30T20:01:40Z"
+  }
+ ],
  "fontes_com_erro": [],
  "fontes_sem_itens": [],
  "fontes_via_http": [
