@@ -319,6 +319,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "0cf2fc35dd2a2582": {
+  "chars": 799,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "0d299a446ef9bc09": {
   "chars": 1629,
   "lido_em": "2026-11-25T08:05:29Z",
@@ -329,6 +336,13 @@
  "0dac41c9645bdbcf": {
   "chars": 1940,
   "lido_em": "2026-10-30T08:02:04Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "0e2e37978af98fab": {
+  "chars": 17708,
+  "lido_em": "2026-11-30T20:01:47Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -358,6 +372,13 @@
   "chars": 867,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "0fe2ac886d697e4a": {
+  "chars": 897,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -549,6 +570,13 @@
   "chars": 1507,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "15a4f5c552d57a8d": {
+  "chars": 12892,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -781,6 +809,13 @@
   "chars": 1664,
   "lido_em": "2026-11-13T20:02:18Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "1e76dd596b2f29f1": {
+  "chars": 1978,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -1342,6 +1377,20 @@
   "status": "lido",
   "tentativas": 0
  },
+ "2f99a15779e72b13": {
+  "chars": 821,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "2fc03a7a129e1d20": {
+  "chars": 887,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "30b6d19cb1c62217": {
   "chars": 851,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -1561,6 +1610,13 @@
  "38eed810d923a8e8": {
   "chars": 3842,
   "lido_em": "2026-11-18T08:03:29Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "38f182fdfc77db8b": {
+  "chars": 964,
+  "lido_em": "2026-11-30T20:01:47Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -2550,6 +2606,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "5cade21e4f3b4675": {
+  "chars": 19805,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "5d6521a8f254dbb2": {
   "chars": 2718,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -2996,6 +3059,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "6a9ff710928fba04": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 36349,
+  "lido_em": "2026-11-30T20:01:48Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "6acf96875e04292d": {
   "chars": 2301,
   "lido_em": "2026-10-06T08:03:07Z",
@@ -3126,6 +3199,16 @@
   "origem": "coleta",
   "status": "lido",
   "tentativas": 0
+ },
+ "704e727f7a55d511": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 7798,
+  "lido_em": "2026-11-30T20:01:49Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "705e52a5edd7658d": {
   "chars": 218,
@@ -3684,6 +3767,21 @@
   "status": "lido",
   "tentativas": 0
  },
+ "8a33a090142e54f7": {
+  "anexos": [],
+  "anexos_falhos": [
+   {
+    "erro": "anexo sem texto legivel",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30113553-06-arquivos-xsd-producao-restrita-empresas-piloto-30-11-2026.zip"
+   }
+  ],
+  "chars": 3414,
+  "lido_em": "2026-11-30T20:01:48Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "parcial",
+  "tentativas": 1
+ },
  "8ab38f4f2d3d9638": {
   "chars": 1162,
   "lido_em": "2026-10-09T08:02:55Z",
@@ -3884,6 +3982,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "900dfc858d78c3a5": {
+  "chars": 1062,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "901089c78bac187b": {
   "chars": 1066,
   "lido_em": "2026-11-17T08:03:01Z",
@@ -3939,6 +4044,13 @@
  "922713fb757d2a57": {
   "chars": 1705,
   "lido_em": "2026-10-30T08:02:04Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "926a9dfafbd9b122": {
+  "chars": 1353,
+  "lido_em": "2026-11-30T20:01:47Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -4385,10 +4497,24 @@
   "status": "lido",
   "tentativas": 0
  },
+ "a5b3d0261c6c50ba": {
+  "chars": 34857,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "a682624791e23f9f": {
   "chars": 6865,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "a6a2eeaf682fc7fa": {
+  "chars": 1058,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -4898,6 +5024,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "be0fc4fbca95b1af": {
+  "chars": 21436,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "be15d8aa2d9ed0b4": {
   "chars": 9558,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -5043,6 +5176,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "c3e16369130c1e69": {
+  "chars": 20851,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "c42c7c0f6af4f8e9": {
   "chars": 10509,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -5175,6 +5315,13 @@
   "paginas_ocr": 0,
   "status": "lido",
   "tentativas": 1
+ },
+ "c9b8daf5830f11aa": {
+  "chars": 366,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
  },
  "c9bb434a511db7d5": {
   "anexos": [],
@@ -5322,6 +5469,13 @@
   "chars": 3800,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "d005c2b7b32dc561": {
+  "chars": 1499,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -5606,6 +5760,13 @@
   "chars": 961,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "ddaa2a4ab28906b5": {
+  "chars": 857,
+  "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },

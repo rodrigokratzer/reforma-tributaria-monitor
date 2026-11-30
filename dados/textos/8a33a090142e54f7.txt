@@ -1,0 +1,81 @@
+O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) passa a receber os eventos periódicos transacionais, para testes de envio e processamento pelas empresas participantes do projeto piloto.
+
+Para isso, está disponível o pacote atualizado “06-Arquivos XSD (Produção Restrita - Empresas Piloto)”, com os esquemas dos seguintes eventos transacionais:
+
+D-2201 – Serviços Remunerados por Preço – Identificação de Adquirentes;
+
+D-2202 – Tarifas do Regime Geral – Identificação de Adquirentes;
+
+D-2211 – Operações de Crédito e Valores Mobiliários (TVM) – Identificação de Adquirentes;
+
+D-2221 – Antecipação de Recebíveis (Securitização, Faturização e Arranjos) – Identificação de Adquirentes;
+
+D-2231 – Arrendamento Mercantil – Identificação de Adquirentes;
+
+D-2241 – Arranjos de Pagamento – Identificação de Credenciados ou Destinatários dos Serviços;
+
+D-2242 – Arranjos de Pagamento – Operações entre Participantes;
+
+D-2252 – Seguros de Ramos Elementares e de Pessoas sem Cobertura por Sobrevivência – Identificação de Adquirentes Contribuintes;
+
+D-3201 – Planos de Assistência à Saúde – Identificação de Adquirentes e Beneficiários;
+
+D-4201 – Concursos de Prognósticos – Discriminação de Apostas, Prêmios e Apostadores;
+
+D-9209 – Retorno – Eventos Transacionais.
+
+Observação: O evento D-2251 – Seguros, Previdência Complementar e Capitalização – Identificação de Adquirentes não integra este pacote e será disponibilizado em atualização posterior.
+
+Regras de validação ativas nesta etapa
+
+Além da validação estrutural pelos esquemas XSD, os eventos transacionais são submetidos, nesta etapa, às seguintes regras do Anexo II – Regras de Validação:
+
+Regra
+
+O que verifica
+
+AMBIENTE
+
+O {tpAmb} deve ser [2] (Produção Restrita).
+
+EXISTE_INFO_CONTRIBUINTE
+
+Deve existir evento D-1001 ativo cuja validade abranja o período de apuração.
+
+PERAPUR_FECHADO
+
+O período de apuração não pode estar fechado (Fechamento Mensal ativo, sem reabertura).
+
+REJEITAR_PERAPUR_FUTURO
+
+O período de apuração não pode ser posterior ao mês do processamento.
+
+VALIDAR_PERAPUR_CHAVE_AGRUP
+
+O ano e o mês da chave do agrupamento ({chAgrup}, posições 36 a 41) devem ser iguais ao {perApur}.
+
+VALIDAR_CODBC_EVENTO
+
+O {codBC} deve estar entre os admitidos no evento, conforme a Tabela 12.
+
+DV_CPF
+
+O CPF deve ter dígito verificador válido.
+
+DV_CNPJ
+
+O CNPJ deve ter dígito verificador válido.
+
+As demais regras previstas para os eventos transacionais serão ativadas gradualmente, em atualizações futuras da Produção Restrita. Assim, um evento aceito nesta etapa ainda pode ser rejeitado quando as demais regras forem ativadas. Recomenda-se observar desde já todas as regras do Anexo II.
+
+Orientações para os testes
+
+Os eventos enviados à Produção Restrita não produzem efeitos fiscais.
+
+O período de apuração ({perApur}) não pode ser futuro. Por isso, os testes devem usar o mês corrente ou meses anteriores, ainda que a obrigatoriedade dos eventos transacionais comece em 2027.
+
+O período usado nos testes não pode estar fechado. Se houver Fechamento Mensal (D-1199) ativo, transmita antes a Reabertura (D-1198).
+
+Acesso aos arquivos
+
+O arquivo “06-Arquivos XSD (Produção Restrita - Empresas Piloto) 30 11 2026.zip” está disponível na página da DeRE, no portal do CGIBS.
