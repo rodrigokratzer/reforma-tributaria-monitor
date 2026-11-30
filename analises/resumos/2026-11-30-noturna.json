@@ -1,0 +1,131 @@
+{
+ "data": "2026-11-30",
+ "turno": "noturna",
+ "manchete": "Nova jornada de 42 horas: a partir de amanhã o eSocial pede que a empresa informe como vai se adaptar, e a regra vale em 16/12",
+ "em_30_segundos": [
+  "Empresa com funcionário: a partir de 1º/12 o eSocial pede informação sobre a adaptação à jornada de 42 horas, que vale em 16/12.",
+  "Segunda parcela do 13º: prazo é 18/12, porque o dia 20 cai num domingo.",
+  "Receita pagou hoje R$ 666 milhões a quem acertou a malha fina do IR.",
+  "Anchieta-Imigrantes vira pedágio sem cancela amanhã; sem tag, são 30 dias para pagar.",
+  "Reforma: sistema da declaração de bancos, seguradoras e planos de saúde começa a testar os dados que vão gerar crédito de imposto em 2027."
+ ],
+ "noticias": [
+  {
+   "chave": "bb904d167cacef43",
+   "titulo": "Empresas deverão informar ao governo redução de jornada a partir desta terça (1º)",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/11/empresas-deverao-informar-ao-governo-reducao-de-jornada-a-partir-desta-terca-1o.shtml",
+   "publicado_em": "2026-11-30T15:46:00-03:00",
+   "origem": "rss",
+   "tema": "empreendedor",
+   "linha": "A partir de amanhã (1º/12) o eSocial passa a pedir que a empresa informe como está se adaptando à jornada de 42 horas semanais.",
+   "trecho": "O Ministério do Trabalho vai introduzir a partir desta terça-feira (1º) uma mudança no e-Social para que as empresas passem a informar sobre como estão se adaptando à redução de jornada de 44 horas para 42 horas semanais, em cumprimento ao que está previsto na emenda sobre o fim da escala 6x1.",
+   "por_que_importa": "Quem tem funcionário com carteira assinada vai ter mais uma informação a prestar no eSocial. Vale alinhar já com o contador como a escala da equipe vai ficar e como isso será lançado.",
+   "ideia_post": "\"Tenho dois funcionários: o que eu preciso informar no eSocial sobre o fim da 6x1?\" — checklist rápido para o pequeno comércio."
+  },
+  {
+   "chave": "a6c408a5cf4065da",
+   "titulo": "Fim da escala 6×1 terá novas portarias publicadas até quarta-feira, diz ministro",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-tera-novas-portarias-publicadas-ate-quarta-feira-diz-ministro/",
+   "publicado_em": "2026-11-30T16:45:09-03:00",
+   "origem": "rss",
+   "tema": "empreendedor",
+   "linha": "O governo promete até quarta-feira (2) as portarias que faltam para jornadas especiais; a carga cai de 44 para 42 horas em 16/12.",
+   "trecho": "As mudanças começam a valer em 16 de dezembro, quando a jornada semanal máxima será reduzida de 44 para 42 horas.",
+   "por_que_importa": "Faltam 16 dias para a nova jornada valer, e o salário não pode ser reduzido junto com as horas. Setores com jornada diferenciada (a matéria cita telemarketing) ainda esperam as regras desta semana. Em dezembro de 2027 o limite cai para 40 horas.",
+   "ideia_post": "Contagem regressiva: 16/12 a semana de trabalho encolhe 2 horas. O que muda na escala da sua loja e o que não pode mudar no holerite."
+  },
+  {
+   "chave": "0d7d37aca5cffaf8",
+   "titulo": "Segunda parcela do décimo terceiro salário será antecipada em 2026; veja até quando deve ser paga",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/11/30/segunda-parcela-do-decimo-terceiro-salario-sera-antecipada-em-2026-veja-ate-quando-deve-ser-paga.ghtml",
+   "publicado_em": "2026-11-30T14:02:38-03:00",
+   "origem": "rss",
+   "tema": "pessoas",
+   "linha": "A segunda parcela do 13º tem de ser paga até 18/12, porque o dia 20 cai num domingo.",
+   "trecho": "A segunda parcela do décimo terceiro salário de 2026 deve ser paga até o dia 18 de dezembro, conforme estabelece a Constituição. Embora a legislação estabeleça o dia 20 de dezembro como prazo final para o depósito, a data cai em um domingo neste ano.",
+   "por_que_importa": "Para o patrão, o caixa da segunda parcela tem que estar pronto dois dias antes do habitual. Para o trabalhador, é a data limite para cobrar.",
+   "ideia_post": "Patrão, anota: este ano o 13º fecha no dia 18, não no 20."
+  },
+  {
+   "chave": "0811f0eceb8de432",
+   "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+   "publicado_em": "2026-11-30T07:18:00-03:00",
+   "origem": "rss",
+   "tema": "pessoas",
+   "linha": "A Receita pagou hoje R$ 666,28 milhões a 223.793 contribuintes que saíram da malha fina do IR.",
+   "trecho": "Ao todo, 223.793 contribuintes recebem R$ 666,28 milhões. Desse total, R$ 382,97 milhões vão para contribuintes com prioridade legal no reembolso.",
+   "por_que_importa": "Quem caiu na malha fina e já corrigiu a declaração pode ter dinheiro na conta hoje. O lote também inclui restituições residuais de anos anteriores, então vale consultar mesmo quem acha que já recebeu tudo.",
+   "ideia_post": "Caiu na malha fina e acertou? Confira hoje se a restituição caiu — e como consultar no app da Receita."
+  },
+  {
+   "chave": "a5d4b793a15e5e9f",
+   "titulo": "Free Flow começa nesta terça-feira na Anchieta-Imigrantes: veja como pagar",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/infraestrutura/free-flow-comeca-nesta-terca-feira-na-anchieta-imigrantes-veja-como-pagar/",
+   "publicado_em": "2026-11-30T15:50:51-03:00",
+   "origem": "rss",
+   "tema": "pessoas",
+   "linha": "Pedágio sem cancela começa amanhã (1º/12) na Anchieta-Imigrantes; quem não tem tag tem 30 dias para pagar.",
+   "trecho": "O motorista que não quitar a tarifa dentro do prazo de 30 dias estará sujeito às penalidades por evasão de pedágio.",
+   "por_que_importa": "Quem desce para o litoral paulista sem tag precisa lembrar de pagar pelo site ou app Pedágio Digital (Pix ou cartão). Segundo a Exame, não pagar é infração grave, com multa e cinco pontos na CNH, além da tarifa.",
+   "ideia_post": "Vai descer a serra no fim de semana? Sem tag, a conta do pedágio chega depois — e esquecer vira multa."
+  },
+  {
+   "chave": "b5e77c12a1cd5677",
+   "titulo": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
+   "publicado_em": "2026-11-30T16:49:44-03:00",
+   "origem": "rss",
+   "tema": "pessoas",
+   "linha": "O Congresso prorrogou por 60 dias a MP de R$ 7,52 bilhões que subsidia o diesel; outra MP, de R$ 3,33 bilhões, caducou.",
+   "trecho": "O Congresso Nacional prorrogou por mais 60 dias a medida provisória (MP) que destina R$ 7,52 bilhões a subsídios para produtores e importadores de combustíveis, a maior parte para o diesel. Outra MP com o mesmo objetivo, de R$ 3,33 bilhões, perdeu a validade sem ter sido votada.",
+   "por_que_importa": "O subsídio é uma das medidas do governo para segurar o preço do combustível diante da alta do petróleo. Diesel pesa no frete e, portanto, no preço de quase tudo, inclusive para quem tem negócio que depende de entrega."
+  },
+  {
+   "chave": "b35bcb2dff27f217",
+   "titulo": "Brasil tem pior outubro para empregos com carteira assinada, e ministro culpa juros",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/11/brasil-registra-3271-novos-empregos-em-outubro-e-tem-pior-mes-em-serie-iniciada-em-2020.shtml",
+   "publicado_em": "2026-11-30T14:44:00-03:00",
+   "origem": "rss",
+   "tema": "pessoas",
+   "linha": "O país criou só 3.271 vagas com carteira em outubro, o pior resultado para o mês desde 2020; o ministro culpa os juros.",
+   "trecho": "O Brasil gerou apenas 3.271 postos de trabalho formais em outubro, uma queda de 96% em comparação com igual mês do ano passado, segundo dados do Caged (Cadastro Geral de Empregados e Desempregados) divulgados nesta segunda-feira (30) pelo Ministério do Trabalho.",
+   "por_que_importa": "Juro alto encarece o crédito de quem quer investir ou contratar e esfria o emprego. O dado reforça no mercado a aposta de que a Selic comece a cair.",
+   "ideia_post": "Juro alto não é só a fatura do cartão: é também a vaga que não abriu. Como a Selic chega ao seu bolso por dois caminhos."
+  },
+  {
+   "chave": "ce05cd22a3174d0f",
+   "titulo": "Plano de saúde supera gasolina e vira item de maior peso no IPCA",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/11/30/pesos-ipca-2027.ghtm",
+   "publicado_em": "2026-11-30T11:43:02-03:00",
+   "origem": "rss",
+   "tema": "pessoas",
+   "linha": "A partir de 2027, plano de saúde passa a ser o item de maior peso na inflação oficial, à frente da gasolina.",
+   "trecho": "Os planos de saúde vão assumir o papel de maior peso do IPCA (Índice de Preços ao Consumidor Amplo), superando a gasolina, com a atualização anunciada pelo IBGE (Instituto Brasileiro de Geografia e Estatística) baseada nos dados da POF (Pesquisa de Orçamentos Familiares) 2024-2025.",
+   "por_que_importa": "O IPCA corrige aluguel, contratos e metas de juros. Com a nova cesta, reajuste de plano de saúde mexe mais no índice que o preço da gasolina — reflexo de onde as famílias gastam hoje.",
+   "ideia_post": "O IBGE mudou a cesta da inflação: o que mais pesa no seu orçamento hoje é o plano de saúde, não a gasolina."
+  },
+  {
+   "chave": "8a33a090142e54f7",
+   "tema": "reforma",
+   "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
+   "fonte": "CGIBS",
+   "url": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
+   "publicado_em": "2026-11-30",
+   "origem": "oficial",
+   "linha": "Bancos, seguradoras, planos de saúde e loterias já podem testar o envio dos dados que identificam quem comprou o serviço — a base do crédito de IBS/CBS de 2027.",
+   "trecho": "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) passa a receber os eventos periódicos transacionais, para testes de envio e processamento pelas empresas participantes do projeto piloto.",
+   "por_que_importa": "É teste, sem efeito fiscal. Mas é esse envio que, a partir de 2027, vai permitir à empresa que paga tarifa bancária, maquininha ou plano de saúde empresarial aproveitar o crédito do novo imposto.",
+   "ideia_post": "Sua empresa paga plano de saúde aos funcionários e taxa de maquininha? Em 2027 isso pode virar crédito de imposto — e o sistema começou a ser testado hoje."
+  }
+ ],
+ "lidas": 233
+}

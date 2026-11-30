@@ -1,8 +1,11 @@
 {
  "data": "2026-11-30",
- "turno": "matinal",
- "situacao": "sem_novidade",
+ "turno": "noturna",
+ "situacao": "publicada",
  "acoes": 0,
- "gerado_em": "2026-11-30T08:03:10Z",
- "resumo_curto": "66 itens, todos notícias; nenhuma publicação oficial nova"
+ "gerado_em": "2026-11-30T20:04:03Z",
+ "resumo_curto": "21 publicações, 1 para acompanhar (testes da DeRE), nenhuma exige ação",
+ "painel_atualizado": [
+  "DeRE: ambiente de testes recebe os eventos transacionais de identificação de adquirentes desde 30/11 (piloto, sem efeito fiscal)"
+ ]
 }

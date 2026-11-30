@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-11-26",
+ "atualizado_em": "2026-11-30",
  "prazos_destaque": [
   {
    "rotulo": "NF-e obrigatória para quem não é contribuinte do ICMS (parte da 3ª onda que não foi adiada)",
@@ -371,6 +371,11 @@
    "data": "2026-11-24",
    "titulo": "LC 239/2026 (ajuste fiscal) sancionada sem vetos",
    "detalhe": "Dobra para 20% o corte linear de benefícios federais da LC 224, inclusive o acréscimo na presunção do lucro presumido. Autoriza limitar compensações de tributos da RFB e põe teto no Reidi (art. 106 da LC 214)."
+  },
+  {
+   "data": "2026-11-30",
+   "titulo": "DeRE — Produção Restrita passa a receber os eventos transacionais",
+   "detalhe": "Testes do projeto piloto com os eventos de identificação de adquirentes (D-2201 a D-4201), base do crédito do adquirente; sem efeito fiscal. D-2251 (seguros, previdência e capitalização) fica para atualização posterior. Comunicado CGIBS/RFB."
   },
   {
    "data": "2026-12-01",
