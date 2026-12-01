@@ -1,0 +1,132 @@
+{
+ "data": "2026-12-01",
+ "turno": "noturna",
+ "manchete": "Tarifa Social: famílias com desconto na conta de luz ganham até 30 de abril de 2027 para acertar o cadastro",
+ "em_30_segundos": [
+  "Quem tem desconto na conta de luz pela Tarifa Social tem até 30/04/2027 para acertar titular e endereço do cadastro.",
+  "A 2ª parcela do 13º tem que ser paga até sexta, 18/12, porque o dia 20 cai num domingo.",
+  "O MPF quer impedir que pedágios subam usando a reforma tributária como desculpa.",
+  "Água e esgoto da Sabesp sobem 6,2% em média a partir de 1º de janeiro.",
+  "Trabuco, futuro ministro da Fazenda, promete cumprir a meta fiscal; o mercado já fala em quando os juros vão cair."
+ ],
+ "noticias": [
+  {
+   "chave": "8908ad112661a086",
+   "tema": "pessoas",
+   "titulo": "Tarifa Social de Energia: Aneel prorroga para abril de 2027 prazo para regularizar dados",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/01/tarifa-social-de-energia-aneel-prorroga-prazo-para-regularizacao-de-dados-de-familias-beneficiarias.ghtml",
+   "publicado_em": "2026-12-01T13:25:47-03:00",
+   "linha": "Quem tem desconto na conta de luz pela Tarifa Social ganhou até 30/04/2027 para acertar titular e endereço do cadastro.",
+   "trecho": "A data, que venceria em 31 de dezembro deste ano, foi adiada para 30 de abril de 2027. A agência também aprovou o envio de notificações entre janeiro e abril de 2027 às famílias que ainda não tiverem feito a regularização.",
+   "por_que_importa": "O titular da conta de luz precisa ser da família beneficiária e o endereço do CadÚnico (ou do BPC) tem que bater com o da conta. Quem não acertar até 30/04/2027 corre o risco de perder o desconto.",
+   "ideia_post": "\"A conta de luz tá no nome do meu marido, mas o CadÚnico tá no meu nome — vou perder o desconto?\" Explicar em 30 segundos o que conferir e até quando.",
+   "origem": "rss"
+  },
+  {
+   "chave": "db370a276e4f297e",
+   "tema": "empreendedor",
+   "titulo": "Segunda parcela do 13º de todos os trabalhadores será antecipada em dezembro",
+   "fonte": "UOL Economia",
+   "url": "https://economiareal.uol.com.br/noticia/economia/segunda-parcela-do-13-de-todos-os-trabalhadores-sera-antecipada-em-dezembro-2294?utm_source=Feed%20UOL&utm_medium=site&xid=1230",
+   "publicado_em": "2026-12-01",
+   "linha": "A 2ª parcela do 13º tem que ser paga até sexta, 18/12, porque o dia 20 cai num domingo.",
+   "trecho": "Com o dia 20 num domingo, empresas têm até sexta, 18 de dezembro, para pagar o restante do 13º salário; Dieese estima R$ 399,1 bilhões na economia",
+   "por_que_importa": "Vale para todo empregador, inclusive MEI com funcionário e empregador doméstico. Quem deixa para o dia 20 vai pagar atrasado; é hora de separar o caixa.",
+   "ideia_post": "Lembrete para o dono do negócio: o prazo do 13º não é dia 20 este ano. \"Você já separou o dinheiro da 2ª parcela?\"",
+   "origem": "rss"
+  },
+  {
+   "chave": "ae5886088a01e8d8",
+   "tema": "reforma",
+   "titulo": "Aumento indevido de pedágio com reforma tributária entra na mira do MPF",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/aumento-indevido-de-pedagio-com-reforma-tributaria-entra-na-mira-do-mpf.shtml",
+   "publicado_em": "2026-12-01T11:51:00-03:00",
+   "linha": "O Ministério Público Federal quer evitar que concessionárias usem a reforma tributária como desculpa para subir o pedágio.",
+   "trecho": "A possibilidade de aumentos injustificados nos pedágios de estradas e rodovias, utilizando como pretexto a reforma tributária, entrou na mira do Ministério Público Federal.",
+   "por_que_importa": "Segundo o Poder360, o MPF pede que a ANTT avalie medidas para evitar reajustes injustificados nas rodovias federais. É o primeiro sinal de fiscalização do repasse da reforma ao preço; não há ainda decisão nem novo valor de pedágio.",
+   "ideia_post": "\"Reforma tributária é desculpa para tudo ficar mais caro?\" Mostrar que repasse sem justificativa pode ser questionado, usando o pedágio como exemplo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "c6c91fb1fac013e0",
+   "tema": "pessoas",
+   "titulo": "Tarifa da Sabesp subirá 6,2% em 2027; fundo do Governo de SP injetou R$ 4 bi para amortecer reajuste",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/tarifa-da-sabesp-subira-62-em-2027-fundo-do-governo-de-sp-injetou-r-4-bi-para-amortecer-reajuste.shtml",
+   "publicado_em": "2026-12-01T06:38:00-03:00",
+   "linha": "A conta de água e esgoto da Sabesp sobe 6,2% em média a partir de 1º de janeiro de 2027.",
+   "trecho": "Clientes da Sabesp terão um reajuste médio de 6,2% nas tarifas de água e esgoto a partir de 1º de janeiro de 2027.",
+   "por_que_importa": "Atinge quem mora ou tem negócio nas cidades atendidas pela Sabesp em SP. Segundo o Valor, sem o subsídio de R$ 4 bilhões do governo paulista o salto seria de cerca de 21,6%.",
+   "ideia_post": "\"Sua conta de água vai subir em janeiro — e podia ser bem mais.\" Explicar quem está pagando a diferença.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1b3d86beb45fe962",
+   "tema": "reforma",
+   "titulo": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc-no-corte-dos-juros/",
+   "publicado_em": "2026-12-01T05:30:00-03:00",
+   "linha": "Economistas estimam que a reforma tributária some de 0,2 a 0,4 ponto percentual à inflação de 2027.",
+   "trecho": "No curto prazo, a reforma deve pressionar a inflação, segundo economistas, que estimam impacto de 0,2 a 0,4 ponto porcentual sobre o IPCA do próximo ano.",
+   "por_que_importa": "É estimativa de economistas, não norma, e depende da alíquota final do imposto novo. Se confirmada, pode atrasar a queda dos juros que o mercado espera para 2027.",
+   "ideia_post": "\"A reforma tributária vai deixar tudo mais caro em 2027?\" Separar o que é estimativa do que já é regra.",
+   "origem": "rss"
+  },
+  {
+   "chave": "9c44faeffd08bd18",
+   "tema": "pessoas",
+   "titulo": "Responsabilidade fiscal não é escolha, é condição para país ter crescimento sustentável, diz Trabuco",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/01/trabuco-evento-febraban.ghtml",
+   "publicado_em": "2026-12-01T13:19:17-03:00",
+   "linha": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, prometeu cumprir a meta fiscal e conter gastos; o mercado já discute quando os juros vão cair.",
+   "trecho": "Ele também defendeu o cumprimento das metas fiscais, a contenção das despesas e a estabilização da dívida pública.",
+   "por_que_importa": "Contas públicas em ordem são o caminho para juro menor no cartão, no cheque especial e no capital de giro. Trabuco não deu número nem prazo para a queda dos juros.",
+   "ideia_post": "\"O novo ministro da Fazenda muda alguma coisa no seu bolso?\" O que observar nos próximos meses: juros e meta fiscal.",
+   "origem": "rss"
+  },
+  {
+   "chave": "22dbf9cb4bbbcc55",
+   "tema": "empreendedor",
+   "titulo": "Aluguel de salas comerciais tem maior alta acumulada em 13 anos",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/aluguel-de-salas-comerciais-tem-maior-alta-acumulada-em-13-anos.shtml",
+   "publicado_em": "2026-12-01T11:58:00-03:00",
+   "linha": "O aluguel de salas comerciais subiu 12,04% em 12 meses até outubro, a maior alta desde janeiro de 2013.",
+   "trecho": "O aluguel de salas e conjuntos comerciais subiu 12,04% em 12 meses até outubro, enquanto os preços de venda desses imóveis avançaram 2,29% no mesmo período, segundo o Índice FipeZAP feito com base em anúncios de imóveis de até 200 m² de dez cidades brasileiras.",
+   "por_que_importa": "Pesa no custo fixo de quem tem consultório, escritório ou loja em sala comercial. Bom momento para negociar o reajuste antes de renovar o contrato.",
+   "ideia_post": "\"Seu aluguel comercial vai vencer? Veja como negociar o reajuste.\"",
+   "origem": "rss"
+  },
+  {
+   "chave": "711cc3dd05e8f878",
+   "tema": "pessoas",
+   "titulo": "Aparelho em lixeira de banheiro roubava dados de segurados do INSS, segundo PF; entenda",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/aparelho-em-lixeira-de-banheiro-roubava-dados-de-segurados-do-inss-segundo-pf-entenda.shtml",
+   "publicado_em": "2026-12-01T14:02:00-03:00",
+   "linha": "A PF achou aparelhos escondidos numa agência do INSS no Ceará capturando dados de segurados e senhas do sistema.",
+   "trecho": "Os aparelhos estavam escondidos na lixeira de um banheiro e capturavam dados de segurados e credenciais de acesso aos sistemas da Previdência.",
+   "por_que_importa": "Dados vazados alimentam golpes contra aposentados (falso empréstimo, falso desconto, falsa revisão). Vale reforçar que o INSS não liga pedindo senha nem dados.",
+   "ideia_post": "\"Ligaram do 'INSS' com todos os seus dados? Pode ser golpe.\" Como o aposentado se protege.",
+   "origem": "rss"
+  },
+  {
+   "chave": "08d3c776a4fc7d5b",
+   "tema": "pessoas",
+   "titulo": "Clientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/clientes-encontram-mais-de-r-7-mil-esquecidos-no-novo-aplicativo-da-caixa-veja-como-consultar-npr/",
+   "publicado_em": "2026-12-01T15:14:19-03:00",
+   "linha": "Clientes da Caixa estão achando dinheiro esquecido em contas antigas no novo aplicativo do banco.",
+   "trecho": "Entre os relatos, há pessoas que encontraram alguns centavos e outras que identificaram saldos de mais de R$ 7 mil.",
+   "por_que_importa": "Quem já teve conta na Caixa pode ter saldo parado. A consulta é pelo próprio aplicativo, lançado em novembro.",
+   "ideia_post": "\"Você pode ter dinheiro esquecido na Caixa.\" Passo a passo de como conferir — e alerta para não clicar em link falso.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 232
+}

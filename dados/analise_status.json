@@ -1,12 +1,8 @@
 {
  "data": "2026-12-01",
- "turno": "matinal",
- "situacao": "publicada",
- "acoes": 1,
- "gerado_em": "2026-12-01T08:04:16Z",
- "resumo_curto": "4 publicações, 1 exige ação: CBS sobre combustíveis revista para cima a partir de 01/03/2027",
- "painel_atualizado": [
-  "CBS sobre combustíveis revista para cima pela Portaria MF 3.543 (DOU extra 30/11): gasolina R$ 0,8404/l, diesel R$ 0,3771/l",
-  "01/03/2027: passam a valer os novos valores da CBS sobre combustíveis (Portaria MF 3.543)"
- ]
+ "turno": "noturna",
+ "situacao": "sem_novidade",
+ "acoes": 0,
+ "gerado_em": "2026-12-01T20:30:00Z",
+ "resumo_curto": "232 notícias, nenhuma publicação oficial nova da reforma"
 }
