@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "prazos_destaque": [
   {
    "rotulo": "NF-e obrigatória para quem não é contribuinte do ICMS (parte da 3ª onda que não foi adiada)",
@@ -378,6 +378,11 @@
    "detalhe": "Testes do projeto piloto com os eventos de identificação de adquirentes (D-2201 a D-4201), base do crédito do adquirente; sem efeito fiscal. D-2251 (seguros, previdência e capitalização) fica para atualização posterior. Comunicado CGIBS/RFB."
   },
   {
+   "data": "2026-11-30",
+   "titulo": "Portaria MF nº 3.543 — CBS sobre combustíveis revista para cima",
+   "detalhe": "Substitui o Anexo da Portaria MF 3.074: gasolina R$ 0,8404/l, diesel R$ 0,3771/l, etanol R$ 0,2097/l, GLP R$ 0,1840/kg. Efeitos a partir de 01/03/2027."
+  },
+  {
    "data": "2026-12-01",
    "titulo": "NF-e obrigatória para quem não é contribuinte do ICMS",
    "detalhe": "Única parte da 3ª onda mantida em 01/12 (art. 1º, § 4º do Ato Conjunto nº 4/2026). NFS-e restantes, BP-e aéreo/semiurbano, NFGas, NFAg e NF-e ABI foram adiados para 01/01 e 01/03/2027 pelo Ato Conjunto nº 7."
@@ -441,6 +446,11 @@
    "data": "2027-03-01",
    "titulo": "Corte de benefícios federais sobe para 20% em CSLL, PIS/Cofins e IPI (LC 239)",
    "detalhe": "Começa no primeiro dia do quarto mês após a publicação (art. 15, I, da LC 239)."
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "CBS sobre combustíveis: novos valores da Portaria MF nº 3.543",
+   "detalhe": "Até lá, pela leitura literal, valem os valores da Portaria MF 3.074 (efeito desde 08/01/2027)."
   },
   {
    "data": "2027-03-31",

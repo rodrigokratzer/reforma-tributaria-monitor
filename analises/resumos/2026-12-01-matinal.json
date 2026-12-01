@@ -1,0 +1,104 @@
+{
+ "data": "2026-12-01",
+ "turno": "matinal",
+ "manchete": "Reforma: a CBS por litro de gasolina, diesel e etanol foi revista para cima e vale a partir de março de 2027",
+ "em_30_segundos": [
+  "A Fazenda aumentou o imposto novo (CBS) por litro de combustível: a gasolina passa de R$ 0,79 para R$ 0,84, a partir de 01/03/2027.",
+  "Fim da escala 6x1: a jornada de 42 horas vale em 16/12, e o patrão tem até 15/01 para atualizar os contratos no eSocial.",
+  "O salário de novembro tem que ser pago até sábado, dia 5. A 1ª parcela do 13º venceu ontem.",
+  "Outubro teve o pior saldo de empregos com carteira para o mês desde 2020, e o mercado já aposta em corte de juros mais cedo.",
+  "Bolsa Família sai em 10, 11 e 14/12; o INSS de dezembro começa a ser pago em 22/12."
+ ],
+ "noticias": [
+  {
+   "chave": "dfeac1e0f2e121e2",
+   "tema": "reforma",
+   "titulo": "Portaria MF nº 3.543 aumenta a CBS por litro dos combustíveis a partir de março de 2027",
+   "fonte": "DOU (Ministério da Fazenda)",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/11/2026&jornal=602&pagina=15",
+   "publicado_em": "2026-11-30",
+   "linha": "A Fazenda revisou para cima o valor fixo da CBS por litro: gasolina vai de R$ 0,7925 para R$ 0,8404 e diesel de R$ 0,3515 para R$ 0,3771, a partir de 01/03/2027.",
+   "trecho": "Art. 1º O Anexo da Portaria MF nº 3.074, de 9 de outubro de 2026, fica substituído na forma do Anexo a esta Portaria. Art. 2º Esta Portaria entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de março de 2027.",
+   "por_que_importa": "No combustível a CBS é um valor fixo em reais por litro, não um percentual do preço. Na gasolina são quase 5 centavos a mais por litro, no etanol cerca de 2 e no GLP cerca de 1,6 centavo por kg. Quem roda frota ou usa combustível como insumo deve rever o custo de 2027; o repasse ao preço da bomba não está na portaria.",
+   "ideia_post": "\"A gasolina vai ficar mais cara com a reforma?\" Mostrar o que o governo publicou: o imposto por litro subiu antes mesmo de começar a valer, e o que isso pode significar no posto.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "ae4e56a79f646b82",
+   "tema": "empreendedor",
+   "titulo": "Escala 5×2: empresas começam a informar mudança ao governo nesta terça (1º)",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/escala-5x2-empresas-comecam-a-informar-mudanca-ao-governo-nesta-terca-1o/",
+   "publicado_em": "2026-11-30T19:22:39-03:00",
+   "linha": "O eSocial abre hoje os códigos da nova jornada; o patrão tem até 15/01/2027 para atualizar os contratos, mas a jornada de 42 horas já vale em 16/12.",
+   "trecho": "A redução da jornada máxima semanal de trabalho de 44 para 42 horas entra em vigor em 16 de dezembro deste ano. O governo ressalta que o prazo de janeiro se refere exclusivamente ao envio das informações ao eSocial.",
+   "por_que_importa": "Todo empregador, inclusive o pequeno, precisa ajustar escala e jornada até 16/12 e informar cada contrato ativo no eSocial até 15/01/2027. Admissão a partir de 16/12 já usa os códigos novos. O governo promete portarias nesta semana com regras de distribuição dos dias de trabalho.",
+   "ideia_post": "\"Tenho 3 funcionários, o que muda dia 16?\" Checklist do pequeno empregador: escala, folga de 2 dias, eSocial até 15/01.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cd2c847456590809",
+   "tema": "pessoas",
+   "titulo": "Juros futuros têm queda firme após Caged reforçar perspectiva de cortes da Selic",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2026/11/30/juros-futuros-tem-queda-firme-apos-caged-reforcar-perspectiva-de-cortes-da-selic.ghtml",
+   "publicado_em": "2026-11-30T17:52:33-03:00",
+   "linha": "Outubro criou só 3.271 vagas com carteira, e o mercado passou a apostar em corte da Selic mais cedo.",
+   "trecho": "O movimento, que já era positivo desde o início do pregão, se acentuou após a divulgação do Caged de outubro, que mostrou a criação líquida de apenas 3.271 empregos.",
+   "por_que_importa": "Emprego fraco pesa na renda das famílias e nas vendas do pequeno comércio. Do outro lado, se a Selic voltar a cair, crédito e parcelamento ficam mais baratos, mas isso ainda é aposta do mercado, não decisão do Banco Central.",
+   "ideia_post": "\"Juros vão cair? Vale esperar para financiar?\" Explicar a diferença entre a aposta do mercado e a decisão do Copom.",
+   "origem": "rss"
+  },
+  {
+   "chave": "6a56c1db4e12d5be",
+   "tema": "pessoas",
+   "titulo": "13º salário: não recebeu a 1ª parcela? Veja o que fazer",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/13o-salario-o-que-fazer-se-nao-recebeu-1a-parcela.ghtml",
+   "publicado_em": "2026-12-01T00:00:00-03:00",
+   "linha": "Venceu ontem (30/11) o prazo da 1ª parcela do 13º; quem não recebeu pode cobrar o empregador.",
+   "trecho": "O prazo para o pagamento da primeira parcela ou do valor integral do 13º salário aos trabalhadores com carteira assinada terminou nesta segunda-feira (30).",
+   "por_que_importa": "Vale para todo trabalhador com carteira. Para o empregador, o pagamento integral não pode ficar só para dezembro: quem atrasou deve regularizar logo.",
+   "ideia_post": "\"Meu 13º não caiu, e agora?\" Passo a passo de quem atrasou e de quem não recebeu.",
+   "origem": "rss"
+  },
+  {
+   "chave": "574420c3e391010f",
+   "tema": "empreendedor",
+   "titulo": "Quinto dia útil de dezembro de 2026: veja a data do pagamento",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/quinto-dia-util-de-dezembro-de-2026.ghtml",
+   "publicado_em": "2026-12-01T00:00:00-03:00",
+   "linha": "O salário de novembro tem que ser pago até sábado, 5 de dezembro.",
+   "trecho": "Para quem trabalha com carteira assinada, o quinto dia útil de dezembro de 2026 cai no sábado, dia 5. A data é o prazo máximo para o pagamento do salário referente ao mês anterior, novembro, conforme as regras da Consolidação das Leis do Trabalho (CLT).",
+   "por_que_importa": "Para a CLT o sábado conta como dia útil. O pequeno empregador que contava com segunda-feira precisa antecipar o caixa da folha.",
+   "ideia_post": "\"Sábado conta como dia útil?\" Lembrete de caixa para quem paga folha.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cf59c071d2b54262",
+   "tema": "pessoas",
+   "titulo": "Governo pagará Bolsa Família nos dias 10, 11 e 14 de dezembro; veja calendário",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-pagara-bolsa-familia-nos-dias-1011e-14-de-dezembro-veja-calendario.shtml",
+   "publicado_em": "2026-12-01T04:00:00-03:00",
+   "linha": "O Bolsa Família de dezembro sai concentrado em três dias: 10, 11 e 14.",
+   "trecho": "O calendário do Bolsa Família seguirá o modelo de pagamento unificado em dezembro, com todos os beneficiários recebendo em três dias, ao invés de serem distribuídos ao longo do mês.",
+   "por_que_importa": "Todas as famílias recebem até 14/12, antes das compras de Natal.",
+   "origem": "rss"
+  },
+  {
+   "chave": "da7a05818c2b84c1",
+   "tema": "pessoas",
+   "titulo": "Pagamento do INSS de dezembro: veja calendário e datas",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/01/pagamento-do-inss-de-dezembro-veja-calendario-e-datas.ghtml",
+   "publicado_em": "2026-12-01T00:00:00-03:00",
+   "linha": "Aposentados que ganham até um mínimo recebem de 22/12 a 08/01; quem ganha mais, de 04 a 08/01.",
+   "trecho": "O pagamento do INSS de dezembro de 2026 começa no dia 22 para os beneficiários que recebem até um salário mínimo. Os depósitos seguem até 8 de janeiro de 2027, conforme o número final do benefício.",
+   "por_que_importa": "Parte dos aposentados só recebe em janeiro: vale planejar as contas de fim de ano. O BPC/Loas segue o mesmo calendário.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 175
+}

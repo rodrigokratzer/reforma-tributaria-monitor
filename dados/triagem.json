@@ -74,6 +74,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-21-noturna"
  },
+ "00a83e9809724be3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "00adf73255c023c7": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -124,6 +129,11 @@
   "motivo": "Exige curso aduaneiro para credenciamento no Porto do Rio; sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
  },
+ "01135a3518a80cb2": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "0120706950bc3abd": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -173,6 +183,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
+ },
+ "01813052f9da1d8c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "01855038be821668": {
   "veredito": "relevante",
@@ -314,6 +329,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
  },
+ "02ebc3af354417cb": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "02ed308341b8bdf2": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -379,6 +399,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
  },
+ "03aa1bc5ef535889": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "03af9a8262663da4": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -403,6 +428,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-noturna"
+ },
+ "04052aaf03c8ab66": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "040b8a14aa0e2da0": {
   "veredito": "ruido",
@@ -498,6 +528,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "0505d56b06b3c5a8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "050b084244882a3a": {
   "veredito": "ruido",
@@ -674,6 +709,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "0686fecce60bac35": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "068e3cf9411dddd7": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -759,15 +799,30 @@
   "motivo": "Prorroga a exploração da Lotex pela Caixa; sem relação com a reforma do consumo",
   "em": "2026-10-30-noturna"
  },
+ "075641d2e8490082": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "0760fb939ab5a8df": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "0761a4cf55079b1b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "0776f5a560b272ad": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "0777adbc9e5fae72": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "0786a6595b60b816": {
   "veredito": "ruido",
@@ -963,6 +1018,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "098f605d7761dca5": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "099edb8d9d8a1521": {
   "veredito": "ruido",
@@ -1494,6 +1554,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-matinal"
  },
+ "0e5a23817fa7660e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "0e720fcef4b8cc64": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -1543,6 +1608,11 @@
   "veredito": "ruido",
   "motivo": "programação orçamentária e financeira do Executivo",
   "em": "2026-10-30-matinal"
+ },
+ "0ec373a17ffc0b68": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "0ec398afbb7aca9f": {
   "veredito": "ruido",
@@ -1629,6 +1699,16 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-21-noturna"
  },
+ "0f9673e26d1285ba": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "0f99c81033910c56": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "0fc27f3d8e53b20d": {
   "veredito": "ruido",
   "motivo": "Portaria Susep homologa eleição de administrador de seguradora, sem relação com a reforma",
@@ -1643,6 +1723,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
+ },
+ "0fd1d95e0fe2bcdb": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "0fe1e539efab54d7": {
   "veredito": "ruido",
@@ -1823,6 +1908,11 @@
   "veredito": "ruido",
   "motivo": "regras de licença para capacitação de servidores da Susep",
   "em": "retroativa-2026-09-30"
+ },
+ "111375cb5b15123b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "1118a453f77e2da3": {
   "veredito": "ruido",
@@ -2134,6 +2224,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-matinal"
  },
+ "13e1e3b803d3e9fc": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "13efb947e6ffbd82": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -2229,6 +2324,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-noturna"
  },
+ "15092958e061de03": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "150a1471c4c5e08b": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -2323,6 +2423,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
+ },
+ "15b19f5522e6b837": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "15bab9733351485c": {
   "veredito": "relevante",
@@ -2434,6 +2539,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-noturna"
  },
+ "16ca59cc78bbdd1d": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "16ccced5ac67a91d": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -2468,6 +2578,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
+ },
+ "17151723480dbdc2": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "172942bd1ef58853": {
   "veredito": "ruido",
@@ -2584,10 +2699,20 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "17f2f119c47ce50b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "17fc3a25b687e3d3": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
+ },
+ "17feb2652cfe49a8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "17ff1748ac562091": {
   "veredito": "ruido",
@@ -2618,6 +2743,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
+ },
+ "184cdc74fc63c374": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "187e60429975e472": {
   "veredito": "ruido",
@@ -2849,6 +2979,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
  },
+ "1aecc027826dc5f6": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "1af0d11de4f3850f": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -2874,10 +3009,30 @@
   "motivo": "convalidação de atos do Tesouro Nacional por vício de competência, sem relação com a reforma",
   "em": "2026-10-19-matinal"
  },
+ "1b4361f5f41a2e75": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "1b47ee6c2c2c11cf": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "1b5054450cb0b59a": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "1b5b96259c622f0a": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
+ },
+ "1b7424dd1e0d8cde": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "1b756079562386ba": {
   "veredito": "ruido",
@@ -2953,6 +3108,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
+ },
+ "1c3fa091ce7e3e0c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "1c4f83c5a589af47": {
   "veredito": "ruido",
@@ -3499,6 +3659,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-matinal"
  },
+ "219aaabbe167eef9": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "21cb6ca98a1a381f": {
   "veredito": "ruido",
   "motivo": "transfere à DRF Santa Maria o tratamento do devedor contumaz (LC 225); não é reforma do consumo",
@@ -3844,6 +4009,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "2450e472a95128ab": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "24510b845531de7f": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -4003,6 +4173,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "25e7f59562daf9d8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "25f59b49002b79fd": {
   "veredito": "ruido",
@@ -4514,6 +4689,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
  },
+ "29f70e7f8a2497c0": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "29fab550e92b2998": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -4639,6 +4819,16 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-noturna"
  },
+ "2b783e021f7149db": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "2b89d724a3337efd": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "2b8ee2322a109e63": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -4723,6 +4913,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
+ },
+ "2ca1c4d8928133d8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "2cb085371566afab": {
   "veredito": "ruido",
@@ -4994,6 +5189,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-27-matinal"
  },
+ "2ec47dfc99a5d140": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "2ec91f54becfe8b7": {
   "veredito": "ruido",
   "motivo": "delegação de competência para liberar mercadorias apreendidas, sem relação com a reforma",
@@ -5144,6 +5344,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-noturna"
  },
+ "30145b8b6030e4ba": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "3028604b51f17800": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -5223,6 +5428,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
+ },
+ "30fa41da4ab110f4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "3105c075731b4bae": {
   "veredito": "ruido",
@@ -5524,6 +5734,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
  },
+ "3383914f23ca0218": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "338b46ca9a363f49": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -5639,6 +5854,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "34752bbbc2338115": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "34858d3159d5e075": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -5663,6 +5883,11 @@
   "veredito": "relevante",
   "motivo": "O desconto de R$ 2,12 por litro no diesel, que acabaria nesta quinta (26), deve ser renovado por mais 30 dias.",
   "em": "2026-11-25-noturna"
+ },
+ "34aa4a3303bb9fef": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "34af0802a8a2b4c5": {
   "veredito": "ruido",
@@ -5809,6 +6034,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "35f205537356436a": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "35f2c2dea0d381ab": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -5943,6 +6173,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-matinal"
+ },
+ "3700b5682ac8f056": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "3718b6cb00c18576": {
   "veredito": "ruido",
@@ -6554,6 +6789,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
  },
+ "3c6120b9f27dd3e6": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "3c6b1948229a7695": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -6789,6 +7029,11 @@
   "motivo": "Receita: CBS de 11,3% valeria só em 2027; Senado fixa até 15/12",
   "em": "2026-11-18-noturna"
  },
+ "3f0fb55b2061278e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "3f17b2bdbe640224": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -7003,6 +7248,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
+ },
+ "41cf798c3ed62cf5": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "41de253b5290360d": {
   "veredito": "ruido",
@@ -7224,6 +7474,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-matinal"
  },
+ "43c6216bd2847dc4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "43e15f9288077e76": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -7343,6 +7598,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-matinal"
+ },
+ "44f7a2ab7614e2b0": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "44fd72c9fe80cd91": {
   "veredito": "ruido",
@@ -7859,6 +8119,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
  },
+ "4a0d9bb7b6e0924b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "4a0e5c89e470a8d0": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -7994,6 +8259,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "4b5e04e7e30ba813": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "4b7a3ce11d23d607": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -8119,6 +8389,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-matinal"
  },
+ "4ce2b0797cfca331": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "4ce70e4493886dcb": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -8144,6 +8419,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-27-matinal"
  },
+ "4d2b010418f54fc4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "4d3470715281f635": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -8163,6 +8443,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
+ },
+ "4d7367e24402a639": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "4d73ddf21a2717f6": {
   "veredito": "ruido",
@@ -8604,6 +8889,11 @@
   "motivo": "entrou no resumo do dia: A indústria pediu ao STF que derrube o decreto e a portaria que regulamentam a redução da ",
   "em": "2026-11-25-matinal"
  },
+ "510fa9ee7fb56740": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "511435185c3c8b97": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -8728,6 +9018,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "5267ea01f6110cf3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "5277a62b61565dbe": {
   "veredito": "ruido",
@@ -9319,6 +9614,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-noturna"
  },
+ "574420c3e391010f": {
+  "veredito": "relevante",
+  "motivo": "entrou no resumo do dia: O salário de novembro tem que ser pago até sábado, 5 de dezembro.",
+  "em": "2026-12-01-matinal"
+ },
  "5746e951c372393f": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -9698,6 +9998,16 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
+ },
+ "5ad5063634862614": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "5adc4f756ac87c94": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "5ae9db50d2746213": {
   "veredito": "ruido",
@@ -10174,6 +10484,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "5e4a34839022687d": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "5e4cb61d929533ee": {
   "veredito": "ruido",
   "motivo": "homologação de eleição de comitê de auditoria de seguradora, sem relação com a reforma",
@@ -10469,6 +10784,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
  },
+ "6098688d6d8fc4a7": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "60993384feb68a4c": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -10674,6 +10994,11 @@
   "motivo": "Altera procedimento de trânsito aduaneiro (DTA) em Guarulhos, sem relação com IBS/CBS.",
   "em": "2026-10-16-matinal"
  },
+ "62324e8904f79a46": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "623b1ba297a2666e": {
   "veredito": "relevante",
   "motivo": "setor imobiliário (CBIC) pede adiar para 2028 as obrigações da reforma previstas para 2027",
@@ -10723,6 +11048,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "62a19cb77dfa2359": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "62a3eb4bd9314998": {
   "veredito": "ruido",
@@ -10993,6 +11323,11 @@
   "veredito": "ruido",
   "motivo": "Homologa eleição de administradores da Brasilseg; sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
+ },
+ "6577326d39f4eac3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "659aa6bb241e5f05": {
   "veredito": "ruido",
@@ -11344,6 +11679,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
  },
+ "687b8b3d66dbbb8e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "68a7c3664f8d1200": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -11353,6 +11693,11 @@
   "veredito": "ruido",
   "motivo": "Homologação de eleição de administradores de seguradora, ato interno",
   "em": "retroativa-2026-09-30"
+ },
+ "68d94a680ae2cd88": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "68da8f0f2caa12c0": {
   "veredito": "ruido",
@@ -11503,6 +11848,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
+ },
+ "6a56c1db4e12d5be": {
+  "veredito": "relevante",
+  "motivo": "entrou no resumo do dia: Venceu ontem (30/11) o prazo da 1ª parcela do 13º; quem não recebeu pode cobrar o empregad",
+  "em": "2026-12-01-matinal"
  },
  "6a69aaa4996e7762": {
   "veredito": "ruido",
@@ -11664,10 +12014,20 @@
   "motivo": "Classificação fiscal (NCM) de mercadorias diversas; sem relação com IBS/CBS.",
   "em": "retroativa-2026-09-30"
  },
+ "6bfc66f032f4d68d": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "6c1ca31d8fa44cc7": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "6c1dfb275eb5106c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "6c2517f203d53a7d": {
   "veredito": "ruido",
@@ -11824,6 +12184,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
  },
+ "6dba0ee94e1b911b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "6dd8c5be5a1ee46a": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -11838,6 +12203,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-matinal"
+ },
+ "6df18b862afb38a1": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "6df5be733365fde0": {
   "veredito": "ruido",
@@ -12114,6 +12484,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-noturna"
  },
+ "7026c3b6eedc74f8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "702847203e0cb378": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -12158,6 +12533,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
+ },
+ "708416272f848b15": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "708500754d34cc12": {
   "veredito": "ruido",
@@ -12409,6 +12789,11 @@
   "motivo": "selecionada para o resumo do dia: O ministro do Empreendedorismo defende subir o teto do Simples, mas com alíquota maior par",
   "em": "2026-11-27-noturna"
  },
+ "731a7ae6f79d3030": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "732a13bda56ca180": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -12583,6 +12968,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
+ },
+ "753639b6d3b0791c": {
+  "veredito": "ruido",
+  "motivo": "solução de consulta sobre o Perse (PIS/Cofins, CSLL, IRPJ), sem relação com a reforma do consumo",
+  "em": "2026-12-01-matinal"
  },
  "753cba2d50efe7b3": {
   "veredito": "ruido",
@@ -12954,6 +13344,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-27-matinal"
  },
+ "78d2c7e889a342f3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "78d9651b3ddb7164": {
   "veredito": "relevante",
   "motivo": "delega ao Ministro da Fazenda a competência para divulgar essas alíquotas e grava no decreto o teto de 40%-90% para biocombustíveis",
@@ -12983,6 +13378,11 @@
   "veredito": "relevante",
   "motivo": "CGIBS/RFB ajustam leiautes e XSD de eventos da DeRE; exige ajuste de sistemas de quem já opera a reforma",
   "em": "retroativa-2026-09-30"
+ },
+ "791a8502fa610b1e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "791da3af6453d0fd": {
   "veredito": "ruido",
@@ -13334,6 +13734,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-matinal"
  },
+ "7c3abc6887542b81": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "7c410d55bb003450": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -13448,6 +13853,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-matinal"
+ },
+ "7d9e387b3bf71a37": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "7db0ce3e4b217d90": {
   "veredito": "ruido",
@@ -13629,6 +14039,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
  },
+ "7f130377d2f1fcdd": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "7f13b340380211a1": {
   "veredito": "ruido",
   "motivo": "Susep institui comissão de avaliação de documentos",
@@ -13659,6 +14074,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-27-noturna"
  },
+ "7f63745a4f3a55e4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "7f69c752844ee42a": {
   "veredito": "ruido",
   "motivo": "Solucao de consulta sobre presuncao de IRPJ/CSLL em servicos odontologicos, sem relacao com a reforma",
@@ -13673,6 +14093,11 @@
   "veredito": "ruido",
   "motivo": "Homologacao cadastral anual de ressegurador na Susep, ato interno de registro",
   "em": "retroativa-2026-09-30"
+ },
+ "7f9b2fb2c7a2ec6b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "7f9d11faf3a99d77": {
   "veredito": "ruido",
@@ -13924,6 +14349,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-matinal"
  },
+ "81c11a8bad7fb0eb": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "81cfb999f35a4b0f": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -13963,6 +14393,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-noturna"
+ },
+ "828a1983b1306312": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "82930086265eb043": {
   "veredito": "ruido",
@@ -14024,6 +14459,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
  },
+ "82f8380b7c367a93": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "8301fb02655a52f9": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -14048,6 +14488,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-noturna"
+ },
+ "8355b142b5b77d53": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "835a96dc71dabe85": {
   "veredito": "ruido",
@@ -14169,6 +14614,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-matinal"
  },
+ "8475ccb6a967e6aa": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "847b91a762f4444e": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -14188,6 +14638,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-noturna"
+ },
+ "84994e41ac5d121f": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "84a6d3c94f3e1bd6": {
   "veredito": "ruido",
@@ -14318,6 +14773,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "85cb29979b576423": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "85d31dcea6d3f9f7": {
   "veredito": "ruido",
@@ -15119,6 +15579,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-matinal"
  },
+ "8d72e7a5d949e9db": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "8d82de4cdbf98c30": {
   "veredito": "ruido",
   "motivo": "inclui empresa em diferimento de ICMS monofásico de combustíveis, regime anterior à reforma",
@@ -15604,6 +16069,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-matinal"
  },
+ "923e5a5cf602c2b0": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "9241d2338f4da655": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -15729,6 +16199,11 @@
   "motivo": "altera composição de comitê consultivo da CVM",
   "em": "2026-11-05-matinal"
  },
+ "9396d13767b854c4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "93f7a354e54a78f8": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -15793,6 +16268,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-noturna"
+ },
+ "953dcd3ae97cb4da": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "953e737be6e424f1": {
   "veredito": "relevante",
@@ -16339,6 +16819,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
  },
+ "9ad7a34e306c406f": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "9ada0e919b96af37": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -16674,10 +17159,20 @@
   "motivo": "aprova e ratifica notas técnicas de DF-e já registradas na linha do tempo do painel (31/07)",
   "em": "2026-10-05-noturna"
  },
+ "9e1e58a135fb6faa": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "9e29d92190480d50": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "9e2d98c6a5d162d1": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "9e37b4db87f73e09": {
   "veredito": "ruido",
@@ -16898,6 +17393,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
+ },
+ "a0421c94eae91f4d": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "a04afafc8ebb4548": {
   "veredito": "ruido",
@@ -17294,6 +17794,11 @@
   "motivo": "Susep homologa eleição de administradores",
   "em": "2026-10-30-matinal"
  },
+ "a48b9f42825ef082": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "a4c1ac38b8d96f0b": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -17348,6 +17853,16 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
+ },
+ "a529b3af9892be47": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "a536813fc7ac7358": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "a541915ed7a08543": {
   "veredito": "ruido",
@@ -17529,6 +18044,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "a6e0d5c7c8ff6b2c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "a6ec7b34e12c8e39": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -17618,6 +18138,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-noturna"
+ },
+ "a7a17af5338de996": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "a7ad3c8ba143a845": {
   "veredito": "ruido",
@@ -17994,6 +18519,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "abb5733310c70146": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "abb7ca4fbbc95826": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -18004,10 +18534,25 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-noturna"
  },
+ "abc6768dbb94d1dc": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "abcb05ee9992acbf": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "abf0a85e5fdd8cd1": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "abf6ccd763b17dc5": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "abfa46ccec799585": {
   "veredito": "ruido",
@@ -18089,6 +18634,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "acd148baadfbfcad": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "ace2bdc44acd78c4": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -18134,10 +18684,20 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "ad3776cdd3c5812c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "ad60735c57578093": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
+ },
+ "ad61157f71748811": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "ad6a13ff90afa067": {
   "veredito": "ruido",
@@ -18183,6 +18743,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
+ },
+ "adba87c2db9cbfad": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "adbb00c4b1d835b2": {
   "veredito": "ruido",
@@ -18238,6 +18803,11 @@
   "veredito": "ruido",
   "motivo": "homologação de aumento de capital social de seguradora, sem relação com a reforma",
   "em": "2026-10-14-matinal"
+ },
+ "ae4e56a79f646b82": {
+  "veredito": "relevante",
+  "motivo": "entrou no resumo do dia: O eSocial abre hoje os códigos da nova jornada; o patrão tem até 15/01/2027 para atualizar",
+  "em": "2026-12-01-matinal"
  },
  "ae5bcee9067f8b03": {
   "veredito": "ruido",
@@ -18388,6 +18958,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
+ },
+ "af7ae8a108a40ad6": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "af7eefa3b69f9a0e": {
   "veredito": "ruido",
@@ -18864,6 +19439,11 @@
   "motivo": "LC sobre datacenter/saude/resseguro so cita regime de LC214 em lista de excecoes fiscais, sem mudar reforma",
   "em": "retroativa-2026-09-30"
  },
+ "b3ffa8e8143814f2": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "b4004fabb2e92fe6": {
   "veredito": "relevante",
   "motivo": "subvenção de R$ 2,12/l ao diesel prorrogada por 30 dias (Portaria MF 3.522)",
@@ -18893,6 +19473,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "b41c1256bde28796": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "b41e92ef3a76b017": {
   "veredito": "ruido",
@@ -18953,6 +19538,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-matinal"
+ },
+ "b46f8f4e52fc3720": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "b47cd856ee4367d8": {
   "veredito": "ruido",
@@ -19139,6 +19729,11 @@
   "motivo": "Ato Conjunto RFB/CGIBS 8: dispensa CNPJ de produtor rural PF e TAC não optantes do regime regular em 2027-2028",
   "em": "2026-11-19-matinal"
  },
+ "b616aeab15305274": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "b627a3396c0cf0bd": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -19194,6 +19789,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-noturna"
  },
+ "b687ff7804320006": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "b68b57418c1375a6": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -19214,6 +19814,11 @@
   "motivo": "soluções de consulta de IRPJ, CSLL, PIS/Cofins e regime aduaneiro, sem relação com IBS/CBS/IS",
   "em": "2026-10-20-matinal"
  },
+ "b6d7f497f0952cd8": {
+  "veredito": "ruido",
+  "motivo": "presunção reduzida de IRPJ/CSLL para serviços de saúde no lucro presumido, sem relação com IBS/CBS",
+  "em": "2026-12-01-matinal"
+ },
  "b6d90fc3fe96e81c": {
   "veredito": "ruido",
   "motivo": "Exclui empresa do Refis a pedido; sem relação com a reforma.",
@@ -19228,6 +19833,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-21-matinal"
+ },
+ "b724be5a69b193a7": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "b7282b95788b04ce": {
   "veredito": "ruido",
@@ -19458,6 +20068,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-noturna"
+ },
+ "b9aa78778a06591b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "b9af27b7eec1a608": {
   "veredito": "ruido",
@@ -19704,6 +20319,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
  },
+ "bbb04f859d306df7": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "bbc1bb43a168086a": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -19743,6 +20363,11 @@
   "veredito": "ruido",
   "motivo": "Homologação cadastral de resseguradora estrangeira na Susep; sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
+ },
+ "bc0643303a73b0cd": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "bc0e6a9dcca4d2f2": {
   "veredito": "ruido",
@@ -19858,6 +20483,11 @@
   "veredito": "ruido",
   "motivo": "PIS/Cofins regime cumulativo de vigilância eletrônica, sem relação com a reforma",
   "em": "retroativa-2026-09-30"
+ },
+ "bcc9c68334120e14": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "bccbb84af3533da7": {
   "veredito": "ruido",
@@ -20329,6 +20959,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-noturna"
  },
+ "c086896a42c722cf": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "c0ad0530405d01a5": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -20553,6 +21188,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
+ },
+ "c2aac933dc140591": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "c2ad04206a1686fc": {
   "veredito": "ruido",
@@ -20808,6 +21448,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-noturna"
+ },
+ "c54d217113d84947": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "c54f82850b281ffc": {
   "veredito": "ruido",
@@ -21198,6 +21843,16 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
+ },
+ "c8e1a74cee5acc56": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "c8efafe5164037cb": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "c8f09fcbbedb11ee": {
   "veredito": "ruido",
@@ -21629,6 +22284,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "ccccc3026cd6e205": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "ccce9e0dc0a9c5b3": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -21659,6 +22319,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
  },
+ "cd2c847456590809": {
+  "veredito": "relevante",
+  "motivo": "entrou no resumo do dia: Caged fraco de outubro e aposta em corte da Selic",
+  "em": "2026-12-01-matinal"
+ },
  "cd36a67863ce7071": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -21683,6 +22348,11 @@
   "veredito": "ruido",
   "motivo": "Consulta sobre lucro presumido em serviços de saúde; sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
+ },
+ "cd60ad39ba8d73e8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "cd6f89e7004257cd": {
   "veredito": "ruido",
@@ -21799,6 +22469,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
  },
+ "ce9685e6776d2fb6": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "ce99b637ab640d2b": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -21838,6 +22513,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "cee569c1fd5fb1bc": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "cee8c64c90573e05": {
   "veredito": "ruido",
@@ -21898,6 +22578,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
+ },
+ "cf59c071d2b54262": {
+  "veredito": "relevante",
+  "motivo": "entrou no resumo do dia: O Bolsa Família de dezembro sai concentrado em três dias: 10, 11 e 14.",
+  "em": "2026-12-01-matinal"
  },
  "cf64ab16e1b9147f": {
   "veredito": "ruido",
@@ -22069,6 +22754,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "d0ebdcc0187e33c8": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "d0f5289996d3a30b": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -22124,6 +22814,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
  },
+ "d1735ce3d1903808": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "d186a8323710869d": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -22158,6 +22853,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
+ },
+ "d1f91184e1dcf2ee": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "d201ef5bdbde7b26": {
   "veredito": "ruido",
@@ -22324,6 +23024,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "d32c8f75e3d32b19": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "d349a4d96d7bf414": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -22454,6 +23159,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "d4a822c2d07abc54": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "d4b7d87ba91e4999": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -22538,6 +23248,11 @@
   "veredito": "ruido",
   "motivo": "Institui núcleo de acolhimento contra assédio no Tesouro; ato interno sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
+ },
+ "d550f20cfe079257": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "d55783e62691db01": {
   "veredito": "ruido",
@@ -22628,6 +23343,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-21-matinal"
+ },
+ "d62c0d65354bc06c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "d62da13ff201e2fd": {
   "veredito": "ruido",
@@ -22804,6 +23524,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-matinal"
  },
+ "d7bc9acd097e5ab5": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "d7bdf256746aa57d": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -22979,6 +23704,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-matinal"
  },
+ "d93b7cf1d97fa106": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "d94ec8afb6180df8": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -23093,6 +23823,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-matinal"
+ },
+ "da7a05818c2b84c1": {
+  "veredito": "relevante",
+  "motivo": "entrou no resumo do dia: Aposentados que ganham até um mínimo recebem de 22/12 a 08/01; quem ganha mais, de 04 a 08",
+  "em": "2026-12-01-matinal"
  },
  "da8a4fa11ac62564": {
   "veredito": "relevante",
@@ -23359,6 +24094,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-noturna"
  },
+ "dceecc2967288be4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "dd0096bbcec4cae2": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -23378,6 +24118,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
+ },
+ "dd24638157e7403c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "dd24926434e38238": {
   "veredito": "ruido",
@@ -23649,6 +24394,11 @@
   "motivo": "Tabela anexa à portaria de equalização de juros, sem relação com a reforma",
   "em": "2026-10-02-matinal"
  },
+ "df6c110422b256d4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "df78560702097ca4": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -23688,6 +24438,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-noturna"
+ },
+ "dfeac1e0f2e121e2": {
+  "veredito": "relevante",
+  "motivo": "substitui a tabela da CBS sobre combustíveis: valores maiores por litro/kg, efeitos a partir de 01/03/2027",
+  "em": "2026-12-01-matinal"
  },
  "dff3b6deb099a94b": {
   "veredito": "ruido",
@@ -23894,6 +24649,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-matinal"
  },
+ "e1bb2ef904be3502": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "e1bc9b6ab42c30a9": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -24014,6 +24774,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "e2932554e5007084": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "e299ab848318e684": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -24048,6 +24813,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
+ },
+ "e2e9d64f20f18d03": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "e2f62453ed724a92": {
   "veredito": "ruido",
@@ -24138,6 +24908,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
+ },
+ "e3ac035092a86f15": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "e3adc548f844c2d3": {
   "veredito": "ruido",
@@ -24299,6 +25074,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "e58f7dd5bf7ed4b2": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "e597c7a33d8109bd": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -24358,6 +25138,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-matinal"
+ },
+ "e6124a6a48749c38": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "e61d5ca8d2ed9063": {
   "veredito": "ruido",
@@ -24929,6 +25714,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-noturna"
  },
+ "eb46cc9d2fc516a5": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "eb4ef2381d6d8f77": {
   "veredito": "relevante",
   "motivo": "DOU publica Ato Técnico Conjunto nº 6 (DeRE v1.3), já refletido na linha do tempo do painel desde 28/09",
@@ -25038,6 +25828,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-matinal"
+ },
+ "ec1400690175e4e0": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "ec197933d71bee3b": {
   "veredito": "ruido",
@@ -25214,6 +26009,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-matinal"
  },
+ "edf271bcc490b64e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "edf55e49e066fbfa": {
   "veredito": "relevante",
   "motivo": "ajuste fiscal aprovado: corte de benefícios fiscais e limite a compensação de créditos tributários",
@@ -25228,6 +26028,11 @@
   "veredito": "ruido",
   "motivo": "eleição de administrador de seguradora (Youse), sem relação com a reforma",
   "em": "2026-09-30-matinal"
+ },
+ "ee290926bd2fb6e0": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "ee363371884f4c57": {
   "veredito": "relevante",
@@ -25258,6 +26063,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
+ },
+ "eec3b7f0e81dd190": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "eec422f3e936c223": {
   "veredito": "ruido",
@@ -25414,6 +26224,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
  },
+ "f076f4bc13e1e9b5": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "f08afa73d464b43e": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -25519,6 +26334,11 @@
   "motivo": "Resolução CGIBS nº 9 altera regimento procedimental interno",
   "em": "retroativa-2026-09-30"
  },
+ "f1733532d73683cc": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "f175504e70be0d62": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -25619,6 +26439,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-26-noturna"
  },
+ "f2a965bf83c15c70": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "f2af1098ab2f36f8": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -25633,6 +26458,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
+ },
+ "f2e09d2b795e04a7": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "f2e4dba001814eab": {
   "veredito": "ruido",
@@ -25784,6 +26614,11 @@
   "motivo": "Regulamento de acesso de serviço a ponte internacional; sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
  },
+ "f49c31ca8976aaa3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "f4b8ee7a40d28178": {
   "veredito": "ruido",
   "motivo": "homologação de eleição de comitê de auditoria de seguradora, sem relação com a reforma",
@@ -25893,6 +26728,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
+ },
+ "f5a1ce9119033320": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "f5b0c48e496085b7": {
   "veredito": "ruido",
@@ -26069,6 +26909,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-matinal"
  },
+ "f79b3f9ae718eb2e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "f7a6f589584e67c5": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -26129,6 +26974,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-matinal"
  },
+ "f88bad7bb290eef3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "f88c3af59759338c": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -26173,6 +27023,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
+ },
+ "f8f9d90a6d3ee036": {
+  "veredito": "ruido",
+  "motivo": "exclusão de uma empresa do Refis a pedido, sem relação com a reforma",
+  "em": "2026-12-01-matinal"
  },
  "f8fa88fb6f9f23b8": {
   "veredito": "ruido",
@@ -26364,6 +27219,16 @@
   "motivo": "Senado tem até 15/12 para fixar a alíquota da CBS, que substitui PIS/Cofins em janeiro",
   "em": "2026-11-18-matinal"
  },
+ "fb0a7da2523d5333": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
+ "fb1110990fa85231": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
+ },
  "fb20f6e3cb066001": {
   "veredito": "ruido",
   "motivo": "Altera regras de verificação de irregularidades em benefícios fiscais gerais (Cadin); não é da reforma.",
@@ -26443,6 +27308,11 @@
   "veredito": "relevante",
   "motivo": "selecionada para o resumo do dia: O STJ criou um grupo para acompanhar a reforma tributária do consumo e assessorar a presid",
   "em": "2026-11-27-matinal"
+ },
+ "fbd5b1dba106c723": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "fbf4f6fd3d4ecaae": {
   "veredito": "ruido",
@@ -26563,6 +27433,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "fcf5df4a9bd39e7f": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2026-12-01-matinal"
  },
  "fd05b35b9140f0ed": {
   "veredito": "relevante",
