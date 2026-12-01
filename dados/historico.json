@@ -61182,5 +61182,61 @@
   "pasta_arquivo": "2026-11",
   "alerta": null,
   "visto_em": "2026-11-30T20:01:40Z"
+ },
+ "dfeac1e0f2e121e2": {
+  "primeira_vez": "2026-12-01",
+  "fonte": "DOU DO1E",
+  "titulo": "Portaria MF Nº 3.543, DE 30 DE NOVEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/11/2026&jornal=602&pagina=15",
+  "data": "2026-11-30",
+  "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+  "ementa": "Substitui o Anexo da Portaria MF nº 3.074, de 9 de outubro de 2026, que divulga as alíquotas da Contribuição sobre Bens e Serviços - CBS incidentes sobre operações com combustíveis, ainda que iniciadas no exterior.",
+  "balde": "forte",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-01T08:00:30Z"
+ },
+ "753639b6d3b0791c": {
+  "primeira_vez": "2026-12-01",
+  "fonte": "DOU DO1",
+  "titulo": "SOLUÇÃO DE CONSULTA Nº 8.030, DE 31 DE AGOSTO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142",
+  "data": "2026-12-01",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+  "ementa": "",
+  "balde": "revisar",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-01T08:00:30Z"
+ },
+ "f8f9d90a6d3ee036": {
+  "primeira_vez": "2026-12-01",
+  "fonte": "DOU DO1",
+  "titulo": "PORTARIA Nº 296, 27 DE NOVEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142",
+  "data": "2026-12-01",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+  "ementa": "Exclui pessoa jurídica do REFIS.",
+  "balde": "revisar",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-01T08:00:30Z"
+ },
+ "b6d7f497f0952cd8": {
+  "primeira_vez": "2026-12-01",
+  "fonte": "DOU DO1",
+  "titulo": "SOLUÇÃO DE CONSULTA Nº 4.046 - SRRF04/DISIT, DE 27 DE NOVEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=140",
+  "data": "2026-12-01",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+  "ementa": "",
+  "balde": "revisar",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-01T08:00:30Z"
  }
 }
