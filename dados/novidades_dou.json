@@ -1,7 +1,36 @@
 {
  "data": "2026-12-02",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 2,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-02",
+   "fonte": "DOU DO1E",
+   "titulo": "RETIFICAÇÃO",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=6",
+   "data": "2026-12-02",
+   "orgao": "Atos do Poder Executivo",
+   "ementa": "",
+   "balde": "forte",
+   "continuacao": false,
+   "alerta": null,
+   "pasta_arquivo": null,
+   "visto_em": "2026-12-02T20:02:48Z"
+  },
+  {
+   "primeira_vez": "2026-12-02",
+   "fonte": "DOU DO1E",
+   "titulo": "DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1",
+   "data": "2026-12-02",
+   "orgao": "Atos do Poder Executivo",
+   "ementa": "Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS.",
+   "balde": "forte",
+   "continuacao": false,
+   "alerta": null,
+   "pasta_arquivo": null,
+   "visto_em": "2026-12-02T20:02:48Z"
+  }
+ ],
  "fontes_com_erro": [],
  "fontes_sem_itens": [],
  "fontes_via_http": [],
