@@ -1,7 +1,18 @@
 {
- "data": "2026-12-01",
- "quantidade": 0,
- "itens": [],
+ "data": "2026-12-02",
+ "quantidade": 1,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-02",
+   "fonte": "CGIBS - Portarias",
+   "titulo": "Portaria 14 2026 SIGEF (.pdf 735,06 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174345-portaria-14-2026-sigef.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-02T08:01:48Z"
+  }
+ ],
  "fontes_com_erro": [],
  "fontes_sem_itens": [],
  "fontes_via_http": [
