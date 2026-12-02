@@ -1,8 +1,18 @@
 {
- "data": "2026-12-01",
- "turno": "noturna",
- "situacao": "sem_novidade",
- "acoes": 0,
- "gerado_em": "2026-12-01T20:30:00Z",
- "resumo_curto": "232 notícias, nenhuma publicação oficial nova da reforma"
+ "data": "2026-12-02",
+ "turno": "matinal",
+ "situacao": "publicada",
+ "acoes": 2,
+ "gerado_em": "2026-12-02T08:04:58Z",
+ "resumo_curto": "14 publicações, 4 relevantes, 2 exigem ação: notas técnicas da reforma em produção em 14/12",
+ "painel_atualizado": [
+  "Saiu dos cards o prazo vencido de 01/12/2026 (NF-e obrigatória para não contribuinte do ICMS); o marco continua na linha do tempo",
+  "Notas técnicas da reforma (Simples, vínculo com o pagamento, valor líquido) entram em produção em 14/12/2026 (Ato Técnico Conjunto nº 13)",
+  "Programa de Conformidade: para 2027 o enquadramento é automático, sem pedido (Ato Conjunto RFB/CGIBS nº 9)",
+  "Split payment: NT 2026.006 v1.02 aprovada, com produção em 14/12/2026 (Ato Técnico Conjunto nº 13)",
+  "Ato Conjunto RFB/CGIBS nº 9 regulamenta o Programa de Conformidade de 2027",
+  "Ato Técnico Conjunto nº 13 aprova as novas versões das notas técnicas da reforma, com produção em 14/12",
+  "ANEEL publica as REN 1.181 e 1.182 sobre tarifas e contratos de energia na transição para a CBS",
+  "Vendedores de energia têm até 12/12 para informar o regime de PIS/Cofins de cada contrato regulado (REN ANEEL 1.182)"
+ ]
 }

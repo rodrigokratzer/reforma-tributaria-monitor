@@ -1,12 +1,12 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "prazos_destaque": [
   {
-   "rotulo": "NF-e obrigatória para quem não é contribuinte do ICMS (parte da 3ª onda que não foi adiada)",
-   "data": "2026-12-01",
-   "status": "warning",
-   "nota": "Art. 1º, § 4º do Ato Conjunto nº 4/2026, não alterado pelo Ato Conjunto nº 7. O restante da 3ª onda foi para 01/01 e 01/03/2027"
+   "rotulo": "Notas técnicas da reforma entram em produção (NF-e/NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg, NFGas)",
+   "data": "2026-12-14",
+   "status": "serious",
+   "nota": "Ato Técnico Conjunto nº 13 (DOU 02/12) formaliza o adiamento: NT 2026.005 (Simples), 2026.006 (vínculo com o pagamento) e 2026.008/2026.004 (valor líquido)"
   },
   {
    "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
@@ -60,9 +60,9 @@
   },
   {
    "item": "Mecânica de adesão ao Programa de Conformidade",
-   "situacao": "O Ato Conjunto RFB/CGIBS nº 5/2026 fixa critérios e garantias, mas não detalha o procedimento de adesão nem a consequência da não adesão. Retificação de inconsistências até 31/12/2026 é critério de classificação.",
+   "situacao": "Para 2027, o Ato Conjunto RFB/CGIBS nº 9 (DOU 02/12/2026) resolveu a adesão: o enquadramento no PNCT é automático para todo contribuinte do IBS/CBS, sem requerimento, salvo recusa expressa. Permanece quem age de boa-fé, responde às comunicações e corrige as inconsistências no prazo; interpretação razoável e fundamentada em dúvida relevante não gera penalidade. Para 2026 vale o Ato Conjunto nº 5, com retificação até 31/12/2026 como critério.",
    "prazo": "2026-12-31",
-   "status": "serious"
+   "status": "warning"
   },
   {
    "item": "Alíquota de referência definitiva do IBS/CBS",
@@ -72,7 +72,7 @@
   },
   {
    "item": "Regulamentação operacional do split payment",
-   "situacao": "Os Atos Técnicos Conjuntos RFB/CGIBS nº 4/2026 (habilitação de participantes e redes) e nº 5/2026 (operação, integração, tempos e segurança) detalham como bancos e processadoras se habilitam. A NT 2026.006 v1.01 (30/10) define como o emissor vincula a NF-e à transação de pagamento (grupo YC e evento 110300), com campos opcionais em 2026; a entrada em produção foi adiada de 16/11 para 14/12/2026 (aviso do Portal NF-e de 13/11). Falta regulamentar a liquidação em si e o cronograma de ativação em 2027.",
+   "situacao": "Os Atos Técnicos Conjuntos RFB/CGIBS nº 4/2026 (habilitação de participantes e redes) e nº 5/2026 (operação, integração, tempos e segurança) detalham como bancos e processadoras se habilitam. A NT 2026.006 define como o emissor vincula a NF-e à transação de pagamento (grupo YC e evento 110300), com campos opcionais em 2026; o Ato Técnico Conjunto nº 13 (DOU 02/12/2026) aprovou a versão 1.02 e fixou a produção em 14/12/2026. Falta regulamentar a liquidação em si e o cronograma de ativação em 2027.",
    "prazo": null,
    "status": "warning"
   },
@@ -386,6 +386,26 @@
    "data": "2026-12-01",
    "titulo": "NF-e obrigatória para quem não é contribuinte do ICMS",
    "detalhe": "Única parte da 3ª onda mantida em 01/12 (art. 1º, § 4º do Ato Conjunto nº 4/2026). NFS-e restantes, BP-e aéreo/semiurbano, NFGas, NFAg e NF-e ABI foram adiados para 01/01 e 01/03/2027 pelo Ato Conjunto nº 7."
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 9 — Programa Nacional de Conformidade Tributária para 2027",
+   "detalhe": "Enquadramento automático de todos os contribuintes do IBS/CBS; sem penalidade para interpretação razoável em dúvida relevante não regulamentada; manifestação técnica de conformidade (contribuinte, CFC ou entidades). Vale até 31/12/2027."
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Ato Técnico Conjunto nº 13 — novas versões das notas técnicas da reforma; produção em 14/12",
+   "detalhe": "NT 2026.005 v1.01 (Simples), 2026.006 v1.02 (vínculo com o pagamento), 2026.008/2026.004 v1.02 (valor líquido) dos DF-e; NT 009 da NFS-e (Anexo VI v1.04.02) e DeRE v1.4.0."
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "ANEEL: REN 1.181 e 1.182 adaptam tarifas e contratos de energia à CBS",
+   "detalhe": "Créditos remanescentes de PIS/Cofins das distribuidoras e transmissoras voltam ao consumidor na tarifa; contratos regulados de geração perdem a parcela de PIS/Cofins nos fatos geradores a partir de 01/01/2027; CBS e IBS ficam fora da tarifa homologada."
+  },
+  {
+   "data": "2026-12-12",
+   "titulo": "Energia: vendedores informam o regime de PIS/Cofins de 2026 de cada contrato regulado",
+   "detalhe": "10 dias da publicação da REN ANEEL 1.182 (art. 4º). Sem informação, vale a alíquota de 9,25% do não cumulativo, sem ajuste posterior."
   },
   {
    "data": "2026-12-14",

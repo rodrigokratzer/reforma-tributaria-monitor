@@ -1,0 +1,141 @@
+{
+ "data": "2026-12-02",
+ "turno": "matinal",
+ "manchete": "As notas fiscais da reforma mudam em 14/12, e quem tem funcionário tem até 15/01 para lançar no eSocial a jornada sem 6x1",
+ "em_30_segundos": [
+  "As notas fiscais com IBS e CBS mudam de versão em 14/12; quem emite nota tem 12 dias para atualizar o sistema.",
+  "Fim da escala 6x1: empresas têm até 15 de janeiro para informar a nova jornada ao eSocial.",
+  "Em 43% de 36,4 mil simulações de pequenas empresas havia opção mais barata que o Simples para 2027.",
+  "Conta de luz: a ANEEL vai devolver ao consumidor, nos reajustes, o crédito de PIS/Cofins que sobrar às distribuidoras.",
+  "Desenrola 3.0, para dívidas de até R$ 10 mil atrasadas há mais de 720 dias, é votado hoje numa comissão do Congresso."
+ ],
+ "noticias": [
+  {
+   "chave": "6bf1c5ca0de54eeb",
+   "tema": "reforma",
+   "titulo": "Notas fiscais da reforma: versão nova entra em produção em 14/12",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=120",
+   "publicado_em": "2026-12-02",
+   "linha": "Receita e Comitê Gestor confirmaram 14/12 para as novas regras de IBS/CBS nas notas fiscais eletrônicas, inclusive as do Simples.",
+   "trecho": "As versões das Notas Técnicas a que se referem os incisos I a VII do caput postergam para 14 de dezembro de 2026 a implantação, em ambiente de produção, das alterações nelas especificadas, ressalvadas as datas de implantação diversas expressamente previstas nas próprias Notas Técnicas.",
+   "por_que_importa": "Vale para quem emite NF-e, NFC-e, CT-e, conta de luz, água, gás e telecom eletrônica, inclusive o optante do Simples. Em 12 dias o sistema emissor tem que estar atualizado; quem depende de ERP ou de contador deve perguntar agora se a versão nova já está pronta.",
+   "ideia_post": "\"Minha nota fiscal vai mudar dia 14?\" Um checklist de 3 perguntas para o dono do negócio fazer ao fornecedor do sistema esta semana.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "b365c3fb74d37863",
+   "tema": "empreendedor",
+   "titulo": "Fim da 6x1: empresas têm até 15 de janeiro para informar a nova jornada ao eSocial",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/01/empresas-tem-ate-15-de-janeiro-para-informar-nova-jornada-ao-esocial.ghtm",
+   "publicado_em": "2026-12-02",
+   "linha": "Quem tem empregado precisa lançar no eSocial a nova jornada do fim da escala 6x1 até 15/01/2027.",
+   "trecho": "Empresas têm até 15 de janeiro de 2027 para informar ao eSocial as mudanças na jornada decorrentes do fim da escala 6x1.",
+   "por_que_importa": "Vale para todo empregador, inclusive o pequeno comércio e o MEI com funcionário. A escala 6x1 acaba em 16 de dezembro (EC 141, segundo a Folha); depois disso, a mudança de jornada tem que constar do eSocial até 15/01.",
+   "ideia_post": "\"Tenho 2 funcionários no 6x1. O que muda dia 16 e o que eu preciso informar?\" Linha do tempo simples: 16/12 muda a escala, 15/01 vence o eSocial.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fc24181644800d0c",
+   "tema": "empreendedor",
+   "titulo": "Simples ou não? Em 43% das simulações havia opção mais barata para 2027",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/quando-e-mais-vantajoso-trocar-o-simples-nacional-por-outros-regimes.shtml",
+   "publicado_em": "2026-12-02T04:00:00-03:00",
+   "linha": "Num levantamento com 36,4 mil simulações de pequenas empresas, 43% pagariam menos fora do jeito unificado do Simples a partir de 2027.",
+   "trecho": "Levantamento com base em 36,4 mil simulações realizadas por micro e pequenas empresas mostra que, em 43% dos casos, há uma alternativa mais econômica do que recolher os novos tributos pelo regime unificado do Simples Nacional a partir de 2027. Leia mais (12/02/2026 - 04h00)",
+   "por_que_importa": "O resultado é de simulações, não uma regra: depende de margem, de quem é o cliente (empresa ou consumidor) e de crédito. O prazo de opção já passou, mas quem pediu o regime regular do IBS/CBS ainda pode cancelar até 20/12.",
+   "ideia_post": "\"Será que eu escolhi errado?\" Explicar quando o Simples ainda compensa e o que dá para desfazer até 20/12.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a153fb500c896570",
+   "tema": "reforma",
+   "titulo": "Conta de luz: crédito de PIS/Cofins das distribuidoras volta para o consumidor",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=143",
+   "publicado_em": "2026-12-02",
+   "linha": "A ANEEL decidiu que o crédito de PIS/Cofins que sobrar para as distribuidoras quando o tributo acabar será devolvido aos consumidores nos reajustes da conta de luz.",
+   "trecho": "Os créditos remanescentes serão repassados aos consumidores das concessionárias de distribuição por meio de componente financeiro, considerado nos processos tarifários de reajuste e de revisão com vigência a partir da data de extinção das contribuições de PIS/PASEP e COFINS, observada a elegibilidade de sua utilização e a legislação tributária.",
+   "por_que_importa": "O efeito chega aos poucos, no reajuste anual de cada distribuidora a partir de 2027, corrigido pela Selic. A ANEEL não divulgou de quanto será. Se a alíquota mudar entre a emissão e o pagamento da conta, o que for cobrado a mais é devolvido até o ciclo seguinte.",
+   "ideia_post": "\"A reforma vai baratear minha conta de luz?\" O que a ANEEL decidiu, o que ainda não se sabe, e por que não é desconto imediato.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "5e6ba94de2eaa244",
+   "tema": "pessoas",
+   "titulo": "Desenrola 3.0: comissão do Congresso vota hoje o relatório",
+   "fonte": "Agência Câmara Economia",
+   "url": "https://www.camara.leg.br/noticias/1324552-comissao-mista-do-desenrola-brasil-3-0-analisa-relatorio-nesta-quarta",
+   "publicado_em": "2026-12-01T17:07:00-03:00",
+   "linha": "A renegociação de dívidas de pessoas físicas do Desenrola 3.0 (MP 1393) tem votação na comissão mista nesta quarta, 02/12.",
+   "trecho": "Em regra, poderão ser incluídos débitos inferiores a R$ 10 mil, com atraso superior a 720 dias e inferior a 1.645 dias.",
+   "por_que_importa": "Quem tem dívida atrasada há mais de 720 dias e abaixo de R$ 10 mil pode entrar. A União vai priorizar carteiras em que o credor der pelo menos 90% de desconto, mas, segundo a Agência Câmara, não há garantia de que o desconto chegue inteiro ao devedor. As condições de pagamento ainda serão definidas pelo CMN.",
+   "ideia_post": "\"Minha dívida antiga entra no Desenrola?\" Conferir em 2 critérios: valor abaixo de R$ 10 mil e atraso de mais de 720 dias.",
+   "origem": "rss"
+  },
+  {
+   "chave": "bb6fc704c485ef8e",
+   "tema": "reforma",
+   "titulo": "Programa de Conformidade 2027: toda empresa entra automaticamente",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=119",
+   "publicado_em": "2026-12-02",
+   "linha": "Receita e Comitê Gestor incluíram automaticamente todo contribuinte do IBS/CBS no programa que evita multa para quem errar de boa-fé numa regra ainda não esclarecida em 2027.",
+   "trecho": "O enquadramento no PNCT ocorrerá automaticamente para todos os contribuintes e responsáveis sujeitos ao IBS e à CBS, independentemente de requerimento, salvo manifestação em contrário do contribuinte ou do responsável.",
+   "por_que_importa": "Em 2027, quem seguir uma interpretação razoável e fundamentada numa dúvida que a lei não resolveu não leva multa por obrigação acessória. Para continuar no programa: responder às comunicações do Fisco no prazo e corrigir o que for apontado.",
+   "ideia_post": "\"Vou errar no primeiro ano da CBS. E agora?\" Mostrar que existe uma rede de proteção, e que ela depende de responder o Fisco e documentar a escolha.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "4f013c85c01c61d5",
+   "tema": "pessoas",
+   "titulo": "Calendário de dezembro: INSS começa a pagar em 22/12",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/02/calendario-de-dezembro-2026.ghtml",
+   "publicado_em": "2026-12-02T00:00:02-03:00",
+   "linha": "Aposentado do INSS que ganha até um salário mínimo começa a receber o benefício de dezembro em 22/12.",
+   "trecho": "O pagamento do INSS de dezembro de 2026 começa no dia 22 de dezembro para os beneficiários que recebem até um salário mínimo.",
+   "por_que_importa": "O dinheiro de dezembro só começa a cair perto do Natal. O g1 traz também as datas do Bolsa Família, do Pé-de-Meia, do BPC e do saque-aniversário do FGTS.",
+   "origem": "rss"
+  },
+  {
+   "chave": "60acc2cbbbf91466",
+   "tema": "reforma",
+   "titulo": "E-commerce, apps de transporte, saneamento e teles dizem que falta regra para cumprir a reforma",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/ecommerce-aplicativos-de-transportes-saneamento-e-teles-cobram-regras-para-cumprir-reforma-tributaria.shtml",
+   "publicado_em": "2026-12-02T04:00:00-03:00",
+   "linha": "Setores grandes dizem que não vão conseguir se adaptar no prazo porque o governo ainda não definiu questões técnicas da reforma.",
+   "trecho": "Plataformas de venda de mercadorias e de transporte, e empresas de saneamento e telefonia estão entre os setores que relatam dificuldades para cumprir o cronograma de adaptação à reforma tributária, devido ao atraso na definição de questões técnicas por parte do governo federal e de estados e municípios. Leia mais (12/02/2026 - 04h00)",
+   "por_que_importa": "São setores que mexem com preço do dia a dia: compras online, corrida por aplicativo, água e telefone. Faltam 30 dias para a CBS começar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "178d2cb7d079290e",
+   "tema": "reforma",
+   "titulo": "Energia: geradores têm 10 dias para informar o regime de PIS/Cofins de cada contrato",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=149",
+   "publicado_em": "2026-12-02",
+   "linha": "A ANEEL vai tirar o PIS/Cofins do preço dos contratos regulados de energia a partir de 2027, e quem vende energia tem 10 dias para informar seu regime.",
+   "trecho": "Na ausência de informação no prazo estabelecido, será adotada a alíquota de 9,25% relativa ao regime não cumulativo, sendo vedado qualquer ajuste posterior, salvo quando comprovada a incidência de erro material pela executora.",
+   "por_que_importa": "É um assunto de nicho (geradores e comercializadoras com contrato regulado). Para eles, o prazo é de cerca de 12/12: quem paga PIS/Cofins menor e não avisar tem o preço cortado em 9,25%, sem direito a acerto.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "4d0ef579eda51701",
+   "tema": "pessoas",
+   "titulo": "Custos de saúde devem subir 10,8% em 2027, estima consultoria",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/coluna-da-broad/custos-de-saude-no-brasil-devem-ter-alta-de-108-em-2027/",
+   "publicado_em": "2026-12-01T21:59:00-03:00",
+   "linha": "A consultoria WTW estima que os custos de saúde no Brasil subam 10,8% em 2027, mais que a média mundial.",
+   "trecho": "Os custos de saúde no Brasil devem ter uma alta de 10,8% em 2027, acima das médias projetadas para o mundo, de 10,2%, e para a América Latina, de 10,3%.",
+   "por_que_importa": "É estimativa da consultoria, não o reajuste do plano. É um sinal de que o reajuste dos planos de saúde, inclusive os empresariais que muitas pequenas empresas pagam, vai continuar pesado.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 198
+}
