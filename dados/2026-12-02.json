@@ -18,6 +18,13 @@
      "alerta": null
     },
     {
+     "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+     "url": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
      "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
      "url": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
      "data": null,
@@ -72,13 +79,6 @@
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
-    },
-    {
-     "titulo": "Opção do contribuinte por Simples Nacional ou pelo regime regular de CBS e IBS para 2027 tem novos prazos",
-     "url": "https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
     }
    ]
   },
@@ -89,7 +89,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 23,
+   "total": 25,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -251,6 +251,20 @@
      "data": null,
      "pasta_arquivo": "2026-11",
      "alerta": null
+    },
+    {
+     "titulo": "Resolucao CGIBS n 23 2026 (.pdf 589,21 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao CGIBS n 24 2026 (.pdf 502,80 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
     }
    ]
   },
@@ -261,7 +275,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 10,
+   "total": 11,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -332,6 +346,13 @@
      "data": null,
      "pasta_arquivo": "2026-11",
      "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 9 (01 12)docx (.pdf 386,03 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
     }
    ]
   },
@@ -342,7 +363,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 9,
+   "total": 10,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -405,6 +426,13 @@
      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/26090508-20261019-atc-rfb-cgibs-nba-9-2026-assinado-29-as-261026-090221.pdf",
      "data": null,
      "pasta_arquivo": "2026-10",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Tecnico Conjunto 13 2026 DFes NFSe DERE (.pdf 949,27 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
      "alerta": null
     }
    ]
@@ -539,8 +567,15 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 2,
+   "total": 3,
    "itens": [
+    {
+     "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
@@ -566,6 +601,13 @@
    "erro_browser": null,
    "total": 20,
    "itens": [
+    {
+     "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
@@ -698,13 +740,6 @@
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
-    },
-    {
-     "titulo": "Receita Federal divulga balanço de solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/receita-federal-divulga-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
     }
    ]
   },
@@ -799,342 +834,52 @@
   {
    "fonte": "Portal NF-e - Informes/NTs",
    "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false",
-   "metodo": "http",
-   "http_status": 200,
-   "erro": null,
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
-   "total": 3,
-   "itens": [
-    {
-     "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas:",
-     "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false#1499",
-     "data": "2026-11-13",
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Publicado Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false#1498",
-     "data": "2026-11-13",
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Publicado Ato Técnico Conjunto RFB/CGIBS nº 10, de 2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false#1496",
-     "data": "2026-10-30",
-     "pasta_arquivo": null,
-     "alerta": null
-    }
-   ]
+   "total": 0,
+   "itens": []
   },
   {
    "fonte": "Portal NF-e - Atos RFB/CGIBS",
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ECxaPvwFHQE=",
-   "metodo": "http",
-   "http_status": 200,
-   "erro": null,
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
-   "total": 3,
-   "itens": [
-    {
-     "titulo": "Ato conjunto RFB/CGIBS Nº 7, de 11 de novembro DE 2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=fbGtSAqS8Qo=",
-     "data": "2026-11-11",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026,que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que trata o art.112 dos regulamentos do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS."
-    },
-    {
-     "titulo": "Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=esD6zF5PwcE=",
-     "data": "2026-07-30",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que trata o art. 112 dos regulamentos do Imposto sobre Bens e Serviços - IBS e da Contribuição sobre Bens e Serviços - CBS e dá outras providências"
-    },
-    {
-     "titulo": "Ato Conjunto RFB/CGIBS nº 1, de 22 de dezembro de 2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=5FAxxHGS5Ic=",
-     "data": "2025-12-22",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Dispõe sobre as obrigações acessórias exigíveis para o fornecimento de informações para apuração do Imposto sobre Bens e Serviços - IBS e da Contribuição sobre Bens e Serviços - CBS no ano de 2026"
-    }
-   ]
+   "total": 0,
+   "itens": []
   },
   {
    "fonte": "Portal NF-e - Atos Tecnicos RFB/CGIBS",
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXHrw4cadF8=",
-   "metodo": "http",
-   "http_status": 200,
-   "erro": null,
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
-   "total": 4,
-   "itens": [
-    {
-     "titulo": "Ato Técnico Conjunto nº 10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=smW4wB7T1Cs=",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica."
-    },
-    {
-     "titulo": "Ato Técnico Conjunto nº 08/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=BxFbAhMHvAo=",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica."
-    },
-    {
-     "titulo": "Ato Técnico Conjunto nº 2/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=VNjdHjP3sDs=",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica."
-    },
-    {
-     "titulo": "Ato Técnico Conjunto nº 1/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=J6f5HbhitlI=",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Dispõe sobre a aprovação conjunta do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB) da documentação técnica dos documentos fiscais que especifica e ratifica a documentação técnica anteriormente disponibilizada, conforme especifica."
-    }
-   ]
+   "total": 0,
+   "itens": []
   },
   {
    "fonte": "Portal NF-e - Notas Tecnicas",
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
-   "metodo": "http",
-   "http_status": 200,
-   "erro": null,
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
-   "total": 21,
-   "itens": [
-    {
-     "titulo": "Nota Técnica 2026.006 v1.01 - Publicada em 30/10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=7xf05PpO4Z0=",
-     "data": "2026-10-30",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga especificação técnica para vinculação entre NF-e e transação financeira sujeita ao split payment"
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v1.53 - Publicada em 30/10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=BMcHSMEoepU=",
-     "data": "2026-10-30",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC"
-    },
-    {
-     "titulo": "Nota Técnica 2026.010 v.1.00 - Publicada em 01/10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ugn4MYF5PLg=",
-     "data": "2026-10-01",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga modelo do Danfe pra RTC"
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.52 - Publicada em 01/10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HXPO8VLbh4o=",
-     "data": "2026-10-01",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC"
-    },
-    {
-     "titulo": "Nota Técnica 2026.006 v.1.00 - Publicada em 25/08/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=k7zG06n5M6I=",
-     "data": "2026-08-25",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga especificação técnica para vinculação entre NF-e e transação financeira sujeita ao split payment"
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.51 - Publicada em 04/08/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=AKD/muSmiIY=",
-     "data": "2026-08-04",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC"
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.50 - Publicada em 03/06/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=pD4YrecPV6s=",
-     "data": "2026-06-03",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC"
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.40 - Publicada em 20/05/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lWEyoabukyw=",
-     "data": "2026-05-20",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.36 - Publicada em 30/04/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bBbBVKSai3U=",
-     "data": "2026-04-30",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.35 - Publicada em 31/03/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=SA3Qh5Htywo=",
-     "data": "2026-03-31",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.34 - Publicada em 04/12/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=IwLPdZ67F5M=",
-     "data": "2025-12-04",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.33 - Publicada em 02/12/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=AklZnck3o6I=",
-     "data": "2025-12-02",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.32 - Publicada em 25/11/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8H1QDj2ADhQ=",
-     "data": "2025-11-25",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.31 - Publicada em 11/11/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=xxtjiU7xjnk=",
-     "data": "2025-11-11",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002 v.1.30 - Publicada em 03/10/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=6vT0rTNhFLY=",
-     "data": "2025-10-03",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002.v.1.20 - Publicada em 30/07/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YFz9is%20R6tw=",
-     "data": "2025-07-30",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002.v.1.10 - Publicada em 09/06/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=B7DBKw%20UPbs=",
-     "data": "2025-06-09",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002.v.1.01 - Publicada em 15/04/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=wuVuolIzJLs=",
-     "data": "2025-04-15",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC."
-    },
-    {
-     "titulo": "Nota Técnica 2025.002.v.1.00 - Publicada em 28/03/2025",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YmYqYBW8gGQ=",
-     "data": "2025-03-28",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC. Substitui a RT - Nota Técnica 2024.002 v.1.10 - IBS/CBS - Publicada em 06/12/2024."
-    },
-    {
-     "titulo": "RT - Nota Técnica 2024.002 v.1.10 - IBS/CBS - Publicada em 06/12/2024",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=DaB0yzqdbRU=",
-     "data": "2024-12-06",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Projeto Reforma Tributária do Consumo – Adequações NF-e / NFC-e"
-    },
-    {
-     "titulo": "RT Nota Técnica 2024.002 - IBS/CBS - Publicada em 01/08/2024",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=OJQR7LXdlWA=",
-     "data": "2024-08-01",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Nota técnica conjunta para NF-e e NFC-e que trata da adequação do leiaute dos DFe para inclusão dos campos referentes a Reforma Tributária do Consumo."
-    }
-   ]
+   "total": 0,
+   "itens": []
   },
   {
    "fonte": "Portal NF-e - Informes Tecnicos",
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=",
-   "metodo": "http",
-   "http_status": 200,
-   "erro": null,
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
-   "total": 5,
-   "itens": [
-    {
-     "titulo": "Informe Técnico 2025.002 v1.71 - Publicado em 30/10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=WYEtloOC2CQ=",
-     "data": "2026-10-30",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga tabela classificação tributária, indicadores de CST e crédito presumido do IBS e da CBS."
-    },
-    {
-     "titulo": "Informe Técnico 2026.002 v.1.00 - Publicado em 12/05/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=p3diw3stE7w=",
-     "data": "2026-05-12",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga alíquotas de CBS"
-    },
-    {
-     "titulo": "Informe Técnico 2025.002 - v.1.70 - Publicado em 01/10/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=h9o7idH%20OcI=",
-     "data": "2026-10-01",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga tabela classificação tributária, indicadores de CST e crédito presumido do IBS e da CBS."
-    },
-    {
-     "titulo": "Informe Técnico 2025.002 v.1.60 - Publicado em 23/06/2026",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jxTMMQeEVM8=",
-     "data": "2026-06-23",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga tabela classificação tributária, indicadores de CST e crédito presumido do IBS e da CBS."
-    },
-    {
-     "titulo": "Informe Técnico 2024.001 - v. 1.00 - CORRIGIDO em 09/12/24 - Publicado em 07/12/2024",
-     "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=XBgqrMtxPVY=",
-     "data": "2024-12-07",
-     "pasta_arquivo": null,
-     "alerta": null,
-     "ementa": "Divulga inclusão da tabela de Código de Classificação Tributária do IBS e da CBS"
-    }
-   ]
+   "total": 0,
+   "itens": []
   },
   {
    "fonte": "CGIBS - Regulamentos",
