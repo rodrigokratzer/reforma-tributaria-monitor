@@ -1,0 +1,92 @@
+[pagina 1]
+PORTARIA CGIBS Nº 14/2026, DE 1º DE DEZEMBRO DE 2026
+
+ Institui o Sistema Integrado de Planejamento e
+ Gestão Fiscal do Comitê Gestor do Imposto sobre
+ Bens e Serviços – SIGEF-CGIBS como Sistema
+ Único e Integrado de Execução Orçamentária,
+ Administração Financeira e Controle – SIAFIC e
+ estabelece responsabilidades relativas à sua
+ gestão.
+
+
+ O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das
+atribuições que lhe confere a Lei Complementar nº 227, de 13 de janeiro de 2026,
+
+ CONSIDERANDO a cessão de uso gratuito e definitivo do código-fonte do Sistema
+Integrado de Planejamento e Gestão Fiscal pelo Estado de Santa Catarina ao Comitê Gestor do
+Imposto sobre Bens e Serviços – CGIBS, por meio do Termo de Cessão de Uso SEF-SC/CGIBS nº
+001/2025;
+
+ CONSIDERANDO que, conforme registrado na Ata da 1ª Reunião Ordinária do Conselho
+Superior do Comitê Gestor do IBS (CGIBS), realizada em 3 de março de 2026, em Brasília/DF, o
+Conselho Superior ratificou, em bloco, todos os atos até então praticados pelo Comitê Gestor e
+por sua Presidência, com menção expressa ao Ofício Circular nº 08/2025/CGIBS, de 27 de agosto
+de 2025 relativo à cessão do código-fonte e ao Convênio nº 001/2025, celebrado entre o CGIBS e
+o Estado de São Paulo para a customização do Sistema Integrado de Planejamento e Gestão Fiscal
+(SIGEF), destinado à utilização pelo Comitê;
+
+ CONSIDERANDO a necessidade de viabilizar o exercício das competências relativas à
+gestão financeira e ao registro contábil dos recursos do IBS e dos demais recursos sob custódia
+do CGIBS, bem como de assegurar a integridade, a confiabilidade, a disponibilidade e a
+rastreabilidade das informações orçamentárias, extraorçamentárias, contábeis, financeiras e
+fiscais do CGIBS;
+
+ CONSIDERANDO o disposto no art. 39, inciso V, da Lei Complementar nº 227, de 2026,
+que atribui à Diretoria de Tesouraria a competência para estabelecer a uniformização e a
+padronização de sistemas e de procedimentos utilizados na execução financeira do CGIBS; e
+
+ CONSIDERANDO as diretrizes e os requisitos estabelecidos pelo Decreto Federal nº
+10.540, de 5 de novembro de 2020, que dispõe sobre o padrão mínimo de qualidade do Sistema
+Único e Integrado de Execução Orçamentária, Administração Financeira e Controle – SIAFIC,
+ 1
+
+[pagina 2]
+RESOLVE:
+
+ Art. 1º Fica instituído o Sistema Integrado de Planejamento e Gestão Fiscal do Comitê
+Gestor do Imposto sobre Bens e Serviços – SIGEF-CGIBS como Sistema Único e Integrado de
+Execução Orçamentária, Administração Financeira e Controle – SIAFIC do Comitê Gestor do
+Imposto sobre Bens e Serviços.
+
+ Art. 2º Compete à Diretoria Executiva estabelecer as diretrizes aplicáveis à gestão e ao
+controle do SIGEF-CGIBS, inclusive as relativas ao acesso, à segurança da informação, à auditoria
+e ao suporte operacional do sistema.
+
+ Art. 3º À Diretoria de Tesouraria compete realizar a gestão, o controle e o suporte
+operacional do SIGEF-CGIBS, bem como definir as regras de acesso, observadas as diretrizes
+estabelecidas pela Diretoria Executiva.
+
+ § 1º No exercício das competências previstas no caput, cabe à Diretoria de Tesouraria
+definir os requisitos, analisar os casos de uso e os protótipos não funcionais, realizar os testes,
+homologar as aplicações e exercer as demais atribuições necessárias à gestão e ao funcionamento
+do SIGEF-CGIBS.
+
+ § 2º As matérias que, por sua relevância ou impacto, demandem decisão em nível superior
+serão submetidas à deliberação da Diretoria Executiva.
+
+ Art. 4º O código-fonte e a documentação dos programas do SIGEF-CGIBS, necessários à
+sua manutenção corretiva e evolutiva, serão armazenados pela Diretoria de Tecnologia da
+Informação e Comunicação.
+
+ Parágrafo único. Até a contratação, pelo CGIBS, dos serviços de desenvolvimento,
+manutenção, sustentação e evolução do SIGEF-CGIBS, o código-fonte e a documentação de que
+trata o caput permanecerão armazenados sob a gestão tecnológica da Secretaria da Fazenda e
+Planejamento do Estado de São Paulo – SEFAZ/SP, nos termos do Convênio nº 001/2025,
+celebrado entre o CGIBS e o Estado de São Paulo, por intermédio da SEFAZ/SP.
+
+ Art. 5º Esta Portaria entra em vigor na data de sua publicação, produzindo efeitos desde
+3 de março de 2026.
+
+ Brasília, 1º de dezembro de 2026.
+ FLAVIO CESAR Assinado de forma digital
+ MENDES DE por FLAVIO CESAR MENDES
+ DE OLIVEIRA:39055043168
+ OLIVEIRA:39055043 Dados: 2026.12.01 13:54:18
+ 168 -04'00'
+
+ FLÁVIO CÉSAR MENDES DE OLIVEIRA
+ Presidente do Comitê Gestor do IBS
+
+
+ 2
