@@ -1,18 +1,14 @@
 {
  "data": "2026-12-02",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 2,
- "gerado_em": "2026-12-02T08:04:58Z",
- "resumo_curto": "14 publicações, 4 relevantes, 2 exigem ação: notas técnicas da reforma em produção em 14/12",
+ "acoes": 1,
+ "gerado_em": "2026-12-02T20:08:02Z",
+ "resumo_curto": "8 publicações, 1 exige ação: decreto e CGIBS dão 5 dias para a nota do sinal",
  "painel_atualizado": [
-  "Saiu dos cards o prazo vencido de 01/12/2026 (NF-e obrigatória para não contribuinte do ICMS); o marco continua na linha do tempo",
-  "Notas técnicas da reforma (Simples, vínculo com o pagamento, valor líquido) entram em produção em 14/12/2026 (Ato Técnico Conjunto nº 13)",
-  "Programa de Conformidade: para 2027 o enquadramento é automático, sem pedido (Ato Conjunto RFB/CGIBS nº 9)",
-  "Split payment: NT 2026.006 v1.02 aprovada, com produção em 14/12/2026 (Ato Técnico Conjunto nº 13)",
-  "Ato Conjunto RFB/CGIBS nº 9 regulamenta o Programa de Conformidade de 2027",
-  "Ato Técnico Conjunto nº 13 aprova as novas versões das notas técnicas da reforma, com produção em 14/12",
-  "ANEEL publica as REN 1.181 e 1.182 sobre tarifas e contratos de energia na transição para a CBS",
-  "Vendedores de energia têm até 12/12 para informar o regime de PIS/Cofins de cada contrato regulado (REN ANEEL 1.182)"
+  "Opção das cooperativas pelo regime específico do IBS/CBS: o Decreto 13.194 e a Res. CGIBS 23 (02/12) estenderam a janela até o último dia de novembro",
+  "Prazo das cooperativas de 31/10: registrado que a janela foi estendida até o fim de novembro (Decreto 13.194 / Res. CGIBS 23)",
+  "Decreto 13.194 e Res. CGIBS 23 (02/12): nota do sinal em 5 dias, data de entrega até 90 dias e outras mudanças nos regulamentos da CBS e do IBS",
+  "Cancelamento da opção pelo regime regular até 20/12: quem recebeu ressarcimento de crédito não pode sair (Decreto 13.194)"
  ]
 }

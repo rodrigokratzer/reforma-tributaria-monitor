@@ -1,5 +1,33 @@
 [
  {
+  "secao": "pendencias",
+  "tipo": "concluido",
+  "descricao": "Opção das cooperativas pelo regime específico do IBS/CBS: o Decreto 13.194 e a Res. CGIBS 23 (02/12) estenderam a janela até o último dia de novembro",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-02-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "Prazo das cooperativas de 31/10: registrado que a janela foi estendida até o fim de novembro (Decreto 13.194 / Res. CGIBS 23)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-02-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Decreto 13.194 e Res. CGIBS 23 (02/12): nota do sinal em 5 dias, data de entrega até 90 dias e outras mudanças nos regulamentos da CBS e do IBS",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-02-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Cancelamento da opção pelo regime regular até 20/12: quem recebeu ressarcimento de crédito não pode sair (Decreto 13.194)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-02-noturna"
+ },
+ {
   "secao": "prazos_destaque",
   "tipo": "removido",
   "descricao": "Saiu dos cards o prazo vencido de 01/12/2026 (NF-e obrigatória para não contribuinte do ICMS); o marco continua na linha do tempo",

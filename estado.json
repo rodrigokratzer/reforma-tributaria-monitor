@@ -18,7 +18,7 @@
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
    "data": "2026-12-20",
    "status": "warning",
-   "nota": "Prazo informado pela Receita Federal em 29/10/2026 para quem optou e quer reconsiderar"
+   "nota": "Prazo informado pela Receita em 29/10/2026. Pelo Decreto 13.194 (02/12), quem recebeu ressarcimento de crédito no ano não pode sair do regime regular"
   },
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -40,12 +40,6 @@
   }
  ],
  "pendencias": [
-  {
-   "item": "Prorrogação do prazo de opção das cooperativas pelo regime específico do IBS/CBS",
-   "situacao": "O prazo de 31/10/2026 venceu. Em 29/10 RFB e CGIBS anunciaram que discutiam ampliar para 30/11, mas nenhum ato formal de prorrogação apareceu nas fontes monitoradas até 03/11. Cooperativa que não optou até 31/10 deve confirmar com a RFB/CGIBS se ainda pode fazê-lo.",
-   "prazo": "2026-10-31",
-   "status": "serious"
-  },
   {
    "item": "Nova data para as regras de validação dos DF-e",
    "situacao": "O Ato Técnico Conjunto CGIBS/RFB nº 1, de 31/07/2026, aprovou notas técnicas que prorrogaram o início das regras de validação — documentos não são rejeitados por falta dos campos de IBS/CBS. Nenhuma nova data foi divulgada. A obrigação de preencher continua; só a rejeição automática caiu.",
@@ -295,7 +289,7 @@
   {
    "data": "2026-10-31",
    "titulo": "Prazo final: regime específico do IBS/CBS para cooperativas",
-   "detalhe": "Opção e envio da listagem de associados (orientação conjunta RFB/CGIBS de 21/09). Ampliação para 30/11 em discussão (RFB/CGIBS, 29/10), ainda não formalizada."
+   "detalhe": "Prazo original da orientação conjunta RFB/CGIBS de 21/09. O Decreto 13.194 e a Res. CGIBS 23 (02/12) estenderam a janela de opção até o último dia de novembro."
   },
   {
    "data": "2026-11-01",
@@ -401,6 +395,11 @@
    "data": "2026-12-02",
    "titulo": "ANEEL: REN 1.181 e 1.182 adaptam tarifas e contratos de energia à CBS",
    "detalhe": "Créditos remanescentes de PIS/Cofins das distribuidoras e transmissoras voltam ao consumidor na tarifa; contratos regulados de geração perdem a parcela de PIS/Cofins nos fatos geradores a partir de 01/01/2027; CBS e IBS ficam fora da tarifa homologada."
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Decreto nº 13.194 e Resolução CGIBS nº 23 alteram os regulamentos da CBS e do IBS",
+   "detalhe": "Nota do pagamento antecipado (sinal) em até 5 dias; data de previsão de entrega na nota limitada a 90 dias; base para nota substituta; Simples que recebeu ressarcimento não sai do regime regular; opção das cooperativas até o fim de novembro; regras de proteção patrimonial mutualista, programas de pontos, imóveis e serviços financeiros."
   },
   {
    "data": "2026-12-12",
