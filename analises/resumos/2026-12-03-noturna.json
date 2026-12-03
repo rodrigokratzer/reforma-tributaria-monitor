@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-03",
+ "turno": "noturna",
+ "manchete": "STF dá 5 dias para governo e Congresso responderem ao pedido de adiar a reforma tributária, e a indústria pede adiamento para junho",
+ "em_30_segundos": [
+  "STF dá 5 dias para governo e Congresso responderem ao pedido do comércio, do agro e dos transportes para adiar a reforma tributária.",
+  "A CNI pediu a Lula que a reforma comece em junho de 2027, com 6 meses de fiscalização sem multa. A Receita já descartou adiar.",
+  "Golpistas estão mirando pequenas e médias empresas: confira por telefone todo pedido de pagamento fora do padrão.",
+  "Natal mais caro: os produtos mais comprados devem subir 7,1%, e as vendas, só 0,4%, segundo a CNC.",
+  "Bancos, seguradoras e planos de saúde precisam revisar o plano de contas da DeRE antes da entrega de 15/12."
+ ],
+ "noticias": [
+  {
+   "chave": "f303e473db57d493",
+   "tema": "reforma",
+   "titulo": "Toffoli dá cinco dias para governo e Congresso se manifestarem sobre adiamento da reforma tributária",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/toffoli-cinco-dias-governo-congresso-adiamento-reforma-tributaria/",
+   "publicado_em": "2026-12-03T11:48:52-03:00",
+   "linha": "O STF deu andamento rápido ao pedido de confederações empresariais (agro, comércio e transportes) para adiar a reforma, que começa em 1º de janeiro.",
+   "trecho": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), deu cinco dias corridos para que o governo e o Congresso se manifestem sobre o pedido de confederações empresariais para adiar a implementação da reforma tributária. Depois, a Advocacia-Geral da União (AGU) e a Procuradoria-Geral da República (PGR) terão três dias para se manifestar.",
+   "por_que_importa": "Por enquanto nada muda: o calendário segue valendo e 1º de janeiro continua sendo a data. Pedir informações não é decidir, mas a resposta pode sair antes do Natal, a poucos dias da largada.",
+   "ideia_post": "\"A reforma vai ser adiada?\" O que o STF fez de fato hoje, e por que o seu negócio não deve parar a preparação.",
+   "origem": "rss"
+  },
+  {
+   "chave": "187fc5260a9a584b",
+   "tema": "reforma",
+   "titulo": "CNI pede a Lula adiamento da reforma tributária para junho de 2027",
+   "fonte": "Exame",
+   "url": "https://exame.com/economia/cni-pede-a-lula-adiamento-da-reforma-tributaria-para-junho-de-2027/",
+   "publicado_em": "2026-12-03T16:34:40-03:00",
+   "linha": "A indústria pediu ao governo seis meses a mais para a reforma começar e outros seis meses de fiscalização só orientativa.",
+   "trecho": "Presidente da entidade, Ricardo Alban, defende mais prazo para adaptação das empresas e propõe seis meses de fiscalização sem aplicação de penalidades",
+   "por_que_importa": "Mostra que o pedido de adiamento já junta indústria, comércio, agro e transportes. É só um pedido: a Receita já descartou mudar o cronograma, e o que existe por escrito é o programa de conformidade, que poupa de multa quem age de boa-fé em 2027.",
+   "ideia_post": "Indústria e comércio pedem mais prazo. E o pequeno negócio, espera ou se prepara? O que já está garantido para quem errar de boa-fé.",
+   "origem": "rss"
+  },
+  {
+   "chave": "de617b5bfb2bac1b",
+   "tema": "empreendedor",
+   "titulo": "Com golpistas mirando cada vez mais empresas, Itaú lança alerta de segurança para PJ",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/03/com-golpistas-mirando-cada-vez-mais-empresas-ita-lana-alerta-de-segurana-para-pj.ghtml",
+   "publicado_em": "2026-12-03T11:32:26-03:00",
+   "linha": "Com os bancos fechando o cerco aos golpes contra pessoa física, os criminosos passaram a mirar pequenas e médias empresas.",
+   "trecho": "Com a indústria bancária elevando as barreiras contra golpes para pessoa física, nos últimos meses tem havido uma migração dos criminosos, que cada vez mais estão mirando pequenas e médias empresas.",
+   "por_que_importa": "Dinheiro de empresa transferido para golpista dificilmente volta. O alerta do Itaú aparece antes de confirmar uma transferência suspeita, mas a principal defesa é a rotina: confirmar por outro canal todo pedido de pagamento ou troca de conta de fornecedor.",
+   "ideia_post": "O golpe mudou de alvo: agora é o CNPJ. Três sinais de que o \"fornecedor\" que pediu para trocar a conta é golpista.",
+   "origem": "rss"
+  },
+  {
+   "chave": "19f42afabcde5387",
+   "tema": "pessoas",
+   "titulo": "Vendas de Natal devem aumentar apenas 0,4% ante 2025, projeta CNC",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/03/vendas-de-natal-devem-aumentar-apenas-04-pontos-percentuais-ante-2025-projeta-cnc.ghtml",
+   "publicado_em": "2026-12-03T11:10:06-03:00",
+   "linha": "Os presentes e produtos mais comprados no Natal devem custar 7,1% a mais, e o comércio deve vender quase o mesmo que em 2025.",
+   "trecho": "No Natal, segundo a CNC, os produtos mais comprados devem ficar 7,1% mais caros. A confederação prevê ainda menor ritmo de contratação de temporários, costumeiramente realizada para atender à demanda em alta no varejo no último mês do ano.",
+   "por_que_importa": "Para a família, é o presente mais caro com o orçamento apertado. Para o lojista, é a projeção da CNC de vendas fracas (0,4% acima de 2025, já descontada a inflação) e menos temporários: hora de cuidar do estoque e do caixa.",
+   "ideia_post": "Natal 7,1% mais caro: como montar a lista de presentes sem cair no parcelado que pesa em janeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "90c5ded49aa95903",
+   "tema": "empreendedor",
+   "titulo": "Senado aprova Estatuto do Aprendiz, que estabelece regras para contratos e cotas de jovens nas empresas",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml",
+   "publicado_em": "2026-12-03T11:04:07-03:00",
+   "linha": "O Senado aprovou o Estatuto do Aprendiz, que muda a conta de quantos jovens aprendizes cada empresa é obrigada a contratar.",
+   "trecho": "A proposta define os direitos dos aprendizes, as obrigações dos empregadores e muda os critérios para calcular o número de vagas que as empresas são obrigadas a oferecer.",
+   "por_que_importa": "Ainda não vale: o texto mudou no Senado e volta para a Câmara (PL 6.461/2019). Quem tem funcionários e cumpre cota de aprendiz deve acompanhar, porque a conta da cota pode mudar.",
+   "ideia_post": "Sua empresa é obrigada a contratar aprendiz? O que o Estatuto do Aprendiz pode mudar, e por que ainda não vale.",
+   "origem": "rss"
+  },
+  {
+   "chave": "579368fa4f01732f",
+   "tema": "reforma",
+   "titulo": "CGIBS e Receita publicam a versão 1.4.0 da documentação técnica da DeRE",
+   "fonte": "CGIBS",
+   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+   "publicado_em": "2026-12-02",
+   "linha": "A declaração dos regimes específicos (bancos, seguros, planos de saúde) mudou o sentido de códigos de tributação a 12 dias da primeira entrega.",
+   "trecho": "Antes de transmitir os eventos relativos a novembro de 2026, o contribuinte deve revisar os códigos de tributação das contas do seu Plano Geral de Contas Comentado (D-1011). Se já o tiver transmitido, deve enviar a alteração.",
+   "por_que_importa": "A primeira entrega é em 15/12. Quinze números de código passaram a significar outra coisa, e a conta mapeada com eles não dá erro: só passa a ser apurada pela regra nova. É assunto do contador de instituição financeira, seguradora ou operadora de saúde.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "279bde39051a6789",
+   "tema": "pessoas",
+   "titulo": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
+   "publicado_em": "2026-12-03T09:38:00-03:00",
+   "linha": "O novo app da Caixa mostra saldos de contas e benefícios que muita gente nem lembrava que tinha.",
+   "trecho": "Relatos publicados nas redes sociais mostram pessoas encontrando valores inesperados, em alguns casos de milhares de reais.",
+   "por_que_importa": "Vale abrir o app oficial e conferir. Cuidado com links que prometem \"dinheiro esquecido\": a consulta é feita no aplicativo da Caixa, não por mensagem.",
+   "ideia_post": "Você pode ter dinheiro esquecido na Caixa. Como conferir no app oficial e não cair no golpe do \"valor a receber\".",
+   "origem": "rss"
+  },
+  {
+   "chave": "1f5c5ad8fd958d44",
+   "tema": "pessoas",
+   "titulo": "Novo ajuste fiscal inclui gatilhos atrelados à dívida pública",
+   "fonte": "Poder360",
+   "url": "https://www.poder360.com.br/poder-economia/novo-ajuste-fiscal-inclui-gatilhos-atrelados-a-divida-publica/",
+   "publicado_em": "2026-12-03T16:19:31-03:00",
+   "linha": "O governo prepara uma PEC de ajuste fiscal com corte de gastos, mais arrecadação e corte de emendas. O anúncio está previsto para sexta.",
+   "trecho": "PEC estima contenção de despesas, aumento de receitas e corte de emendas, com impacto de até R$ 80 bilhões",
+   "por_que_importa": "\"Aumento de receitas\" pode significar imposto novo. O relator do plano disse à Folha que a tributação das big techs entra no pacote. Os detalhes saem na sexta, e só então dá para saber quem paga a conta.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8cdf26293308513e",
+   "tema": "pessoas",
+   "titulo": "Inter lança proteção que bloqueia chamadas de golpes antes de atender",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/inter-lanca-protecao-que-bloqueia-chamadas-de-golpes-antes-de-atender/",
+   "publicado_em": "2026-12-03T16:30:09-03:00",
+   "linha": "Mais um banco passa a derrubar ligações com cara de golpe antes de o cliente atender.",
+   "trecho": "Novo recurso do Super App identifica chamadas com perfil fraudulento e encerra a ligação automaticamente; funcionalidade pode ser ativada na Central de Segurança da instituição financeira",
+   "por_que_importa": "O recurso não vem ligado: o cliente precisa ativar na Central de Segurança do app. Vale para quem é cliente do Inter. Nos outros bancos, vale procurar recurso parecido.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 209
+}

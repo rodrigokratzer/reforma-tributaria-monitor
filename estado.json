@@ -12,7 +12,7 @@
    "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
    "data": "2026-12-15",
    "status": "warning",
-   "nota": "Adiada de 15/11 pelo Ato Conjunto RFB/CGIBS nº 7 (DOU 13/11). A relação de deduções (D-1121) só entra em 15/02/2027"
+   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Pela versão 1.4.0 (02/12), revise os códigos de tributação do plano de contas (D-1011) antes de transmitir; o D-1121 só entra em 15/02/2027"
   },
   {
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
@@ -414,7 +414,7 @@
   {
    "data": "2026-12-15",
    "titulo": "DeRE — eventos periódicos mensais",
-   "detalhe": "Primeira entrega, com os dados de novembro/2026 (balancete, aplicações financeiras, títulos de dívida, reabertura e fechamento). Adiada de 15/11 pelo Ato Conjunto RFB/CGIBS nº 7."
+   "detalhe": "Primeira entrega, com os dados de novembro/2026 (balancete, aplicações financeiras, títulos de dívida, reabertura e fechamento). Adiada de 15/11 pelo Ato Conjunto RFB/CGIBS nº 7. Pela documentação 1.4.0 (02/12), a Tabela 11 de códigos de tributação foi revista (15 números reaproveitados com outro conteúdo): o plano de contas (D-1011) deve ser revisto antes da entrega; o D-1106 de novembro e dezembro segue no leiaute atual."
   },
   {
    "data": "2026-12-15",

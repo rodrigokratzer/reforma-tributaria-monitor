@@ -1,11 +1,12 @@
 {
  "data": "2026-12-03",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
  "acoes": 1,
- "gerado_em": "2026-12-03T08:30:00Z",
- "resumo_curto": "11 publicações, 1 exige ação: cooperativas podem optar até 15/12",
+ "gerado_em": "2026-12-03T20:05:00Z",
+ "resumo_curto": "2 publicações, 1 exige ação: DeRE 1.4.0 muda códigos de tributação antes da entrega de 15/12",
  "painel_atualizado": [
-  "Cooperativas: opção pelo regime específico do IBS/CBS vai até 15/12/2026, por decisão judicial (nota RFB/CGIBS de 02/12)"
+  "DeRE de 15/12: pela versão 1.4.0, revise os códigos de tributação do plano de contas antes de transmitir novembro (15 códigos mudaram de sentido)",
+  "DeRE 15/12: detalhe atualizado com a revisão da Tabela 11 de códigos de tributação (versão 1.4.0) e o D-1106 no leiaute atual em nov/dez"
  ]
 }

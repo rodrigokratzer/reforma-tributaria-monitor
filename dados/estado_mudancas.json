@@ -1,5 +1,19 @@
 [
  {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "DeRE de 15/12: pela versão 1.4.0, revise os códigos de tributação do plano de contas antes de transmitir novembro (15 códigos mudaram de sentido)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+  "em": "2026-12-03-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "DeRE 15/12: detalhe atualizado com a revisão da Tabela 11 de códigos de tributação (versão 1.4.0) e o D-1106 no leiaute atual em nov/dez",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+  "em": "2026-12-03-noturna"
+ },
+ {
   "secao": "linha_do_tempo",
   "tipo": "incluido",
   "descricao": "Cooperativas: opção pelo regime específico do IBS/CBS vai até 15/12/2026, por decisão judicial (nota RFB/CGIBS de 02/12)",
