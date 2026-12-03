@@ -1121,6 +1121,18 @@
   "status": "lido",
   "tentativas": 0
  },
+ "259e054414b0d447": {
+  "anexos": [
+   "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 13909,
+  "lido_em": "2026-12-03T20:01:58Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "26289d81c6da6779": {
   "chars": 1581,
   "lido_em": "2026-11-17T08:03:01Z",
@@ -2492,6 +2504,16 @@
   "origem": "coleta",
   "status": "lido",
   "tentativas": 0
+ },
+ "579368fa4f01732f": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 3691,
+  "lido_em": "2026-12-03T20:01:59Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "57dda15b61d1c53d": {
   "chars": 973,
@@ -4696,6 +4718,12 @@
   "origem": "coleta",
   "status": "lido",
   "tentativas": 0
+ },
+ "a5821c6ff682962d": {
+  "erro": "ErroLeitura: sem conteudo legivel",
+  "status": "falhou",
+  "tentado_em": "2026-12-03T20:02:01Z",
+  "tentativas": 1
  },
  "a5b3d0261c6c50ba": {
   "chars": 34857,

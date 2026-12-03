@@ -1,0 +1,75 @@
+O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam a publicação, nesta quarta-feira (02/12), da versão 1.4.0 da documentação técnica da Declaração de Regimes Específicos (DeRE). A versão foi aprovada pelo Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13, de 30 de novembro de 2026. A documentação reúne:
+
+o Manual de Orientação do Usuário (MOD);
+
+a Especificação Técnica dos Eventos (leiautes);
+
+o Anexo I – Tabelas;
+
+o Anexo II – Regras de Validação;
+
+os arquivos XSD.
+
+Destaques
+
+Correlação entre códigos: a Tabela 12 passa a indicar quais códigos de tributação compõem cada base de cálculo.
+
+Ajuste de crédito (D-1122): novo evento para solicitar a apropriação ou o estorno de créditos do IBS e da CBS relativos a documentos fiscais de aquisição.
+
+Relação de Deduções (D-1121): nova sistemática de envio de informações e nova tabela com os documentos fiscais aceitos (Tabela 17).
+
+D-1106 e D-2101: leiautes e orientações aperfeiçoados para contemplar mais situações práticas do mercado.
+
+Eventos transacionais: ajustes nos eventos de arranjos de pagamento, seguros e planos de saúde.
+
+Regras de validação: o Anexo II passa a reunir 176 regras e 298 mensagens.
+
+Atenção: revise o plano de contas antes da primeira entrega
+
+A Tabela 11 – Códigos de Tributação foi revisada: 41 códigos foram incluídos, 75 tiveram o número ou o alcance alterado e 12 mantiveram o número, mas mudaram de sentido. Antes de transmitir os eventos relativos a novembro de 2026, o contribuinte deve revisar os códigos de tributação das contas do seu Plano Geral de Contas Comentado (D-1011). Se já o tiver transmitido, deve enviar a alteração.
+
+Atenção especial aos 15 números reaproveitados, que passaram a identificar outro conteúdo. A conta que continuar mapeada com um deles não gera erro na transmissão, mas passa a ser apurada segundo o conteúdo novo. A Tabela 2 do Apêndice A do Anexo I – Tabelas indica, para cada número, o código que recebeu o conteúdo antigo. As Tabelas 3 a 5 trazem as demais alterações.
+
+Atenção: D-1106 no leiaute atual nos períodos de novembro e dezembro de 2026
+
+Os eventos relativos a novembro e dezembro de 2026 continuam no leiaute atual do D-1106 (XSD 1.0.0). O novo leiaute (XSD 1.0.1) só será exigido a partir do período de janeiro de 2027, com entrega até 15 de fevereiro de 2027.
+
+Só os rendimentos das aplicações garantidoras recebidos a partir de 1º de janeiro de 2027 entram na base de cálculo (arts. 319, § 5º, III, e 332, § 3º, dos Regulamentos do IBS e da CBS). Por isso, nesses dois períodos:
+
+o evento pode ser enviado com o indicador de inexistência de aplicações ({semAplic} = [1]), mesmo que haja aplicações;
+
+o saldo das aplicações não é conferido com o Balancete Mensal (D-1101);
+
+se o contribuinte optar por informar as aplicações, deve preencher os rendimentos e o valor apurado conforme as orientações do Manual.
+
+Cronograma
+
+Conforme o Ato Conjunto RFB/CGIBS nº 4/2026, com a redação do Ato Conjunto RFB/CGIBS nº 7/2026:
+
+Eventos
+
+Primeiro período
+
+Primeira entrega
+
+D-1101 e D-1199; D-1106 (leiaute atual) e D-2101, quando exigíveis
+
+novembro/2026
+
+até 15/12/2026
+
+D-1106 no novo leiaute, D-1121 e D-2102
+
+janeiro/2027
+
+até 15/02/2027
+
+Eventos transacionais
+
+a partir de 1º/01/2027
+
+conforme a janela de cada evento
+
+Serviço: A documentação da versão 1.4.0 está disponível no Portal do CGIBS e no Portal SPED (RFB). O ato também aprovou o formato eletrônico interativo da documentação, que será disponibilizado após a conclusão da preparação técnica, em endereço a ser divulgado nos mesmos portais.
+
+Acesse: https://cgibs.gov.br/declaracao-de-regimes-especificos-dere
