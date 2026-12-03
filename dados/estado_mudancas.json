@@ -1,5 +1,12 @@
 [
  {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Cooperativas: opção pelo regime específico do IBS/CBS vai até 15/12/2026, por decisão judicial (nota RFB/CGIBS de 02/12)",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+  "em": "2026-12-03-matinal"
+ },
+ {
   "secao": "pendencias",
   "tipo": "concluido",
   "descricao": "Opção das cooperativas pelo regime específico do IBS/CBS: o Decreto 13.194 e a Res. CGIBS 23 (02/12) estenderam a janela até o último dia de novembro",

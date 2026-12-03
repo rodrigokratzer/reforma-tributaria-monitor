@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-03",
+ "turno": "matinal",
+ "manchete": "Cooperativas ainda podem optar pelo regime da reforma até 15/12, e o salário mínimo de 2027 deve ter ganho real maior",
+ "em_30_segundos": [
+  "Cooperativas que perderam o prazo da reforma podem optar pelo regime específico até 15/12, por decisão judicial.",
+  "Salário mínimo de 2027 terá ganho real de 2,5% após revisão do PIB; valor final sai depois de 11/12.",
+  "Desenrola 3.0 travou: votação da renegociação de dívidas ficou para terça (8).",
+  "Aumento de preço \"por causa da reforma\" está na mira dos órgãos de defesa do consumidor.",
+  "CNPJ técnico não transforma autônomo em empresa, apesar dos vídeos nas redes."
+ ],
+ "noticias": [
+  {
+   "chave": "1d47d91b0d57fae1",
+   "tema": "reforma",
+   "titulo": "Cooperativas ganham até 15/12 para optar pelo regime específico da reforma",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "publicado_em": "2026-12-02",
+   "linha": "Por decisão judicial, a cooperativa que não fez a opção pelo regime específico do IBS/CBS ainda pode fazer até 15 de dezembro.",
+   "trecho": "Aqui cabe uma orientação especial: em função de decisão judicial, o prazo para opção pelas cooperativas se encerra em 15 de dezembro de 2026.",
+   "por_que_importa": "O regulamento publicado ontem dava como prazo o fim de novembro, que já passou. Cooperativa de crédito, do agro ou de saúde que perdeu a janela tem 12 dias para decidir como vai pagar os novos impostos a partir de 2027.",
+   "ideia_post": "\"Sou de cooperativa e perdi o prazo da reforma. Ainda dá?\" Dá, até 15/12, segundo a Receita. Explique em 30 segundos o que é essa opção e quem precisa correr.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "fd11ca99d5e9742d",
+   "tema": "pessoas",
+   "titulo": "Revisão do PIB eleva reajuste do salário mínimo de 2027",
+   "fonte": "UOL Economia",
+   "url": "https://economiareal.uol.com.br/noticia/economia/revisao-do-pib-eleva-reajuste-do-salario-minimo-de-2027-veja-novo-valor-previsto-2298?utm_source=Feed%20UOL&utm_medium=site&xid=1746",
+   "publicado_em": "2026-12-02",
+   "linha": "O PIB de 2025 foi revisado e o ganho real do salário mínimo de 2027 sobe para 2,5%; o valor final sai depois do INPC de novembro.",
+   "trecho": "Novo cálculo do PIB de 2025 aumenta ganho real do salário mínimo para 2,5%; INPC de novembro, que sai em 11 de dezembro, define o valor final",
+   "por_que_importa": "O mínimo reajusta salários, aposentadorias e benefícios do INSS e o valor do DAS do MEI. O número final depende da inflação divulgada em 11 de dezembro.",
+   "ideia_post": "Quanto o salário mínimo vai subir em 2027 e por que o PIB entra na conta. Lembre ao MEI que o DAS acompanha o mínimo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "ca9dc96877a2da59",
+   "tema": "pessoas",
+   "titulo": "Desenrola 3.0: votação adiada por briga sobre multa a preço de combustível",
+   "fonte": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1325269-impasse-adia-votacao-de-medida-provisoria-do-desenrola-3-0-em-comissao-mista",
+   "publicado_em": "2026-12-02T20:35:00-03:00",
+   "linha": "A comissão que analisa a MP da renegociação de dívidas adiou a votação para terça (8); o relator incluiu multas a preço abusivo de combustível.",
+   "trecho": "Além da renegociação de dívidas, de que trata a MP, relator incluiu dispositivo que prevê multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis",
+   "por_que_importa": "Pela matéria, o programa mira dívidas de pessoas físicas de até R$ 10 mil, atrasadas há mais de 720 dias, compradas com desconto mínimo de 90%. Enquanto a MP não for votada, as regras podem mudar.",
+   "ideia_post": "\"Tenho dívida antiga, entro no Desenrola 3.0?\" Mostre o perfil de dívida que a MP prevê e avise que o texto ainda está em votação.",
+   "origem": "rss"
+  },
+  {
+   "chave": "440dccc85ecf9c8f",
+   "tema": "reforma",
+   "titulo": "Reforma tributária mobiliza órgãos contra repasses abusivos de preços",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/reforma-tributaria-mobiliza-orgaos-contra-repasses-abusivos-de-precos.shtml",
+   "publicado_em": "2026-12-02T23:00:00-03:00",
+   "linha": "Com empresas anunciando aumentos para 2027 por causa da reforma, órgãos de defesa do consumidor passam a vigiar os repasses.",
+   "trecho": "Os consumidores brasileiros estão vendo uma onda de anúncios de reajustes de preços para 2027 -ou tentativas de aumento- que têm como justificativa a reforma tributária.",
+   "por_que_importa": "Em 2027 entra a CBS no lugar do PIS/Cofins, e nem todo aumento atribuído à reforma tem base. O consumidor pode pedir a explicação do reajuste e reclamar se não houver justificativa.",
+   "ideia_post": "\"Meu fornecedor disse que vai aumentar por causa da reforma. É verdade?\" Ensine a pedir a conta do repasse e onde reclamar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "c5b8321c85c919f4",
+   "tema": "empreendedor",
+   "titulo": "CNPJ técnico: quem precisa se cadastrar e o que muda",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/03/cnpj-tecnico.ghtml",
+   "publicado_em": "2026-12-03T03:00:00-03:00",
+   "linha": "O cadastro aberto pela Receita na segunda (30) não transforma autônomo nem quem recebe aluguel em empresa.",
+   "trecho": "O CNPJ técnico não transforma a pessoa física em empresa, não cria uma pessoa jurídica nem altera automaticamente as regras do Imposto de Renda e do INSS.",
+   "por_que_importa": "Vídeos nas redes dizem que todo autônomo vai ter de abrir empresa. Não é isso: o CNPJ técnico é um cadastro da reforma e não muda IR nem INSS por si só.",
+   "ideia_post": "Desmentir em 30 segundos: \"CNPJ técnico não te transforma em empresa\". Gancho nos vídeos que estão assustando autônomos.",
+   "origem": "rss"
+  },
+  {
+   "chave": "2f5b5bdaee260b10",
+   "tema": "empreendedor",
+   "titulo": "Empresas do Simples passam a usar emissor nacional de nota de serviço",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/empresas-do-simples-passam-a-usar-emissor-que-padroniza-notas-veja-como-fazer.shtml",
+   "publicado_em": "2026-12-03T04:00:00-03:00",
+   "linha": "ME e EPP do Simples que prestam serviço têm de emitir a nota fiscal de serviço pelo Emissor Nacional desde 1º de novembro.",
+   "trecho": "Microempresas e empresas de pequeno porte optantes pelo Simples Nacional que prestam serviços sujeitos à emissão de nota fiscal passaram a ser obrigadas, desde 1º de novembro, a utilizar o Emissor Nacional da NFS-e (Nota Fiscal de Serviços Eletrônica).",
+   "por_que_importa": "Quem ainda emite pelo sistema da prefeitura precisa migrar. O MEI não muda nada: já usa o emissor nacional desde setembro de 2023.",
+   "ideia_post": "\"Tenho empresa no Simples e presto serviço: onde emito a nota agora?\" Passo a passo curto do Emissor Nacional.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e838a262b9cfb1a7",
+   "tema": "pessoas",
+   "titulo": "Saque-aniversário do FGTS 2027: calendário começa em 4 de janeiro",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
+   "publicado_em": "2026-12-02T21:43:00-03:00",
+   "linha": "A Caixa divulgou as datas do saque-aniversário de 2027, por mês de nascimento.",
+   "trecho": "Em 2027, os pagamentos começam em 4 de janeiro, para os nascidos no primeiro mês do ano, e seguem até fevereiro de 2028.",
+   "por_que_importa": "Quem aderiu ao saque-aniversário já pode se programar para retirar parte do FGTS no mês do aniversário.",
+   "ideia_post": "Tabela simples: nasceu em tal mês, saca em tal data. E lembre o que o saque-aniversário trava em caso de demissão.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f055986d3d8324c5",
+   "tema": "pessoas",
+   "titulo": "Relator quer dividir com o consumidor a conta das baterias de energia",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/02/relator-propoe-incluir-consumidores-no-rateio-da-contratacao-de-baterias.ghtml",
+   "publicado_em": "2026-12-02T20:24:47-03:00",
+   "linha": "Projeto em urgência na Câmara pode passar para a conta de luz parte do custo dos sistemas de baterias, hoje pago só pelos geradores.",
+   "trecho": "O relator do projeto de lei que trata do custeio da contratação de sistemas de armazenamento de energia em baterias, deputado Danilo Forte (PP-CE), propôs, nesta quarta-feira (2), incluir os consumidores de energia elétrica no rateio dessas despesas, hoje atribuídas exclusivamente aos geradores.",
+   "por_que_importa": "É proposta, não lei: ainda precisa ser votada. Se passar, o custo do leilão de baterias entra na tarifa de todos os consumidores.",
+   "ideia_post": "\"Vou pagar pelas baterias do leilão na minha conta de luz?\" Ainda não, mas o Congresso discute isso esta semana.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d74d9cd52a89f13f",
+   "tema": "pessoas",
+   "titulo": "Pé-de-Meia: 9ª parcela é paga a partir de 21 de dezembro",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/02/pe-de-meia-9a-parcela-e-paga-a-partir-de-21-de-dezembro-veja-calendario-e-valores.ghtml",
+   "publicado_em": "2026-12-02T17:13:01-03:00",
+   "linha": "Estudantes do ensino médio público no programa recebem a 9ª parcela a partir de 21/12 e todas as parcelas até 1º de março de 2027.",
+   "trecho": "Estudantes do Ensino Médio regular e da EJA (Educação para Jovens e Adultos) que integram o Programa Pé-de-Meia receberão todas as parcelas até o dia 1º de março de 2027.",
+   "por_que_importa": "Famílias com filho no ensino médio público já podem conferir quando o dinheiro cai.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 203
+}

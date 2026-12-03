@@ -1,14 +1,11 @@
 {
- "data": "2026-12-02",
- "turno": "noturna",
+ "data": "2026-12-03",
+ "turno": "matinal",
  "situacao": "publicada",
  "acoes": 1,
- "gerado_em": "2026-12-02T20:08:02Z",
- "resumo_curto": "8 publicações, 1 exige ação: decreto e CGIBS dão 5 dias para a nota do sinal",
+ "gerado_em": "2026-12-03T08:30:00Z",
+ "resumo_curto": "11 publicações, 1 exige ação: cooperativas podem optar até 15/12",
  "painel_atualizado": [
-  "Opção das cooperativas pelo regime específico do IBS/CBS: o Decreto 13.194 e a Res. CGIBS 23 (02/12) estenderam a janela até o último dia de novembro",
-  "Prazo das cooperativas de 31/10: registrado que a janela foi estendida até o fim de novembro (Decreto 13.194 / Res. CGIBS 23)",
-  "Decreto 13.194 e Res. CGIBS 23 (02/12): nota do sinal em 5 dias, data de entrega até 90 dias e outras mudanças nos regulamentos da CBS e do IBS",
-  "Cancelamento da opção pelo regime regular até 20/12: quem recebeu ressarcimento de crédito não pode sair (Decreto 13.194)"
+  "Cooperativas: opção pelo regime específico do IBS/CBS vai até 15/12/2026, por decisão judicial (nota RFB/CGIBS de 02/12)"
  ]
 }
