@@ -1,26 +1,36 @@
 {
  "data": "2026-12-03",
- "quantidade": 2,
+ "quantidade": 3,
  "itens": [
   {
    "primeira_vez": "2026-12-03",
    "fonte": "CGIBS - Noticias",
-   "titulo": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
-   "url": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
+   "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+   "url": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-03T08:01:16Z"
+   "visto_em": "2026-12-03T20:01:50Z"
   },
   {
    "primeira_vez": "2026-12-03",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "fonte": "CGIBS - Noticias",
+   "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-03T08:01:16Z"
+   "visto_em": "2026-12-03T20:01:50Z"
+  },
+  {
+   "primeira_vez": "2026-12-03",
+   "fonte": "CGIBS - Atos Tecnicos Conj.",
+   "titulo": "Acesse as NTS do Ato Tecnico Conjunto 13 2026 CGIBS RFB DFes NFSe (.zip 8,91 MBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/03140428-acesse-as-nts-do-ato-tecnico-conjunto-13-2026-cgibs-rfb-dfes-nfse.zip",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-03T20:01:50Z"
   }
  ],
  "fontes_com_erro": [

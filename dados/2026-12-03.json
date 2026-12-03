@@ -7,12 +7,26 @@
    "metodo": "browser",
    "http_status": null,
    "erro": null,
-   "erro_browser": null,
+   "erro_browser": "TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.cgibs.gov.br/noticias\", waiting until \"domcontentloaded\"\n",
    "total": 10,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
      "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+     "url": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+     "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
@@ -27,13 +41,6 @@
     {
      "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
      "url": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
-     "url": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
@@ -69,13 +76,6 @@
     {
      "titulo": "Comitê Gestor do IBS e União assinam contrato de operação de crédito para financiar a implantação do órgão",
      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-uniao-assinam-contrato-de-operacao-de-credito-para-financiar-a-implantacao-do-orgao",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Portaria Conjunta define como serão calculadas as alíquotas do IBS e da CBS incidentes sobre os combustíveis",
-     "url": "https://www.cgibs.gov.br/combustiveis-portaria-conjunta-define-como-serao-calculadas-as-aliquotas-do-ibs-e-da-cbs",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
@@ -363,7 +363,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 10,
+   "total": 11,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -431,6 +431,13 @@
     {
      "titulo": "Ato Tecnico Conjunto 13 2026 DFes NFSe DERE (.pdf 949,27 KBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Acesse as NTS do Ato Tecnico Conjunto 13 2026 CGIBS RFB DFes NFSe (.zip 8,91 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/03140428-acesse-as-nts-do-ato-tecnico-conjunto-13-2026-cgibs-rfb-dfes-nfse.zip",
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
@@ -888,7 +895,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 5,
+   "total": 6,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -916,6 +923,13 @@
      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/22121010-resolucao-cgibs-n-13-de-22-de-julho-de-2026.pdf",
      "data": "2026-07-22",
      "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao CGIBS n 23 2026 (.pdf 589,21 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
      "alerta": null
     },
     {
