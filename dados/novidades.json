@@ -1,66 +1,26 @@
 {
- "data": "2026-12-02",
- "quantidade": 6,
+ "data": "2026-12-03",
+ "quantidade": 2,
  "itens": [
   {
-   "primeira_vez": "2026-12-02",
+   "primeira_vez": "2026-12-03",
    "fonte": "CGIBS - Noticias",
-   "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "url": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "titulo": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
+   "url": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-02T20:04:42Z"
+   "visto_em": "2026-12-03T08:01:16Z"
   },
   {
-   "primeira_vez": "2026-12-02",
-   "fonte": "CGIBS - Resolucoes",
-   "titulo": "Resolucao CGIBS n 23 2026 (.pdf 589,21 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-02T20:04:42Z"
-  },
-  {
-   "primeira_vez": "2026-12-02",
-   "fonte": "CGIBS - Resolucoes",
-   "titulo": "Resolucao CGIBS n 24 2026 (.pdf 502,80 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-02T20:04:42Z"
-  },
-  {
-   "primeira_vez": "2026-12-02",
-   "fonte": "CGIBS - Atos Conjuntos",
-   "titulo": "Ato Conjunto RFB CGIBS 9 (01 12)docx (.pdf 386,03 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-02T20:04:42Z"
-  },
-  {
-   "primeira_vez": "2026-12-02",
-   "fonte": "CGIBS - Atos Tecnicos Conj.",
-   "titulo": "Ato Tecnico Conjunto 13 2026 DFes NFSe DERE (.pdf 949,27 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-02T20:04:42Z"
-  },
-  {
-   "primeira_vez": "2026-12-02",
+   "primeira_vez": "2026-12-03",
    "fonte": "RFB - Noticias 2026",
-   "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-02T20:04:42Z"
+   "visto_em": "2026-12-03T08:01:16Z"
   }
  ],
  "fontes_com_erro": [
