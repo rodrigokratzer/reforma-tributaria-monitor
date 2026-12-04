@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-03",
+ "atualizado_em": "2026-12-04",
  "prazos_destaque": [
   {
    "rotulo": "Notas técnicas da reforma entram em produção (NF-e/NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg, NFGas)",
@@ -12,7 +12,7 @@
    "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
    "data": "2026-12-15",
    "status": "warning",
-   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Pela versão 1.4.0 (02/12), revise os códigos de tributação do plano de contas (D-1011) antes de transmitir; o D-1121 só entra em 15/02/2027"
+   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. A Produção (Beta) recebe os eventos mensais desde 04/12. Revise os códigos de tributação do plano de contas (D-1011) antes de transmitir; o D-1121 só entra em 15/02/2027"
   },
   {
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
@@ -402,6 +402,11 @@
    "detalhe": "Nota do pagamento antecipado (sinal) em até 5 dias; data de previsão de entrega na nota limitada a 90 dias; base para nota substituta; Simples que recebeu ressarcimento não sai do regime regular; opção das cooperativas até o fim de novembro; regras de proteção patrimonial mutualista, programas de pontos, imóveis e serviços financeiros."
   },
   {
+   "data": "2026-12-04",
+   "titulo": "DeRE — Produção (Beta) passa a receber os eventos periódicos mensais",
+   "detalhe": "Balancete (D-1101), fechamento (D-1199), reabertura (D-1198) e, quando exigíveis, D-1106 e D-2101, com os retornos. Já dá para transmitir novembro/2026, com entrega até 15/12. Valem os XSD do pacote de produção de 04/12."
+  },
+  {
    "data": "2026-12-12",
    "titulo": "Energia: vendedores informam o regime de PIS/Cofins de 2026 de cada contrato regulado",
    "detalhe": "10 dias da publicação da REN ANEEL 1.182 (art. 4º). Sem informação, vale a alíquota de 9,25% do não cumulativo, sem ajuste posterior."
@@ -419,7 +424,7 @@
   {
    "data": "2026-12-15",
    "titulo": "Prazo final da opção das cooperativas pelo regime específico do IBS/CBS (decisão judicial)",
-   "detalhe": "Nota da Receita Federal e do CGIBS de 02/12/2026 sobre o Decreto 13.194 e a Res. CGIBS 23: 'em função de decisão judicial, o prazo para opção pelas cooperativas se encerra em 15 de dezembro de 2026'. O regulamento fixa a janela anual até o fim de novembro."
+   "detalhe": "Nota da Receita Federal e do CGIBS de 02/12/2026 sobre o Decreto 13.194 e a Res. CGIBS 23, confirmada em nota própria de 04/12: por decisão judicial, vale 15/12/2026, embora a versão 2 do sistema da CBS mostre 30/11. É preciso optar no Portal de Serviços da Receita e enviar a lista de associados com a data de admissão. O regulamento fixa a janela anual até o fim de novembro."
   },
   {
    "data": "2026-12-20",

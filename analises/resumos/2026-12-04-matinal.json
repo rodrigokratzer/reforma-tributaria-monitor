@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-04",
+ "turno": "matinal",
+ "manchete": "Cooperativas têm até 15/12 para a escolha da reforma, e a indústria pede seis meses sem multa",
+ "em_30_segundos": [
+  "Cooperativas: a opção pelo regime específico do IBS/CBS vai até 15/12, mesmo com o sistema da Receita mostrando 30/11.",
+  "A CNI pediu ao governo seis meses sem punição na reforma. É só um pedido: as regras de janeiro continuam valendo.",
+  "Fim da escala 6x1 e jornada de 42 horas a partir do dia 16: quem emprega precisa rever a escala.",
+  "Pacote fiscal: segundo o governo, ficam de fora salário mínimo, BPC e regras do INSS.",
+  "Aéreas recebem R$ 3 bilhões em crédito para segurar as passagens, sem garantia de queda no preço."
+ ],
+ "noticias": [
+  {
+   "chave": "c8a1091b16e046ba",
+   "tema": "reforma",
+   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+   "publicado_em": "2026-12-04",
+   "linha": "Cooperativa que ainda não escolheu o regime específico do IBS/CBS para 2027 tem até 15/12, mesmo que o sistema mostre 30/11.",
+   "trecho": "Embora a versão 2 do sistema da CBS apresente a data de 30 de novembro de 2026 como prazo para a opção, a Receita Federal e o CGIBS esclarecem que, em razão de decisão judicial, o prazo a ser considerado é 15 de dezembro de 2026.",
+   "por_que_importa": "No regime específico, as operações da cooperativa com os associados podem ter alíquota zero de IBS/CBS. Para optar é preciso fazer a opção no Portal de Serviços da Receita e enviar a lista de associados com a data de admissão. A escolha vale o ano de 2027 inteiro.",
+   "ideia_post": "Você é cooperado? Pergunte hoje à sua cooperativa se ela já fez a opção da reforma: o prazo acaba em 15/12, e o sistema da Receita mostra a data errada.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "ec10694feafba1fa",
+   "tema": "reforma",
+   "titulo": "CNI pede ao governo que reforma tributária seja adiada até junho",
+   "fonte": "Estadão Conteúdo (UOL)",
+   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/03/cni-pede-ao-governo-que-reforma-tributaria-seja-adiada-ate-junho.htm",
+   "publicado_em": "2026-12-03",
+   "linha": "A indústria pediu ao governo seis meses sem punição para quem não se adaptar à reforma em 2027.",
+   "trecho": "A Confederação Nacional da Indústria (CNI) levou nesta quinta-feira, 3, ao governo o pedido para que a implementação da reforma tributária seja adiada até junho. A proposta da indústria é que, durante o primeiro semestre do ano que vem, a fiscalização não aplique punições às empresas que não se enquadrarem no novo sistema.",
+   "por_que_importa": "É um pedido, não uma regra: por enquanto, as obrigações de janeiro de 2027 continuam de pé. Quem está atrasado na adaptação não deve contar com o adiamento.",
+   "ideia_post": "'A reforma vai ser adiada?' Até agora, não. Mostre a diferença entre um pedido da indústria e uma regra publicada.",
+   "origem": "rss"
+  },
+  {
+   "chave": "65a348d57cead918",
+   "tema": "reforma",
+   "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+   "fonte": "CGIBS",
+   "url": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "publicado_em": "2026-12-04",
+   "linha": "Bancos, seguradoras, planos de saúde e loterias já podem enviar a primeira declaração mensal da reforma, que vence em 15/12.",
+   "trecho": "Com isso, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro de 2026.",
+   "por_que_importa": "A DeRE é a base do cálculo do IBS e da CBS desses setores. A primeira entrega mensal (dados de novembro) vence em 11 dias, e o sistema já está aberto.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "be49dff5e7fb5973",
+   "tema": "empreendedor",
+   "titulo": "Adequação à nova jornada de trabalho poderá ser uma paulada nas despesas dos condomínios",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/celso-ming/adequacao-a-nova-jornada-de-trabalho-podera-ser-uma-paulada-nas-despesas-dos-condominios/",
+   "publicado_em": "2026-12-03T19:01:04-03:00",
+   "linha": "Com o fim da escala 6x1 e o teto de 42 horas semanais a partir do dia 16, quem tem empregado pode precisar de mais gente ou de horas extras para cobrir a escala.",
+   "trecho": "A partir do dia 16, a velha escala 6x1 nas relações de trabalho começa a ser abandonada. Passará a prevalecer o regime 5x2, ou de cinco dias de trabalho e dois de folga. Numa primeira etapa, também começa a valer a redução do teto da jornada de trabalho, de 44 para 42 horas semanais.",
+   "por_que_importa": "A mudança chega em plena temporada de festas e férias. Comércio, bar, restaurante, hotel e condomínio, que funcionam todo dia, são os mais pressionados. O texto prevê ainda a queda para 40 horas em dezembro do ano que vem.",
+   "ideia_post": "Você tem funcionário e abre de segunda a sábado? Mostre o que muda na escala a partir do dia 16 e quais contas o dono precisa fazer agora.",
+   "origem": "rss"
+  },
+  {
+   "chave": "ab6070ec703fa768",
+   "tema": "pessoas",
+   "titulo": "Lula descarta limitar previdência, BPC e pisos de saúde e educação na PEC do ajuste",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/03/lula-descarta-limitar-previdncia-bpc-e-pisos-de-sade-e-educao-na-pec-do-ajuste.ghtml",
+   "publicado_em": "2026-12-03T17:47:45-03:00",
+   "linha": "Segundo fontes do governo, o novo pacote fiscal não deve mexer no salário mínimo, no BPC nem nas regras dos benefícios do INSS.",
+   "trecho": "O governo descartou incluir na Proposta de Emenda à Constituição (PEC) de ajuste fiscal mudanças nas regras de crescimento dos pisos da saúde e da educação, nos critérios de concessão dos benefícios previdenciários e do Benefício de Prestação Continuada (BPC) e na política de valorização do salário mínimo, segundo fontes do Executivo.",
+   "por_que_importa": "Para quem recebe aposentadoria, BPC ou salário mínimo, a sinalização é de que a regra atual de reajuste fica. É informação de bastidor: o texto do pacote ainda está em construção.",
+   "ideia_post": "'O ajuste fiscal vai mexer no meu benefício?' Explique o que o governo disse que fica de fora e por que ainda é preciso esperar o texto oficial.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f2c28ae5c9db9359",
+   "tema": "pessoas",
+   "titulo": "Governo anuncia medidas para beneficiar companhias aéreas",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/03/governo-prepara-medidas-para-beneficiar-companhias-aereas.ghtml",
+   "publicado_em": "2026-12-03T08:49:14-03:00",
+   "linha": "O governo liberou crédito de R$ 3 bilhões para as companhias aéreas, com o objetivo declarado de segurar o preço das passagens.",
+   "trecho": "O governo federal anunciou um pacote de medidas para beneficiar as companhias aéreas, que inclui uma nova linha de financiamento de R$ 3 bilhões, a manutenção de um imposto sobre o aluguel de aeronaves e o adiamento do pagamento de tarifas de navegação aérea.",
+   "por_que_importa": "As medidas saíram por medida provisória, diante do querosene mais caro. O alívio vai para o caixa das empresas; o governo não promete queda no preço da passagem.",
+   "ideia_post": "Vai viajar nas férias? O pacote das aéreas baixa a passagem? Explique o que o governo fez e o que ele não garante.",
+   "origem": "rss"
+  },
+  {
+   "chave": "6b1753cf6e00cfa9",
+   "tema": "empreendedor",
+   "titulo": "Senado aprova Estatuto do Aprendiz com novas regras de contratação e mudanças nas cotas de vagas",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml",
+   "publicado_em": "2026-12-03T11:04:07-03:00",
+   "linha": "O Senado aprovou o Estatuto do Aprendiz, que muda o cálculo da cota de jovens aprendizes que as empresas são obrigadas a contratar.",
+   "trecho": "O Senado aprovou nesta quarta-feira (2) um projeto que cria o Estatuto do Aprendiz e estabelece regras para a contratação e a formação profissional de jovens pelas empresas. A proposta define os direitos dos aprendizes e as obrigações dos empregadores, além de mudar os critérios para calcular o número de vagas que as empresas são obrigadas a oferecer.",
+   "por_que_importa": "Quem já tem cota de aprendiz pode ver o número de vagas mudar. Ainda não é lei: falta concluir a tramitação e a sanção, e os novos percentuais precisam ser conferidos no texto final.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d7ab34a0af705e4d",
+   "tema": "empreendedor",
+   "titulo": "Poucas empresas concluíram análise de impacto financeiro da reforma tributária",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/poucas-empresas-concluiram-analise-de-impacto-financeiro-da-reforma-tributaria.shtml",
+   "publicado_em": "2026-12-03T18:09:00-03:00",
+   "linha": "Quase nove em cada dez empresas esperam ter o sistema pronto para a reforma, mas pouco mais de uma em cada dez fez as contas do impacto no caixa.",
+   "trecho": "A menos de um mês da entrada em vigor de novas exigências da reforma tributária, 86% das empresas brasileiras esperam ter seus sistemas em conformidade com as novas regras, mas menos de 12% concluíram a análise dos impactos financeiros e operacionais da mudança.",
+   "por_que_importa": "Emitir a nota certa não basta: preço, margem e crédito de imposto mudam a partir de 2027. Quem não simulou o efeito no caixa pode errar o preço de venda.",
+   "ideia_post": "Seu sistema está pronto para a reforma, mas você já fez a conta do preço? Liste três perguntas que o dono deve levar ao contador antes de janeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e097783f0056009c",
+   "tema": "pessoas",
+   "titulo": "Inflação dos alimentos desacelera em novembro em São Paulo",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/colunas/vaivem/2026/12/inflacao-dos-alimentos-desacelera-em-novembro-em-sao-paulo.shtml",
+   "publicado_em": "2026-12-03T20:10:00-03:00",
+   "linha": "A comida ainda sobe, mas menos: em São Paulo, os alimentos subiram 1,16% em novembro, contra 1,35% em outubro.",
+   "trecho": "O acompanhamento de preços da Fipe (Fundação Instituto de Pesquisas Econômicas) apontou que a inflação dos alimentos foi de 1,16% em novembro, após ter atingido 1,35% em outubro. Os dados se referem à cidade de São Paulo.",
+   "por_que_importa": "O alívio é só no ritmo: o preço continua subindo. Os alimentos ainda responderam por 67% da inflação média de novembro na cidade.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 157
+}

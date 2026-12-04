@@ -2,6 +2,27 @@
  {
   "secao": "prazos_destaque",
   "tipo": "alterado",
+  "descricao": "DeRE de novembro (prazo 15/12): Produção (Beta) já recebe os eventos mensais desde 04/12",
+  "fonte": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+  "em": "2026-12-04-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "04/12: Produção (Beta) da DeRE passa a receber os eventos mensais; envio de novembro liberado",
+  "fonte": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+  "em": "2026-12-04-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "Cooperativas: Receita confirma em nota própria a opção até 15/12, mesmo com o sistema da CBS mostrando 30/11",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+  "em": "2026-12-04-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
   "descricao": "DeRE de 15/12: pela versão 1.4.0, revise os códigos de tributação do plano de contas antes de transmitir novembro (15 códigos mudaram de sentido)",
   "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
   "em": "2026-12-03-noturna"
