@@ -1,0 +1,421 @@
+O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h (horário de Brasília) desta sexta-feira (04/12), o ambiente de Produção (Beta) da Declaração de Regimes Específicos (DeRE) passa a receber os eventos periódicos mensais. Com isso, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro de 2026.
+
+A DeRE reúne as informações para o cálculo do Imposto sobre Bens e Serviços (IBS), da Contribuição Social sobre Bens e Serviços (CBS) e, quando aplicável, do Imposto Seletivo nos regimes específicos de serviços financeiros, planos de assistência à saúde e concursos de prognósticos.
+
+Eventos que passam a ser recebidos
+
+D-1101 – Balancete Mensal;
+
+D-1106 – Identificação de Aplicações Financeiras, quando exigível;
+
+D-1198 – Reabertura de Período de Apuração, quando necessária;
+
+D-1199 – Fechamento Mensal;
+
+D-2101 – Débito em Operações com Títulos de Dívida com Oferta Pública, quando exigível.
+
+O ambiente também passa a emitir os retornos desses eventos (D-9101, D-9106, D-9121, D-9198 e D-9199). Os eventos de tabela – Informações do Contribuinte (D-1001) e Plano Geral de Contas Comentado (D-1011) – continuam disponíveis.
+
+Atenção: versões dos esquemas XSD
+
+Na Produção (Beta), valem as versões dos esquemas XSD do pacote “06 – Arquivos XSD (Produção)”. Nos eventos transmitidos à Produção (Beta), o campo de identificação do ambiente ({tpAmb}) deve ser preenchido com [1] (Produção).
+
+A tabela “Versões dos esquemas XSD da DeRE” reúne a versão de cada esquema por ambiente, o calendário de transição e os endereços dos pacotes para baixar:  06 Versões dos esquemas XSD da DeRE (04 12 2026) (.pdf 193,37 KBytes) 
+
+Produção Restrita
+
+A Produção Restrita continua disponível para os testes dos sistemas. Os eventos transacionais, exigidos a partir de 1º de janeiro de 2027, já estão nesse ambiente, exceto o D-2251, que está em fase final de homologação.
+
+Cronograma
+
+Conforme o Ato Conjunto RFB/CGIBS nº 4/2026, com a redação do Ato Conjunto RFB/CGIBS nº 7/2026:
+
+Eventos
+
+Primeiro período
+
+Primeira entrega
+
+D-1101 e D-1199; D-1106 (leiaute atual) e D-2101, quando exigíveis
+
+novembro/2026
+
+até 15/12/2026
+
+D-1106 e D-1199 no novo leiaute, D-1121 e D-2102
+
+janeiro/2027
+
+até 15/02/2027
+
+Eventos transacionais
+
+a partir de 1º/01/2027
+
+conforme a janela de cada evento
+
+Serviço: A documentação técnica da DeRE, os pacotes de esquemas XSD e a tabela de versões estão disponíveis no Portal do CGIBS e no Portal SPED (RFB).
+
+Acesse: https://cgibs.gov.br/declaracao-de-regimes-especificos-dere
+
+Portal SPED: https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere
+
+Atendimento: dúvidas não esclarecidas pela documentação técnica e pelas Perguntas Frequentes (FAQ) podem ser enviadas pelo canal "Fale Conosco", na página de Perguntas Frequentes do Portal SPED.
+
+===== ANEXO: https://www.cgibs.gov.br/upload/arquivos/202612/03190756-06-versoes-dos-esquemas-xsd-da-dere-04-12-2026.pdf =====
+[pagina 1]
+E SQUE MAS XS D
+
+
+Versões dos esquemas XSD da DeRE
+Por ambiente e na documentação técnica 1.4.0 · situação em 4 de
+dezembro de 2026
+
+Versão de cada esquema XSD da DeRE nos ambientes de Produção (Beta) e de
+Produção Restrita e na documentação técnica 1.4.0. São 33 esquemas (31 eventos,
+o lote e o retorno do lote): 15 estão na Produção (Beta) e 26 na Produção Restrita.
+
+
+
+1 Versões por evento
+ Disponível só na Produção Só na documentação — Não disponível no
+ Em uso na Produção (Beta)
+ Restrita técnica 1.4.0 ambiente
+
+
+Tabela 1 – Versões dos esquemas XSD por evento e por ambiente
+
+ Versão do esquema XSD
+
+ Produção Produção Documentação
+ Evento Descrição Esquema XSD
+ (Beta) Restrita 1.4.0
+
+ Eventos de tabela
+
+ D-1001 Informações do Contribuinte evtInfoContrib 1.0.1 1.0.1 1.0.1
+
+ D-1011 Plano Geral de Contas Comentado evtPGCC 1.0.4 1.0.4 1.0.4
+
+ Eventos periódicos mensais
+
+ D-1101 Balancete Mensal evtBalancete 1.0.1 1.0.1 1.0.1
+
+ D-1106 Identificação de Aplicações Financeiras evtAplicResTec 1.0.0 1.0.0 1.0.1
+
+ D-1121 Relação de Deduções Utilizadas na evtRelDeducoes — — 0.0.3
+ Apuração
+
+ D-1122 Ajuste de Crédito na Apuração evtAjusteCred — — 0.0.1
+
+ D-1198 Reabertura de Período de Apuração evtReabertMensal 1.0.0 1.0.0 1.0.0
+
+ D-1199 Fechamento Mensal evtFechMensal 1.0.0 1.0.0 1.0.1
+
+ D-2101 Débito em Operações com Títulos de evtDebOpOfPublic 1.0.0 1.0.0 1.0.0
+ Dívida com Oferta Pública
+
+ D-2102 Identificação de Cotistas de Fundos de evtInfoCotistas — — 0.0.2
+ Investimento
+
+
+
+
+Receita Federal do Brasil · Comitê Gestor do IBS Situação em 04/12/2026 · Página 1 de 5
+
+[pagina 2]
+Versões dos esquemas XSD da DeRE
+
+
+
+ Versão do esquema XSD
+
+ Produção Produção Documentação
+ Evento Descrição Esquema XSD
+ (Beta) Restrita 1.4.0
+
+ Eventos periódicos transacionais
+
+ D-2201 Serviços Remunerados por Preço - evtServRemPreco — 1.0.0 1.0.0
+ Identificação de Adquirentes (Leiaute
+ Preliminar)
+
+ D-2202 Tarifas do Regime Geral - Identificação evtServRemTarifa — 1.0.0 1.0.0
+ de Adquirentes (Leiaute Preliminar)
+
+ D-2211 Operações de Crédito e Valores evtOperFinanc — 1.0.0 1.0.0
+ Mobiliários (TVM) - Identificação de
+ Adquirentes (Leiaute Preliminar)
+
+ D-2221 Antecipação de Recebíveis evtAntecReceb — 1.0.0 1.0.0
+ (Securitização, Faturização e Arranjos) -
+ Identificação de Adquirentes (Leiaute
+ Preliminar)
+
+ D-2231 Arrendamento Mercantil - Identificação evtArrendMerc — 1.0.0 1.0.0
+ de Adquirentes (Leiaute Preliminar)
+
+ D-2241 Arranjos de Pagamento - Identificação evtArranjoCredDest — 1.0.0 1.0.0
+ de Credenciados ou Destinatários dos
+ Serviços (Leiaute Preliminar)
+
+ D-2242 Arranjos de Pagamento - Operações evtArranjoPartic — 1.0.0 1.0.0
+ entre Participantes (Leiaute Preliminar)
+
+ D-2251 Seguros, Previdência Complementar e evtSegPrevCap — — 1.0.1
+ Capitalização - Identificação de
+ Adquirentes (Leiaute Preliminar)
+
+ D-2252 Seguros de Ramos Elementares e de evtSegElemSCob — 1.0.0 1.0.1
+ Pessoas sem Cobertura por
+ Sobrevivência - Identificação de
+ Adquirentes Contribuintes (Leiaute
+ Preliminar)
+
+ D-3201 Planos de Assistência à Saúde - evtPlAssistSaude — 1.0.0 1.0.1
+ Identificação de Adquirentes e
+ Beneficiários (Leiaute Preliminar)
+
+ D-4201 Concursos de Prognósticos - evtIdApostPrem — 1.0.0 1.0.0
+ Discriminação de Apostas, Prêmios e
+ Apostadores (Leiaute Preliminar)
+
+ Eventos de retorno e totalização
+
+ D-9001 Retorno – Eventos de Tabela evtRetornoTabela 1.0.1 1.0.1 1.0.1
+
+ D-9101 Retorno Totalizador – Balancete Mensal evtRetornoBalan 1.0.0 1.0.0 1.0.0
+
+ D-9106 Retorno Totalizador – Identificação de evtRetornoAplicFin 1.0.0 1.0.0 1.0.1
+ Aplicações Financeiras
+
+ D-9109 Retorno – Eventos Periódicos Mensais evtRetornoPMensal — — 1.0.1
+
+ D-9112 Retorno – Relação de Deduções evtRetornoRDed — — 0.0.2
+ Utilizadas na Apuração
+
+ D-9113 Retorno – Ajuste de Crédito na evtRetornoAjusteCred — — 0.0.1
+ Apuração
+
+ D-9121 Retorno Totalizador – Débito em evtRetornoTitPub 1.0.0 1.0.0 1.0.1
+ Operações com Títulos de Dívida com
+ Oferta Pública
+
+
+
+
+Receita Federal do Brasil · Comitê Gestor do IBS Situação em 04/12/2026 · Página 2 de 5
+
+[pagina 3]
+Versões dos esquemas XSD da DeRE
+
+
+
+ Versão do esquema XSD
+
+ Produção Produção Documentação
+ Evento Descrição Esquema XSD
+ (Beta) Restrita 1.4.0
+
+ D-9198 Retorno – Reabertura de Período de evtRetornoReabert 1.0.0 1.0.0 1.0.0
+ Apuração
+
+ D-9199 Retorno Totalizador – Fechamento evtRetornoMensal 1.1.0 1.1.0 1.2.0
+ Mensal
+
+ D-9209 Retorno – Eventos Transacionais evtRetornoTransac — 1.0.0 1.0.0
+
+ Lote de eventos
+
+ Lote de eventos da DeRE envioLoteDere 1.0.1 1.0.1 1.0.1
+
+ Retorno da recepção/processamento do retornoLoteDere 1.0.1 1.0.1 1.0.1
+ lote
+
+
+
+
+2 Como ler a tabela
+ ■ Produção (Beta): ambiente de produção ({tpAmb} = [1]).
+
+ ■ Produção Restrita: ambiente destinado aos testes dos sistemas dos declarantes ({tpAmb} = [2]).
+ ■ Documentação 1.4.0: versão do esquema na documentação técnica 1.4.0 (06 – Arquivos XSD).
+ ■ Cores: a mesma versão tem a mesma cor em toda a linha. Verde, versão em uso na Produção
+ (Beta); azul, versão disponível só na Produção Restrita; laranja, versão prevista na documentação
+ técnica 1.4.0, que ainda não está nos ambientes (seção 4).
+ ■ —: esquema ainda não disponível no ambiente.
+ ■ Nome do arquivo: nome do esquema seguido da versão, com sublinhados no lugar dos pontos.
+ Exemplo: evtInfoContrib-v1_0_1.xsd é o esquema evtInfoContrib na versão 1.0.1.
+
+ Atenção: Cada evento é validado no esquema XSD da versão disponível no ambiente para o qual é
+ transmitido. Enquanto a versão da documentação técnica não estiver no ambiente, o XML deve
+ seguir a versão indicada na coluna desse ambiente.
+
+
+
+
+3 Pacotes de esquemas para baixar
+Tabela 2 – Pacotes de esquemas XSD publicados no sítio do CGIBS
+
+ Pacote Data Endereço
+
+ 06 – Arquivos XSD (Produção) 04/12/2026 www.cgibs.gov.br/upload/arquivos/202612/03173146-06-
+ arquivos-xsd-producao-04-12-2026.zip
+
+ 06 – Arquivos XSD (Produção 30/11/2026 www.cgibs.gov.br/upload/arquivos/202611/30113553-06-
+ Restrita – Empresas Piloto) arquivos-xsd-producao-restrita-empresas-piloto-30-11-
+ 2026.zip
+
+ 06 – Arquivos XSD (v1.4.0) 02/12/2026 www.cgibs.gov.br/upload/arquivos/202612/02155115-06-
+ arquivos-xsd-v-1-4-0.zip
+
+
+
+
+Receita Federal do Brasil · Comitê Gestor do IBS Situação em 04/12/2026 · Página 3 de 5
+
+[pagina 4]
+Versões dos esquemas XSD da DeRE
+
+
+
+
+4 Transição para a documentação 1.4.0
+As versões da documentação técnica 1.4.0 entram em uso em etapas. Até a troca, vale a versão em
+uso no ambiente; as versões novas devem ser disponibilizadas antes na Produção Restrita, para os
+testes.
+
+
+4.1 Eventos periódicos mensais e retornos
+Versão do esquema XSD na Produção (Beta), com as cores da Tabela 1. Cada retorno vem logo abaixo
+do evento de origem e troca de versão junto com ele.
+
+Tabela 3 – Eventos mensais e retornos: versão do esquema XSD por período de apuração
+
+ Versão por período de apuração
+
+ nov/2026 dez/2026 jan/2027 em diante
+ Evento entrega até entrega até 1ª entrega até
+ 15/12/2026 15/01/2027 15/02/2027
+
+ D-1106 – Identificação de Aplicações Financeiras (nota 1) 1.0.0 1.0.0 1.0.1
+
+ D-9106 – Retorno do D-1106 1.0.0 1.0.0 1.0.1
+
+ D-1199 – Fechamento Mensal 1.0.0 1.0.0 1.0.1
+
+ D-9199 – Retorno do D-1199 1.1.0 1.1.0 1.2.0
+
+ D-2101 – Débito em Operações com Títulos de Dívida com 1.0.0 1.0.0 1.0.0
+ Oferta Pública (nota 2)
+
+ D-9121 – Retorno do D-2101 (nota 3) 1.0.0 1.0.0 1.0.0
+
+ D-1121 – Relação de Deduções Utilizadas na — — 0.0.3
+ Apuração (nota 4)
+
+ D-9112 – Retorno do D-1121 — — 0.0.2
+
+ D-2102 – Identificação de Cotistas de Fundos de — — 0.0.2
+ Investimento (nota 4)
+
+ D-9109 – Retorno do D-2102 — — 1.0.1
+
+ D-1122 – Ajuste de Crédito na Apuração (nota 5) — — 0.0.1
+
+ D-9113 – Retorno do D-1122 — — 0.0.1
+
+
+Nota 1 – D-1106: nos períodos de novembro e dezembro de 2026, o XSD 1.0.0 não tem a data base ({dtBase}) nem as
+quantidades de dias. O evento pode ser transmitido com {semAplic} = [1], ainda que o declarante possua aplicações
+garantidoras, porque somente as receitas financeiras recebidas a partir de 1º/01/2027 compõem a base de cálculo (Manual
+1.4.0, Capítulo III, item 2.2).
+Nota 2 – D-2101: o XSD 1.0.0 em uso é o da documentação técnica 1.4.0 e já traz as mudanças em relação à 1.3.0
+({vResultAlien}, {idTitulo} com 1 a 30 posições e {vVarMensal} obrigatório).
+Nota 3 – D-9121: o XSD 1.0.0 em uso já tem a estrutura da documentação técnica 1.4.0, inclusive o {vApurTot} com sinal. O
+arquivo 1.0.1 do pacote da documentação 1.4.0 tem a mesma estrutura; continua valendo o 1.0.0.
+Nota 4 – D-1121 e D-2102: exigidos a partir do período de apuração de janeiro de 2027, com entrega até 15/02/2027 (Ato
+Conjunto RFB/CGIBS nº 4/2026, alterado pelo nº 7/2026).
+Nota 5 – D-1122: evento facultativo, de iniciativa do contribuinte, para apropriação ou estorno de crédito, sem prazo de
+entrega. Nos ajustes vinculados ao D-1121, só pode ser transmitido depois do fechamento do período em que o documento
+foi relacionado. A disponibilização nos ambientes será informada em comunicado próprio (Manual 1.4.0, Capítulo II, item
+2.5.1, e Capítulo III, item 3.1).
+
+
+
+
+Receita Federal do Brasil · Comitê Gestor do IBS Situação em 04/12/2026 · Página 4 de 5
+
+[pagina 5]
+Versões dos esquemas XSD da DeRE
+
+
+
+Não mudam de versão: D-1001, D-1011, D-1101, D-1198, D-9001, D-9101 e D-9198, além do lote e do
+retorno do lote.
+
+
+4.2 Eventos periódicos transacionais
+Exigidos a partir de 1º/01/2027 (Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelo nº 7/2026). Já
+estão na Produção Restrita para testes, exceto o D-2251, que está em fase final de homologação.
+
+Tabela 4 – Eventos transacionais: versão do esquema XSD na Produção a partir de 1º/01/2027
+
+ Versão do esquema XSD
+
+ Produção a
+ Produção
+ Evento partir de Nota
+ Restrita
+ 1º/01/2027
+
+ D-2201 – Serviços Remunerados por Preço - Identificação 1.0.0 1.0.0
+ de Adquirentes
+
+ D-2202 – Tarifas do Regime Geral - Identificação de 1.0.0 1.0.0
+ Adquirentes
+
+ D-2211 – Operações de Crédito e Valores Mobiliários 1.0.0 1.0.0
+ (TVM) - Identificação de Adquirentes
+
+ D-2221 – Antecipação de Recebíveis (Securitização, 1.0.0 1.0.0
+ Faturização e Arranjos) - Identificação de Adquirentes
+
+ D-2231 – Arrendamento Mercantil - Identificação de 1.0.0 1.0.0
+ Adquirentes
+
+ D-2241 – Arranjos de Pagamento - Identificação de 1.0.0 1.0.0
+ Credenciados ou Destinatários dos Serviços
+
+ D-2242 – Arranjos de Pagamento - Operações entre 1.0.0 1.0.0
+ Participantes
+
+ D-2251 – Seguros, Previdência Complementar e — 1.0.1 Em fase final de
+ Capitalização - Identificação de Adquirentes homologação
+
+ D-2252 – Seguros de Ramos Elementares e de Pessoas 1.0.0 1.0.1 Retirado o grupo
+ sem Cobertura por Sobrevivência - Identificação de {infoPDV}
+ Adquirentes Contribuintes
+
+ D-3201 – Planos de Assistência à Saúde - Identificação de 1.0.0 1.0.1 Novo grupo {gParte};
+ Adquirentes e Beneficiários {CPFTitular}
+ obrigatório; até 2.000
+ {detBenef}
+
+ D-4201 – Concursos de Prognósticos - Discriminação de 1.0.0 1.0.0
+ Apostas, Prêmios e Apostadores
+
+ D-9209 – Retorno – Eventos Transacionais 1.0.0 1.0.0
+
+
+ Atenção: Os números das versões que ainda não estão nos ambientes são previstos. Na
+ implantação, o número pode ser ajustado (por exemplo, um esquema previsto como 1.0.1 pode
+ entrar em uso como 1.0.0), mantidos a estrutura e o conteúdo publicados na documentação técnica
+ 1.4.0. Como o número da versão faz parte do nome do arquivo e do namespace do esquema,
+ convém que os sistemas o tratem como parâmetro e confiram nesta tabela, atualizada a cada
+ implantação, a versão em uso em cada ambiente.
+
+
+
+
+Receita Federal do Brasil · Comitê Gestor do IBS Situação em 04/12/2026 · Página 5 de 5

@@ -2477,6 +2477,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "56e3c5332e3a1405": {
+  "chars": 810,
+  "lido_em": "2026-12-04T08:01:25Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "56ea72eb760d1b27": {
   "chars": 2576,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -2590,6 +2597,13 @@
  "5aa5445316ef6f10": {
   "chars": 1397,
   "lido_em": "2026-10-30T08:02:04Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "5ab878f06d9a4151": {
+  "chars": 1168,
+  "lido_em": "2026-12-04T08:01:25Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -3026,6 +3040,18 @@
   "origem": "coleta",
   "status": "lido",
   "tentativas": 0
+ },
+ "65a348d57cead918": {
+  "anexos": [
+   "https://www.cgibs.gov.br/upload/arquivos/202612/03190756-06-versoes-dos-esquemas-xsd-da-dere-04-12-2026.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 14655,
+  "lido_em": "2026-12-04T08:01:27Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "66528bfd4b3a0e85": {
   "chars": 1047,
@@ -3569,6 +3595,13 @@
  "791da3af6453d0fd": {
   "chars": 1654,
   "lido_em": "2026-11-16T08:02:31Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "7937a9d96a7c6aee": {
+  "chars": 4165,
+  "lido_em": "2026-12-04T08:01:25Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -4722,8 +4755,8 @@
  "a5821c6ff682962d": {
   "erro": "ErroLeitura: sem conteudo legivel",
   "status": "falhou",
-  "tentado_em": "2026-12-03T20:02:01Z",
-  "tentativas": 1
+  "tentado_em": "2026-12-04T08:01:47Z",
+  "tentativas": 2
  },
  "a5b3d0261c6c50ba": {
   "chars": 34857,
@@ -5538,6 +5571,19 @@
   "status": "lido",
   "tentativas": 0
  },
+ "c8a1091b16e046ba": {
+  "anexos": [
+   "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf",
+   "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual_cooperativas.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 951284,
+  "lido_em": "2026-12-04T08:01:41Z",
+  "origem": "html+ocr",
+  "paginas_ocr": 6,
+  "status": "lido",
+  "tentativas": 1
+ },
  "c8b1e98edc519031": {
   "chars": 1697,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -6193,6 +6239,13 @@
   "chars": 1594,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "e3168ed1358339d4": {
+  "chars": 880,
+  "lido_em": "2026-12-04T08:01:25Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
