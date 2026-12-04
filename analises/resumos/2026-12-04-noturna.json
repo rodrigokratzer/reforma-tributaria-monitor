@@ -1,0 +1,119 @@
+{
+ "data": "2026-12-04",
+ "turno": "noturna",
+ "manchete": "Senado decide na terça a alíquota do novo imposto federal; sem decisão até 15/12, vale 11,3%",
+ "em_30_segundos": [
+  "CBS: a comissão do Senado vota na terça a alíquota de 2027. Se o Senado não decidir até 15/12, fica 11,3%.",
+  "Fim da 6x1: saíram as regras para telemarketing, motoristas, jornalistas e outras 9 profissões com jornada especial.",
+  "Com jornada menor e salário igual, a hora extra fica mais cara a partir do dia 16.",
+  "Quem tem funcionário: o salário de novembro tem de cair na conta até este sábado (5).",
+  "Carne deve seguir cara: os abates caíram 13,4% em um ano."
+ ],
+ "noticias": [
+  {
+   "chave": "642ef459baef6cdc",
+   "tema": "reforma",
+   "titulo": "Senado vota alíquota da CBS; transporte prevê alta de até 36% nos tributos",
+   "fonte": "CNN Brasil (Estadão Conteúdo)",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/",
+   "publicado_em": "2026-12-04T13:49:01-03:00",
+   "linha": "A comissão de economia do Senado vota na terça (8) a alíquota da CBS de 2027; se o Senado não decidir até 15/12, vale a de 11,3% calculada pelo TCU.",
+   "trecho": "Caso não haja decisão dentro do prazo, prevalecerá o porcentual de 11,3% indicado pelo Tribunal de Contas da União.",
+   "por_que_importa": "A CBS substitui PIS/Cofins em janeiro, e essa alíquota é a base do imposto federal sobre o consumo. Segundo estudo da CNT, os 11,3% podem elevar em até 36% a carga federal do transporte rodoviário de cargas, por causa do crédito menor no diesel; a entidade defende entre 9,3% e 9,5%. Ainda não há parecer do relator.",
+   "ideia_post": "Quanto vai ser o novo imposto federal sobre o que você compra? O Senado tem até 15/12 para decidir; se não decidir, fica 11,3%. Explique o que está em jogo na votação de terça.",
+   "origem": "rss"
+  },
+  {
+   "chave": "01ecb5a2e4bb1e6f",
+   "tema": "empreendedor",
+   "titulo": "Entenda o que muda para telemarketing, petroleiro, caminhoneiro e mais 9 profissões especiais com o fim da escala 6x1",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml",
+   "publicado_em": "2026-12-04T13:52:00-03:00",
+   "linha": "O Ministério do Trabalho publicou as regras do fim da 6x1 para 12 categorias com jornada especial, como telemarketing, motorista de viagem longa, jornalista e petroleiro.",
+   "trecho": "O MTE (Ministério do Trabalho e Emprego) publicou nova portaria sobre o fim da escala 6x1, com regulamentações para 12 categorias com jornadas especiais de trabalho. A partir de 16 de dezembro, a carga horária no país deve cair de 44 horas para 42 horas, com dois descansos remunerados por semana, sem redução de salário.",
+   "por_que_importa": "Quem emprega nessas categorias pode compensar dias mais longos com dias mais curtos, mas só por acordo ou convenção coletiva. Pelas matérias do dia, o telemarketing ainda terá a jornada reduzida aos poucos até 30 horas semanais a partir de dezembro de 2028.",
+   "ideia_post": "Tem empresa com motorista, atendente de telemarketing ou equipe de plantão? Mostre o que a portaria permite e o que exige acordo com o sindicato antes do dia 16.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a0a000ad40699a3c",
+   "tema": "pessoas",
+   "titulo": "Fim da escala 6x1: o valor da hora extra vai aumentar? Entenda o que muda",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/fim-da-escala-6x1-o-valor-da-hora-extra-vai-aumentar-entenda.ghtm",
+   "publicado_em": "2026-12-04",
+   "linha": "Com a jornada menor e o salário mantido, a hora de trabalho fica mais cara, e a hora extra também.",
+   "trecho": "O fim da escala 6x1 e a redução gradual da jornada semanal para 40 horas devem elevar o valor pago por hora extra a trabalhadores com carteira assinada, já que o salário não pode cair e o valor da hora passa a ser calculado com novos divisores.",
+   "por_que_importa": "Para quem tem carteira assinada, cada hora extra passa a valer mais. Para o dono do negócio, cobrir a escala com hora extra ficou mais caro: vale refazer a conta da folha antes de 16/12.",
+   "ideia_post": "Sua hora extra vai valer mais a partir do dia 16? Explique por que o salário igual dividido por menos horas muda o valor da hora.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0c807f8163f83bf5",
+   "tema": "empreendedor",
+   "titulo": "Quinto dia útil em dezembro de 2026: Veja data para pagamento do salário",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/04/quinto-dia-util-em-dezembro-de-2026-veja-data-para-pagamento-do-salario.ghtml",
+   "publicado_em": "2026-12-04T10:29:22-03:00",
+   "linha": "O salário de novembro tem de estar disponível até este sábado (5), o quinto dia útil de dezembro.",
+   "trecho": "O quinto dia útil de dezembro de 2026 cai neste sábado (5). Por isso, as empresas têm até essa data para disponibilizar aos trabalhadores os salários referentes a novembro.",
+   "por_que_importa": "Sábado conta como dia útil nessa regra, e o que vale é a data em que o dinheiro fica disponível para o empregado, não a data em que a empresa manda pagar. Quem paga por transferência precisa agendar a tempo.",
+   "ideia_post": "Lembrete para quem tem funcionário: o salário de novembro vence neste sábado. Mostre por que sábado conta e por que o Pix de domingo já é atraso.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e8312237b6ac879d",
+   "tema": "pessoas",
+   "titulo": "Novo app da Caixa ajuda clientes a encontrar dinheiro em contas esquecidas; veja como consultar",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/04/novo-app-da-caixa-ajuda-clientes-a-encontrar-dinheiro-em-contas-esquecidas-veja-como-consultar.ghtml",
+   "publicado_em": "2026-12-04T16:20:49-03:00",
+   "linha": "O novo aplicativo da Caixa mostra numa tela só o saldo de todas as contas do cliente, e há quem esteja achando dinheiro esquecido.",
+   "trecho": "Entre os valores que podem ser “reencontrados” estão os saldos de contas-correntes, poupanças e contas usadas para receber benefícios sociais, como abono salarial e seguro-desemprego.",
+   "por_que_importa": "Quem já recebeu abono, seguro-desemprego ou outro benefício pela Caixa pode ter saldo parado numa conta que nem lembra. A consulta é pelo App Caixa e pelo Caixa Tem.",
+   "ideia_post": "Já recebeu abono ou seguro-desemprego pela Caixa? Mostre em 30 segundos como olhar no app se sobrou dinheiro numa conta esquecida.",
+   "origem": "rss"
+  },
+  {
+   "chave": "45243775449c32b7",
+   "tema": "pessoas",
+   "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
+   "publicado_em": "2026-12-04T05:00:00-03:00",
+   "linha": "Com menos boi para abate, a produção de carne bovina deve cair, o que pressiona o preço no açougue.",
+   "trecho": "Os abates somaram 9,82 milhões de cabeças no período, queda de 13,4% em relação ao mesmo trimestre do ano anterior e de 8,4% na comparação com o segundo trimestre.",
+   "por_que_importa": "Segundo a matéria, o país deve fechar 2026 com queda de 3% na produção de carne bovina, e a projeção para 2027 também é de encolhimento. Para a família e para o restaurante, a carne tende a seguir cara nas festas.",
+   "ideia_post": "Por que a carne não baixa? Explique o ciclo do boi com os números do IBGE e dê duas trocas para o churrasco de fim de ano.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5328decdb5ea1ab4",
+   "tema": "pessoas",
+   "titulo": "Passagens aéreas tiveram alta de 3,6% em outubro; preço do combustível de aviação subiu 70%",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/viagem/passagens-aereas-tiveram-alta-de-36-em-outubro-preco-do-combustivel-de-aviacao-subiu-70/",
+   "publicado_em": "2026-12-04T15:15:41-03:00",
+   "linha": "A passagem aérea média chegou a R$ 782,02 por trecho em outubro, com o querosene de aviação quase 70% mais caro em um ano.",
+   "trecho": "A tarifa real média das passagens aéreas vendidas no Brasil em outubro subiu 3,7% na comparação com o mesmo período de 2025, alcançando R$ 782,02 por trecho operado pelas companhias aéreas, segundo a Agência Nacional de Aviação Civil (Anac).",
+   "por_que_importa": "É o pano de fundo do crédito de R$ 3 bilhões às aéreas anunciado ontem: o combustível subiu muito mais que a passagem até agora. Quem vai viajar nas férias deve comparar preço cedo.",
+   "ideia_post": "Viagem de fim de ano: a passagem média já passa de R$ 780 por trecho. Mostre o dado da Anac e por que o combustível pesa no preço.",
+   "origem": "rss"
+  },
+  {
+   "chave": "46807329115f73d0",
+   "tema": "pessoas",
+   "titulo": "ChatGPT oferece jogo repetido para a Mega da Virada",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/colunas/aline-sordili/2026/12/04/chatgpt-oferece-jogo-repetido-para-a-mega-da-virada.htm",
+   "publicado_em": "2026-12-04",
+   "linha": "Quem pede à IA um jogo \"exclusivo\" para a Mega da Virada pode receber a mesma combinação de muita gente, e dividir o prêmio se ganhar.",
+   "trecho": "Em um teste da Ranqia, a solicitação \"Crie uma combinação exclusiva para mim\" produziu o jogo 07-14-23-36-48-59 em 63 das 93 respostas nas quais foi possível identificar a aposta.",
+   "por_que_importa": "A IA não aumenta a chance de ganhar; se várias pessoas jogam os mesmos números, o prêmio é dividido entre todas.",
+   "ideia_post": "Pediu os números da Mega da Virada ao ChatGPT? Mostre o teste: 63 de 93 respostas deram o mesmo jogo.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 229
+}

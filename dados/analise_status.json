@@ -1,13 +1,2 @@
-{
- "data": "2026-12-04",
- "turno": "matinal",
- "situacao": "publicada",
- "acoes": 0,
- "gerado_em": "2026-12-04T08:03:41Z",
- "resumo_curto": "6 publicações, 2 a acompanhar: cooperativas até 15/12 e DeRE de novembro já pode ser enviada",
- "painel_atualizado": [
-  "DeRE de novembro (prazo 15/12): Produção (Beta) já recebe os eventos mensais desde 04/12",
-  "04/12: Produção (Beta) da DeRE passa a receber os eventos mensais; envio de novembro liberado",
-  "Cooperativas: Receita confirma em nota própria a opção até 15/12, mesmo com o sistema da CBS mostrando 30/11"
- ]
-}
+{"data": "2026-12-04", "turno": "noturna", "situacao": "sem_novidade", "acoes": 0,
+ "gerado_em": "2026-12-04T20:02:26Z", "resumo_curto": "1 publicação oficial, repete o prazo de 15/12 das cooperativas; nenhuma ação nova"}
