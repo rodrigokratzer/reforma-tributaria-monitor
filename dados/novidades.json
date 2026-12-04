@@ -1,26 +1,16 @@
 {
  "data": "2026-12-04",
- "quantidade": 2,
+ "quantidade": 1,
  "itens": [
   {
    "primeira_vez": "2026-12-04",
    "fonte": "CGIBS - Noticias",
-   "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
-   "url": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+   "url": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-04T08:01:20Z"
-  },
-  {
-   "primeira_vez": "2026-12-04",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-04T08:01:20Z"
+   "visto_em": "2026-12-04T20:01:19Z"
   }
  ],
  "fontes_com_erro": [
