@@ -4755,8 +4755,8 @@
  "a5821c6ff682962d": {
   "erro": "ErroLeitura: sem conteudo legivel",
   "status": "falhou",
-  "tentado_em": "2026-12-04T08:01:47Z",
-  "tentativas": 2
+  "tentado_em": "2026-12-04T20:01:28Z",
+  "tentativas": 3
  },
  "a5b3d0261c6c50ba": {
   "chars": 34857,
@@ -5204,6 +5204,16 @@
   "anexos_falhos": [],
   "chars": 3026,
   "lido_em": "2026-10-28T20:01:43Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
+ "bb88c5cd3e8643eb": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 2558,
+  "lido_em": "2026-12-04T20:01:25Z",
   "origem": "html",
   "paginas_ocr": 0,
   "status": "lido",
