@@ -1,36 +1,26 @@
 {
- "data": "2026-12-03",
- "quantidade": 3,
+ "data": "2026-12-04",
+ "quantidade": 2,
  "itens": [
   {
-   "primeira_vez": "2026-12-03",
+   "primeira_vez": "2026-12-04",
    "fonte": "CGIBS - Noticias",
-   "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
-   "url": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+   "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+   "url": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-03T20:01:50Z"
+   "visto_em": "2026-12-04T08:01:20Z"
   },
   {
-   "primeira_vez": "2026-12-03",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
-   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+   "primeira_vez": "2026-12-04",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-03T20:01:50Z"
-  },
-  {
-   "primeira_vez": "2026-12-03",
-   "fonte": "CGIBS - Atos Tecnicos Conj.",
-   "titulo": "Acesse as NTS do Ato Tecnico Conjunto 13 2026 CGIBS RFB DFes NFSe (.zip 8,91 MBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/03140428-acesse-as-nts-do-ato-tecnico-conjunto-13-2026-cgibs-rfb-dfes-nfse.zip",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-03T20:01:50Z"
+   "visto_em": "2026-12-04T08:01:20Z"
   }
  ],
  "fontes_com_erro": [
