@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-05",
+ "turno": "matinal",
+ "manchete": "Receita afrouxa as regras da nota fiscal na largada da reforma, mas avisa que o rigor vem depois",
+ "em_30_segundos": [
+  "Nota fiscal da reforma: na largada, menos risco de nota rejeitada por erro nos campos novos. As regras duras vêm depois, sem data.",
+  "Quem emite NF-e: confira com o sistema se ele está na versão nova antes de 14/12.",
+  "Pessoa física com atividade econômica já pode tirar CNPJ de graça na Receita.",
+  "Aposentado: o STJ fixou em 10 anos, contados da concessão, o prazo para pedir revisão do INSS.",
+  "A Fiesp vai pedir para adiar a reforma de 2027 para 2028. Por enquanto, nada muda: vale janeiro."
+ ],
+ "noticias": [
+  {
+   "chave": "8680933cc07c8729",
+   "tema": "reforma",
+   "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "publicado_em": "2026-12-04",
+   "linha": "A Receita explicou que as novas regras da NF-e aceitam mais exceções e pequenas diferenças de cálculo no começo da reforma, para evitar nota rejeitada à toa.",
+   "trecho": "Na etapa inicial de implantação, a grande maioria das mudanças prioriza flexibilizações e ajustes operacionais, reduzindo riscos de rejeições indevidas e favorecendo a adaptação gradual dos sistemas.",
+   "por_que_importa": "Para o pequeno negócio, menos venda travada por nota recusada em janeiro. Mas preencher IBS e CBS continua obrigatório, e as validações mais duras vêm em etapas posteriores, ainda sem data.",
+   "ideia_post": "\"Minha nota vai ser rejeitada em janeiro?\" No começo, a Receita vai ser mais tolerante. Mas tolerância não é dispensa: o erro que passa hoje vai ser barrado depois.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "b27886b1d8c7399b",
+   "tema": "reforma",
+   "titulo": "Ato Técnico Conjunto nº 14 aprova as notas técnicas da reforma para NF-e, NFC-e e BP-e",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=13",
+   "publicado_em": "2026-12-04",
+   "linha": "Receita e Comitê Gestor oficializaram a versão 1.60 da nota técnica da NF-e/NFC-e da reforma, os novos eventos e o novo DANFE.",
+   "trecho": "Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à Contribuição Social sobre Bens e Serviços - CBS e ao Imposto sobre Bens e Serviços - IBS",
+   "por_que_importa": "É a versão que o sistema emissor de nota precisa seguir. Quem vende com NF-e ou NFC-e deve confirmar com o fornecedor do software que a atualização está feita antes de 14/12, quando as notas técnicas da reforma entram em produção.",
+   "ideia_post": "Pergunta de 1 minuto para o seu fornecedor de sistema: \"meu emissor já está na versão nova da nota da reforma?\"",
+   "origem": "oficial"
+  },
+  {
+   "chave": "f1937e245702dffb",
+   "tema": "pessoas",
+   "titulo": "Receita Federal libera CNPJ técnico para autônomos e profissionais liberais",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-libera-cnpj-tecnico-para-autonomos-e-profissionais-liberais.shtml",
+   "publicado_em": "2026-12-04T17:55:00-03:00",
+   "linha": "Quem trabalha por conta própria como pessoa física já pode criar um CNPJ gratuito na Receita.",
+   "trecho": "A Receita Federal liberou nesta semana o sistema que permite a criação gratuita de CNPJ para pessoas físicas que executam atividade econômica, chamado informalmente de \"CNPJ técnico\".",
+   "por_que_importa": "Atinge quem trabalha por conta própria como pessoa física. O cadastro é gratuito; antes de abrir, vale entender com um contador o que ele muda na sua situação.",
+   "ideia_post": "\"Saiu um CNPJ de graça para autônomo: eu preciso?\" Gancho para explicar o que é e para quem serve.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b656ec5d4c694fb7",
+   "tema": "pessoas",
+   "titulo": "STJ rejeita prazo de até 20 anos para revisão de benefício do INSS",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/stj-rejeita-prazo-de-ate-20-anos-para-revisao-de-beneficio-do-inss.ghtm",
+   "publicado_em": "2026-12-04",
+   "linha": "Quem quer pedir revisão do benefício do INSS tem 10 anos contados da concessão, não 20.",
+   "trecho": "O STJ (Superior Tribunal de Justiça) definiu em dez anos, contados da concessão, o prazo para pedir a revisão de benefício do INSS (Instituto Nacional do Seguro Social).",
+   "por_que_importa": "Aposentados e pensionistas que acham que o benefício foi calculado errado precisam olhar a data da concessão: passados 10 anos, o pedido de revisão fica fora do prazo.",
+   "ideia_post": "\"Acho que minha aposentadoria veio errada, ainda dá tempo?\" A conta começa na data da concessão e vai até 10 anos.",
+   "origem": "rss"
+  },
+  {
+   "chave": "dc4e6be87c0695ee",
+   "tema": "reforma",
+   "titulo": "Fiesp trabalhará para adiar em 1 ano entrada em vigor da reforma tributária",
+   "fonte": "UOL (Estadão Conteúdo)",
+   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/04/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria.htm",
+   "publicado_em": "2026-12-04",
+   "linha": "A Fiesp vai pedir ao Congresso, ao STF e ao governo para empurrar a reforma de janeiro de 2027 para janeiro de 2028.",
+   "trecho": "Em nota, a entidade disse que 2026 não foi suficiente para preparar empresas e órgãos públicos para a mudança.",
+   "por_que_importa": "É um pedido, não uma decisão: a data legal continua 1º de janeiro de 2027. Quem parar de se preparar contando com o adiamento corre risco.",
+   "ideia_post": "\"Vai adiar a reforma?\" A indústria pediu, mas a lei não mudou. Prepare-se para janeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "980cb20a43695bf3",
+   "tema": "pessoas",
+   "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+   "publicado_em": "2026-12-04T19:56:00-03:00",
+   "linha": "Pesquisa da Febrafar com 1.489 apostadores indica que quase todos pararam ou reduziram as apostas depois da proibição das bets.",
+   "trecho": "A Pesquisa Nacional sobre Apostas On-line no Brasil, feita pela Federação Brasileira das Redes Associativistas e Independentes de Farmácias (Febrafar), mostra que 97% dos apostadores brasileiros pararam de jogar ou diminuíram após a proibição das bets no país.",
+   "por_que_importa": "É dado de pesquisa de uma entidade, não estatística oficial. Mostra dinheiro que deixou de ir para aposta e pode voltar ao orçamento da família e ao comércio.",
+   "ideia_post": "Parou de apostar? Para onde foi esse dinheiro? Gancho para falar de reserva de emergência.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 133
+}
