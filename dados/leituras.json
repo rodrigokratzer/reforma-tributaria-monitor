@@ -4559,6 +4559,12 @@
   "status": "lido",
   "tentativas": 0
  },
+ "9c0d847699d30233": {
+  "erro": "ErroLeitura: sem conteudo legivel",
+  "status": "falhou",
+  "tentado_em": "2026-12-05T20:01:54Z",
+  "tentativas": 1
+ },
  "9c8134c8977f9c8a": {
   "chars": 872,
   "lido_em": "2026-10-05T12:33:59Z",
