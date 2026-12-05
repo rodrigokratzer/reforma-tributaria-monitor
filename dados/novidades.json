@@ -1,26 +1,16 @@
 {
  "data": "2026-12-05",
- "quantidade": 2,
+ "quantidade": 1,
  "itens": [
   {
    "primeira_vez": "2026-12-05",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "fonte": "CGIBS - Atos Tecnicos Conj.",
+   "titulo": "Acesse as NTS do Ato Tecnico Conjunto 14 2026 CGIBS (.zip 5,91 MBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
    "data": null,
-   "pasta_arquivo": null,
+   "pasta_arquivo": "2026-12",
    "alerta": null,
-   "visto_em": "2026-12-05T08:01:31Z"
-  },
-  {
-   "primeira_vez": "2026-12-05",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-05T08:01:31Z"
+   "visto_em": "2026-12-05T20:01:47Z"
   }
  ],
  "fontes_com_erro": [

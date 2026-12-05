@@ -7,7 +7,7 @@
    "metodo": "browser",
    "http_status": null,
    "erro": null,
-   "erro_browser": null,
+   "erro_browser": "TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.cgibs.gov.br/noticias\", waiting until \"domcontentloaded\"\n",
    "total": 10,
    "itens": [
     {
@@ -363,7 +363,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 11,
+   "total": 12,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -438,6 +438,13 @@
     {
      "titulo": "Acesse as NTS do Ato Tecnico Conjunto 13 2026 CGIBS RFB DFes NFSe (.zip 8,91 MBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/03140428-acesse-as-nts-do-ato-tecnico-conjunto-13-2026-cgibs-rfb-dfes-nfse.zip",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Acesse as NTS do Ato Tecnico Conjunto 14 2026 CGIBS (.zip 5,91 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
