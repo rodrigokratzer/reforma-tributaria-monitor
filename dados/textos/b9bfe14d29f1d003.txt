@@ -1,0 +1,65 @@
+A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro.
+
+O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h (horário de Brasília) desta sexta-feira (04/12), o ambiente de Produção (Beta) da Declaração de Regimes Específicos (DeRE) passa a receber os eventos periódicos mensais. Com isso, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro de 2026.
+
+A DeRE reúne as informações para o cálculo do Imposto sobre Bens e Serviços (IBS), da Contribuição Social sobre Bens e Serviços (CBS) e, quando aplicável, do Imposto Seletivo nos regimes específicos de serviços financeiros, planos de assistência à saúde e concursos de prognósticos.
+
+Eventos que passam a ser recebidos
+
+D-1101 – Balancete Mensal;
+
+D-1106 – Identificação de Aplicações Financeiras, quando exigível;
+
+D-1198 – Reabertura de Período de Apuração, quando necessária;
+
+D-1199 – Fechamento Mensal;
+
+D-2101 – Débito em Operações com Títulos de Dívida com Oferta Pública, quando exigível.
+
+O ambiente também passa a emitir os retornos desses eventos (D-9101, D-9106, D-9121, D-9198 e D-9199). Os eventos de tabela – Informações do Contribuinte (D-1001) e Plano Geral de Contas Comentado (D-1011) – continuam disponíveis.
+
+Atenção: versões dos esquemas XSD
+
+Na Produção (Beta), valem as versões dos esquemas XSD do pacote “06 – Arquivos XSD (Produção)”. Nos eventos transmitidos à Produção (Beta), o campo de identificação do ambiente ({tpAmb}) deve ser preenchido com [1] (Produção).
+
+A tabela “Versões dos esquemas XSD da DeRE” reúne a versão de cada esquema por ambiente, o calendário de transição e os endereços dos pacotes para baixar.
+
+Produção Restrita
+
+A Produção Restrita continua disponível para os testes dos sistemas. Os eventos transacionais, exigidos a partir de 1º de janeiro de 2027, já estão nesse ambiente, exceto o D-2251, que está em fase final de homologação.
+
+Cronograma
+
+Conforme o Ato Conjunto RFB/CGIBS nº 4/2026, com a redação do Ato Conjunto RFB/CGIBS nº 7/2026:
+
+Eventos
+
+Primeiro período
+
+Primeira entrega
+
+D-1101 e D-1199; D-1106 (leiaute atual) e D-2101, quando exigíveis
+
+novembro/2026
+
+até 15/12/2026
+
+D-1106 e D-1199 no novo leiaute, D-1121 e D-2102
+
+janeiro/2027
+
+até 15/02/2027
+
+Eventos transacionais
+
+a partir de 1º/01/2027
+
+conforme a janela de cada evento
+
+Serviço: A documentação técnica da DeRE, os pacotes de esquemas XSD e a tabela de versões estão disponíveis no Portal do CGIBS e no Portal SPED (RFB).
+
+Acesse: Declaração de Regimes Específicos (DeRE) - CGIBS - Comitê Gestor do IBS
+
+Portal SPED
+
+Atendimento: dúvidas não esclarecidas pela documentação técnica e pelas Perguntas Frequentes (FAQ) podem ser enviadas pelo canal "Fale Conosco", na página de Perguntas Frequentes do Portal SPED.

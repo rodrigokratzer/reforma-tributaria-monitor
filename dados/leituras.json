@@ -27,6 +27,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "00c707fb97b47bd9": {
+  "chars": 11765,
+  "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "00ce0805700652a8": {
   "chars": 1157,
   "lido_em": "2026-11-10T08:02:33Z",
@@ -281,6 +288,13 @@
   "chars": 1144,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "0a1689a7bcd63a56": {
+  "chars": 31758,
+  "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -3911,6 +3925,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "8680933cc07c8729": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 1502,
+  "lido_em": "2026-12-05T08:01:37Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "869a562955f0375f": {
   "chars": 1428,
   "lido_em": "2026-10-06T08:03:07Z",
@@ -3948,6 +3972,13 @@
   "paginas_ocr": 1,
   "status": "lido",
   "tentativas": 1
+ },
+ "885af914c0bb1763": {
+  "chars": 1103,
+  "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
  },
  "885b1a55042ac0ac": {
   "chars": 15957,
@@ -4296,6 +4327,13 @@
  "93885460858a0ee1": {
   "chars": 1506,
   "lido_em": "2026-11-05T08:01:59Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "9490140fb29975ff": {
+  "chars": 17145,
+  "lido_em": "2026-12-05T08:01:36Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -4754,9 +4792,9 @@
  },
  "a5821c6ff682962d": {
   "erro": "ErroLeitura: sem conteudo legivel",
-  "status": "falhou",
-  "tentado_em": "2026-12-04T20:01:28Z",
-  "tentativas": 3
+  "status": "desistiu",
+  "tentado_em": "2026-12-05T08:01:40Z",
+  "tentativas": 4
  },
  "a5b3d0261c6c50ba": {
   "chars": 34857,
@@ -5010,6 +5048,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "b27886b1d8c7399b": {
+  "chars": 2558,
+  "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "b2dfe3e673a89ccd": {
   "chars": 866,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -5163,6 +5208,16 @@
   "anexos_falhos": [],
   "chars": 1908,
   "lido_em": "2026-11-19T08:03:58Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
+ "b9bfe14d29f1d003": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 2944,
+  "lido_em": "2026-12-05T08:01:37Z",
   "origem": "html",
   "paginas_ocr": 0,
   "status": "lido",
@@ -5669,6 +5724,13 @@
  "cc01de260760fb74": {
   "chars": 5237,
   "lido_em": "2026-11-12T08:02:31Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "cc32c878ed677b20": {
+  "chars": 29977,
+  "lido_em": "2026-12-05T08:01:36Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -6238,6 +6300,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "e275f5f14de1210c": {
+  "chars": 1641,
+  "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "e276e17dc56bba4a": {
   "chars": 522,
   "lido_em": "2026-10-05T12:33:59Z",
@@ -6275,6 +6344,13 @@
   "paginas_ocr": 0,
   "status": "lido",
   "tentativas": 1
+ },
+ "e4975e847b135021": {
+  "chars": 61056,
+  "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
  },
  "e6e908de7c1e0497": {
   "chars": 1200,
@@ -6478,6 +6554,13 @@
  "f01d534b1d0048a5": {
   "chars": 860,
   "lido_em": "2026-11-03T08:02:20Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "f0676ecdf54cd8fd": {
+  "chars": 18247,
+  "lido_em": "2026-12-05T08:01:36Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0

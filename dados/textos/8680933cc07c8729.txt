@@ -1,0 +1,11 @@
+A atualização das regras técnicas da NF-e prevista na Nota Técnica 2025.002 foi estruturada para facilitar a adaptação das empresas ao novo modelo da Reforma Tributária do Consumo. Na etapa inicial de implantação, a grande maioria das mudanças prioriza flexibilizações e ajustes operacionais, reduzindo riscos de rejeições indevidas e favorecendo a adaptação gradual dos sistemas.
+
+Entre as medidas adotadas estão a ampliação de exceções para operações como devoluções, notas de crédito, notas de débito e documentos vinculados a operações realizadas antes da vigência da CBS e do IBS, além da simplificação ou remoção de algumas validações e da criação de tolerâncias para pequenas diferenças de cálculo.
+
+As alterações também permitem a utilização dos novos campos exigidos pela Reforma Tributária sem que contribuintes e desenvolvedores enfrentem rejeições desnecessárias durante a fase de transição.
+
+As validações de maior impacto foram planejadas para etapas posteriores da implantação, garantindo mais previsibilidade e tempo de adaptação para empresas, administrações tributárias e fornecedores de software.
+
+O objetivo é assegurar uma transição segura para o novo sistema tributário, preservando a estabilidade dos documentos fiscais eletrônicos e reduzindo custos de adequação para os contribuintes.
+
+A Nota Técnica foi construída para facilitar a implementação da Reforma Tributária, permitindo que os sistemas se adaptem gradualmente antes da entrada em vigor das validações mais rigorosas.
