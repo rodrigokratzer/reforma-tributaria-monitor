@@ -1,0 +1,66 @@
+{
+ "data": "2026-12-05",
+ "turno": "noturna",
+ "manchete": "Governo fecha a PEC do ajuste fiscal e prepara o orçamento de 2027 para o Pix MEI; na reforma, sábado sem ato novo",
+ "em_30_segundos": [
+  "Lula fechou a PEC do ajuste fiscal: o texto deve ser divulgado na segunda (7) e começa pelo Senado.",
+  "Pix MEI: o governo pediu ao Congresso espaço no orçamento de 2027, mas o programa ainda depende de uma lei que não existe.",
+  "Criptomoedas despencaram: o mercado perdeu mais de US$ 240 bilhões em um dia após alerta dos EUA sobre segurança digital.",
+  "Reforma tributária: nenhuma publicação oficial nova hoje. Próximo prazo: 14/12, notas fiscais na versão nova."
+ ],
+ "noticias": [
+  {
+   "chave": "4430540407c25322",
+   "tema": "pessoas",
+   "titulo": "Lula bate o martelo sobre PEC com foco em gatilhos de contenção de despesas associados à alta da dívida pública",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml",
+   "publicado_em": "2026-12-05T14:48:45-03:00",
+   "linha": "O governo fechou a segunda rodada do ajuste das contas públicas: uma PEC que trava o crescimento de despesas quando a dívida sobe.",
+   "trecho": "A PEC deve contemplar gatilhos de contenção de despesas associados ao crescimento da dívida pública, além de outras medidas de controle de gastos, com potencial de economia da ordem de R$ 80 bilhões em 2027.",
+   "por_que_importa": "É o pacote que vai definir quanto o governo pode gastar em 2027 — e, com isso, o rumo dos juros. Os R$ 80 bilhões são apuração do jornal, não número oficial; o texto ainda vai ao Congresso, começando pelo Senado.",
+   "ideia_post": "\"Ajuste fiscal mexe no meu bolso?\" Explicar, sem números que ainda não saíram, por que conta do governo em ordem ajuda a baixar o juro do seu empréstimo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e5c0f0927c42a59c",
+   "tema": "empreendedor",
+   "titulo": "Governo propõe alterações na LDO para adequar orçamento ao Plano Moretti",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-alteracoes-na-ldo-para-adequar-orcamento-ao-plano-moretti/",
+   "publicado_em": "2026-12-05T10:18:35-03:00",
+   "linha": "O governo pediu ao Congresso uma brecha no orçamento de 2027 para bancar o Pix MEI e o Pé-de-Meia Universitário.",
+   "trecho": "Proposta inclui mecanismos para viabilizar implementação do Pix MEI e do Pé-de-Meia Universitário no ano que vem; primeira rodada do ajuste fiscal tem potencial de melhorar resultado primário em até R$ 50 bi",
+   "por_que_importa": "Para o MEI, é sinal de que o Pix MEI está nos planos para 2027, mas ainda não existe: segundo a matéria, as duas políticas dependem de lei específica ainda não editada. A IFI estima custo de R$ 1,3 bilhão para o Pix MEI. Regras, valores e data ainda não foram divulgados.",
+   "ideia_post": "\"O Pix MEI já vale?\" Ainda não: o governo reservou espaço no orçamento, mas falta a lei dizer quem recebe, quanto e quando.",
+   "origem": "rss"
+  },
+  {
+   "chave": "eb3c3fcd58e70bc8",
+   "tema": "pessoas",
+   "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+   "publicado_em": "2026-12-05T14:51:06-03:00",
+   "linha": "Bitcoin e outras criptomoedas despencaram depois de um alerta de que a IA achou falhas na criptografia que protege a internet.",
+   "trecho": "O mercado de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas depois que o governo dos Estados Unidos alertou que ferramentas de inteligência artificial encontraram falhas nos sistemas que protegem dados na internet.",
+   "por_que_importa": "Atinge quem guardou dinheiro em cripto, inclusive pelo app do banco. Momento de pânico é também terreno fértil para golpe de \"recuperação\" ou de \"proteção\" da carteira.",
+   "ideia_post": "\"Meu bitcoin caiu, e agora?\" Gancho para falar de risco, de não colocar a reserva de emergência em cripto e de golpes que aparecem em dia de queda.",
+   "origem": "rss"
+  },
+  {
+   "chave": "68137cb56ed1c73e",
+   "tema": "pessoas",
+   "titulo": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
+   "publicado_em": "2026-12-05T05:00:01-03:00",
+   "linha": "O novo ministro da Fazenda chega com a missão de controlar a dívida do governo e também a das famílias.",
+   "trecho": "Mas, além do equilíbrio das contas públicas, o banqueiro terá pela frente outro desafio: o elevado endividamento das famílias brasileiras.",
+   "por_que_importa": "Dívida de família é cartão, cheque especial e empréstimo caro. A troca na Fazenda pode trazer novas medidas de renegociação; por ora, nada foi anunciado.",
+   "ideia_post": "\"Vem aí um novo Desenrola?\" Ainda não há anúncio — mas dá para mostrar o que fazer hoje com a dívida do cartão.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 81
+}
