@@ -1,16 +1,26 @@
 {
- "data": "2026-12-04",
- "quantidade": 1,
+ "data": "2026-12-05",
+ "quantidade": 2,
  "itens": [
   {
-   "primeira_vez": "2026-12-04",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "url": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "primeira_vez": "2026-12-05",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
    "data": null,
    "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-04T20:01:19Z"
+   "visto_em": "2026-12-05T08:01:31Z"
+  },
+  {
+   "primeira_vez": "2026-12-05",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-05T08:01:31Z"
   }
  ],
  "fontes_com_erro": [
