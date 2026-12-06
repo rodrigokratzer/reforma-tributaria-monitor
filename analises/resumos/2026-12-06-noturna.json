@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-06",
+ "turno": "noturna",
+ "manchete": "Salário mínimo deve ir a cerca de R$ 1.744 em janeiro, mas boa parte do aumento só cobre a inflação",
+ "em_30_segundos": [
+  "Salário mínimo deve passar de R$ 1.621 para cerca de R$ 1.744 em janeiro; uns R$ 80 dos R$ 123 só repõem a inflação.",
+  "Pacote de corte de gastos sai na segunda; Lula promete não mexer em saúde, educação e benefícios.",
+  "Projeto na Câmara quer dividir com o consumidor o custo das baterias do sistema elétrico.",
+  "Passagem de ônibus em SP pode subir em 2027; prefeito cita reforma tributária e fim da 6x1.",
+  "Reforma tributária: domingo sem ato oficial novo. Próximo prazo: 14/12, notas fiscais na versão nova."
+ ],
+ "noticias": [
+  {
+   "chave": "b3cf4ce1853d9f0a",
+   "tema": "pessoas",
+   "titulo": "Por que seu salário cresce menos quando a economia está fraca? Entenda",
+   "fonte": "Exame",
+   "url": "https://exame.com/invest/minhas-financas/por-que-seu-salario-cresce-menos-quando-a-economia-esta-fraca-entenda/",
+   "publicado_em": "2026-12-06T11:54:57-03:00",
+   "linha": "Salário mínimo deve ir de R$ 1.621 para cerca de R$ 1.744 em janeiro de 2027; a maior parte do aumento só repõe a inflação.",
+   "trecho": "Quem recebe um salário mínimo pode passar dos atuais R$ 1.621 para cerca de R$ 1.744 em janeiro de 2027. Dos R$ 123 a mais por mês, cerca de R$ 80 serviriam para acompanhar a alta dos preços.",
+   "por_que_importa": "Vale para quem ganha o piso e para aposentados e pensionistas do INSS que recebem o mínimo. O valor final ainda depende do INPC até novembro. E a economia fraca de 2026 vai pesar no reajuste de 2028, porque o ganho real segue o PIB de dois anos antes.",
+   "ideia_post": "Seu mínimo vai subir R$ 123 — mas quanto disso é aumento de verdade? Mostrar a conta: uns R$ 80 só cobrem a inflação.",
+   "origem": "rss"
+  },
+  {
+   "chave": "bb818cca6058360b",
+   "tema": "pessoas",
+   "titulo": "Lula: 'Não haverá corte na saúde ou na educação, ou em benefícios'",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml",
+   "publicado_em": "2026-12-06T13:19:37-03:00",
+   "linha": "Às vésperas do pacote de ajuste fiscal, Lula diz que não corta saúde, educação nem benefícios sociais.",
+   "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (6) que não haverá cortes orçamentários nas áreas da saúde, da educação e de benefícios sociais. A declaração foi proferida durante live com André Janones, às vésperas do anúncio de novas medidas de ajuste fiscal pelo Planalto.",
+   "por_que_importa": "O pacote de contenção de gastos deve ser apresentado nesta segunda-feira. Promessa de presidente não é norma: o que vale para quem recebe benefício é o texto que sair.",
+   "ideia_post": "Vem aí o pacote de corte de gastos: o que pode mudar no seu benefício? Gancho para acompanhar o anúncio de segunda.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b86ff861517ecd7b",
+   "tema": "pessoas",
+   "titulo": "Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilão das baterias",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/culpa-da-conta-de-luz-alta-e-do-sistema-que-privilegia-energia-cara-diz-relator-de-pl-do-leilao-das-baterias.shtml",
+   "publicado_em": "2026-12-06T09:00:00-03:00",
+   "linha": "Projeto na Câmara divide com o consumidor o custo das baterias de armazenamento de energia, hoje só das geradoras.",
+   "trecho": "O texto revoga a determinação de que os gastos com sistemas de armazenamento de energia sejam somente das empresas geradoras, e exige que a conta seja divida também com os consumidores.",
+   "por_que_importa": "Se aprovado, mais um custo do setor elétrico pode entrar na conta de luz de famílias e pequenos negócios. É projeto de lei, ainda sem valor nem data definidos.",
+   "ideia_post": "Quem vai pagar pelas baterias do sistema elétrico? Um projeto quer dividir essa conta com você.",
+   "origem": "rss"
+  },
+  {
+   "chave": "6543b20c3c84fc92",
+   "tema": "pessoas",
+   "titulo": "Nunes diz que fim da 6x1 elevará custos do transporte, mas não sabe se passagem terá reajuste em São Paulo",
+   "fonte": "UOL (Agência Estado)",
+   "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/nunes-diz-que-fim-da-escala-6x1-aumentara-custos-de-passagem-mas-nao-sabe-se-havera-reajuste.htm",
+   "publicado_em": "2026-12-06",
+   "linha": "Passagem de ônibus em SP, hoje R$ 5,30, pode subir em 2027; prefeito culpa reforma tributária e fim da 6x1.",
+   "trecho": "O prefeito de São Paulo, Ricardo Nunes (MDB), diz que ainda não sabe se haverá reajuste da passagem de ônibus da capital, atualmente R$ 5,30, em 2027. Ele, no entanto, pondera que a reforma tributária e o fim da escala 6x1, aprovada em setembro, vão aumentar os custos do transporte público.",
+   "por_que_importa": "Reajuste de tarifa pesa no bolso do trabalhador e no vale-transporte pago pelo empregador. Não há valor nem decisão ainda; é a avaliação do prefeito sobre os custos.",
+   "ideia_post": "A reforma tributária vai encarecer o ônibus? O que diz o prefeito e o que ainda não foi decidido.",
+   "origem": "rss"
+  },
+  {
+   "chave": "6293fc2e054b9fdc",
+   "tema": "reforma",
+   "titulo": "Fundo da reforma cobre cerca de metade do que estados renunciam por ano com benefícios fiscais",
+   "fonte": "Exame",
+   "url": "https://exame.com/economia/fundo-da-reforma-cobre-cerca-de-metade-do-que-estados-renunciam-por-ano-com-beneficios-fiscais/",
+   "publicado_em": "2026-12-06T10:50:06-03:00",
+   "linha": "Fundo que compensa empresas pela perda de incentivos de ICMS tem cerca de R$ 175 bi, perto de metade do que os estados renunciam por ano.",
+   "trecho": "O fundo foi criado pela reforma tributária com R$ 160 bilhões, em valores de 2023. Como o montante é corrigido pela inflação, ele equivale hoje a cerca de R$ 175 bilhões.",
+   "por_que_importa": "O dinheiro vai para empresas que têm incentivo de ICMS concedido até 31/5/2023, com prazo e contrapartida. Segundo a matéria, a habilitação é pelo e-CAC até 31/12/2028, e os pagamentos só começam em 2029. Se faltar dinheiro, o tema tende a ir para a Justiça.",
+   "ideia_post": "Sua empresa tem incentivo de ICMS? A reforma acaba com ele, e a compensação pode não cobrir tudo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5b0e83a0c96414a9",
+   "tema": "empreendedor",
+   "titulo": "Pejotização de renda alta pode custar até R$ 200 bi ao ano em impostos, FGTS e Previdência, diz estudo",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/pejotizacao-de-renda-alta-pode-custar-ate-r-200-bi-ao-ano-em-impostos-fgts-e-previdencia-diz-estudo.shtml",
+   "publicado_em": "2026-12-06T13:00:00-03:00",
+   "linha": "STF pode liberar contratar como PJ quem ganha bem; estudo estima perda de até R$ 200 bi por ano em tributos e direitos.",
+   "trecho": "Uma eventual liberação pelo STF (Supremo Tribunal Federal) da contratação de trabalhadores de renda alta como PJs (Pessoas Jurídicas) pode custar até R$ 200 bilhões ao ano em tributos, Previdência Social, FGTS (Fundo de Garantia do Tempo de Serviço) e direitos trabalhistas.",
+   "por_que_importa": "A decisão do STF mexe em como pequenas empresas contratam e em quanto o trabalhador PJ deixa de ter de FGTS e INSS. O valor é estimativa do estudo, não número oficial.",
+   "ideia_post": "CLT ou PJ? O que o dono do negócio e o trabalhador ganham e perdem se o STF liberar a pejotização.",
+   "origem": "rss"
+  },
+  {
+   "chave": "6016f2680972293e",
+   "tema": "pessoas",
+   "titulo": "Crédito direcionado sobe 46% sob Lula e é mais um entrave à queda da Selic",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/06/credito-direcionado-governo-selic-juros-divida-publica.ghtm",
+   "publicado_em": "2026-12-06",
+   "linha": "Crédito com juro subsidiado cresceu 46% e ajuda a explicar por que a Selic demora a cair.",
+   "trecho": "O crédito direcionado pelo governo somou R$ 2,99 trilhões no atual mandato do presidente Lula (PT), um aumento de pelo menos 46% em relação aos quatro anos do governo Jair Bolsonaro (PL), segundo levantamento do UOL com dados do Banco Central (BC).",
+   "por_que_importa": "Quanto mais crédito subsidiado, menos efeito tem a Selic, e o juro do crédito livre (cartão, cheque especial, capital de giro) fica alto por mais tempo.",
+   "ideia_post": "Por que o juro do seu cartão não cai? Uma parte da resposta está no crédito barato que o governo direciona.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 82
+}
