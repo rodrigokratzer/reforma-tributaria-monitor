@@ -4562,8 +4562,8 @@
  "9c0d847699d30233": {
   "erro": "ErroLeitura: sem conteudo legivel",
   "status": "falhou",
-  "tentado_em": "2026-12-05T20:01:54Z",
-  "tentativas": 1
+  "tentado_em": "2026-12-06T08:01:22Z",
+  "tentativas": 2
  },
  "9c8134c8977f9c8a": {
   "chars": 872,
