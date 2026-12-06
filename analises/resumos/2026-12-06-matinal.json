@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-06",
+ "turno": "matinal",
+ "manchete": "PEC do ajuste deve travar o crescimento dos gastos do governo se a dívida subir; na reforma, domingo sem ato novo",
+ "em_30_segundos": [
+  "PEC do ajuste fiscal: gatilho manteria a alta real dos gastos do governo abaixo de 2% quando a dívida estiver subindo.",
+  "Bares, restaurantes e supermercados venderam mais em outubro, e as entidades ligam isso ao fim das bets.",
+  "Restaurantes e padarias de São Paulo já trocaram a escala 6x1 pela 5x2, alguns há mais de um ano.",
+  "Bitcoin caiu a US$ 40 mil, o menor nível desde outubro de 2024, após alerta sobre segurança digital.",
+  "Reforma tributária: nenhuma publicação oficial nova. Próximo prazo: 14/12, notas fiscais na versão nova."
+ ],
+ "noticias": [
+  {
+   "chave": "0b8f66801bb895de",
+   "tema": "pessoas",
+   "titulo": "PEC do ajuste vai prever expansão real de gastos abaixo de 2% se dívida pública subir",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-vai-prever-expansao-real-de-gastos-abaixo-de-2-se-divida-publica-subir.shtml",
+   "publicado_em": "2026-12-05",
+   "linha": "A PEC do ajuste fiscal deve criar um freio automático: se a dívida pública estiver subindo, os gastos do governo crescem menos de 2% acima da inflação.",
+   "trecho": "A PEC (proposta de emenda à Constituição) de ajuste nas contas públicas vai prever um gatilho que manterá a expansão real de gastos do governo abaixo de 2% caso a dívida pública esteja em trajetória de aumento.",
+   "por_que_importa": "É a regra que vai limitar quanto o governo pode gastar a partir de 2027 — e conta pública mais apertada pesa no rumo dos juros do crediário e do cartão. A proposta ainda vai ao Congresso; nada muda no seu bolso até ser aprovada.",
+   "ideia_post": "\"O governo vai gastar menos: isso é bom ou ruim pra mim?\" Explicar o gatilho em linguagem simples e por que ele conversa com o juro do seu empréstimo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e477fa82a2fff0b6",
+   "tema": "empreendedor",
+   "titulo": "Proibição das bets aumentou vendas em supermercados, bares e restaurantes, dizem entidades",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/proibicao-das-bets-aumentou-vendas-em-supermercados-bares-e-restaurantes-dizem-entidades.shtml",
+   "publicado_em": "2026-12-05",
+   "linha": "O dinheiro que ia para as apostas online voltou para o carrinho e para a mesa do bar, segundo as entidades do comércio.",
+   "trecho": "Supermercados, bares e restaurantes registraram aceleração das vendas em outubro, movimento que representantes dos dois setores associam principalmente à redução dos gastos das famílias com apostas pela internet.",
+   "por_que_importa": "Para o dono de bar, restaurante ou mercadinho, é sinal de cliente com mais dinheiro no bolso. A relação com as bets é leitura das entidades dos setores, não um estudo oficial.",
+   "ideia_post": "\"O fim das bets encheu o seu caixa?\" Perguntar aos donos de pequeno comércio se sentiram diferença em outubro e o que fazer para segurar esse cliente.",
+   "origem": "rss"
+  },
+  {
+   "chave": "aad635565e52d4d4",
+   "tema": "empreendedor",
+   "titulo": "Restaurantes e padarias da capital paulista trocam 6x1 por 5x2 e planejam 4x3",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/restaurantes-e-padarias-da-capital-paulista-trocam-6x1-por-5x2-e-planejam-4x3.shtml",
+   "publicado_em": "2026-12-05",
+   "linha": "Pequenos negócios de alimentação em São Paulo já reduziram a jornada antes do fim da escala 6x1.",
+   "trecho": "Restaurantes, padarias, cafés e confeitarias da capital paulista se anteciparam ao fim da escala 6x1 e implantaram jornadas de trabalho reduzidas. Em alguns casos, a nova jornada foi estabelecida há mais de um ano.",
+   "por_que_importa": "Quem tem funcionário em escala 6x1 vai ter de reorganizar a jornada. Ver como restaurantes e padarias já fizeram a troca ajuda a planejar a escala e o custo antes de a regra mudar.",
+   "ideia_post": "\"Tenho padaria e meu funcionário trabalha 6x1: e agora?\" Mostrar como quem já mudou para 5x2 organizou a equipe.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5a2f29680d133401",
+   "tema": "pessoas",
+   "titulo": "Ameaça à criptografia acelera planos de proteção e faz moedas despencarem",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ameaca-a-criptografia-acelera-planos-de-protecao-e-faz-moedas-despencarem/",
+   "publicado_em": "2026-12-06",
+   "linha": "O bitcoin desabou depois do alerta dos EUA de que a inteligência artificial ameaça a criptografia que protege a internet.",
+   "trecho": "Neste sábado (5), a criptomoeda atingiu os US$ 40 mil, menor patamar desde outubro de 2024.",
+   "por_que_importa": "Quem comprou cripto achando que era investimento seguro está vendo o valor derreter: segundo a matéria, o bitcoin caiu cerca de 28% em uma semana. A própria NSA diz, em nova nota, que o risco não é imediato e generalizado.",
+   "ideia_post": "\"Cripto caiu muito: vendo ou seguro?\" Lembrar que dinheiro que você vai precisar não deve ficar em ativo que oscila assim — e cuidado com quem aparecer prometendo 'recuperar' o prejuízo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7a358938cd96479e",
+   "tema": "pessoas",
+   "titulo": "Mega da Virada 2026: O que dá para comprar com prêmio de R$ 1 bilhão",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-o-que-da-para-comprar-com-premio-de-r-1-bilhao/",
+   "publicado_em": "2026-12-06",
+   "linha": "A Mega da Virada deve pagar R$ 1 bilhão no sorteio de 1º de janeiro, e a Caixa diz que o valor pode ser ainda maior.",
+   "trecho": "No 1º de janeiro de 2027, às 11h, o concurso de número 3100 entrega o prêmio estimado em R$ 1 bilhão.",
+   "por_que_importa": "É a aposta que quase todo mundo faz no fim do ano. O valor é estimativa da Caixa, e a matéria informa que ele deve ultrapassar R$ 1 bilhão.",
+   "ideia_post": "\"Vai fazer bolão da Mega da Virada?\" Dicas para não cair em bolão falso e combinar por escrito como divide o prêmio.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 55
+}
