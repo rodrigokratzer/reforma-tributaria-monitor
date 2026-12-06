@@ -1,18 +1,7 @@
 {
- "data": "2026-12-05",
- "quantidade": 1,
- "itens": [
-  {
-   "primeira_vez": "2026-12-05",
-   "fonte": "CGIBS - Atos Tecnicos Conj.",
-   "titulo": "Acesse as NTS do Ato Tecnico Conjunto 14 2026 CGIBS (.zip 5,91 MBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-05T20:01:47Z"
-  }
- ],
+ "data": "2026-12-06",
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
