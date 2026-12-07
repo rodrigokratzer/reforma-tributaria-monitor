@@ -1,5 +1,33 @@
 [
  {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Regras de validação da NF-e/NFC-e ganham datas: 22/03/2027 e 26/04/2027 em produção (NT 2025.002 v1.60, Ato Técnico Conjunto nº 14); rejeição por falta do grupo IBS/CBS segue sem data",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+  "em": "2026-12-07-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "NF-e: eventos novos da apuração assistida entram em produção em 18/01/2027 (NT 2026.011, Ato Técnico Conjunto nº 14)",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+  "em": "2026-12-07-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "NF-e/NFC-e: 1º lote de novas regras de validação do IBS/CBS em produção em 22/03/2027 (NT 2025.002 v1.60)",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+  "em": "2026-12-07-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "NF-e/NFC-e: total da nota com IBS/CBS passa a ser validado em 26/04/2027 (NT 2025.002 v1.60)",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+  "em": "2026-12-07-matinal"
+ },
+ {
   "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "DeRE de novembro (prazo 15/12): Produção (Beta) já recebe os eventos mensais desde 04/12",

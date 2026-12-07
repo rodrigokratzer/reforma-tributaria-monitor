@@ -1,0 +1,119 @@
+{
+ "data": "2026-12-07",
+ "turno": "matinal",
+ "manchete": "Semana de juros: o Copom decide na quarta com a Selic em 13,75%, e o governo manda hoje ao Congresso a PEC do ajuste fiscal",
+ "em_30_segundos": [
+  "Copom decide a Selic na quarta (9); hoje ela está em 13,75% e analistas esperam manutenção.",
+  "Governo envia hoje a PEC do ajuste fiscal, que trava gastos obrigatórios, mas diz que não mexe em benefícios sociais.",
+  "Pedidos de devolução de Pix por golpe mais que dobraram em 2026: 31,7 milhões até outubro.",
+  "Anunciar no Google pode ficar quase 15% mais caro a partir de 1º de janeiro de 2027.",
+  "Reforma: a NF-e ganhou datas para as novas regras que rejeitam nota com erro, 22/03 e 26/04/2027."
+ ],
+ "noticias": [
+  {
+   "chave": "0f8e0deee226e2ca",
+   "tema": "pessoas",
+   "titulo": "Com cenário adverso, Brasil e EUA têm últimas decisões sobre juros do ano",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano/",
+   "publicado_em": "2026-12-07T04:30:57-03:00",
+   "linha": "O Copom faz na quarta (9) a última reunião do ano, com a Selic em 13,75%, e o mercado espera manutenção.",
+   "trecho": "Gustavo Sung, economista-chefe da Suno Research, também prevê a Selic inalterada em 13,75%.",
+   "por_que_importa": "Selic parada em 13,75% mantém caros o crédito, o cartão e o cheque especial até a próxima reunião. Para quem tem dinheiro aplicado em renda fixa, segue rendendo bem.",
+   "ideia_post": "A Selic vai ficar em 13,75%: o que isso muda no seu financiamento e na sua aplicação até o começo de 2027?",
+   "origem": "rss"
+  },
+  {
+   "chave": "12240f3324452c4d",
+   "tema": "pessoas",
+   "titulo": "Governo deve enviar PEC do ajuste fiscal ao Congresso nesta segunda (7)",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/",
+   "publicado_em": "2026-12-07T04:10:37-03:00",
+   "linha": "A PEC do ajuste fiscal vai hoje ao Congresso para cortar emendas e travar gastos obrigatórios, como os da Previdência.",
+   "trecho": "Também está fora de cogitação promover mudanças em benefícios sociais.",
+   "por_que_importa": "Segundo a reportagem, a proposta mira emendas parlamentares, gastos obrigatórios como os previdenciários e precatórios. O Planalto diz que benefícios sociais e o crescimento de saúde e educação ficam de fora. A tramitação começa pelo Senado.",
+   "ideia_post": "\"Ajuste fiscal\" vai mexer no meu benefício? O que o governo diz que entra e o que fica de fora da PEC.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d897b72375e5b599",
+   "tema": "pessoas",
+   "titulo": "Contestação de Pix após golpe cresce; veja como fazer o pedido de devolução",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/contestacao-de-pix-apos-golpe-cresce-veja-como-fazer-o-pedido-de-devolucao.shtml",
+   "publicado_em": "2026-12-07T04:00:00-03:00",
+   "linha": "Os pedidos de devolução de Pix por golpe (MED) mais que dobraram: 31,7 milhões de janeiro a outubro de 2026.",
+   "trecho": "O número de processos abertos pelo MED (Mecanismo Especial de Devolução) do Pix mais do que dobrou entre janeiro e outubro de 2026. Foram 31,7 milhões de registros, ante 15 milhões no mesmo período de 2025, segundo a quarta edição da pesquisa Golpes com Pix, da Silverguard.",
+   "por_que_importa": "Quem caiu em golpe pode pedir a devolução pelo próprio banco, pelo MED. Pela reportagem, o prejuízo médio nos casos aceitos pelo Banco Central subiu de R$ 1.975 em 2025 para R$ 2.270 no primeiro semestre de 2026.",
+   "ideia_post": "Caiu no golpe do Pix? O passo a passo do MED para tentar o dinheiro de volta, e por que agir rápido.",
+   "origem": "rss"
+  },
+  {
+   "chave": "2cae9af8ecc264f6",
+   "tema": "empreendedor",
+   "titulo": "Google eleva preço de anúncios em 2027, e aumento pode chegar a quase 15% com tributos",
+   "fonte": "Folha",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/google-eleva-preco-de-anuncios-em-2027-e-aumento-pode-chegar-a-quase-15-com-tributos.shtml",
+   "publicado_em": "2026-12-06T23:00:00-03:00",
+   "linha": "Anunciar no Google Ads e no YouTube pode ficar quase 15% mais caro a partir de 1º de janeiro de 2027.",
+   "trecho": "O Google fará um reajuste que pode chegar a quase 15% sobre os custos atuais de publicidade no Brasil a partir de 1º de janeiro de 2027. O aumento será aplicado ao Google Ads e ao Reservas YouTube, as duas principais modalidades de anúncios da companhia.",
+   "por_que_importa": "Para o pequeno negócio que vende pela internet, o mesmo orçamento de anúncio vai comprar menos cliques em 2027. Vale rever o orçamento de janeiro e a margem dos produtos anunciados.",
+   "ideia_post": "Seu anúncio no Google vai ficar mais caro em janeiro: como recalcular o orçamento sem perder venda.",
+   "origem": "rss"
+  },
+  {
+   "chave": "9c0d847699d30233",
+   "tema": "reforma",
+   "titulo": "Notas técnicas do Ato Técnico Conjunto nº 14: novas validações da NF-e em 22/03 e 26/04/2027",
+   "fonte": "CGIBS",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+   "publicado_em": "2026-12-05",
+   "linha": "A NF-e e a NFC-e ganharam datas para as novas regras de validação do IBS/CBS: 22/03/2027 e 26/04/2027 em produção.",
+   "trecho": "Observação 1: Implementação em Homologação em 29/03/2027. Observação 2: Implementação em Produção em 26/04/2027.",
+   "por_que_importa": "A partir dessas datas, a nota com erro nos totais de IBS/CBS ou nas referências de devolução e de nota de crédito passa a ser rejeitada. Quem emite nota tem até fevereiro e março de 2027 para testar com o sistema.",
+   "ideia_post": "Sua nota fiscal pode ser recusada em abril de 2027: as datas que o dono do negócio precisa passar para o contador e para o fornecedor do sistema.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "eba0e7bca34a1842",
+   "tema": "pessoas",
+   "titulo": "Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
+   "publicado_em": "2026-12-07T04:00:00-03:00",
+   "linha": "Governo manda a Conab priorizar compras para os estoques públicos por medo de alta de preços dos alimentos com o El Niño.",
+   "trecho": "A Presidência da República determinou que as compras federais de alimentos feitas pela Conab (Companhia Nacional de Abastecimento) priorizem produtos para reforçar os estoques públicos do país, diante da preocupação com o risco de desabastecimento e a alta de preços provocados pelos efeitos do El Niño.",
+   "por_que_importa": "É um sinal de que o próprio governo vê risco de comida mais cara em 2027. Mexe com o carrinho do supermercado e com o custo de restaurantes e lanchonetes.",
+   "ideia_post": "El Niño pode encarecer a comida? O que o governo está fazendo e como se planejar nas compras.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7bb06ccbe923e20b",
+   "tema": "pessoas",
+   "titulo": "Carga de tributos e encargos do setor elétrico cresce em 2025, aponta estudo da PwC Brasil e Instituto Acende Brasil",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/06/carga-de-tributos-e-encargos-do-setor-eltrico-cresce-em-2025-aponta-estudo-da-pwc-brasil-e-instituto-acende-brasil.ghtml",
+   "publicado_em": "2026-12-06T17:32:50-03:00",
+   "linha": "Tributos e encargos chegaram a 47,4% da receita bruta das empresas de energia em 2025, alta de 2,6 pontos.",
+   "trecho": "Tributos e encargos que incidem sobre a receita bruta de empresas do setor elétrico brasileiro atingiram a marca de 47,4% em 2025, alta de 2,6 pontos percentuais em relação a 2024, de acordo com estudo realizado pela PwC Brasil e o Instituto Acende Brasil e divulgado esta semana.",
+   "por_que_importa": "Quase metade do que as empresas de energia faturam vai para tributos e encargos, segundo o estudo, e essa conta chega à tarifa. Ajuda a explicar por que a conta de luz pesa tanto.",
+   "ideia_post": "Quase metade da sua conta de luz é imposto e encargo? O que o estudo mostra.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a932e9e7146c463c",
+   "tema": "empreendedor",
+   "titulo": "Mais de 70% dos autônomos sem CNPJ consideram se formalizar em até um ano, diz levantamento",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/mais-de-70-dos-autonomos-sem-cnpj-consideram-se-formalizar-em-ate-um-ano-diz-levantamento.shtml",
+   "publicado_em": "2026-12-06T19:00:00-03:00",
+   "linha": "Sete em cada dez autônomos sem CNPJ pensam em abrir empresa nos próximos 12 meses, segundo pesquisa da GetNinjas.",
+   "trecho": "Sete em cada dez profissionais autônomos que trabalham sem CNPJ pretendem ou consideram abrir uma empresa nos próximos 12 meses.",
+   "por_que_importa": "Muita gente vai pesar MEI e Simples nos próximos meses, justamente quando a reforma muda as regras da nota fiscal e do crédito para quem vende a empresas.",
+   "ideia_post": "Vale a pena virar MEI em 2027? As perguntas que o autônomo deve fazer antes de abrir o CNPJ.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 68
+}
