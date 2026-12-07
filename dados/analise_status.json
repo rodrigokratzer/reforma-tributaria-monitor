@@ -1,14 +1,8 @@
 {
  "data": "2026-12-07",
- "turno": "matinal",
- "situacao": "publicada",
+ "turno": "noturna",
+ "situacao": "sem_novidade",
  "acoes": 0,
- "gerado_em": "2026-12-07T08:20:00Z",
- "resumo_curto": "14 publicações; notas técnicas do ATC 14 marcam novas validações da NF-e para 22/03 e 26/04/2027",
- "painel_atualizado": [
-  "Regras de validação da NF-e/NFC-e ganham datas: 22/03/2027 e 26/04/2027 em produção (NT 2025.002 v1.60, Ato Técnico Conjunto nº 14); rejeição por falta do grupo IBS/CBS segue sem data",
-  "NF-e: eventos novos da apuração assistida entram em produção em 18/01/2027 (NT 2026.011, Ato Técnico Conjunto nº 14)",
-  "NF-e/NFC-e: 1º lote de novas regras de validação do IBS/CBS em produção em 22/03/2027 (NT 2025.002 v1.60)",
-  "NF-e/NFC-e: total da nota com IBS/CBS passa a ser validado em 26/04/2027 (NT 2025.002 v1.60)"
- ]
+ "gerado_em": "2026-12-07T20:05:05Z",
+ "resumo_curto": "Nenhuma publicação oficial nova no turno; pacote fiscal traz IOF em LCI/LCA e CSLL maior para bancos"
 }

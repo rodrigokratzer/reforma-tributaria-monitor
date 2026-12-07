@@ -1,0 +1,143 @@
+{
+ "data": "2026-12-07",
+ "turno": "noturna",
+ "manchete": "Pacote fiscal: IOF vai pegar novas aplicações em LCI e LCA, e bancos podem pagar mais imposto",
+ "em_30_segundos": [
+  "LCI e LCA vão pagar IOF nas aplicações novas. Sai por decreto, e o dinheiro já aplicado fica de fora.",
+  "O pacote fiscal propõe CSLL de 25% para os bancos e Cide para as big techs; essa parte ainda depende do Congresso.",
+  "Benefícios do INSS e o BPC terão pente-fino permanente contra fraude, sem mudar quem tem direito.",
+  "A 2ª parcela do 13º vence em 20/12, que cai num domingo: o pagamento muda de dia.",
+  "Golpe do falso site dos Correios cobra taxa para liberar compras da Black Friday."
+ ],
+ "noticias": [
+  {
+   "chave": "81aa1542b61a8e49",
+   "tema": "pessoas",
+   "titulo": "Governo confirma IOF sobre títulos isentos de Imposto de Renda, como LCI e LCA",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+   "publicado_em": "2026-12-07T16:18",
+   "linha": "O governo vai cobrar IOF de LCI, LCA e outros títulos hoje isentos, por decreto, só nas aplicações novas.",
+   "trecho": "Equipe econômica diz que medida é regulatória, mira o efeito desses papéis sobre a gestão da dívida pública e valerá apenas para novas aplicações; Durigan menciona alíquota de 5%",
+   "por_que_importa": "Quem investe em LCI e LCA vai render um pouco menos nas aplicações novas. Pela fala do ministro Durigan, o IOF vai equivaler a um IR de 5%. O dinheiro já aplicado fica de fora. Por ser decreto, não precisa passar pelo Congresso, mas a data ainda não saiu. Para o agro e a casa própria, o crédito pode ficar mais caro.",
+   "origem": "rss",
+   "ideia_post": "Sua LCI vai passar a pagar imposto? O que muda para quem já tem e para quem vai aplicar agora."
+  },
+  {
+   "chave": "e5d2e1815a676a2a",
+   "tema": "empreendedor",
+   "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+   "publicado_em": "2026-12-07T16:40",
+   "linha": "O pacote propõe CSLL de 25% para os bancos, Cide para as big techs e IR mínimo de 10% para produtor rural com renda acima de R$ 600 mil.",
+   "trecho": "No setor financeiro, a proposta é elevar de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL).",
+   "por_que_importa": "Imposto maior para banco costuma chegar ao cliente como juro e tarifa. A Cide das big techs (R$ 7 bilhões em 2027, segundo a Agência Brasil) pesa sobre quem anuncia e vende pela internet. O IR mínimo do agro atinge só o produtor com renda anual acima de R$ 600 mil. Tudo isso é projeto de lei e ainda depende do Congresso.",
+   "origem": "rss",
+   "ideia_post": "Banco vai pagar mais imposto. Quem você acha que paga a conta no fim? Juros, tarifas e anúncios online na mira."
+  },
+  {
+   "chave": "d10244b41bda45a5",
+   "tema": "pessoas",
+   "titulo": "Governo apresenta pacote de R$ 100 bilhões para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+   "publicado_em": "2026-12-07T15:24",
+   "linha": "O governo anunciou o pacote: R$ 78,4 bilhões em corte de gastos e R$ 22 bilhões em imposto novo em 2027.",
+   "trecho": "As propostas incluem limites ao crescimento dos gastos, corte de emendas parlamentares e aumento de tributos para elevar a arrecadação.",
+   "por_que_importa": "O pacote mira 2027 e depende de uma PEC e de um projeto de lei no Congresso. Só o IOF dos títulos incentivados sai por decreto. Para a pessoa comum, o efeito mais direto está no investimento (LCI/LCA) e na revisão de benefícios.",
+   "origem": "rss",
+   "ideia_post": "Pacote fiscal em 3 pontos: o que mexe no seu bolso, o que é só Brasília e o que ainda depende de votação."
+  },
+  {
+   "chave": "1d293dbaa8cc91f7",
+   "tema": "pessoas",
+   "titulo": "Nova rodada do ajuste fiscal prevê revisão de benefícios para evitar fraude",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-revisao-de-beneficios-para-evitar-fraude/",
+   "publicado_em": "2026-12-07T16:09",
+   "linha": "A PEC cria um pente-fino permanente nos benefícios da seguridade, sem mudar quem tem direito.",
+   "trecho": "Não há alteração nos critérios para concessão dos benefícios.",
+   "por_que_importa": "Quem recebe benefício do INSS ou o BPC deve esperar mais revisões periódicas e checagem de cadastro, mas a regra de quem tem direito fica igual. A medida está na PEC e depende do Congresso. Cadastro em dia evita bloqueio.",
+   "origem": "rss",
+   "ideia_post": "Recebe benefício? Não caia em boato: a regra não mudou, mas o pente-fino vem. Veja como deixar o cadastro em dia."
+  },
+  {
+   "chave": "7d6c9e21e8b0b332",
+   "tema": "reforma",
+   "titulo": "Autônomo e MEI: entenda o que é o CNPJ técnico e quem será obrigado a emitir nota a partir de 2027",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/duquesa-de-tax/autonomo-mei-o-que-e-cnpj-tecnico-quem-sera-obrigado-emitir-nota/",
+   "publicado_em": "2026-12-07T09:30",
+   "linha": "Com a reforma, a partir de janeiro de 2027 autônomos, profissionais liberais e quem aluga imóvel precisam checar se terão de emitir nota e tirar CNPJ técnico.",
+   "trecho": "Com a entrada em vigor de novas regras da reforma tributária em janeiro de 2027, trabalhadores autônomos, profissionais liberais e proprietários de imóveis terão de verificar se precisam emitir nota fiscal e obter um CNPJ técnico, afirma a colunista do Estadão Maria Carolina Gontijo, a Duquesa de Tax.",
+   "por_que_importa": "Segundo a colunista, a obrigação depende do faturamento, da atividade e do tipo de cadastro: MEI, nanoempreendedor e pessoa física têm regras diferentes. Faltam menos de quatro semanas para janeiro de 2027.",
+   "origem": "rss",
+   "ideia_post": "Você é autônomo ou aluga um imóvel? Em janeiro de 2027 pode precisar emitir nota. Veja como saber se é o seu caso."
+  },
+  {
+   "chave": "2cf5e6c3690c1df8",
+   "tema": "pessoas",
+   "titulo": "Golpe imita site dos Correios e cobra falsa taxa para liberar compras da Black Friday",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/tec/2026/12/golpe-imita-site-dos-correios-e-cobra-falsa-taxa-para-liberar-compras-da-black-friday.shtml",
+   "publicado_em": "2026-12-07T12:00",
+   "linha": "Golpistas usam páginas falsas de rastreio dos Correios para cobrar taxa inexistente de quem espera compra da Black Friday.",
+   "trecho": "Criminosos têm usado fotos de encomendas e páginas falsas de rastreamento dos Correios para cobrar taxas inexistentes de consumidores que aguardam a entrega de compras feitas durante a Black Friday, aponta levantamento da empresa de cibersegurança ESET.",
+   "por_que_importa": "Quem está esperando encomenda é o alvo agora. Antes de pagar qualquer 'taxa de liberação', confira no site ou no app oficial dos Correios, nunca pelo link da mensagem.",
+   "origem": "rss",
+   "ideia_post": "Chegou SMS cobrando taxa para liberar sua encomenda? Mostre lado a lado o site falso e o verdadeiro."
+  },
+  {
+   "chave": "49f933603b1167ce",
+   "tema": "pessoas",
+   "titulo": "Segunda parcela do décimo terceiro: quando cai o pagamento em 2026?",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/07/segunda-parcela-do-decimo-terceiro-quando-cai-o-pagamento-em-2026.ghtm",
+   "publicado_em": "2026-12-07",
+   "linha": "O prazo da 2ª parcela do 13º é 20 de dezembro, mas este ano a data cai num domingo e o pagamento muda de dia.",
+   "trecho": "A segunda parcela do décimo terceiro salário de 2026 tem pagamento previsto até 20 de dezembro, mas o prazo muda porque a data cai em um domingo.",
+   "por_que_importa": "Vale para o trabalhador de carteira e para o patrão, inclusive o pequeno negócio com funcionário. A empresa precisa se programar para pagar antes do domingo. É também na segunda parcela que entram os descontos de INSS e IR, por isso ela vem menor.",
+   "origem": "rss",
+   "ideia_post": "Patrão: o 13º não pode cair no domingo. Empregado: por que a 2ª parcela vem menor? Um reel para os dois lados."
+  },
+  {
+   "chave": "9cbc94d8997c8b92",
+   "tema": "pessoas",
+   "titulo": "Prorrogada MP sobre bloqueio de chamadas; outras duas medidas perdem vigência",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/prorrogada-mp-sobre-bloqueio-de-chamadas-outras-duas-medidas-perdem-vigencia",
+   "publicado_em": "2026-12-07T14:59",
+   "linha": "A MP que obriga as operadoras a autenticar e bloquear ligações fraudulentas vale por mais 60 dias.",
+   "trecho": "A medida provisória que estabelece regras para combater fraudes e o uso abusivo de chamadas telefônicas e mensagens valerá por mais 60 dias.",
+   "por_que_importa": "A MP 1.396 obriga as operadoras a autenticar chamadas e bloquear as que não passarem na checagem. É a arma contra ligação de golpe e spam. Com a prorrogação, o Congresso ainda pode votar a medida antes de ela caducar.",
+   "origem": "rss",
+   "ideia_post": "Por que você ainda recebe tanta ligação de golpe, e o que a nova regra das operadoras promete mudar."
+  },
+  {
+   "chave": "89957600d019ec73",
+   "tema": "pessoas",
+   "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+   "publicado_em": "2026-12-07T10:08",
+   "linha": "O mercado prevê inflação de 5,18% em 2026 e manteve estáveis as projeções de juros, câmbio e crescimento.",
+   "trecho": "Segundo o Boletim Focus divulgado nesta segunda-feira (7) pelo Banco Central, as estimativas para crescimento econômico, taxa básica de juros e câmbio permaneceram estáveis, assim como a previsão para a inflação, que passou de 5,17% para 5,18%.",
+   "por_que_importa": "Inflação perto de 5% segue apertando o orçamento e dá ao Copom motivo para manter os juros altos na decisão de quarta (9).",
+   "origem": "rss"
+  },
+  {
+   "chave": "73cf0c26a78e0d2d",
+   "tema": "empreendedor",
+   "titulo": "Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-antecipa-r-6-49-bilhoes-para-exportadores-afetados-por-tarifas-dos-eua",
+   "publicado_em": "2026-12-07T16:23",
+   "linha": "Uma lei publicada hoje libera R$ 6,49 bilhões em financiamento para exportadores e fornecedores afetados pelas tarifas dos EUA.",
+   "trecho": "Empresas exportadoras e fornecedores afetados pelas restrições comerciais impostas pelos Estados Unidos poderão contar com R$ 6,49 bilhões para financiamentos pelo Plano Brasil Soberano.",
+   "por_que_importa": "O dinheiro vai para o Fundo de Garantia à Exportação e mantém as linhas do Plano Brasil Soberano. Pode interessar ao pequeno fornecedor de quem exporta para os EUA.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 234
+}
