@@ -5284,6 +5284,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "b633ce511987ac4f": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 2817,
+  "lido_em": "2026-12-08T20:02:10Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "b663edbb66f08c4c": {
   "chars": 1386,
   "lido_em": "2026-11-17T08:03:01Z",
