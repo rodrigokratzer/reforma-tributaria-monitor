@@ -1,0 +1,118 @@
+{
+ "data": "2026-12-08",
+ "turno": "matinal",
+ "manchete": "Salário mínimo deve passar de R$ 1.621 para cerca de R$ 1.744 em 2027, e a Selic deve ficar parada em 13,75%",
+ "em_30_segundos": [
+  "O salário mínimo pode ir para cerca de R$ 1.744 em 2027, pela estimativa publicada no Valor; o valor oficial sai por decreto até o fim de dezembro.",
+  "A Selic deve fechar 2026 parada em 13,75%: crédito e cartão seguem caros.",
+  "LCI e LCA: o IOF novo vai pesar como um Imposto de Renda de 5%, só em aplicações novas.",
+  "Contador mais caro: 71% dos profissionais dizem que vão precisar subir preço por causa da reforma tributária.",
+  "Empresa com benefício fiscal: a partir de janeiro/2027 a Dirbi pede também o valor do benefício na CBS."
+ ],
+ "noticias": [
+  {
+   "chave": "415e60c032b406c8",
+   "tema": "pessoas",
+   "titulo": "Salário mínimo pode subir mais de R$ 120 em 2027; veja o valor",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/08/salario-minimo-pode-subir-mais-de-r-120-em-2027-veja-o-valor.ghtml",
+   "publicado_em": "2026-12-08",
+   "linha": "Pela estimativa do Valor, o salário mínimo vai de R$ 1.621 para cerca de R$ 1.744 em janeiro de 2027.",
+   "trecho": "O salário mínimo poderá passar dos atuais R$ 1.621 para cerca de R$ 1.744 em 2027. A estimativa considera um ganho real de 2,5%, após a revisão do crescimento do Produto Interno Bruto (PIB) de 2025 pelo IBGE nesta semana, e a projeção de inflação de 4,93% que consta nas peças orçamentárias.",
+   "por_que_importa": "Mexe direto no salário de quem ganha o piso. O valor oficial sai por decreto até o fim de dezembro e começa a valer em 1º de janeiro de 2027.",
+   "ideia_post": "\"Quanto vai ser o salário mínimo em 2027?\" Mostre a conta da estimativa e lembre que o número oficial ainda vai sair em decreto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e15fab230fd45211",
+   "tema": "pessoas",
+   "titulo": "Sob 'efeito Trabuco', BC deve encerrar 2026 com Selic parada em 13,75% ao ano",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml",
+   "publicado_em": "2026-12-08",
+   "linha": "A expectativa é que o Copom mantenha a Selic em 13,75% na última reunião do ano.",
+   "trecho": "Sob efeito da nomeação de Luiz Carlos Trabuco para o comando do Ministério da Fazenda e do anúncio de novas medidas de ajuste fiscal, o Copom (Comitê de Política Monetária) deve encerrar 2026 com a taxa básica de juros (Selic) inalterada em 13,75% ao ano.",
+   "por_que_importa": "Com a Selic parada nesse nível, empréstimo, financiamento e rotativo do cartão continuam caros para família e pequena empresa, e a renda fixa segue pagando bem.",
+   "ideia_post": "\"Os juros vão cair no Natal?\" Explique por que não, e o que fazer com a dívida cara enquanto isso.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fbfca8a4e6449d88",
+   "tema": "pessoas",
+   "titulo": "IOF incidirá sobre todos os títulos hoje isentos e terá efeito equivalente a IR de 5%, diz Durigan",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/07/iof-incidir-sobre-todos-os-ttulos-hoje-isentos-e-ter-efeito-equivalente-a-ir-de-5-pontos-percentuais-diz-durigan.ghtml",
+   "publicado_em": "2026-12-07T17:17:45-03:00",
+   "linha": "O IOF nas aplicações novas em LCI, LCA e outros títulos isentos vai pesar como um IR de 5%.",
+   "trecho": "Ele ressaltou que a medida valerá para todos os títulos que hoje são isentos. A tributação incidirá apenas sobre o fluxo de novas operações, preservando o estoque de títulos já emitidos.",
+   "por_que_importa": "Quem já tem LCI ou LCA na carteira não é atingido. Para aplicações novas, o rendimento líquido cai. O decreto ainda não saiu e a alíquota exata não foi anunciada.",
+   "ideia_post": "\"Ainda vale a pena LCI e LCA?\" Compare, com o número do governo, o que muda para quem tem e para quem vai aplicar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "54d401540d5f56d0",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 10: IBS e CBS de compras internacionais podem ser recolhidos até o 21º dia",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=36",
+   "publicado_em": "2026-12-07",
+   "linha": "Correios e couriers certificados ganham prazo para repassar o IBS e a CBS que o comprador já pagou na importação.",
+   "trecho": "I - até o 21º (vigésimo primeiro) dia subsequente ao do pagamento do valor do tributo efetuado à empresa pública de serviço postal pelo destinatário ou em seu nome, no caso de remessa postal internacional;",
+   "por_que_importa": "Para quem compra no exterior, o valor cobrado não muda. Muda o caixa dos Correios e das transportadoras expressas certificadas, que deixam de adiantar o tributo. Vale desde a publicação.",
+   "ideia_post": "\"A taxa das minhas compras internacionais mudou?\" Não: o que mudou foi o prazo de quem repassa o imposto ao governo.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "7a3023e7686fe998",
+   "tema": "empreendedor",
+   "titulo": "Contadores terão que aumentar preços por conta da reforma tributária, aponta estudo",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/contadores-terao-que-aumentar-precos-por-conta-da-reforma-tributaria-aponta-estudo.shtml",
+   "publicado_em": "2026-12-08",
+   "linha": "Mensalidade do contador deve subir: a maioria dos escritórios diz que vai repassar o custo de adaptação à reforma.",
+   "trecho": "Os escritórios de contabilidade precisarão aumentar os preços de seus serviços para compensar os custos de adaptação à reforma tributária, segundo 71% dos profissionais entrevistados em levantamento da IOB, empresa de tecnologia tributária.",
+   "por_que_importa": "Para o pequeno negócio, a reforma também custa na conta do contador. Vale negociar o contrato de 2027 sabendo o que muda na rotina da empresa.",
+   "ideia_post": "\"Meu contador vai cobrar mais por causa da reforma. É justo?\" O que muda no trabalho dele em 2027 e o que perguntar antes de aceitar o reajuste.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1ea4ad5dc5f23055",
+   "tema": "reforma",
+   "titulo": "IN RFB nº 2.353: novo anexo da Dirbi inclui a CBS a partir de janeiro/2027",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18",
+   "publicado_em": "2026-12-07",
+   "linha": "Empresas com benefício fiscal (Reidi, Reporto, RET da construção, Repetro e outros) vão declarar também o benefício na CBS a partir de janeiro/2027.",
+   "trecho": "As informações relativas aos incentivos, renúncias, benefícios e imunidades de que tratam os itens cento e setenta e quatro a duzentos e onze do Anexo Único da Instrução Normativa RFB nº 2.198, de 17 de junho de 2024, deverão ser prestadas nas Declarações de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária - Dirbi referentes aos períodos de apuração de janeiro de 2027 e posteriores.",
+   "por_que_importa": "A declaração de benefícios fica maior em 2027: além de PIS/Cofins até dezembro, entra a CBS a partir de janeiro, e entram benefícios que antes não precisavam ser informados. Quem não separar esses valores no sistema chega atrasado à primeira entrega.",
+   "ideia_post": "\"Minha empresa tem benefício fiscal: o que muda em 2027?\" Mais uma informação para entregar todo mês, agora também sobre a CBS.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "b19ca580f3d9e334",
+   "tema": "pessoas",
+   "titulo": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+   "fonte": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+   "publicado_em": "2026-12-07T17:57:00-03:00",
+   "linha": "A MP do Desenrola 3.0, de renegociação de dívidas, pode ser votada nesta terça na comissão mista.",
+   "trecho": "Na última reunião, realizada em 2 de dezembro, Cid Gomes apresentou parecer favorável à MP, na forma de projeto de lei de conversão, com mudanças no texto original. A votação, porém, foi adiada após divergências sobre a previsão de multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis.",
+   "por_que_importa": "A MP precisa passar pela comissão e pelos plenários da Câmara e do Senado para virar lei. Quem pensa em renegociar dívida pelo programa deve acompanhar se o texto muda.",
+   "origem": "rss"
+  },
+  {
+   "chave": "4da6ff37e0127f99",
+   "tema": "empreendedor",
+   "titulo": "Lei Complementar nº 241: ANP vai acessar as notas fiscais de postos e distribuidoras",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1",
+   "publicado_em": "2026-12-08",
+   "linha": "Quem tem autorização da ANP (postos, distribuidoras, revendas) vai ter que liberar o acesso às suas notas fiscais para continuar operando.",
+   "trecho": "Os agentes regulados cujas outorgas tenham sido concedidas e autorizadas até a data de publicação desta Lei Complementar deverão providenciar a autorização de que trata o caput deste artigo para manter válido o ato e garantir a continuidade do exercício das atividades reguladas, na forma e no prazo definidos em regulamento.",
+   "por_que_importa": "A ANP passa a cruzar NF-e, NFC-e e CT-e com o que o posto declara, inclusive com dados do Comitê Gestor do IBS. O prazo para dar a autorização sai em regulamento, em até 180 dias.",
+   "ideia_post": "\"O que muda para o dono de posto com a nova lei da ANP?\" Fiscalização cruzada das notas, e uma autorização que não dá para esquecer.",
+   "origem": "oficial"
+  }
+ ],
+ "lidas": 192
+}

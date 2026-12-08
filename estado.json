@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-08",
  "prazos_destaque": [
   {
    "rotulo": "Notas técnicas da reforma entram em produção (NF-e/NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg, NFGas)",
@@ -407,6 +407,11 @@
    "detalhe": "Balancete (D-1101), fechamento (D-1199), reabertura (D-1198) e, quando exigíveis, D-1106 e D-2101, com os retornos. Já dá para transmitir novembro/2026, com entrega até 15/12. Valem os XSD do pacote de produção de 04/12."
   },
   {
+   "data": "2026-12-07",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 10: IBS/CBS do Remessa Conforme (RTS) recolhidos até o 21º dia",
+   "detalhe": "Correios: 21º dia após o pagamento pelo destinatário; courier OEA: 21º dia após a liberação no Siscomex Remessa. Vigência na publicação (DOU extra de 07/12)."
+  },
+  {
    "data": "2026-12-12",
    "titulo": "Energia: vendedores informam o regime de PIS/Cofins de 2026 de cada contrato regulado",
    "detalhe": "10 dias da publicação da REN ANEEL 1.182 (art. 4º). Sem informação, vale a alíquota de 9,25% do não cumulativo, sem ajuste posterior."
@@ -455,6 +460,11 @@
    "data": "2027-01-01",
    "titulo": "MEI: teto de R$ 110 mil e até dois empregados (Res. CGSN nº 198)",
    "detalhe": "Res. CGSN 198 (DOU 25/11/2026). MEI que passou do limite de 2026 em até 20% segue no Simei; acima disso e até R$ 110 mil, pede nova opção em janeiro/2027; acima de R$ 110 mil não pode optar."
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "Dirbi passa a pedir o valor dos benefícios na CBS (período de apuração de janeiro/2027)",
+   "detalhe": "IN RFB nº 2.353 (DOU extra de 07/12/2026) substitui o Anexo da IN 2.198: Reidi, Reporto, RET e Repetro, entre outros, com CBS a partir de 01/2027; itens 174 a 211 também passam a ser informados."
   },
   {
    "data": "2027-01-18",
