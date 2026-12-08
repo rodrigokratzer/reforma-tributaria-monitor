@@ -285,13 +285,6 @@
      "alerta": null
     },
     {
-     "titulo": "SEI MGI 60959979 Portaria Conjunta (.pdf 100,91 KBytes)",
-     "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf",
-     "data": null,
-     "pasta_arquivo": "2026-04",
-     "alerta": null
-    },
-    {
      "titulo": "ATO CONJUNTO RFB CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 (.pdf 160,22 KBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
      "data": "2025-12-22",
@@ -350,6 +343,13 @@
     {
      "titulo": "Ato Conjunto RFB CGIBS 9 (01 12)docx (.pdf 386,03 KBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 10 (4 12) DOU 261208 111217 (.pdf 340,46 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
@@ -574,7 +574,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 6,
+   "total": 5,
    "itens": [
     {
      "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
@@ -607,13 +607,6 @@
     {
      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null

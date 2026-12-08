@@ -1,7 +1,18 @@
 {
  "data": "2026-12-08",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 1,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-08",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 10 (4 12) DOU 261208 111217 (.pdf 340,46 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-08T20:02:04Z"
+  }
+ ],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
