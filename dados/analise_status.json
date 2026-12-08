@@ -1,12 +1,8 @@
 {
- "data": "2026-12-08",
- "turno": "matinal",
- "situacao": "publicada",
- "acoes": 1,
- "gerado_em": "2026-12-08T08:04:58Z",
- "resumo_curto": "20 publicações, 3 relevantes; 1 exige ação: Dirbi passa a pedir a CBS em 2027",
- "painel_atualizado": [
-  "IBS/CBS de compras internacionais no RTS podem ser recolhidos pelos Correios e couriers OEA até o 21º dia (Ato Conjunto RFB/CGIBS nº 10)",
-  "Dirbi de janeiro/2027 em diante pede o valor dos benefícios também na CBS (IN RFB nº 2.353)"
- ]
+  "data": "2026-12-08",
+  "turno": "noturna",
+  "situacao": "sem_novidade",
+  "acoes": 0,
+  "gerado_em": "2026-12-08T20:04:28Z",
+  "resumo_curto": "1 publicação oficial (cópia do Ato Conjunto nº 10, já analisado de manhã), nenhuma nova ação"
 }

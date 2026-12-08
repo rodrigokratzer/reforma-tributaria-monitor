@@ -1,0 +1,118 @@
+{
+  "data": "2026-12-08",
+  "turno": "noturna",
+  "manchete": "Ainda há R$ 6,3 bilhões esquecidos em bancos, e 23,6 milhões de pessoas têm dinheiro para resgatar",
+  "em_30_segundos": [
+    "Dinheiro esquecido: R$ 6,3 bilhões ainda estão parados em bancos, de 23,6 milhões de pessoas e 2,6 milhões de empresas.",
+    "Conta de luz: a partir de janeiro, quem tem desconto por política pública pode ver o subsídio diminuir se a conta passar do teto.",
+    "Placa solar ampliada sem avisar a distribuidora: dá para regularizar até 30 de junho de 2027 sem perder todo o benefício.",
+    "Pacote fiscal: a taxa de 5% sobre big techs pega apps de entrega e transporte, e o setor fala em preço mais alto. Ainda depende do Congresso.",
+    "Reforma: nada de novo nas publicações oficiais desta tarde; a única foi a cópia de um ato que já saiu de manhã."
+  ],
+  "noticias": [
+    {
+      "chave": "8c8ddda35d0ea042",
+      "tema": "pessoas",
+      "titulo": "'Dinheiro esquecido': BC diz que R$ 6,3 bilhões podem ser resgatados; 23,6 milhões de pessoas têm direito",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/dinheiro-esquecido-bc-diz-que-r-63-bilhoes-podem-ser-resgatados-236-milhoes-de-pessoas-tem-direito.ghtml",
+      "publicado_em": "2026-12-08T12:31:14-03:00",
+      "linha": "Ainda há R$ 6,3 bilhões esquecidos em bancos e financeiras, e 23,6 milhões de pessoas têm algum valor para resgatar.",
+      "trecho": "Deste total: R$ 4,62 bilhões são recursos de 23,63 milhões de pessoas físicas; R$ 1,68 bilhão são valores de 2,6 milhões de empresas.",
+      "por_que_importa": "O dinheiro é de pessoas e também de empresas: 2,6 milhões de CNPJs têm valores parados. A consulta é feita no Sistema Valores a Receber, do Banco Central.",
+      "ideia_post": "\"Sua empresa pode ter dinheiro esquecido no banco\": passo a passo da consulta no Valores a Receber, para o CPF e para o CNPJ.",
+      "origem": "rss"
+    },
+    {
+      "chave": "476d5ae79c31bd85",
+      "tema": "pessoas",
+      "titulo": "Aneel aprova regras para cobrança de encargo sobre subsídios que extrapolarem teto da CDE",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/aneel-aprova-regras-para-cobrana-de-encargo-sobre-subsdios-que-extrapolarem-teto-da-cde.ghtml",
+      "publicado_em": "2026-12-08T11:52:25-03:00",
+      "linha": "A partir de janeiro de 2027, quem recebe desconto na conta de luz por política pública pode ver o subsídio encolher se a conta dos subsídios passar do teto.",
+      "trecho": "A partir de janeiro de 2027, os beneficiários de determinadas políticas públicas terão seus subsídios reduzidos proporcionalmente caso as despesas superarem os limites estabelecidos em lei.",
+      "por_que_importa": "A CDE é a conta dos descontos do setor elétrico, paga por todos na tarifa. Com teto previsto em R$ 48,7 bilhões para 2027 (dado do Ministério de Minas e Energia), o que passar disso deixa de ser rateado e é cobrado de quem recebe o benefício, pelo novo Encargo Complementar de Recursos.",
+      "ideia_post": "\"Tenho desconto na conta de luz: ele vai diminuir em 2027?\" Explicar o teto dos subsídios e quem pode sentir.",
+      "origem": "rss"
+    },
+    {
+      "chave": "b4587a558b79008f",
+      "tema": "pessoas",
+      "titulo": "Aneel dá até 30 de junho para consumidor regularizar sistemas de geração própria de energia",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/aneel-d-at-30-de-junho-para-consumidor-regularizar-sistemas-de-gerao-prpria-de-energia.ghtml",
+      "publicado_em": "2026-12-08T16:17:01-03:00",
+      "linha": "Quem aumentou a placa solar sem avisar a distribuidora tem até 30/06/2027 para regularizar e não perder todo o benefício na tarifa.",
+      "trecho": "A Agência Nacional de Energia Elétrica (Aneel) estabeleceu prazo até 30 de junho de 2027 para que consumidores que ampliaram a capacidade de suas instalações de geração distribuída sem autorização das distribuidoras de energia regularizem a situação sem perder integralmente os benefícios tarifários assegurados pelo marco legal do segmento.",
+      "por_que_importa": "Vale para casas e comércios com geração própria, principalmente painel solar, que cresceram a instalação sem autorização. Quem regularizar até 30/06/2027 não perde integralmente os benefícios tarifários garantidos pelo marco legal.",
+      "ideia_post": "\"Coloquei mais placas no telhado e não avisei a distribuidora. E agora?\" O prazo e o risco de perder o benefício.",
+      "origem": "rss"
+    },
+    {
+      "chave": "bab1a9ba4c4f4ae7",
+      "tema": "empreendedor",
+      "titulo": "Associação de iFood e Uber critica taxação de big techs e alerta para alta de preços",
+      "fonte": "Exame",
+      "url": "https://exame.com/brasil/associacao-de-ifood-e-uber-critica-taxacao-de-big-techs-e-alerta-para-alta-de-precos/",
+      "publicado_em": "2026-12-08T14:51:55-03:00",
+      "linha": "A nova contribuição de 5% sobre grandes plataformas digitais, do pacote fiscal, pega apps de entrega, transporte e e-commerce, e o setor diz que corridas e entregas podem ficar mais caras.",
+      "trecho": "Amobitec defende a exclusão de aplicativos de transporte, entregas e comércio eletrônico da nova contribuição de 5%; governo prevê arrecadar R$ 29,6 bilhões até 2030",
+      "por_que_importa": "Restaurante, loja que vende por marketplace e quem usa app de entrega ou transporte podem sentir no preço, se o custo for repassado. Ainda é proposta: a contribuição depende de aprovação do Congresso.",
+      "ideia_post": "\"O imposto das big techs vai cair no meu delivery?\" O que está proposto e o que ainda pode mudar no Congresso.",
+      "origem": "rss"
+    },
+    {
+      "chave": "695e32b748ee3566",
+      "tema": "pessoas",
+      "titulo": "INSS divulga calendário de pagamentos de benefícios de 2027; veja datas",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+      "publicado_em": "2026-12-08T16:07:43-03:00",
+      "linha": "Saiu o calendário do INSS para 2027: o primeiro pagamento do ano começa em 25 de janeiro para quem ganha até um salário mínimo.",
+      "trecho": "Para quem recebe o piso nacional (até um salário mínimo), os depósitos para o primeiro mês do ano vão do dia 25 de janeiro até 5 de fevereiro. Segurados com renda mensal acima do salário mínimo terão seus pagamentos creditados a partir de 1º de fevereiro.",
+      "por_que_importa": "Aposentados e pensionistas já podem planejar as contas de 2027. A data exata depende do número final do benefício.",
+      "ideia_post": "Carrossel \"quando cai o seu INSS em 2027\", com a dica de conferir o final do número do benefício.",
+      "origem": "rss"
+    },
+    {
+      "chave": "d13783dcee2a0998",
+      "tema": "reforma",
+      "titulo": "PEC do ajuste incorpora prorrogação do IPI por um mês até cobrança do 'Imposto do Pecado'",
+      "fonte": "Estadão",
+      "url": "https://www.estadao.com.br/economia/pec-do-ajuste-incorpora-prorrogacao-do-ipi-por-um-mes-ate-cobranca-do-imposto-do-pecado/",
+      "publicado_em": "2026-12-08T10:03:46-03:00",
+      "linha": "A PEC do ajuste fiscal propõe cobrar o IPI por mais um mês sobre cigarro, bebidas e veículos, até o Imposto Seletivo da reforma começar.",
+      "trecho": "A Proposta de Emenda à Constituição (PEC) apresentada como segunda etapa do ajuste fiscal prorroga por um mês a cobrança do Imposto sobre Produtos Industrializados (IPI) sobre as mercadorias atingidas pelo Imposto Seletivo, o chamado “Imposto do Pecado”, instituído pela reforma tributária. A PEC foi protocolada pelo senador Jaques Wagner (PT-BA), mas depende de assinaturas para começar a tramitar.",
+      "por_que_importa": "Quem fabrica ou vende cigarro, bebida alcoólica, bebida açucarada ou veículo precisa acompanhar: a proposta mexe na passagem do IPI para o Imposto Seletivo, que pela matéria começa a valer em 2 de fevereiro. Por enquanto é só proposta, sem tramitação iniciada.",
+      "ideia_post": "\"O que é o Imposto do Pecado e por que o IPI ainda não sai em janeiro?\" Explicar a transição para quem vende bebida e cigarro.",
+      "origem": "rss"
+    },
+    {
+      "chave": "82599a7069155777",
+      "tema": "pessoas",
+      "titulo": "Quase 70% das empresas industriais preveem aumentar preços nos próximos 3 meses, aponta CNI",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/quase-70percent-das-empresas-industriais-preveem-aumentar-precos-nos-proximos-3-meses-aponta-cni.ghtml",
+      "publicado_em": "2026-12-08T14:27:28-03:00",
+      "linha": "Quase 7 em cada 10 indústrias dizem que vão subir preços até o começo de 2027, para repassar juros e custos.",
+      "trecho": "Levantamento da Confederação Nacional da Indústria (CNI) revela que 68,2% das empresas industriais pretendem aumentar os preços de venda nos próximos três meses, enquanto 25% devem manter os preços e apenas 6,8%, reduzi-los.",
+      "por_que_importa": "Pequeno comércio que compra da indústria deve receber tabela nova nos próximos meses, e o consumidor sente na prateleira. A própria CNI diz que isso pode pressionar a inflação no curto prazo.",
+      "ideia_post": "\"Seu fornecedor vai mandar tabela nova\": como o pequeno lojista se prepara para o reajuste sem perder margem.",
+      "origem": "rss"
+    },
+    {
+      "chave": "e702e6af04b22286",
+      "tema": "empreendedor",
+      "titulo": "Avança incentivo fiscal a empresa que capacita empregados jovens em TI",
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/avanca-incentivo-fiscal-a-empresa-que-capacita-empregados-jovens-em-ti",
+      "publicado_em": "2026-12-08T16:20:03-03:00",
+      "linha": "Projeto aprovado na CAE do Senado deixa a empresa deduzir até 5% do Imposto de Renda se capacitar funcionários de 18 a 29 anos em TI.",
+      "trecho": "Empresas que promoverem a capacitação de empregados entre 18 e 29 anos em tecnologia da informação e comunicação poderão deduzir até 5% do Imposto de Renda devido. Foi o que aprovou a Comissão de Assuntos Econômicos (CAE) nesta terça-feira (8).",
+      "por_que_importa": "Ainda não é lei: o PL 3.040/2025 segue para a Câmara. A capacitação tem de ser feita com escola ou instituição pública de ensino.",
+      "origem": "rss"
+    }
+  ],
+  "lidas": 218
+}
