@@ -1,19 +1,20 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "quantidade": 1,
  "itens": [
   {
-   "primeira_vez": "2026-12-08",
-   "fonte": "CGIBS - Atos Conjuntos",
-   "titulo": "Ato Conjunto RFB CGIBS 10 (4 12) DOU 261208 111217 (.pdf 340,46 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
+   "primeira_vez": "2026-12-09",
+   "fonte": "CGIBS - Noticias",
+   "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+   "url": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
    "data": null,
-   "pasta_arquivo": "2026-12",
+   "pasta_arquivo": null,
    "alerta": null,
-   "visto_em": "2026-12-08T20:02:04Z"
+   "visto_em": "2026-12-09T08:02:51Z"
   }
  ],
  "fontes_com_erro": [
+  "Portal DF-e SVRS - Noticias",
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
   "Portal NF-e - Atos Tecnicos RFB/CGIBS",
@@ -21,8 +22,6 @@
   "Portal NF-e - Informes Tecnicos"
  ],
  "fontes_sem_itens": [],
- "fontes_via_http": [
-  "Portal DF-e SVRS - Noticias"
- ],
+ "fontes_via_http": [],
  "fontes_puladas": []
 }
