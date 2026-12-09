@@ -1,0 +1,118 @@
+{
+  "data": "2026-12-09",
+  "turno": "matinal",
+  "manchete": "Senado vota nesta quarta a alíquota da CBS de 2027, e a Fazenda diz que ela pode ficar abaixo dos 11,3% estimados pelo TCU",
+  "em_30_segundos": [
+    "Imposto novo: o Senado vota nesta quarta a alíquota da CBS de 2027, e a Fazenda diz que pode ficar abaixo dos 11,3% estimados pelo TCU.",
+    "Assinaturas: a Câmara aprovou o cancelamento na hora, sem novas cobranças. Ainda falta o Senado.",
+    "Abono PIS/Pasep: R$ 291 milhões ainda não foram sacados, e o prazo acaba em 30 de dezembro.",
+    "Fechou a empresa no fim do ano por conta própria? Esses dias não podem ser descontados das férias nem do salário.",
+    "Reforma: a ANAC definiu quais voos contam como regionais e terão imposto 40% menor. Falta o ato da Fazenda."
+  ],
+  "noticias": [
+    {
+      "chave": "c4630b85568eea06",
+      "tema": "reforma",
+      "titulo": "Senado pode fazer duas mudanças que reduzem alíquota da CBS, diz assessor da Fazenda",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/senado-pode-fazer-duas-mudancas-que-reduzem-aliquota-da-cbs-diz-assessor-da-fazenda.shtml",
+      "publicado_em": "2026-12-08T17:18:00-03:00",
+      "linha": "A alíquota da CBS, o novo imposto federal sobre consumo que começa em 2027, pode ficar abaixo dos 11,3% estimados pelo TCU, segundo a Fazenda.",
+      "trecho": "O Senado deve reduzir o percentual de 11,3% estimado pelo TCU (Tribunal de Contas da União) para a CBS (Contribuição sobre Bens e Serviços) em 2027, segundo o assessor especial do ministro da Fazenda João Pedro Nobre.",
+      "por_que_importa": "É a alíquota que vai aparecer na nota de quase toda venda de produto e serviço a partir de 2027. Segundo o Valor, o texto do relator, senador Eduardo Braga, deve ser votado nesta quarta-feira (9) na Comissão de Assuntos Econômicos do Senado. Por enquanto, 11,3% é estimativa do TCU, e não a alíquota definida.",
+      "ideia_post": "\"Quanto vai ser o imposto novo na minha nota em 2027?\" O que está em votação no Senado e por que o número ainda pode mudar.",
+      "origem": "rss"
+    },
+    {
+      "chave": "ee789fc19c3159cc",
+      "tema": "pessoas",
+      "titulo": "Câmara aprova direito do consumidor ao cancelamento imediato de contratos com renovação automática",
+      "fonte": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica",
+      "publicado_em": "2026-12-08T22:34:00-03:00",
+      "linha": "Cancelar uma assinatura com renovação automática passa a valer na hora, sem cobranças futuras, se o projeto aprovado pela Câmara virar lei.",
+      "trecho": "Segundo o texto aprovado, o pedido de cancelamento produzirá efeitos imediatos, com a suspensão de cobranças futuras.",
+      "por_que_importa": "Vale para streaming, academia, apps e outros serviços com renovação automática. O texto obriga a empresa a avisar 30 dias antes do vencimento nos contratos de 12 meses ou mais, e 3 dias antes de cobrar depois do teste grátis. Ainda falta o Senado, e a regra só valeria 180 dias depois de publicada a lei. Para o pequeno negócio que vende assinatura, o canal de cancelamento e os avisos vão ter de mudar.",
+      "ideia_post": "\"Pedi para cancelar e continuaram cobrando\": o que muda com o projeto e o que já dá para fazer hoje.",
+      "origem": "rss"
+    },
+    {
+      "chave": "92c2e0584f6185d3",
+      "tema": "reforma",
+      "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+      "fonte": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
+      "publicado_em": "2026-12-08T18:33:00-03:00",
+      "linha": "Empresários pedem que 2027 também seja ano de testes da CBS, porque a Receita ainda não terminou as regras.",
+      "trecho": "Ele disse que a Receita ainda deve editar cerca de 90 atos nos próximos dias. Mas afirmou que cerca de 80% das empresas já destacam a CBS nos documentos fiscais.",
+      "por_que_importa": "Faltando três semanas para a CBS valer, a Receita ainda deve publicar cerca de 90 atos. Segundo a matéria, o representante da Receita disse na audiência que ninguém será punido por exigência que não tenha sido informada a tempo. O pedido de mais um ano de testes é só uma reivindicação. Por ora, a cobrança começa em 2027.",
+      "ideia_post": "\"Minha nota já mostra a CBS?\" Um checklist de dezembro para o pequeno negócio que ainda não ajustou o sistema.",
+      "origem": "rss"
+    },
+    {
+      "chave": "47af0f17471a3cb0",
+      "tema": "pessoas",
+      "titulo": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda não sacaram o benefício",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
+      "publicado_em": "2026-12-09T00:02:14-03:00",
+      "linha": "R$ 291,1 milhões do abono PIS/Pasep 2026 ainda estão parados, e o prazo para sacar termina em 30 de dezembro.",
+      "trecho": "Ao todo, R$ 291,1 milhões estão disponíveis para retirada, segundo levantamento do Ministério do Trabalho e Emprego (MTE).",
+      "por_que_importa": "Mais de 265 mil trabalhadores da iniciativa privada e servidores ainda não sacaram o abono. Quem deixar passar 30 de dezembro perde o prazo deste calendário.",
+      "ideia_post": "\"Tem dinheiro do abono com seu nome e o prazo acaba dia 30\": como consultar e sacar.",
+      "origem": "rss"
+    },
+    {
+      "chave": "d10ff05841a48ef5",
+      "tema": "reforma",
+      "titulo": "ANAC define quais rotas aéreas contam como regionais para o IBS/CBS (Portaria SAS nº 20.460)",
+      "fonte": "DOU",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153",
+      "publicado_em": "2026-12-09",
+      "linha": "A ANAC publicou a lista que separa voos regionais, com imposto 40% menor na reforma, de voos entre grandes aeroportos, com imposto cheio.",
+      "trecho": "Art. 2º São consideradas rotas regionais, para os fins específicos a que se refere a Lei Complementar nº 214, de 2025, todas as combinações de rotas possíveis no território brasileiro, exceto, exclusivamente, as que tenham origem e destino entre aeródromos constantes do Anexo (não regionais).",
+      "por_que_importa": "Pela reforma, a passagem e o frete aéreo regional têm IBS e CBS 40% menores. Voo entre dois grandes aeroportos da lista, como Congonhas–Salvador, paga o imposto cheio. A lista só passa a valer quando sair o ato conjunto da Fazenda com o Comitê Gestor do IBS.",
+      "ideia_post": "\"Passagem para o interior vai ficar mais barata com a reforma?\" O que é voo regional para o imposto, explicado com exemplos.",
+      "origem": "oficial"
+    },
+    {
+      "chave": "779d1e05a547253a",
+      "tema": "empreendedor",
+      "titulo": "Recesso de fim de ano pode ser descontado das férias? Entenda",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/09/recesso-de-fim-de-ano-pode-ser-descontado-das-ferias-entenda.ghtml",
+      "publicado_em": "2026-12-09T00:05:27-03:00",
+      "linha": "Se a empresa fecha entre o Natal e o Ano Novo por decisão própria, não pode tirar esses dias do salário nem das férias do funcionário.",
+      "trecho": "O período de recesso, quando concedido por opção do empregador, não pode ser descontado do salário nem do saldo de férias dos funcionários.",
+      "por_que_importa": "Vale para o dono de pequeno negócio com empregado de carteira que pensa em fechar no fim do ano. Segundo a advogada ouvida pelo Valor, o recesso não está previsto na CLT. Nesses dias, o funcionário fica dispensado e recebe o salário normalmente.",
+      "ideia_post": "\"Vou fechar a loja no fim do ano: posso descontar das férias?\" A diferença entre recesso e férias coletivas.",
+      "origem": "rss"
+    },
+    {
+      "chave": "94382ee3036a14d0",
+      "tema": "empreendedor",
+      "titulo": "Quando é o Carnaval de 2027? Entenda quem tem folga e quando o trabalho vale em dobro",
+      "fonte": "Exame",
+      "url": "https://exame.com/brasil/quando-e-o-carnaval-de-2027-entenda-quem-tem-folga-e-quando-o-trabalho-vale-em-dobro/",
+      "publicado_em": "2026-12-08T19:46:00-03:00",
+      "linha": "Carnaval não é feriado nacional: quem paga em dobro, quem pode descontar a falta e o que vale no Rio, onde a terça é feriado estadual.",
+      "trecho": "Se houver expediente e o funcionário faltar sem justificativa ou autorização, a empresa pode descontar o dia.",
+      "por_que_importa": "A terça de Carnaval cai em 9 de fevereiro de 2027. Onde a data é feriado, quem trabalha recebe em dobro, a não ser que a empresa dê folga compensatória. Onde é dia útil, hora extra tem adicional de pelo menos 50%. Vale avisar a escala com antecedência.",
+      "ideia_post": "\"Carnaval é feriado? Tenho que pagar dobrado?\" As regras para quem tem funcionário, em 60 segundos.",
+      "origem": "rss"
+    },
+    {
+      "chave": "0321a235de909243",
+      "tema": "pessoas",
+      "titulo": "Aneel abre discussão que pode levar à redução média de 3,79% nas tarifas de energia da Light",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/08/aneel-abre-discussao-que-pode-levar-a-reducao-media-de-379percent-nas-tarifas-de-energia-da-light.ghtml",
+      "publicado_em": "2026-12-08T20:27:43-03:00",
+      "linha": "A conta de luz de quem é atendido pela Light, no Rio, pode cair em média 3,79% a partir de março de 2027.",
+      "trecho": "A proposta pode levar a uma redução média de 3,79% nas tarifas, a partir de março de 2027.",
+      "por_que_importa": "A Light atende cerca de 4 milhões de unidades consumidoras no Rio de Janeiro. Por enquanto é só proposta em consulta pública, e a própria empresa contesta os parâmetros. O número final pode mudar.",
+      "origem": "rss"
+    }
+  ],
+  "lidas": 204
+}

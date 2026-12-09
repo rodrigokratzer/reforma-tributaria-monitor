@@ -1,8 +1,12 @@
 {
-  "data": "2026-12-08",
-  "turno": "noturna",
-  "situacao": "sem_novidade",
-  "acoes": 0,
-  "gerado_em": "2026-12-08T20:04:28Z",
-  "resumo_curto": "1 publicação oficial (cópia do Ato Conjunto nº 10, já analisado de manhã), nenhuma nova ação"
+ "data": "2026-12-09",
+ "turno": "matinal",
+ "situacao": "publicada",
+ "acoes": 0,
+ "gerado_em": "2026-12-09T08:06:36Z",
+ "resumo_curto": "11 publicações, 1 a acompanhar (rotas aéreas regionais da ANAC), nenhuma exige ação",
+ "painel_atualizado": [
+  "Nova pendência: ato conjunto MF/CGIBS que define as rotas aéreas regionais com redução de 40% do IBS/CBS; a ANAC já publicou a classificação (Portaria 20.460)",
+  "09/12/2026: ANAC publica a classificação das rotas aéreas regionais para fins da LC 214 (Portaria SAS nº 20.460)"
+ ]
 }
