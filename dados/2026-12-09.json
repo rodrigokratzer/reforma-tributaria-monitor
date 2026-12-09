@@ -8,74 +8,11 @@
    "http_status": null,
    "erro": null,
    "erro_browser": "TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.cgibs.gov.br/noticias\", waiting until \"domcontentloaded\"\n",
-   "total": 10,
+   "total": 1,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
      "url": "https://www.cgibs.gov.br/",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-     "url": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-     "url": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
-     "url": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
-     "url": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
-     "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
-     "url": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
-     "url": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país",
-     "url": "https://www.cgibs.gov.br/cgibs-participa-do-congresso-de-direito-tributario-do-codecon-sp",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
-     "url": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
@@ -774,12 +711,90 @@
   {
    "fonte": "Portal DF-e SVRS - Noticias",
    "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias",
-   "metodo": null,
-   "http_status": null,
-   "erro": "http: URLError: <urlopen error timed out>",
+   "metodo": "http",
+   "http_status": 200,
+   "erro": null,
    "erro_browser": null,
-   "total": 0,
-   "itens": []
+   "total": 11,
+   "itens": [
+    {
+     "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#3005",
+     "data": "2026-08-31",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2981",
+     "data": "2026-07-06",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Publicação da versão 1.50 da NT 2025.001 da NFe/NFCe",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2979",
+     "data": "2026-06-02",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "CGIBS Publica Regulamento do Imposto sobre Bens e Serviços",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2976",
+     "data": "2026-04-30",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "CGIBS e Receita Federal publicam documentação técnica oficial da Declaração de Regimes Específicos (DeRE)",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2967",
+     "data": "2025-12-12",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor do IBS e Receita Federal divulgam orientações sobre a entrada em vigor da CBS e do IBS em 1º de janeiro de 2026",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2966",
+     "data": "2025-12-02",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor lança cartilha para orientar a emissão da Nota Fiscal Eletrônica do IBS",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2965",
+     "data": "2025-11-14",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Novidade: Disponibilizada a nova interface da Conformidade Fácil para NFe e NFCe",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2961",
+     "data": "2025-11-05",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Conformidade Fácil - Validador RTC",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2948",
+     "data": "2025-07-04",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Implantação das Notas Técnicas Reforma Tributária",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2947",
+     "data": "2025-07-01",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Consulta Tabelas CST, cClass e Credito Presumido para Reforma Tributária",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2946",
+     "data": "2025-06-16",
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
   },
   {
    "fonte": "Portal NF-e - Informes/NTs",

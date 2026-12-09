@@ -1,20 +1,8 @@
 {
  "data": "2026-12-09",
- "quantidade": 1,
- "itens": [
-  {
-   "primeira_vez": "2026-12-09",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-   "url": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-09T08:02:51Z"
-  }
- ],
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
-  "Portal DF-e SVRS - Noticias",
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
   "Portal NF-e - Atos Tecnicos RFB/CGIBS",
@@ -22,6 +10,8 @@
   "Portal NF-e - Informes Tecnicos"
  ],
  "fontes_sem_itens": [],
- "fontes_via_http": [],
+ "fontes_via_http": [
+  "Portal DF-e SVRS - Noticias"
+ ],
  "fontes_puladas": []
 }
