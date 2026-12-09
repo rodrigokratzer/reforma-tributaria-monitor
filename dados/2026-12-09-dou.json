@@ -1,0 +1,224 @@
+{
+ "data": "2026-12-09",
+ "fontes": [
+  {
+   "fonte": "DOU (INLABS)",
+   "url": "https://inlabs.in.gov.br/",
+   "metodo": "inlabs",
+   "http_status": null,
+   "erro": null,
+   "total": 17,
+   "itens": [
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 240, de 6 De OUTUBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "DELIBERAÇÃO CVM Nº 909, DE 4 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva",
+     "ementa": "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 287, de 7 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 288, de 7 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 289, de 7 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CVM/PTE/Nº 260, DE 4 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Secretaria-Executiva",
+     "ementa": "Realoca cargo comissionado executivo na estrutura da Comissão de Valores Mobiliários.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "LEI COMPLEMENTAR Nº 241, DE 7 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1",
+     "orgao": "Atos do Poder Legislativo",
+     "ementa": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA DRF/CBA Nº 126, DE 4 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+     "ementa": "Dispõe sobre o horário de atendimento e os requisitos de comunicação prévia para o controle aduaneiro de voos internacionais no Aeroporto Internacional Marechal Rondon em Várzea Grande/MT.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA ALF/GRU Nº 106, DE 7 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+     "ementa": "Disciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "Portaria PGFN/MF Nº 3.603, DE 7 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1",
+     "data": "2026-12-08",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional",
+     "ementa": "Altera a Portaria PGFN/MF nº 838, de 1º de agosto de 2023, que estabelece as regras do atendimento às pessoas usuárias dos serviços prestados pela Procuradoria-Geral da Fazenda Nacional.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA Nº 20.460, DE 4 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Serviços Aéreos",
+     "ementa": "",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "SOLUÇÃO DE CONSULTA Nº 8.038, DE 25 DE SETEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=117",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA ALF/GRU Nº 106, DE 7 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=113",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+     "ementa": "Disciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA SRRF08 Nº 1.292, DE 7 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=113",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Br",
+     "ementa": "Disciplina o atendimento pelo Chat RFB na 8ª Região Fiscal e a composição dos integrantes da equipe, nos termos das Portarias RFB nº 90/2021 e 91/2021",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 290, de 8 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 291, de 8 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "CONVÊNIO ICMS Nº 157, DE 4 DE DEZEMBRO DE 2026 Prorroga e altera as disposições do Convênio ICMS nº 28, de 27 de março d...",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=108",
+     "data": "2026-12-09",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    }
+   ],
+   "diagnostico": {
+    "lidas": 5289,
+    "forte": 1,
+    "revisar": 16
+   }
+  }
+ ]
+}
