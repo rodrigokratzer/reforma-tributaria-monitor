@@ -1,0 +1,53 @@
+O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir desta quinta-feira (10/12), os ambientes de Produção Restrita e de Produção da Declaração de Regimes Específicos (DeRE) passam a aceitar os códigos de tributação (codTrib) da Tabela 11 da versão 1.4.0 da documentação técnica, publicada em 02/12/2026.
+
+Clique aqui e confira!
+
+Os dois conjuntos de códigos são aceitos
+
+Os códigos da versão 1.4.0 foram acrescentados sem a retirada dos códigos da versão 1.3.0. Assim, os eventos relativos a novembro de 2026, com entrega até 15/12/2026, podem ser transmitidos com o Plano Geral de Contas Comentado (D-1011) em qualquer das duas versões:
+
+Quem já revisou o plano de contas pela versão 1.4.0 pode transmiti-lo a partir de agora e seguir com os demais eventos do período.
+
+Quem ainda não migrou pode entregar com os códigos da versão 1.3.0, mantendo, para cada conta, o código e o conteúdo dessa versão. Quem já transmitiu o plano com esses códigos segue com o Balancete Mensal (D-1101), os demais eventos do período e o Fechamento Mensal (D-1199), sem reenviar o plano.
+
+Os códigos da versão 1.3.0 serão descontinuados. A data a partir da qual deixarão de ser aceitos será comunicada com antecedência, para que haja tempo de concluir a migração.
+
+Não é necessário reenviar os eventos
+
+Quem entregar, ou já tiver entregado, os eventos de novembro com os códigos da versão 1.3.0 não precisará reenviá-los.
+
+Para passar a usar os códigos da versão 1.4.0, basta incluir um novo Plano Geral de Contas Comentado (D-1011), válido a partir do primeiro período de apuração em que os novos códigos serão usados, e transmiti-lo antes dos eventos mensais desse período (Balancete Mensal – D-1101 e, quando exigíveis, D-1106 e D-2101). Por exemplo, para usar os novos códigos a partir do período de apuração de dezembro de 2026, cujos eventos são entregues até 15/01/2027, o novo plano pode ter início de validade em 01/12/2026 e ser transmitido antes desses eventos.
+
+A vigência do plano anterior é encerrada automaticamente, e ele continua valendo para os períodos já entregues. Por isso, recomenda-se manter nos sistemas o histórico do plano de contas por vigência, sem sobrescrevê-lo.
+
+Cuidados na revisão do plano de contas
+
+Uma única versão por plano: 15 números foram reaproveitados e têm conteúdos diferentes nas duas versões. Por isso, recomenda-se que o plano de contas siga integralmente a versão 1.3.0 ou a 1.4.0, sem misturar códigos.
+
+Alteração do plano depois do envio dos eventos do período: se o plano vigente no período for alterado depois do envio do Balancete Mensal (D-1101), do D-1106 ou do D-2101, esses eventos precisam ser reenviados por alteração antes do Fechamento Mensal (D-1199); caso contrário, o fechamento é rejeitado.
+
+D-1106: o evento não informa código de tributação, apenas a conta. A conta dos ativos garantidores de provisões técnicas é aceita com o código da versão 1.3.0 (111112701) ou com o da versão 1.4.0 (111112301).
+
+Tabelas de apoio à revisão (de-para)
+
+Para apoiar a revisão do plano de contas, estão disponíveis tabelas de correspondência (de-para) entre as versões 1.3.0 e 1.4.0 da Tabela 11, em planilha Excel (.xlsx) e em texto (.csv). São ferramentas de apoio, de uso facultativo: organizam, código a código, as alterações relacionadas no Apêndice A do Anexo I – Tabelas e sugerem uma providência para cada código da versão 1.3.0. A classificação de cada conta continua a cargo do contribuinte.
+
+A maior parte dos códigos não muda. Dos 759 códigos da versão 1.3.0 que podem ser informados no plano de contas, 672 não exigem ajuste e 87 merecem atenção. Entre estes estão os 15 números reaproveitados, que passaram a identificar outro conteúdo e, por continuarem válidos, não são apontados como erro na transmissão. Com a planilha, é possível localizar esses casos de uma só vez e concentrar a revisão onde ela é necessária. A planilha traz:
+
+uma aba de conferência, na qual basta colar os códigos de tributação das contas do plano para ver a situação de cada código e a providência sugerida;
+
+o de-para de cada código da versão 1.3.0, com a situação, o código correspondente na versão 1.4.0 e a providência sugerida;
+
+a Tabela 11 da versão 1.4.0.
+
+A planilha não usa macros. As tabelas não substituem a documentação técnica: em caso de inconsistência, prevalece a documentação publicada.
+
+Serviço
+
+A documentação técnica da DeRE e as tabelas de apoio estão disponíveis no Portal do CGIBS e no Portal SPED (RFB):
+
+Portal do CGIBS: https://www.cgibs.gov.br/declaracao-de-regimes-especificos-dere
+
+Portal SPED: https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/manuais-e-documentos-tecnicos
+
+Tabelas de apoio (de-para): arquivo compactado “03 Tabelas de correspondência do codTrib (v 1 3 0 para v 1 4 0)”, na página da DeRE nos dois portais, logo abaixo do Anexo I – Tabelas (versão 1.4.0).

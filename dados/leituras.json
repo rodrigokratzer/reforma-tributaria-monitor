@@ -1612,6 +1612,21 @@
   "status": "lido",
   "tentativas": 1
  },
+ "358473db308de42f": {
+  "anexos": [],
+  "anexos_falhos": [
+   {
+    "erro": "anexo sem texto legivel",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/10151442-03-tabelas-de-correspondencia-do-codtrib-v-1-3-0-para-v-1-4-0.zip"
+   }
+  ],
+  "chars": 4926,
+  "lido_em": "2026-12-10T20:01:40Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "parcial",
+  "tentativas": 1
+ },
  "35df7f90596c6ab7": {
   "chars": 617,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -6241,6 +6256,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "d2fbb999b4b83710": {
+  "chars": 10971,
+  "lido_em": "2026-12-10T20:01:39Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "d41a728bdfd46f21": {
   "chars": 972,
   "lido_em": "2026-10-14T08:02:28Z",
@@ -6401,6 +6423,13 @@
   "chars": 375,
   "lido_em": "2026-11-13T20:02:18Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "d9d44c6c56a0036a": {
+  "chars": 1313,
+  "lido_em": "2026-12-10T20:01:39Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
