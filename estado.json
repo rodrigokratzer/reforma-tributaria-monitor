@@ -12,7 +12,7 @@
    "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
    "data": "2026-12-15",
    "status": "warning",
-   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. A Produção (Beta) recebe os eventos mensais desde 04/12. Revise os códigos de tributação do plano de contas (D-1011) antes de transmitir; o D-1121 só entra em 15/02/2027"
+   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Desde 10/12 a DeRE aceita o plano de contas (D-1011) com os códigos da versão 1.3.0 ou da 1.4.0, sem misturar; quem entregar novembro na 1.3.0 não precisa reenviar (comunicado CGIBS/RFB). O D-1121 só entra em 15/02/2027"
   },
   {
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
@@ -99,6 +99,12 @@
    "situacao": "A ANAC publicou a classificação das rotas (Portaria SAS nº 20.460, DOU 09/12/2026): é regional toda rota no país, salvo as entre aeródromos listados como não regionais. Falta o ato conjunto do Ministro da Fazenda e do CGIBS previsto no art. 284 da LC 214.",
    "prazo": null,
    "status": "warning"
+  },
+  {
+   "item": "Data de descontinuação dos códigos de tributação da versão 1.3.0 da DeRE",
+   "situacao": "CGIBS e Receita informaram em 10/12/2026 que os códigos da 1.3.0 serão descontinuados e que a data será comunicada com antecedência.",
+   "status": "warning",
+   "prazo": null
   }
  ],
  "linha_do_tempo": [
@@ -423,6 +429,11 @@
    "detalhe": "Portaria SAS nº 20.460, de 04/12/2026. Subsidia o ato conjunto MF/CGIBS do art. 284 da LC 214."
   },
   {
+   "data": "2026-12-10",
+   "titulo": "DeRE aceita os códigos de tributação da versão 1.4.0 sem retirar os da 1.3.0",
+   "detalhe": "Comunicado CGIBS/RFB: Produção Restrita e Produção recebem as duas versões da Tabela 11; para migrar, basta um novo D-1011 com início de validade no primeiro período em que os novos códigos forem usados (ex.: 01/12/2026, eventos até 15/01/2027). Tabelas de-para publicadas: 87 dos 759 códigos merecem atenção."
+  },
+  {
    "data": "2026-12-12",
    "titulo": "Energia: vendedores informam o regime de PIS/Cofins de 2026 de cada contrato regulado",
    "detalhe": "10 dias da publicação da REN ANEEL 1.182 (art. 4º). Sem informação, vale a alíquota de 9,25% do não cumulativo, sem ajuste posterior."
@@ -435,7 +446,7 @@
   {
    "data": "2026-12-15",
    "titulo": "DeRE — eventos periódicos mensais",
-   "detalhe": "Primeira entrega, com os dados de novembro/2026 (balancete, aplicações financeiras, títulos de dívida, reabertura e fechamento). Adiada de 15/11 pelo Ato Conjunto RFB/CGIBS nº 7. Pela documentação 1.4.0 (02/12), a Tabela 11 de códigos de tributação foi revista (15 números reaproveitados com outro conteúdo): o plano de contas (D-1011) deve ser revisto antes da entrega; o D-1106 de novembro e dezembro segue no leiaute atual."
+   "detalhe": "Primeira entrega, com os dados de novembro/2026 (balancete, aplicações financeiras, títulos de dívida, reabertura e fechamento). Adiada de 15/11 pelo Ato Conjunto RFB/CGIBS nº 7. Pelo comunicado CGIBS/RFB de 10/12, o plano de contas (D-1011) pode ser entregue com os códigos da Tabela 11 na versão 1.3.0 ou na 1.4.0 (uma só versão por plano); quem usar a 1.3.0 não precisa reenviar os eventos de novembro. O D-1106 de novembro e dezembro segue no leiaute atual."
   },
   {
    "data": "2026-12-15",

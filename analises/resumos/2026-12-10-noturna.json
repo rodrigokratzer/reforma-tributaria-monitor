@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-10",
+ "turno": "noturna",
+ "manchete": "Senado aprova o pacote fiscal: LCI e LCA novas passam a pagar IR a partir de 2027, e o texto volta para a Câmara",
+ "em_30_segundos": [
+  "Investimento: LCI, LCA, CRI e CRA emitidos a partir de 2027 vão pagar 5% de IR. O que você já tem segue isento. O texto ainda volta à Câmara.",
+  "INSS: a PEC aprovada no Senado deixa o INSS não pagar atrasados de ação já ganha na Justiça. Falta a Câmara votar.",
+  "Gasolina e etanol seguem sem imposto federal até 31 de dezembro.",
+  "Salário mínimo de 2027 deve ir a cerca de R$ 1.744; a conta final sai nesta sexta.",
+  "Reforma: quem entrega a DeRE pode mandar novembro com a tabela de códigos antiga ou a nova."
+ ],
+ "noticias": [
+  {
+   "chave": "d10426e8d7e71b55",
+   "tema": "pessoas",
+   "titulo": "Senado aprova taxação de big techs, bancos e títulos de renda fixa; texto volta à Câmara",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/senado-aprova-projeto-taxacao-big-techs-bancos-lci-lca/",
+   "publicado_em": "2026-12-10T16:36:30-03:00",
+   "linha": "LCI, LCA, CRI e CRA emitidos a partir de 2027 passam a pagar 5% de IR na fonte; quem já tem esses títulos segue isento.",
+   "trecho": "A cobrança será aplicada apenas aos títulos emitidos e integralizados a partir de 1º de janeiro de 2027. Os investimentos emitidos e integralizados até o fim de 2026 permanecerão isentos.",
+   "por_que_importa": "Muda a conta de quem investe em renda fixa 'isenta': o título comprado até 31/12/2026 continua sem IR; o emitido a partir de 2027 perde parte da vantagem sobre o CDB. O Senado mudou o texto (inclusive a Cide de 5% sobre big techs, que pode cair para 1,25%), então ele volta para a Câmara antes da sanção.",
+   "origem": "rss",
+   "ideia_post": "Vale correr para comprar LCI e LCA ainda em 2026? Explicar a regra de transição: o que já está na carteira não muda."
+  },
+  {
+   "chave": "4f1c6f2606ca8212",
+   "tema": "pessoas",
+   "titulo": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
+   "publicado_em": "2026-12-10T14:54:00-03:00",
+   "linha": "A PEC aprovada pelo Senado abre caminho para o INSS não pagar atrasados de ação já ganha na Justiça; falta a Câmara votar.",
+   "trecho": "A PEC (proposta de emenda à Constituição) do ajuste fiscal aprovada pelo Senado na manhã desta quinta-feira (10) prevê que o INSS (Instituto Nacional do Seguro Social) pode deixar de pagar precatórios ou RPVs (Requisições de Pequeno Valor) mesmo após o segurado ganhar ação na Justiça com trânsito em julgado, ou seja, sem possibilidade de recursos.",
+   "por_que_importa": "Atinge aposentados e segurados que esperam dinheiro de processo contra o INSS (precatório ou RPV). Ainda é proposta: o texto precisa passar pela Câmara.",
+   "origem": "rss",
+   "ideia_post": "Ganhei a ação contra o INSS: ainda vou receber? O que a PEC diz e o que ainda falta para virar regra."
+  },
+  {
+   "chave": "1a76dcd7a60682c6",
+   "tema": "pessoas",
+   "titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/governo-prorroga-isencao-tributos-federais-gasolina/",
+   "publicado_em": "2026-12-10T08:00:08-03:00",
+   "linha": "O imposto federal zerado na gasolina e no etanol continua até 31/12, segurando o preço na bomba neste fim de ano.",
+   "trecho": "Com a suspensão da cobrança de PIS/Cofins e da Cide sobre a gasolina, o governo abre mão de R$ 0,89 por litro do combustível.",
+   "por_que_importa": "Quem abastece não vê alta de imposto federal até o fim de dezembro (Decreto 13.200). O decreto também prorroga a desoneração do etanol hidratado; a dúvida é o que acontece em janeiro.",
+   "origem": "rss",
+   "ideia_post": "Gasolina sem imposto federal até 31/12: e em janeiro? Gancho para falar de planejamento de gasto com combustível de quem trabalha com carro ou moto."
+  },
+  {
+   "chave": "f646130a87db63a8",
+   "tema": "pessoas",
+   "titulo": "Salário mínimo de 2027 terá cálculo final conhecido nesta sexta-feira; veja valor previsto e histórico",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/10/salario-minimo-em-2027-tera-calculo-final-conhecido-nesta-sexta-feira-veja-valor-previsto-e-historico.ghtml",
+   "publicado_em": "2026-12-10T14:32:32-03:00",
+   "linha": "O mínimo deve passar de R$ 1.621 para cerca de R$ 1.744 em 2027; o cálculo sai na sexta (11), com o INPC de novembro.",
+   "trecho": "Hoje em R$ 1.621, o salário mínimo deve subir para R$ 1.744 em 2027. A estimativa de um valor R$ 123 maior leva em conta um aumento real de 2,5% e a inflação de 4,93% prevista nos documentos do Orçamento.",
+   "por_que_importa": "Vale para quem ganha o mínimo, para aposentados e benefícios atrelados a ele, a partir de 1º/01/2027. O valor oficial sai por decreto até o fim de dezembro; R$ 1.744 ainda é estimativa.",
+   "origem": "rss",
+   "ideia_post": "Quanto vai ser o salário mínimo de 2027 e quem é afetado — inclusive o MEI, que tem o DAS calculado sobre o mínimo."
+  },
+  {
+   "chave": "358473db308de42f",
+   "tema": "reforma",
+   "titulo": "DeRE passa a aceitar os códigos de tributação da versão 1.4.0 sem retirar os da 1.3.0",
+   "fonte": "CGIBS / Receita Federal",
+   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+   "publicado_em": "2026-12-10",
+   "linha": "Quem entrega a DeRE (bancos, seguradoras e outros regimes específicos) pode mandar novembro até 15/12 com o plano de contas antigo ou o novo.",
+   "trecho": "Os códigos da versão 1.4.0 foram acrescentados sem a retirada dos códigos da versão 1.3.0. Assim, os eventos relativos a novembro de 2026, com entrega até 15/12/2026, podem ser transmitidos com o Plano Geral de Contas Comentado (D-1011) em qualquer das duas versões:",
+   "por_que_importa": "Tira a pressa de migrar a tabela de códigos antes do primeiro prazo mensal, em 15/12. Quem entregar com a versão antiga não precisa reenviar; a data em que ela deixa de valer ainda vai ser anunciada.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "d51535f26f0be5d2",
+   "tema": "pessoas",
+   "titulo": "INSS permite perícias médicas domiciliar e hospitalar para segurados com dificuldades de locomoção",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/10/inss-permite-percias-mdicas-domiciliar-e-hospitalar-para-segurados-com-dificuldades-de-locomoo.ghtml",
+   "publicado_em": "2026-12-10T12:07:01-03:00",
+   "linha": "Segurado do INSS com dificuldade de locomoção pode fazer a perícia em casa ou no hospital, sem ir à agência.",
+   "trecho": "Segurados do Instituto Nacional do Seguro Social (INSS) que tenham dificuldades de locomoção poderão realizar perícias médicas externas, nas modalidades domiciliar e hospitalar.",
+   "por_que_importa": "Ajuda quem está acamado ou internado a não perder auxílio ou benefício por não conseguir ir à perícia. A regra está em portaria publicada no DOU em 9/12.",
+   "origem": "rss",
+   "ideia_post": "Seu pai ou sua mãe não consegue ir à agência do INSS? Agora a perícia pode ir até ele."
+  },
+  {
+   "chave": "4390c74be902acdc",
+   "tema": "empreendedor",
+   "titulo": "Plataformas on-line criticam Cide digital e alertam para repasse ao consumidor; Mercado Livre mobiliza lojistas",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/10/plataformas-on-line-criticam-cide-digital-e-alertam-para-repasse-ao-consumidor-mercado-livre-mobiliza-lojistas.ghtml",
+   "publicado_em": "2026-12-10T11:33:34-03:00",
+   "linha": "Marketplaces entraram na lista da nova Cide sobre big techs, e as plataformas falam em repassar o custo a lojistas e consumidores.",
+   "trecho": "Plataformas de comércio eletrônico manifestaram grande preocupação com a inclusão de marketplaces entre as atividades tributadas pela Contribuição de Intervenção no Domínio Econômico (Cide) digital, proposta no projeto de lei 6.155/26, e já se movimentam para tentar reverter a medida por meio de pressões dentro e fora da cadeia do setor.",
+   "por_que_importa": "Quem vende por marketplace pode ver comissões e tarifas subirem se a Cide for mantida para essas plataformas. O projeto voltou à Câmara depois das mudanças do Senado.",
+   "origem": "rss",
+   "ideia_post": "Vendo no marketplace: a taxa das big techs vai cair no meu bolso? O que já está decidido e o que ainda pode mudar."
+  },
+  {
+   "chave": "78d2df57e2bcd653",
+   "tema": "pessoas",
+   "titulo": "Prato feito fica 6% mais caro em um ano na cidade de SP, diz Procon",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/prato-feito-fica-6-mais-caro-em-um-ano-na-cidade-de-sp-diz-procon.shtml",
+   "publicado_em": "2026-12-10T15:18:00-03:00",
+   "linha": "O PF em São Paulo subiu 6% em um ano, para R$ 40,55, acima da inflação do período.",
+   "trecho": "O preço médio do prato feito na cidade de São Paulo subiu 6% em 12 meses e chegou a R$ 40,55 em outubro de 2026, ante R$ 38,26 no mesmo mês do ano anterior. A alta superou a inflação acumulada no período, de 4,52%, medida pelo INPC (Índice Nacional de Preços ao Consumidor), do IBGE (Instituto Brasileiro de Geografia e Estatística).",
+   "por_que_importa": "Pesa no almoço de quem trabalha fora e mostra a pressão de custo nos restaurantes, que repassaram mais que a inflação.",
+   "origem": "rss",
+   "ideia_post": "Quanto custa almoçar fora por mês? Comparar marmita e PF, e o lado do dono do restaurante que repassa o custo."
+  },
+  {
+   "chave": "c16369143700235b",
+   "tema": "empreendedor",
+   "titulo": "Cade abre investigação contra iFood por suspeitas de venda casada e restrição à concorrência",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/cade-abre-investigacao-contra-ifood-por-suspeitas-de-venda-casada-e-restricao-a-concorrencia.shtml",
+   "publicado_em": "2026-12-10T12:30:00-03:00",
+   "linha": "O Cade investiga se o iFood amarra restaurantes com venda casada e práticas que travam a concorrência no delivery.",
+   "trecho": "A Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica) abriu um inquérito contra o iFood para investigar suspeitas de venda casada e outras práticas que poderiam restringir a concorrência no mercado de delivery de refeições.",
+   "por_que_importa": "Interessa ao dono de restaurante que depende do app: o resultado pode mudar as condições de contrato e exclusividade. Por enquanto é só investigação; o iFood nega irregularidades.",
+   "origem": "rss",
+   "ideia_post": "Dono de restaurante: você é obrigado a aceitar tudo que o app de delivery impõe? O que o Cade está olhando."
+  }
+ ],
+ "lidas": 240
+}

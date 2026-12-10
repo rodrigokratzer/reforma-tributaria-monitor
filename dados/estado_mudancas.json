@@ -1,5 +1,33 @@
 [
  {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "DeRE 15/12: plano de contas pode ir com códigos da versão 1.3.0 ou 1.4.0; quem entregar novembro na 1.3.0 não reenvia (comunicado CGIBS/RFB de 10/12)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+  "em": "2026-12-10-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "Marco da DeRE de 15/12 atualizado: revisão do plano de contas pela 1.4.0 deixou de ser condição para a entrega de novembro",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+  "em": "2026-12-10-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "10/12: DeRE passa a aceitar os códigos da versão 1.4.0 junto com os da 1.3.0 (comunicado CGIBS/RFB)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+  "em": "2026-12-10-noturna"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "incluido",
+  "descricao": "Nova pendência: data em que os códigos da versão 1.3.0 da DeRE deixam de ser aceitos (será comunicada pelo CGIBS/RFB)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+  "em": "2026-12-10-noturna"
+ },
+ {
   "secao": "pendencias",
   "tipo": "alterado",
   "descricao": "Alíquota de referência da CBS: Senado aprovou 10,5% para 2027 (PRS 76/2026), abaixo dos 11,3% do TCU; falta promulgar",
