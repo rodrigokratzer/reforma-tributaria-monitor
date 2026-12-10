@@ -1,0 +1,128 @@
+{
+ "data": "2026-12-10",
+ "turno": "matinal",
+ "manchete": "Senado aprova 10,5% para a CBS, o imposto federal novo sobre o consumo que começa em 2027; o texto vai à promulgação",
+ "em_30_segundos": [
+  "Imposto novo: o Senado aprovou 10,5% para a CBS em 2027, abaixo dos 11,3% calculados pelo TCU. Agora só falta promulgar.",
+  "Juros: o Banco Central manteve a Selic em 13,75% ao ano. Crédito e cartão seguem caros na virada do ano.",
+  "A Câmara aprovou cobrar 5% das big techs e IR de títulos hoje isentos, como LCI e LCA. O texto ainda passa pelo Senado.",
+  "Bolsa Família de dezembro cai hoje para todos, sem depender do final do NIS.",
+  "Aposentados do INSS acima do mínimo podem ter 5,36% de reajuste em 2027, pela previsão da Fazenda."
+ ],
+ "noticias": [
+  {
+   "chave": "3db0effa4ab3a426",
+   "tema": "reforma",
+   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "publicado_em": "2026-12-09T20:48:00-03:00",
+   "linha": "O plenário do Senado fixou em 10,5% a alíquota de referência da CBS, o tributo federal que substitui PIS e Cofins, para 2027.",
+   "trecho": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional.",
+   "por_que_importa": "É o percentual que vai aparecer na nota fiscal a partir de janeiro, menor que os 11,3% calculados pelo TCU. Pela Agência Senado (PRS 76/2026), descontado 0,1 ponto do IBS, a alíquota-padrão da CBS em 2027 fica em 10,4%. A matéria diz que a alíquota vale só para 2027; para 2028, o número será recalculado com a arrecadação do primeiro ano.",
+   "ideia_post": "\"Quanto de imposto vai ter no meu preço em janeiro?\" Explicar a diferença entre a alíquota de referência de 10,5% e o que cada setor de fato paga (cesta básica com zero, alguns serviços com redução).",
+   "origem": "rss"
+  },
+  {
+   "chave": "09515ec451019c77",
+   "tema": "pessoas",
+   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+   "publicado_em": "2026-12-09T18:57:00-03:00",
+   "linha": "O Banco Central deixou a Selic em 13,75% ao ano na última reunião de 2026, sem sinal de corte.",
+   "trecho": "Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida.",
+   "por_que_importa": "Empréstimo, cartão parcelado e capital de giro continuam caros pelo menos até a próxima reunião, em 2027. Para quem tem dinheiro aplicado em renda fixa, o rendimento segue alto.",
+   "ideia_post": "\"A Selic parou de cair: vale a pena pegar empréstimo agora ou esperar?\" Um reel sobre como o juro alto pesa no capital de giro do pequeno negócio.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d979a50fde37b0ed",
+   "tema": "pessoas",
+   "titulo": "Câmara aprova Cide de 5% sobre big techs e IR para títulos antes isentos",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/09/cmara-aprova-cide-de-5-pontos-percentuais-sobre-big-techs-e-ir-para-ttulos-antes-isentos.ghtml",
+   "publicado_em": "2026-12-09T22:38:36-03:00",
+   "linha": "A Câmara aprovou o projeto do ajuste fiscal com contribuição de 5% sobre o faturamento das big techs e Imposto de Renda sobre investimentos hoje isentos, como LCI e LCA.",
+   "trecho": "Em acordo com o governo, a Câmara dos Deputados aprovou nesta quarta-feira (9) o projeto de lei (PL) que integra o pacote fiscal do Executivo e prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs. Foram 361 votos a favor e 122 contrários.",
+   "por_que_importa": "Entidades de transporte por aplicativo e delivery dizem que a cobrança tende a ser repassada ao preço do serviço (Folha). Na versão do relator, LCI e LCA novas teriam 5% de IR retido na fonte, e os títulos emitidos até 31/12/2026 manteriam a isenção (Exame). O texto ainda vai ao Senado.",
+   "ideia_post": "\"Minha LCI vai pagar imposto?\" Explicar que o que já foi comprado até o fim de 2026 fica como está, pela proposta, e o que muda para quem investir depois.",
+   "origem": "rss"
+  },
+  {
+   "chave": "bf910ef26de6d9fa",
+   "tema": "pessoas",
+   "titulo": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+   "publicado_em": "2026-12-10T00:00:01-03:00",
+   "linha": "Todos os beneficiários do Bolsa Família recebem a parcela de dezembro hoje, de uma vez só.",
+   "trecho": "A Caixa Econômica Federal realiza todos os pagamentos do Bolsa Família referentes a dezembro de 2026 nesta quinta-feira (10), independentemente do final do Número de Identificação Social (NIS).",
+   "por_que_importa": "Normalmente o pagamento é escalonado pelo final do NIS; em dezembro sai tudo no mesmo dia, 10/12.",
+   "origem": "rss"
+  },
+  {
+   "chave": "c7bd413c8932e334",
+   "tema": "pessoas",
+   "titulo": "Aposentadorias do INSS podem subir 5,36% e ampliar teto para R$ 8.930 em 2027",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/aposentadorias-do-inss-podem-subir-536-e-ampliar-teto-para-r-8930-em-2027.shtml",
+   "publicado_em": "2026-12-10T04:00:00-03:00",
+   "linha": "Quem ganha acima do salário mínimo no INSS pode ter 5,36% de reajuste em 2027, se a previsão de inflação da Fazenda se confirmar.",
+   "trecho": "As aposentadorias do INSS (Instituto Nacional do Seguro Social) e demais benefícios acima do salário mínimo podem ter reajuste de 5,36% em 2027 caso a previsão de inflação feita pelo Ministério da Fazenda se confirme. Com isso, o teto da Previdência Social subiria dos atuais 8.475,55 para R$ 8.929,84.",
+   "por_que_importa": "É estimativa: o número final depende da inflação oficial do ano. O teto maior também muda o desconto máximo de quem contribui.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f9dd870dca46e5c0",
+   "tema": "reforma",
+   "titulo": "Reforma tributária: incorporadoras pedem mais 90 dias para adaptação à CBS",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-incorporadoras-pedem-mais-90-dias-para-adaptacao-a-cbs/",
+   "publicado_em": "2026-12-10T05:00:00-03:00",
+   "linha": "As incorporadoras dizem que os sistemas não estão prontos para calcular a CBS e pedem pelo menos 90 dias a mais.",
+   "trecho": "Sistemas ainda não estão preparados para calcular os novos tributos, segundo a Abrainc, que volta a se reunir com a Receita Federal nesta quinta-feira (10)",
+   "por_que_importa": "Mostra que até setores grandes estão atrasados a três semanas da virada. Segundo a matéria, das 66 propostas que o setor levou à Receita, 16 foram atendidas integral ou parcialmente. Por ora, nenhum prazo foi adiado.",
+   "ideia_post": "\"Se até as construtoras não estão prontas, e o meu sistema?\" Checklist rápido para o pequeno negócio conferir com o contador e o fornecedor do emissor de nota.",
+   "origem": "rss"
+  },
+  {
+   "chave": "4e858a08f7c88326",
+   "tema": "pessoas",
+   "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+   "publicado_em": "2026-12-09T15:50:13-03:00",
+   "linha": "Quem trabalhou com carteira assinada em 2025 recebe o abono entre 15 de fevereiro e 16 de agosto de 2027.",
+   "trecho": "Os pagamentos começam em 15 de fevereiro e seguem até 16 agosto, conforme calendário divulgado nesta quarta-feira (9) pelo Ministério do Trabalho e Emprego (MTE).",
+   "por_que_importa": "O benefício é de até um salário mínimo. Pelo Valor, para 2027 vale quem ganhou até dois salários mínimos no ano-base 2025, e o critério cai gradualmente até 1,5 salário mínimo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "c2733c2cada3d06c",
+   "tema": "empreendedor",
+   "titulo": "STJ veda créditos de PIS e Cofins sobre produtos com alíquota zero",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/09/stj-veda-crditos-de-piscofins-para-produtos-com-alquota-zero.ghtml",
+   "publicado_em": "2026-12-09T16:21:11-03:00",
+   "linha": "O STJ decidiu que a empresa não pode tomar crédito de PIS e Cofins sobre o que comprou com alíquota zero.",
+   "trecho": "A 1ª Seção do Superior Tribunal de Justiça (STJ) vedou às empresas a tomada de créditos de PIS e Cofins sobre produtos adquiridos com alíquota zero, por ausência de previsão legal. A decisão diferenciou esse regime da isenção fiscal, no qual é possível o creditamento.",
+   "por_que_importa": "Atinge empresas do lucro real que contavam com esse crédito, inclusive para fechar o saldo antes da troca de PIS/Cofins pela CBS em 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "15800e040f559fd8",
+   "tema": "pessoas",
+   "titulo": "Endividamento das famílias volta a subir, mas inadimplência cai ao menor nível desde abril de 2025",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/09/inadimplencia-pesquisa-endividamento-cnc.ghtml",
+   "publicado_em": "2026-12-09T10:32:46-03:00",
+   "linha": "81,8% das famílias têm alguma dívida, mas a parcela com conta atrasada caiu para 29,2%.",
+   "trecho": "Apesar do avanço do endividamento, a inadimplência recuou para 29,2%, o menor patamar desde abril de 2025, quando o indicador estava em 29,1%, segundo levantamento divulgado nesta quarta-feira (9) pela Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC).",
+   "por_que_importa": "Com Selic em 13,75% e Natal chegando, a dívida no cartão e no crediário pesa mais. Para o lojista, é sinal de cliente comprometido, mas pagando em dia.",
+   "ideia_post": "\"Vou parcelar o presente de Natal?\" Reel sobre o custo do parcelamento com juro alto.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 250
+}

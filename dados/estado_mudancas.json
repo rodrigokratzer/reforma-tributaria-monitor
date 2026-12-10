@@ -1,6 +1,13 @@
 [
  {
   "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Alíquota de referência da CBS: Senado aprovou 10,5% para 2027 (PRS 76/2026), abaixo dos 11,3% do TCU; falta promulgar",
+  "fonte": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+  "em": "2026-12-10-matinal"
+ },
+ {
+  "secao": "pendencias",
   "tipo": "incluido",
   "descricao": "Nova pendência: ato conjunto MF/CGIBS que define as rotas aéreas regionais com redução de 40% do IBS/CBS; a ANAC já publicou a classificação (Portaria 20.460)",
   "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153",
