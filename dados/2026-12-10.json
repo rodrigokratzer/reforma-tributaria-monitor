@@ -1,0 +1,1016 @@
+{
+ "data": "2026-12-10",
+ "fontes": [
+  {
+   "fonte": "CGIBS - Noticias",
+   "url": "https://www.cgibs.gov.br/noticias",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 10,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+     "url": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+     "url": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+     "url": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+     "url": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+     "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
+     "url": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+     "url": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país",
+     "url": "https://www.cgibs.gov.br/cgibs-participa-do-congresso-de-direito-tributario-do-codecon-sp",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
+     "url": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "CGIBS - Resolucoes",
+   "url": "https://www.cgibs.gov.br/resolucoes",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 25,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 1, DE 23 DE FEVEREIRO de 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202602/27102250-resoluc-a-o-csibs-n-1-de-23-de-fevereiro-de-2026-assinatura.pdf",
+     "data": "2026-02-23",
+     "pasta_arquivo": "2026-02",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 2, DE 10 DE MARÇO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202603/11173106-resolucao-cgibs-n-2-de-10-de-marco-de-2026-regimento-eleitoral.pdf",
+     "data": "2026-03-10",
+     "pasta_arquivo": "2026-03",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 3, DE 10 DE MARÇO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202603/11173011-resolucao-cgibs-n-3-de-10-de-marco-de-2026-altera-resolucao-n-1.pdf",
+     "data": "2026-03-10",
+     "pasta_arquivo": "2026-03",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 4, DE 8 DE ABRIL DE 2026 - Regimento Interno Procedimental",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202604/13174441-resolucao-cgibs-n-4-de-8-de-abril-de-2026-regimento-interno-procedimental.pdf",
+     "data": "2026-04-08",
+     "pasta_arquivo": "2026-04",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 5, DE 30 DE ABRIL DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30221158-resolucao-cgibs-n-5-de-30-de-abril-de-2026.pdf",
+     "data": "2026-04-30",
+     "pasta_arquivo": "2026-04",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 6, DE 30 DE ABRIL DE 2026 - Regulamento do IBS",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf",
+     "data": "2026-04-30",
+     "pasta_arquivo": "2026-04",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 7, DE 18 DE MAIO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/15121804-19123917-2026-05-18-min-resoluc-ao-diretrizes-orc-amento-cg-ct-tes-alterada-versa-o3-2-l.pdf",
+     "data": "2026-05-18",
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 8, DE 26 DE MAIO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202605/26184150-resolucao-cgibs-n-8-de-2026-3.pdf",
+     "data": "2026-05-26",
+     "pasta_arquivo": "2026-05",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 9, DE 10 DE JUNHO DE 2026 - Altera o Regimento Procedimental",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/17170454-resolucao-cgibs-n-9-de-10-de-junho-de-2026-altera-o-regimento-procedimental-1.pdf",
+     "data": "2026-06-10",
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 10, DE 29 DE JUNHO DE 2026 - Proposta Orçamentária 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/01163740-resolucao-cgibs-n-10-de-29-de-junho-de-2026-proposta-orcamentaria-2026.pdf",
+     "data": "2026-06-29",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 11, DE 30 DE JUNHO DE 2026 - Adoção do Marco Regulatório de Licitações",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/01163901-resolucao-cgibs-n-11-de-30-de-junho-de-2026-adocao-do-marco-regulatorio-de-licitacoes.pdf",
+     "data": "2026-06-30",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS N 12, DE 17 DE JULHO DE 2026 - Diretrizes para Elaboração do Orçamento do CGIBS 2027",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/20110450-resolucao-cgibs-n-12-de-17-de-julho-de-2026-diretrizes-para-elaboracao-do-orcamento-do-cgibs-2027.pdf",
+     "data": "2026-07-17",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 13, DE 22 DE JULHO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/22121010-resolucao-cgibs-n-13-de-22-de-julho-de-2026.pdf",
+     "data": "2026-07-22",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 14, DE 29 DE JULHO DE 2026 - Proposta Percentual IBS CGIBS 2027",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31144942-resoluc-ao-cgibs-n-14-de-29-de-julho-de-2026-proposta-percentual-ibs-cgibs-2027.pdf",
+     "data": "2026-07-29",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 15, DE 29 DE JULHO DE 2026 - Proposta Orçamentária CGIBS 2027",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31145053-resoluc-ao-cgibs-n-15-de-29-de-julho-de-2026-proposta-orc-amenta-ria-cgibs-2027.pdf",
+     "data": "2026-07-29",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 16, DE 29 DE JULHO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/29175824-doc-20260729-wa0035-260729-175811.pdf",
+     "data": "2026-07-29",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 17, DE 30 DE JULHO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/30184100-doc-20260730-wa0034-260730-183903.pdf",
+     "data": "2026-07-30",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS No 18, DE 15 DE SETEMBRO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202609/15150334-resolucao-cgibs-ampliacao-da-forca-de-trabalho.pdf",
+     "data": "2026-09-15",
+     "pasta_arquivo": "2026-09",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 19, DE 12 DE NOVEMBRO DE 2026 (.pdf 481,30 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/12101846-resolucao-cgibs-n-19-de-12-de-novembro-de-2026.pdf",
+     "data": "2026-11-12",
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 20, DE 17 DE NOVEMBRO DE 2026 (.pdf 518,67 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/17165820-resoluc-a-o-cgibs-n-20-de-17-de-novembro-de-2026.pdf",
+     "data": "2026-11-17",
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao 21 2026 CGIBS Comissao de Etica (.pdf 814,32 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao 22 2026 CGIBS Alterações Orçamentárias v2 (.pdf 531,23 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao CGIBS n 23 2026 (.pdf 589,21 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao CGIBS n 24 2026 (.pdf 502,80 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "CGIBS - Atos Conjuntos",
+   "url": "https://www.cgibs.gov.br/atos-conjuntos",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 11,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "ATO CONJUNTO RFB CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 (.pdf 160,22 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
+     "data": "2025-12-22",
+     "pasta_arquivo": "2026-09",
+     "alerta": "data declarada (2025-12-22) esta 9 meses antes da publicacao do arquivo (2026-09); provavel erro de cadastro na fonte — conferir o texto oficial antes de reportar"
+    },
+    {
+     "titulo": "Ato Conjunto RFB e CIBS %2827 05%29 assinado (.pdf 715,87 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto nro 3 DeRE (.pdf 887,74 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "20260730 16h30 ATO CONJUNTO RFB CGIBS NA%C2%BA 4 260731 090909 (.pdf 846,91 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS n%C2%BA 5 2026 Regulamenta o Programa Nacional de Conformidade Tributaria docx assinado (.pdf 369,59 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "ADE RFB CGIBS N 6 (.pdf 854,51 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto 7 RFB CGIBS Alteração Ato 4 (.pdf 352,12 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto n 8 2026 Dispensa CNPJ PF 2028 e TAC assinado (1) (.pdf 224,72 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 9 (01 12)docx (.pdf 386,03 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 10 (4 12) DOU 261208 111217 (.pdf 340,46 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "CGIBS - Atos Tecnicos Conj.",
+   "url": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 12,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "AM Ato Tecnico Conjunto RFB e CGIBS Ratificacao NTs DFEs Revisao assinado (.pdf 505,12 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/01153321-am-ato-tecnico-conjunto-rfb-e-cgibs-ratificacao-nts-dfes-revisao-assinado.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "20260821 Ato Tecnico Conjunto n 2 assinado CGIBS (.pdf 1,83 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/24185346-20260821-ato-tecnico-conjunto-n-2-assinado-cgibs.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Tecnico Conjunto n 3 DeRE (.pdf 877,73 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202609/04223716-ato-tecnico-conjunto-n-3-dere.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-09",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Tecnico Conjunto 5 RFB CGIBS assinado assinado (.pdf 462,39 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-09",
+     "alerta": null
+    },
+    {
+     "titulo": "DERE ATC RFB SUFIS CGIBS DIRETORIA EXECUTIVA Nº 6, DE 28 DE SETEMBRO DE 2026 (.pdf 874,12 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120219-dere-atc-rfb-sufis-cgibs-diretoria-executiva-n-6-de-28-de-setembro-de-2026.pdf",
+     "data": "2026-09-28",
+     "pasta_arquivo": "2026-10",
+     "alerta": null
+    },
+    {
+     "titulo": "NFSe e NFSeVia ATC RFB SUFIS CGIBS DIRETORIA EXECUTIVA Nº 7, DE 28 DE SETEMBRO DE 2026 (.pdf 878,25 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120218-nfse-e-nfsevia-atc-rfb-sufis-cgibs-diretoria-executiva-n-7-de-28-de-setembro-de-2026.pdf",
+     "data": "2026-09-28",
+     "pasta_arquivo": "2026-10",
+     "alerta": null
+    },
+    {
+     "titulo": "NFe NFC CTe notas faturas e demais ATC RFB SUFIS CGIBS DIRETORIA EXECUTIVA Nº 8, DE 29 DE SETEMBRO DE 2026 (.pdf 881,30 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120217-nfe-nfc-cte-notas-faturas-e-demais-atc-rfb-sufis-cgibs-diretoria-executiva-n-8-de-29-de-setembro-de-2026.pdf",
+     "data": "2026-09-29",
+     "pasta_arquivo": "2026-10",
+     "alerta": null
+    },
+    {
+     "titulo": "20261019 ATC RFB CGIBS NBA 9 2026 assinado 29 as 261026 090221 (.pdf 516,89 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202610/26090508-20261019-atc-rfb-cgibs-nba-9-2026-assinado-29-as-261026-090221.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-10",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Tecnico Conjunto 13 2026 DFes NFSe DERE (.pdf 949,27 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Acesse as NTS do Ato Tecnico Conjunto 13 2026 CGIBS RFB DFes NFSe (.zip 8,91 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/03140428-acesse-as-nts-do-ato-tecnico-conjunto-13-2026-cgibs-rfb-dfes-nfse.zip",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Acesse as NTS do Ato Tecnico Conjunto 14 2026 CGIBS (.zip 5,91 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "CGIBS - Portarias",
+   "url": "https://www.cgibs.gov.br/portarias",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 15,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 1 2026 (.pdf 587,21 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202605/18155850-portaria-cgibs-n-1-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-05",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 2 2026 (.pdf 550,86 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/08135751-portaria-cgibs-n-2-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 3 2026 (.pdf 640,56 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/09172813-portaria-cgibs-n-3-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 4 2026 (.pdf 549,92 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/29131357-portaria-cgibs-n-4-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS n 5 de 2026 Eleição e Posse do DIREX (.pdf 829,23 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/07125402-portaria-cgibs-n-5-de-2026-eleicao-e-posse-do-direx.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "2026 07 10 PORTARIA Equipe e Informações Orçamento CGIBS 2027 L v2 (.pdf 401,53 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/13154419-2026-07-10-portaria-equipe-e-informacoes-orcamento-cgibs-2027-l-v2.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 7 2026 (.pdf 610,68 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/14171015-portaria-cgibs-n-7-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 8 2026 Eleição e a posse dos diretores da Diretoria Executiva, do Corregedor Geral e do Auditor Inter (.pdf 575,67 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/17191458-portaria-cgibs-n-8-2026-eleicao-e-a-posse-dos-diretores-da-diretoria-executiva-do-corregedor-geral-e-do-auditor-interno-geral.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 9 2026 Eleição e a posse da Segunda Vice Presidente do Conselho Superior CGIBS (.pdf 329,50 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/17191457-portaria-cgibs-n-9-2026-eleicao-e-a-posse-da-segunda-vice-presidente-do-conselho-superior-cgibs.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 10 2026 (.pdf 502,00 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/28152155-minuta-portaria-cgibs-n-10-2026-acordos-de-adesao-28-08.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-08",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 11 2026 (.pdf 602,40 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202610/05150102-portaria-cgibs-n-11-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-10",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 12 2026 (.pdf 338,44 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/05150204-portaria-cgibs-n-12-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria CGIBS nº 13 2026 (.pdf 641,94 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-11",
+     "alerta": null
+    },
+    {
+     "titulo": "Portaria 14 2026 SIGEF (.pdf 735,06 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174345-portaria-14-2026-sigef.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "RFB - Noticias 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 5,
+   "itens": [
+    {
+     "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "RFB - Reforma do Consumo",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/noticias",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 21,
+   "itens": [
+    {
+     "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaque de CBS/IBS em documentos fiscais",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "RFB e CGIBS alinham próximos passos da implementação da Reforma e reforçam compromisso com a conformidade tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-e-reforcam-compromisso-com-a-conformidade-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "A Receita Federal divulga a atualização dos números referentes às solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Reforma Tributária: Atualização do Ambiente Beta da DeRE",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/reforma-tributaria-atualizacao-do-ambiente-beta-da-dere",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal libera acesso às novas APIs de apuração da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-libera-acesso-as-novas-apis-de-apuracao-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Mais de 1 milhão de contribuintes já optaram pelo regime regular do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e CGIBS discutem ampliação do prazo de opção pelo regime específico da CBS e do IBS para as cooperativas até 30 de novembro",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "A Receita Federal divulga a atualização dos números referentes às solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Reforma tributária: 86% dos documentos fiscais de empresas obrigadas já trazem destaque da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/reforma-tributaria-86-dos-documentos-fiscais-de-empresas-obrigadas-ja-trazem-destaque-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal atualiza o balanço de solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-2",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal publica versão.1.3.0 da documentação técnica da DeRE",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-publica-versao-1-3-0-da-documentacao-tecnica-da-dere",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal atualiza o balanço de solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal atualiza o balanço de solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-1",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "Portal DF-e SVRS - Noticias",
+   "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias",
+   "metodo": "http",
+   "http_status": 200,
+   "erro": null,
+   "erro_browser": null,
+   "total": 11,
+   "itens": [
+    {
+     "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#3005",
+     "data": "2026-08-31",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2981",
+     "data": "2026-07-06",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Publicação da versão 1.50 da NT 2025.001 da NFe/NFCe",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2979",
+     "data": "2026-06-02",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "CGIBS Publica Regulamento do Imposto sobre Bens e Serviços",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2976",
+     "data": "2026-04-30",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "CGIBS e Receita Federal publicam documentação técnica oficial da Declaração de Regimes Específicos (DeRE)",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2967",
+     "data": "2025-12-12",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor do IBS e Receita Federal divulgam orientações sobre a entrada em vigor da CBS e do IBS em 1º de janeiro de 2026",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2966",
+     "data": "2025-12-02",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comitê Gestor lança cartilha para orientar a emissão da Nota Fiscal Eletrônica do IBS",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2965",
+     "data": "2025-11-14",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Novidade: Disponibilizada a nova interface da Conformidade Fácil para NFe e NFCe",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2961",
+     "data": "2025-11-05",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Conformidade Fácil - Validador RTC",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2948",
+     "data": "2025-07-04",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Implantação das Notas Técnicas Reforma Tributária",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2947",
+     "data": "2025-07-01",
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Consulta Tabelas CST, cClass e Credito Presumido para Reforma Tributária",
+     "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Noticias#2946",
+     "data": "2025-06-16",
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "Portal NF-e - Informes/NTs",
+   "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false",
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro_browser": null,
+   "total": 0,
+   "itens": []
+  },
+  {
+   "fonte": "Portal NF-e - Atos RFB/CGIBS",
+   "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ECxaPvwFHQE=",
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro_browser": null,
+   "total": 0,
+   "itens": []
+  },
+  {
+   "fonte": "Portal NF-e - Atos Tecnicos RFB/CGIBS",
+   "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXHrw4cadF8=",
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro_browser": null,
+   "total": 0,
+   "itens": []
+  },
+  {
+   "fonte": "Portal NF-e - Notas Tecnicas",
+   "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro_browser": null,
+   "total": 0,
+   "itens": []
+  },
+  {
+   "fonte": "Portal NF-e - Informes Tecnicos",
+   "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=",
+   "metodo": null,
+   "http_status": null,
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro_browser": null,
+   "total": 0,
+   "itens": []
+  },
+  {
+   "fonte": "CGIBS - Regulamentos",
+   "url": "https://www.cgibs.gov.br/regulamentos",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 6,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Res CGIBS N 6, 30 abr 2026 Regulamenta o IBS (.pdf 2,76 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-04",
+     "alerta": null
+    },
+    {
+     "titulo": "SEI MGI 60959979 Portaria Conjunta (.pdf 100,91 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-04",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolução CGIBS Nº 13, de 22 de julho de 2026 (.pdf 469,88 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202607/22121010-resolucao-cgibs-n-13-de-22-de-julho-de-2026.pdf",
+     "data": "2026-07-22",
+     "pasta_arquivo": "2026-07",
+     "alerta": null
+    },
+    {
+     "titulo": "Resolucao CGIBS n 23 2026 (.pdf 589,21 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Em construção",
+     "url": "https://www.cgibs.gov.br/regulamento-aaaaaaaa",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "CGIBS - Leis",
+   "url": "https://www.cgibs.gov.br/leis",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 1,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    }
+   ]
+  },
+  {
+   "fonte": "CGIBS - Relatorios",
+   "url": "https://www.cgibs.gov.br/relatorios",
+   "metodo": "browser",
+   "http_status": null,
+   "erro": null,
+   "erro_browser": null,
+   "total": 3,
+   "itens": [
+    {
+     "titulo": "CGIBS - Comitê Gestor do IBS",
+     "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Relatorios Fiscais CG IBS atualizado assinado (.pdf 2,95 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/15185302-relatorios-fiscais-cg-ibs-atualizado-assinado.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    },
+    {
+     "titulo": "balanço geral CGIBS 2025 assinado (1) (.pdf 563,60 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202606/16130427-balanco-geral-cgibs-2025-assinado-1.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-06",
+     "alerta": null
+    }
+   ]
+  }
+ ]
+}
