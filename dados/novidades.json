@@ -1,7 +1,28 @@
 {
  "data": "2026-12-11",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 2,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-11",
+   "fonte": "CGIBS - Atos Tecnicos Conj.",
+   "titulo": "Ato Tecnico Conjunto n 15 NFSe vf (.pdf 940,13 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-11T20:02:46Z"
+  },
+  {
+   "primeira_vez": "2026-12-11",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Liberadas novas APIs para Apuração de CBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-11T20:02:46Z"
+  }
+ ],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",

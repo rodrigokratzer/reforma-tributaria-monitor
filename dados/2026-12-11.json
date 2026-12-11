@@ -363,7 +363,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 12,
+   "total": 13,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -445,6 +445,13 @@
     {
      "titulo": "Acesse as NTS do Ato Tecnico Conjunto 14 2026 CGIBS (.zip 5,91 MBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Tecnico Conjunto n 15 NFSe vf (.pdf 940,13 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
@@ -577,6 +584,13 @@
    "total": 4,
    "itens": [
     {
+     "titulo": "Liberadas novas APIs para Apuração de CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
      "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
      "data": null,
@@ -596,13 +610,6 @@
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
-    },
-    {
-     "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
     }
    ]
   },
@@ -613,8 +620,15 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 21,
+   "total": 22,
    "itens": [
+    {
+     "titulo": "Liberadas novas APIs para Apuração de CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
