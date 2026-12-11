@@ -1,13 +1,8 @@
 {
  "data": "2026-12-11",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 2,
- "gerado_em": "2026-12-11T08:05:22Z",
- "resumo_curto": "14 publicações, 2 exigem ação: CBS de 2027 fixada em 10,5% e regra do valor de mercado de imóveis. IR de 5% em LCI/LCA novas vai à sanção",
- "painel_atualizado": [
-  "CBS de 2027: alíquota de referência fixada em 10,5% e redutor das compras públicas em 39,7% (Resolução do Senado nº 61, DOU 11/12/2026)",
-  "11/12: publicada a Resolução do Senado nº 61, que fixa a CBS de referência de 2027 em 10,5%",
-  "11/12: Ato Conjunto RFB/CGIBS nº 11 define como estimar o valor de mercado do imóvel sem valor de referência para o redutor de ajuste"
- ]
+ "acoes": 0,
+ "gerado_em": "2026-12-11T20:05:07Z",
+ "resumo_curto": "2 publicações, nenhuma exige ação: Receita libera APIs para emitir DARF da CBS. IPCA de novembro sobe 0,36% com alimentos"
 }
