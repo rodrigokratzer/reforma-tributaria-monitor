@@ -326,6 +326,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "0bcc94fcbca11980": {
+  "chars": 2540,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "0bf7b772105ab2a8": {
   "chars": 1993,
   "lido_em": "2026-10-05T12:33:59Z",
@@ -417,6 +424,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "0ef970e36a6a5e0f": {
+  "chars": 1221,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "0f735c90ef1d87ab": {
   "chars": 5336,
   "lido_em": "2026-10-19T08:02:55Z",
@@ -428,6 +442,13 @@
   "chars": 867,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "0fd106365de2c9c9": {
+  "chars": 3659,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -643,6 +664,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "15b66102dee2b38c": {
+  "chars": 1313,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "15bab9733351485c": {
   "anexos": [],
   "anexos_falhos": [],
@@ -666,6 +694,13 @@
  "164b511024f92577": {
   "chars": 4885,
   "lido_em": "2026-10-17T08:04:34Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "166cf97745adb819": {
+  "chars": 936,
+  "lido_em": "2026-12-11T08:01:44Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -1539,6 +1574,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "31b62fb50395cb16": {
+  "chars": 848,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "31db731d45b99efc": {
   "chars": 19161,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -1621,11 +1663,11 @@
    }
   ],
   "chars": 4926,
-  "lido_em": "2026-12-10T20:01:40Z",
+  "lido_em": "2026-12-11T08:01:46Z",
   "origem": "html",
   "paginas_ocr": 0,
   "status": "parcial",
-  "tentativas": 1
+  "tentativas": 2
  },
  "35df7f90596c6ab7": {
   "chars": 617,
@@ -2370,6 +2412,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "4c9a89cf9115bc6d": {
+  "chars": 1293,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "4da6ff37e0127f99": {
   "chars": 4829,
   "lido_em": "2026-12-08T08:01:52Z",
@@ -2845,6 +2894,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "5bd1512bc23ea4c9": {
+  "chars": 1421,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "5c0aa30619368e72": {
   "chars": 6222,
   "lido_em": "2026-10-30T08:02:04Z",
@@ -2948,6 +3004,13 @@
  "5e15c8770a49541f": {
   "chars": 1963,
   "lido_em": "2026-10-20T08:03:05Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "5e32a8d087369679": {
+  "chars": 1749,
+  "lido_em": "2026-12-11T08:01:44Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -3509,6 +3572,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "6ea0760942d5caab": {
+  "chars": 1589,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "6ed2e95400c86f98": {
   "chars": 8075,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -3831,6 +3901,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "7ae0b66b3393dff5": {
+  "chars": 2001,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "7af81e36e66b0f6f": {
   "chars": 1807,
   "lido_em": "2026-10-20T08:03:05Z",
@@ -3869,6 +3946,13 @@
  "7d3849d6748eee02": {
   "chars": 18528,
   "lido_em": "2026-12-08T08:01:52Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "7d4de01153dba5ce": {
+  "chars": 14633,
+  "lido_em": "2026-12-11T08:01:44Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -6178,6 +6262,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "d0e70ce63af1aef8": {
+  "chars": 1291,
+  "lido_em": "2026-12-11T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "d10ff05841a48ef5": {
   "chars": 6338,
   "lido_em": "2026-12-09T08:02:58Z",
@@ -6259,6 +6350,13 @@
  "d2fbb999b4b83710": {
   "chars": 10971,
   "lido_em": "2026-12-10T20:01:39Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "d30914638a8d049d": {
+  "chars": 864,
+  "lido_em": "2026-12-11T08:01:44Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
