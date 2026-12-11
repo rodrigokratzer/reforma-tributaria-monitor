@@ -1,0 +1,21 @@
+Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas.
+
+A Receita Federal liberou o acesso às novas APIs da apuração assistida da Contribuição de Bens e Serviços (CBS).
+
+As soluções de interoperabilidade estão disponíveis para interação com dados dos ambientes de produção restrita e produção beta para:
+
+Consultar débitos
+
+Consultar créditos
+
+Consultar pagamentos
+
+Consultar recolhimentos como adquirente
+
+[novo] Emitir DARF para pagamento como contribuinte (PCONT)
+
+[novo] Emitir DARF para recolhimento como adquirente (RAD)
+
+Juntamente com a liberação das API foram atualizadas as documentações técnicas para integração, que podem ser acessadas pelo endereço https://docs.receitafederal.gov.br/apuracao-cbs.
+
+Sugere-se que os desenvolvedores de software confiram as novidades. Dentre as atualizações mais relevantes está a modificação do leiaute de entrada de dados para geração dos Documentos de Arrecadação – DARF.
