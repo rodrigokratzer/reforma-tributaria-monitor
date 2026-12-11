@@ -1,19 +1,9 @@
 {
- "data": "2026-12-10",
- "quantidade": 1,
- "itens": [
-  {
-   "primeira_vez": "2026-12-10",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-10T20:01:32Z"
-  }
- ],
+ "data": "2026-12-11",
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
+  "RFB - Reforma do Consumo",
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
   "Portal NF-e - Atos Tecnicos RFB/CGIBS",
