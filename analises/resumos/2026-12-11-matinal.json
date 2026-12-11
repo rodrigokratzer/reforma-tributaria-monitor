@@ -1,0 +1,118 @@
+{
+ "data": "2026-12-11",
+ "turno": "matinal",
+ "manchete": "CBS de 2027 fica oficialmente em 10,5%, e o IR de 5% sobre LCI e LCA novas vai à sanção",
+ "em_30_segundos": [
+  "Reforma: saiu no Diário Oficial a alíquota de referência da CBS de 2027, o imposto que substitui PIS e Cofins em janeiro: 10,5%.",
+  "Investimento: o Congresso terminou a votação. LCI, LCA e outros títulos emitidos a partir de 2027 pagam 5% de IR; o que for comprado até 31/12 segue isento.",
+  "Aposentados: o INSS não liga nem manda link pedindo prova de vida. Mensagem assim é golpe.",
+  "Precatórios: a PEC do ajuste, aprovada em 1º turno na Câmara, permite adiar o pagamento a quem não aceitar desconto. Ainda falta votar.",
+  "Empresas que vendem imóvel em 2027 já sabem como usar o valor de mercado de 31/12 para pagar menos imposto."
+ ],
+ "noticias": [
+  {
+   "chave": "0ef970e36a6a5e0f",
+   "tema": "reforma",
+   "titulo": "Resolução do Senado nº 61: alíquota de referência da CBS de 2027 é 10,5%",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=4",
+   "publicado_em": "2026-12-11",
+   "linha": "O imposto federal que substitui PIS e Cofins em janeiro tem agora o número oficial: 10,5% de alíquota de referência em 2027.",
+   "trecho": "Art. 1º A alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) é de 10,5% (dez inteiros e cinco décimos por cento) para o exercício de 2027.",
+   "por_que_importa": "É a base que as empresas usam para formar preço a partir de 01/01/2027; o TCU havia calculado 11,3%. Quem vende para o governo ainda aplica um redutor de 39,7% sobre a CBS nesses contratos. Setores com redução de 30% ou 60% aplicam o desconto sobre os 10,5%.",
+   "ideia_post": "\"Qual vai ser o imposto do meu produto em janeiro?\" Mostrar que 10,5% é a referência da CBS, explicar o que ela substitui e lembrar que o preço depende do setor.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "7f74488f760be4af",
+   "tema": "pessoas",
+   "titulo": "Câmara aprova projeto que taxa big techs, bancos e títulos hoje isentos; texto vai à sanção",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/",
+   "publicado_em": "2026-12-11T00:09:13-03:00",
+   "linha": "Acabou a votação no Congresso: LCI, LCA e outros títulos emitidos a partir de 2027 vão pagar 5% de IR, e o texto agora só depende da sanção.",
+   "trecho": "A Câmara dos Deputados aprovou na madrugada desta sexta-feira, 11, o projeto de lei do governo Lula que prevê aumento da tributação sobre bancos, uma nova contribuição para big techs e a cobrança de Imposto de Renda sobre títulos hoje isentos. O texto segue para sanção presidencial.",
+   "por_que_importa": "Para a pessoa física, títulos emitidos e integralizados até 31/12/2026 continuam isentos, inclusive se vendidos depois; os novos pagam 5% de IR na fonte. Bancos passam a pagar CSLL de 25% (hoje 20%) a partir de abril de 2027, quando também começa a Cide-Digital de 5% sobre a receita das grandes plataformas.",
+   "ideia_post": "\"Ainda dá tempo de comprar LCI e LCA sem imposto?\" Explicar a regra: o que for emitido e pago até 31/12 segue isento para sempre.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a1b161a52021d151",
+   "tema": "pessoas",
+   "titulo": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
+   "publicado_em": "2026-12-11T02:15:09-03:00",
+   "linha": "Nem tudo perde a isenção: LCD continua isenta, e o cotista pessoa física de FII e Fiagro segue sem IR no rendimento distribuído.",
+   "trecho": "As LCDs (Letras de Crédito do Desenvolvimento) continuam isentas.",
+   "por_que_importa": "O IR de 5% atinge pessoas físicas em LCI, LCA, CRI, CRA e LIG novos. Nos FIIs e Fiagros, o imposto incide sobre o que o fundo ganha com esses títulos novos, não sobre o rendimento pago ao cotista, o que pode reduzir um pouco o rendimento distribuído.",
+   "ideia_post": "\"Tenho FII: vou pagar imposto agora?\" Separar o que o fundo paga do que o cotista recebe.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7d4de01153dba5ce",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 11: valor de mercado do imóvel para o redutor de ajuste",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=117",
+   "publicado_em": "2026-12-11",
+   "linha": "Empresa que vai vender imóvel em 2027 e não tem valor de referência no cadastro pode usar o valor de mercado de 31/12/2026 para pagar menos IBS/CBS.",
+   "trecho": "Art. 6º O valor do redutor de ajuste declarado deverá corresponder ao valor de mercado do bem imóvel estimado para a data-base de 31 de dezembro de 2026.",
+   "por_que_importa": "O redutor de ajuste diminui a base do IBS/CBS na venda; usar o valor de mercado em vez do custo de compra pode baixar o imposto. Vale para construtoras, incorporadoras e empresas do regime regular com imóveis próprios. Exige laudo pela NBR 14653 ou valor venal do IPTU, ITBI ou ITR, e quem compra deve guardar essa documentação.",
+   "ideia_post": "\"Vou vender o imóvel da empresa em 2027: o imposto é sobre o quê?\" Explicar o redutor e por que a avaliação de 31/12 importa.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "1cb32db541266e10",
+   "tema": "pessoas",
+   "titulo": "INSS alerta para golpes relacionados à prova de vida",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+   "publicado_em": "2026-12-10T17:54:00-03:00",
+   "linha": "Golpistas usam a prova de vida para pedir dados e senhas de aposentados; o INSS não liga nem manda link pedindo a comprovação.",
+   "trecho": "O órgão esclarece que a participação nas urnas nas eleições de 2026 pode ser utilizada como comprovação automática, mas a ausência na votação não provoca o bloqueio ou cancelamento do benefício.",
+   "por_que_importa": "Atinge aposentados, pensionistas e quem recebe benefício. Mensagem que ameaça bloquear o pagamento e pede clique em link é golpe; a consulta é só pelo Meu INSS, pela Central 135 ou em gov.br/inss. A prova de vida vale por um ano desde a última atualização.",
+   "ideia_post": "\"Recebi uma mensagem dizendo que meu benefício vai ser bloqueado\": o roteiro do golpe e onde conferir de verdade.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b79085c552011e70",
+   "tema": "empreendedor",
+   "titulo": "Cerca de 95% das entregas do Fisco estão incompletas, alerta setor de tecnologia",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/cerca-de-95-das-entregas-do-fisco-estao-incompletas-alerta-setor-de-tecnologia/",
+   "publicado_em": "2026-12-11T05:00:00-03:00",
+   "linha": "A menos de um mês da CBS, a associação dos fabricantes de sistemas fiscais diz que quase nada do que o Fisco precisa entregar está pronto e pede que 2027 seja ano de teste.",
+   "trecho": "O ambiente piloto de apuração da CBS só foi aberto a todas as empresas em 23 de novembro.",
+   "por_que_importa": "Segundo a Afrac, só 2 de 40 entregas da Receita e do Comitê Gestor estavam concluídas em 4 de dezembro. A entidade cita risco de travar o faturamento e de pressionar o caixa e os preços. Por enquanto é um alerta do setor: a regra de 01/01/2027 não mudou.",
+   "ideia_post": "\"Meu sistema de nota está pronto para janeiro?\" Três perguntas para o pequeno empresário fazer ao contador e ao fornecedor do emissor de notas.",
+   "origem": "rss"
+  },
+  {
+   "chave": "116dcc8000f8fc33",
+   "tema": "pessoas",
+   "titulo": "PEC prevê revisão de precatórios e adia pagamento a credor que não aceitar deságio",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/10/pec-preve-revisao-de-precatorios-e-adia-pagamento-a-credor-que-nao-aceitar-desagio.ghtml",
+   "publicado_em": "2026-12-10T21:24:45-03:00",
+   "linha": "Quem tem dinheiro a receber do governo por decisão judicial pode esperar mais: a PEC permite revisar precatórios e adiar em um ano quem não aceitar desconto.",
+   "trecho": "As mudanças, segundo estimativa do Ministério da Fazenda, permitirão uma redução de R$ 15 bilhões nos desembolsos com precatórios em 2027.",
+   "por_que_importa": "Afeta aposentados, servidores e empresas com ação ganha contra a União. A Câmara aprovou o texto-base em 1º turno (356 a 116) e vota os destaques nesta sexta (11); ainda não é regra.",
+   "ideia_post": "\"Ganhei na Justiça e o governo quer me pagar menos?\" Explicar o que é deságio e o que ainda falta votar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7ae0b66b3393dff5",
+   "tema": "reforma",
+   "titulo": "NFS-e: nova versão da nota técnica com regras de IBS/CBS",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=118",
+   "publicado_em": "2026-12-11",
+   "linha": "Saiu a versão 1.03 da nota técnica da NFS-e com as regras de IBS e CBS, a três semanas da virada de janeiro.",
+   "trecho": "Art. 1º Fica aprovada a Nota Técnica SE/CGNFS-e nº 008 - versão 1.03, relativa à Nota Fiscal de Serviço Eletrônica - NFS-e, que contém especificações técnicas e regras de negócio aplicáveis à Contribuição Social sobre Bens e Serviços - CBS e ao Imposto sobre Bens e Serviços - IBS.",
+   "por_que_importa": "Quem presta serviço e emite NFS-e precisa que o emissor esteja na versão nova antes de 01/01/2027, quando o Simples começa a informar IBS/CBS na nota de serviço. Vale cobrar do fornecedor do sistema.",
+   "origem": "oficial"
+  }
+ ],
+ "lidas": 174
+}
