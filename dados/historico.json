@@ -105629,5 +105629,19 @@
   "pasta_arquivo": null,
   "alerta": null,
   "visto_em": "2026-12-11T20:02:46Z"
+ },
+ "b2a17b5b5100d968": {
+  "primeira_vez": "2026-12-12",
+  "fonte": "DOU DO1E",
+  "titulo": "INSTRUÇÃO NORMATIVA RFB Nº 2.355, DE 4 DE DEZEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=612&pagina=15",
+  "data": "2026-12-11",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "ementa": "Altera a Instrução Normativa RFB nº 2.055, de 6 de dezembro de 2021, que dispõe sobre restituição, compensação, ressarcimento e reembolso no âmbito da Secretaria Especial da Receita Federal do Brasil.",
+  "balde": "forte",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-12T03:15:00Z"
  }
 }
