@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-11",
+ "atualizado_em": "2026-12-12",
  "prazos_destaque": [
   {
    "rotulo": "Notas técnicas da reforma entram em produção (NF-e/NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg, NFGas)",
@@ -12,7 +12,7 @@
    "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
    "data": "2026-12-15",
    "status": "warning",
-   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Desde 10/12 a DeRE aceita o plano de contas (D-1011) com os códigos da versão 1.3.0 ou da 1.4.0, sem misturar; quem entregar novembro na 1.3.0 não precisa reenviar (comunicado CGIBS/RFB). O D-1121 só entra em 15/02/2027"
+   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Desde 10/12 a DeRE aceita o plano de contas (D-1011) com os códigos da versão 1.3.0 ou da 1.4.0, sem misturar; quem entregar novembro na 1.3.0 não precisa reenviar (comunicado CGIBS/RFB). O D-1121 só entra em 15/02/2027. Com o fechamento do ambiente Beta da CBS em 14/12, a DeRE transmitida continua sendo recebida, mas a empresa não verá as atualizações até a virada do ano (Receita, 12/12)"
   },
   {
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
@@ -444,6 +444,11 @@
    "detalhe": "Vale para imóveis de contribuinte do regime regular em 31/12/2026. Laudo NBR 14653 (Grau I) ou estimativa simplificada (valor venal do IPTU de 01/01/2027, ITBI/ITCMD corrigido pelo IPCA, valor de referência do ITBI, ITR) ou transações equivalentes de 01/07 a 31/12/2026; opção informada na NF-e ABI na primeira alienação a partir de 01/01/2027."
   },
   {
+   "data": "2026-12-11",
+   "titulo": "IN RFB nº 2.355: pedido (PUC) para usar o crédito de PIS/Cofins na CBS",
+   "detalhe": "Saldo de crédito de PIS/Cofins existente em 31/12/2026 compensa débitos da CBS mediante PUC por trimestre, no PER/DCOMP, só após a EFD-Contribuições de dezembro/2026; uso automático pela apuração assistida"
+  },
+  {
    "data": "2026-12-12",
    "titulo": "Energia: vendedores informam o regime de PIS/Cofins de 2026 de cada contrato regulado",
    "detalhe": "10 dias da publicação da REN ANEEL 1.182 (art. 4º). Sem informação, vale a alíquota de 9,25% do não cumulativo, sem ajuste posterior."
@@ -452,6 +457,11 @@
    "data": "2026-12-14",
    "titulo": "NF-e e demais DF-e: produção das notas técnicas da reforma adiadas",
    "detalhe": "Entram em produção a NT 2026.005 (Simples Nacional, schema e regras de validação), a NT 2026.006 (vínculo da NF-e com a transação do split payment), a NT 2026.008 e a NT 2026.004 (valor líquido do produto) de NF-e, CT-e, BP-e, NF3e, NFAg, NFCom e NFGas, e a NT 2026.001 da NF-e ABI. Adiadas de 16/11 (aviso do Portal NF-e de 13/11)."
+  },
+  {
+   "data": "2026-12-14",
+   "titulo": "Receita fecha o ambiente de Produção Beta da CBS",
+   "detalhe": "Limpeza das bases para a operação de janeiro/2027; testes seguem na Produção Restrita - Piloto (simulador, pagamento e APIs)"
   },
   {
    "data": "2026-12-15",

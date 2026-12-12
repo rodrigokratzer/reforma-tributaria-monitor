@@ -1,0 +1,130 @@
+{
+ "data": "2026-12-12",
+ "turno": "matinal",
+ "manchete": "A escala 5x2 começa na quarta, mas a PGR pediu ao STF para adiar, e o Ministério do Trabalho mudou as regras de folga às vésperas",
+ "em_30_segundos": [
+  "Escala 5x2: a jornada cai de 44 para 42 horas na quarta (16). A PGR pediu adiamento, e o STF julga na segunda.",
+  "O Ministério do Trabalho mudou as regras da 5x2 na véspera: mais proteção para quem ganha por hora ou diária e mais folga compensada por acordo.",
+  "O salário mínimo de 2027 deve ficar em R$ 1.743. O valor ainda depende de confirmação do governo.",
+  "Conta de luz por horário: a partir de 2028, quem gasta mais de 500 kWh por mês paga conforme a hora do consumo.",
+  "Reforma: a Receita definiu como usar o crédito de PIS/Cofins que sobrar no fim do ano para pagar a nova CBS."
+ ],
+ "noticias": [
+  {
+   "chave": "efeab1abbf946ad4",
+   "tema": "empreendedor",
+   "titulo": "Escala 5x2: PGR defende que STF adie início da redução da jornada",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/11/escala-5x2-pgr-defende-que-stf-adie-incio-da-reduo-da-jornada.ghtml",
+   "publicado_em": "2026-12-11T20:34:53-03:00",
+   "linha": "A PGR pediu ao STF para adiar o começo da redução da jornada, que está marcado para quarta-feira (16/12). O julgamento começa na segunda (14).",
+   "trecho": "A primeira etapa da implementação da nova jornada está prevista para a próxima quarta-feira (16). Com ela, haverá a redução de 44 para 42 horas semanais e a garantia de dois dias de descanso semanal",
+   "por_que_importa": "Por enquanto nada mudou: a data de 16/12 continua valendo até o STF decidir. O pequeno empregador deve manter a escala nova pronta e acompanhar o julgamento de segunda.",
+   "ideia_post": "\"A 5x2 vai ser adiada?\" O que já está valendo, o que o STF decide na segunda e por que não dá para parar a adaptação agora.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0686c9464768e704",
+   "tema": "empreendedor",
+   "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+   "publicado_em": "2026-12-11T19:30:00-03:00",
+   "linha": "Faltando cinco dias para começar a escala 5x2, o Ministério do Trabalho mudou as regras: protegeu quem ganha por hora, dia ou peça e abriu mais espaço para compensar folgas por acordo coletivo.",
+   "trecho": "A norma estabelece garantias para trabalhadores remunerados por hora, dia, tarefa ou peça e amplia as possibilidades de compensação dos dias de descanso por meio de acordos coletivos.",
+   "por_que_importa": "Quem tem funcionário que recebe por hora, por dia ou por produção, ou que trabalha longe de casa, precisa rever a escala com o contador e com o sindicato antes de 16/12.",
+   "ideia_post": "\"Meu funcionário ganha por diária. O que muda na 5x2?\" Um checklist de três perguntas para revisar a escala antes de quarta-feira.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b2a17b5b5100d968",
+   "tema": "reforma",
+   "titulo": "Receita cria o pedido para usar o crédito de PIS/Cofins no pagamento da CBS (IN RFB 2.355)",
+   "fonte": "DOU DO1E",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=612&pagina=15",
+   "publicado_em": "2026-12-11",
+   "linha": "A Receita definiu como a empresa vai usar o crédito de PIS/Cofins que sobrar em 31/12 para pagar a CBS: é preciso fazer um pedido (o PUC) por trimestre.",
+   "trecho": "A recepção válida do PUC constitui requisito para a utilização do crédito na compensação de débitos da CBS.",
+   "por_que_importa": "Vale para a empresa do lucro real com saldo de crédito de PIS/Cofins. O pedido só pode ser feito depois de entregar a EFD-Contribuições de dezembro/2026. A parte que for para o PUC só paga CBS e não volta em dinheiro. Enquanto o pedido não é deferido, a CBS do mês continua devida.",
+   "ideia_post": "\"Tenho crédito de PIS/Cofins parado. Perco em 2027?\" Não perde, mas precisa pedir para usar, e só depois de entregar a escrituração de dezembro.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "3eaac5152c535442",
+   "tema": "pessoas",
+   "titulo": "Salário mínimo deve chegar a R$1.743 em 2027; entenda o cálculo",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/salario-minimo-deve-chegar-1743-2027-entenda-calculo-npr/",
+   "publicado_em": "2026-12-11T17:09:10-03:00",
+   "linha": "Com a inflação de novembro divulgada, o salário mínimo de 2027 deve ficar em R$ 1.743, R$ 122 a mais que hoje.",
+   "trecho": "O piso salarial nacional deve passar dos atuais R$ 1.621 para R$ 1.743 a partir de 1º de janeiro de 2027.",
+   "por_que_importa": "Mexe no salário de quem ganha o piso e nos benefícios atrelados a ele. Para o pequeno negócio, é o custo da folha de 2027. O valor é um cálculo do jornal: o governo ainda não oficializou.",
+   "ideia_post": "\"Quanto vai ser o salário mínimo em 2027?\" A conta, o que sobe junto e o que o pequeno empregador precisa provisionar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fb0e01d48594f259",
+   "tema": "pessoas",
+   "titulo": "Aneel aprova Tarifa Hora Certa: conta de luz por horário para quem consome mais de 500 kWh/mês",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+   "publicado_em": "2026-12-11T18:16:00-03:00",
+   "linha": "A Aneel aprovou a Tarifa Hora Certa: a partir de 2028, a conta de luz de quem gasta mais de 500 kWh por mês vai variar com o horário do consumo.",
+   "trecho": "A nova tarifa será implantada a partir de 2028 para grandes consumidores atendidos na baixa tensão que consomem a partir de 500 quilowatt-hora/mês (kWh/mês), como comércios, bares, mercados, frigoríficos, entre outros.",
+   "por_que_importa": "Pega comércio, bar, mercado e casa com consumo alto. Pelos cálculos da Aneel, citados pelo g1, são cerca de 5,7 milhões de unidades. Não muda nada agora: a cobrança começa em 2028, mas quem conseguir tirar o consumo pesado do horário de pico vai pagar menos.",
+   "ideia_post": "\"Minha conta de luz vai mudar de preço conforme a hora?\" Quem entra na regra, a partir de quando e como saber se a sua casa ou loja passa de 500 kWh.",
+   "origem": "rss"
+  },
+  {
+   "chave": "04d56ecd8c765fb9",
+   "tema": "pessoas",
+   "titulo": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
+   "publicado_em": "2026-12-11T20:50:52-03:00",
+   "linha": "A ceia vai pesar mais: os alimentos consumidos em casa subiram 8% em 12 meses, quase o dobro da inflação. Porco e azeite são as opções que ajudam a economizar.",
+   "trecho": "Nos últimos doze meses, os alimentos consumidos em casa ficaram 8% mais caros. Quase o dobro da inflação no período.",
+   "por_que_importa": "Afeta o orçamento de dezembro de toda família e o preço de quem vende comida para as festas. A matéria indica porco e azeite como alternativas mais baratas.",
+   "ideia_post": "Ceia mais barata: o que trocar no cardápio para a conta caber no bolso.",
+   "origem": "rss"
+  },
+  {
+   "chave": "90cfad83c970efee",
+   "tema": "empreendedor",
+   "titulo": "BC adia para abril prazo para entrada em produção do boleto dinâmico",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/11/bc-adia-para-abril-prazo-para-entrada-em-produo-do-boleto-dinmico.ghtml",
+   "publicado_em": "2026-12-11T18:42:47-03:00",
+   "linha": "O Banco Central adiou de 20/12/2026 para 19/04/2027 a estreia do boleto dinâmico.",
+   "trecho": "Como B3, Cerc e Núclea foram autorizadas, em 23 de junho deste ano, a atuar como escrituradoras de duplicatas escriturais, o prazo passou de 20 de dezembro deste ano para 19 de abril de 2027.",
+   "por_que_importa": "Quem vende a prazo e emite boleto ganha mais quatro meses até a nova modalidade entrar em produção. Por enquanto, a cobrança segue como está.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fbac0c67f576a32a",
+   "tema": "reforma",
+   "titulo": "77% das indústrias querem adiar reforma tributária, diz CNI",
+   "fonte": "Poder360",
+   "url": "https://www.poder360.com.br/reforma-tributaria-2027/77-das-industrias-querem-adiar-reforma-tributaria-diz-cni/",
+   "publicado_em": "2026-12-11T21:26:37-03:00",
+   "linha": "Pesquisa da CNI: 77% das indústrias querem adiar a reforma tributária, que começa em janeiro.",
+   "trecho": "Pesquisa mostra que 71% dos empresários temem impactos na produção e nas vendas com as novas regras",
+   "por_que_importa": "Mostra o tamanho da insegurança a três semanas de a CBS começar. O adiamento é só um desejo das empresas: as datas legais e a alíquota da CBS de 2027 seguem valendo.",
+   "ideia_post": "\"A reforma vai ser adiada?\" Não há nada que adie: o que já está marcado para janeiro e o que o pequeno negócio precisa ter pronto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a3551b673842c9c0",
+   "tema": "reforma",
+   "titulo": "Receita fecha o ambiente Beta da CBS em 14/12 para preparar a produção",
+   "fonte": "RFB - Noticias 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+   "publicado_em": "2026-12-12",
+   "linha": "A Receita fecha em 14/12 o ambiente Beta de testes da CBS para limpar as bases antes de janeiro. Os testes continuam no ambiente Piloto.",
+   "trecho": "Apesar do encerramento do ambiente Beta, o Ambiente de Produção Restrita - Piloto permanecerá integralmente disponível para que contribauintes de todo o Brasil continuem realizando testes normalmente em um ambiente controlado.",
+   "por_que_importa": "Interessa a quem testa o sistema de nota fiscal ou entrega a DeRE. O envio continua sendo recebido, mas a empresa não vê mais as atualizações do Beta até a virada do ano.",
+   "origem": "oficial"
+  }
+ ],
+ "lidas": 127
+}

@@ -1,5 +1,26 @@
 [
  {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "IN RFB 2.355 (DOU 11/12): crédito de PIS/Cofins de 31/12/2026 só compensa CBS via pedido PUC, após a EFD-Contribuições de dezembro",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=612&pagina=15",
+  "em": "2026-12-12-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Receita fecha o ambiente Beta da CBS em 14/12; testes seguem na Produção Restrita - Piloto",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+  "em": "2026-12-12-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "DeRE de 15/12: envio segue recebido, mas sem visualização no Beta da CBS até a virada do ano (Receita, 12/12)",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+  "em": "2026-12-12-matinal"
+ },
+ {
   "secao": "pendencias",
   "tipo": "alterado",
   "descricao": "CBS de 2027: alíquota de referência fixada em 10,5% e redutor das compras públicas em 39,7% (Resolução do Senado nº 61, DOU 11/12/2026)",
