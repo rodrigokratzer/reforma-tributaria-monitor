@@ -1683,11 +1683,11 @@
    }
   ],
   "chars": 4926,
-  "lido_em": "2026-12-11T20:03:02Z",
+  "lido_em": "2026-12-12T08:02:07Z",
   "origem": "html",
   "paginas_ocr": 0,
   "status": "parcial",
-  "tentativas": 3
+  "tentativas": 4
  },
  "35df7f90596c6ab7": {
   "chars": 617,
@@ -5118,6 +5118,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "a3551b673842c9c0": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 1566,
+  "lido_em": "2026-12-12T08:02:05Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "a417ccb51b41282d": {
   "chars": 1719,
   "lido_em": "2026-11-04T08:03:19Z",
@@ -5421,6 +5431,13 @@
  "b27886b1d8c7399b": {
   "chars": 2558,
   "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "b2a17b5b5100d968": {
+  "chars": 13983,
+  "lido_em": "2026-12-12T08:02:05Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0

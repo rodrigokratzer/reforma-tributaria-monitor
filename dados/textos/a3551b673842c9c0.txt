@@ -1,0 +1,9 @@
+Ambiente de Produção Restrita - Piloto permanece disponível para testes de contribuintes em todo o País.
+
+A Receita Federal dará início, em 14 de dezembro de 2026, a uma nova etapa de preparação dos sistemas da Reforma Tributária do Consumo. Nessa data, será fechado o Ambiente de Produção Beta da Contribuição sobre Bens e Serviços (CBS), plataforma lançada em 12 de janeiro de 2026 para permitir que contribuintes, profissionais e desenvolvedores testassem e se adaptassem gradualmente às novas regras da Reforma.
+
+O fechamento é necessário para viabilizar a limpeza das bases de dados e a reconstrução das estruturas que serão utilizadas na operação oficial dos sistemas a partir do início de 2027. Apesar do encerramento do ambiente Beta, o Ambiente de Produção Restrita - Piloto permanecerá integralmente disponível para que contribauintes de todo o Brasil continuem realizando testes normalmente em um ambiente controlado. Permanecem em funcionamento o simulador, os recursos de pagamento e as APIs disponibilizadas para integração.
+
+Além disso, as Declarações de Regimes Específicos (DeRE) que forem transmitidas continuarão sendo recebidas e povoando o ambiente de produção (Beta), da mesma forma que os documentos fiscais, entretanto, as empresas não enxergarão mais as atualizações deste ambiente até a virada de ano.
+
+A estratégia integra as ações de preparação para a virada de chave operacional da Reforma Tributária do Consumo, assegurando maior estabilidade, integridade dos dados e prontidão dos sistemas para o início da operação em janeiro de 2027.
