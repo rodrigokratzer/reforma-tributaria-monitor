@@ -1,13 +1,8 @@
 {
- "data": "2026-12-12",
- "turno": "matinal",
- "situacao": "publicada",
- "acoes": 1,
- "gerado_em": "2026-12-12T08:04:11Z",
- "resumo_curto": "2 publicações, 1 exige ação: IN 2.355 cria o pedido para usar crédito de PIS/Cofins na CBS",
- "painel_atualizado": [
-  "IN RFB 2.355 (DOU 11/12): crédito de PIS/Cofins de 31/12/2026 só compensa CBS via pedido PUC, após a EFD-Contribuições de dezembro",
-  "Receita fecha o ambiente Beta da CBS em 14/12; testes seguem na Produção Restrita - Piloto",
-  "DeRE de 15/12: envio segue recebido, mas sem visualização no Beta da CBS até a virada do ano (Receita, 12/12)"
- ]
+  "data": "2026-12-12",
+  "turno": "noturna",
+  "situacao": "sem_novidade",
+  "acoes": 0,
+  "gerado_em": "2026-12-12T20:02:58Z",
+  "resumo_curto": "Nenhuma publicação oficial nova; só notícias no turno"
 }

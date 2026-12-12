@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-12",
+  "turno": "noturna",
+  "manchete": "A jornada de 42 horas começa na quarta (16/12), e LCI e LCA perdem a isenção de IR em 2027",
+  "em_30_segundos": [
+    "Quarta (16/12) a jornada máxima cai para 42 horas por semana, sem corte de salário; o STF julga as ações contra a regra na segunda e na terça.",
+    "LCI, LCA e outros títulos hoje isentos de IR passam a ser tributados em 2027; os comprados até 31/12 seguem isentos, segundo a Agência Brasil.",
+    "Compras de Natal: Pix só no nome da loja, nunca de pessoa física, e desconfie de desconto irreal.",
+    "O pacote fiscal foi promulgado e prevê corte de 20% em benefícios tributários se a dívida subir.",
+    "Nenhuma publicação nova da reforma desde a manhã; a CBS começa em 1º de janeiro."
+  ],
+  "noticias": [
+    {
+      "chave": "247055eeec9fef9a",
+      "tema": "empreendedor",
+      "titulo": "Fim da escala 6x1 começa nesta quarta-feira; veja o que está em jogo no STF",
+      "fonte": "Exame",
+      "url": "https://exame.com/brasil/fim-da-escala-6x1-comeca-nesta-quarta-feira-veja-o-que-esta-em-jogo-no-stf/",
+      "publicado_em": "2026-12-12T12:06:50-03:00",
+      "linha": "A partir de quarta (16/12), a jornada máxima cai de 44 para 42 horas por semana, sem corte de salário, e o STF julga as ações contra a regra na segunda e na terça.",
+      "trecho": "A partir de quarta-feira, 16, começa a primeira etapa da transição para a nova jornada. Entre 16 de dezembro de 2026 e 15 de dezembro de 2027, o limite será de 42 horas.",
+      "por_que_importa": "Vale para todo empregado com carteira assinada, inclusive doméstico registrado, e para contratos já em vigor; o salário mensal não pode cair. O divisor da hora passa de 220 para 210, o que muda o cálculo de hora extra e de falta já na folha de dezembro. O STF julga quatro ações entre 14 e 15/12, e a PGR pediu adiamento de dois meses: até lá, o dono do negócio precisa montar as escalas com o segundo dia de folga.",
+      "ideia_post": "Tenho um funcionário só: o que muda na escala dele na quarta-feira? Folha, hora extra e folga em 60 segundos.",
+      "origem": "rss"
+    },
+    {
+      "chave": "f213aeca4c26616e",
+      "tema": "pessoas",
+      "titulo": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
+      "fonte": "UOL",
+      "url": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/12/adeus-a-isencao-lca-lci-lig-cra-e-cri-pagarao-5-de-ir-a-partir-de-2027.htm",
+      "publicado_em": "2026-12-12",
+      "linha": "LCI, LCA e outros títulos do setor imobiliário e do agro, hoje isentos de IR para pessoa física, passam a ser tributados a partir de 2027.",
+      "trecho": "Investimentos ligados aos setores imobiliário e do agronegócio, hoje isentos de Imposto de Renda para pessoas físicas, passarão a ser tributados a partir de 1º de janeiro de 2027.",
+      "por_que_importa": "Atinge quem investe em LCI, LCA, CRI, CRA e LIG. Segundo o Seu Dinheiro, a alíquota é de 5%, retida na fonte, e os títulos emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento. A Agência Brasil diz que o projeto (PL 6.155/2026) vai à sanção, e a lei precisa sair ainda em 2026 para a cobrança começar em 2027. Poupança e debêntures incentivadas continuam isentas.",
+      "ideia_post": "Vale a pena correr para comprar LCI e LCA até 31 de dezembro? O que muda para quem já tem.",
+      "origem": "rss"
+    },
+    {
+      "chave": "db8585fb7d9c9b1c",
+      "tema": "pessoas",
+      "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+      "publicado_em": "2026-12-12T16:25:00-03:00",
+      "linha": "Dezembro é o mês de mais tentativa de golpe no comércio online; a maior parte acontece nos primeiros 20 dias do mês.",
+      "trecho": "Se for passar Pix numa loja, tem que ser no nome da loja, não de uma pessoa física.",
+      "por_que_importa": "Segundo a Serasa Experian, citada na matéria, foram mais de 155 mil tentativas de fraude no comércio online em dezembro de 2025, 73,7% delas nos primeiros 20 dias. As dicas: desconfiar de preço irreal, usar cartão virtual temporário, conferir o CNPJ do site. Caiu no golpe? Procure o banco na hora; no Pix, peça o MED.",
+      "ideia_post": "O Pix foi para o nome de uma pessoa, não da loja? Pare. Três sinais de site falso antes do Natal.",
+      "origem": "rss"
+    },
+    {
+      "chave": "8602ade5e788729c",
+      "tema": "pessoas",
+      "titulo": "Taxação das big techs pode encarecer delivery e não alcança assinatura de serviços de IA e nuvem",
+      "fonte": "Folha",
+      "url": "https://c-level.folha.uol.com.br/negocios/2026/12/taxacao-das-big-techs-pode-encarecer-delivery-e-nao-alcanca-assinatura-de-servicos-de-ia-e-nuvem.shtml",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "linha": "A nova contribuição sobre receitas digitais aprovada pelo Congresso pode chegar ao preço do delivery, do marketplace e da corrida por aplicativo.",
+      "trecho": "Compras em marketplaces e pedidos de comida e corridas por aplicativo podem ficar mais caros com a taxação das big techs aprovada pelo Congresso na quinta-feira (10).",
+      "por_que_importa": "Segundo a Agência Brasil, a Cide-Digital de 5% sobre as big techs vale a partir de abril de 2027 e o projeto ainda vai à sanção. O repasse ao consumidor é possibilidade apontada pela matéria, não regra. Para o lojista que vende em marketplace, vale acompanhar se a comissão muda.",
+      "ideia_post": "O iFood e o Uber vão ficar mais caros por causa do imposto das big techs? O que se sabe e o que é chute.",
+      "origem": "rss"
+    },
+    {
+      "chave": "92c389ec0e8aad2b",
+      "tema": "pessoas",
+      "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+      "publicado_em": "2026-12-12T10:00:00-03:00",
+      "linha": "A Emenda 143 foi promulgada: se a dívida subir em relação ao PIB, os gastos do governo ficam travados e os benefícios tributários são cortados em 20%.",
+      "trecho": "Benefícios tributários: redução de 20% dos incentivos sujeitos ao mecanismo.",
+      "por_que_importa": "Quando o gatilho for acionado, as despesas sujeitas à regra só podem crescer 1,8% acima da inflação ao ano. O corte nos incentivos fiscais pode encarecer a vida de setores que hoje pagam menos imposto. O relator estima impacto de R$ 1 trilhão em dez anos, e R$ 70 bilhões em 2027.",
+      "ideia_post": "O governo cortou 20% dos benefícios fiscais: a sua empresa usa algum? Como saber.",
+      "origem": "rss"
+    },
+    {
+      "chave": "d83c47255c6996a0",
+      "tema": "reforma",
+      "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+      "publicado_em": "2026-12-12T05:00:01-03:00",
+      "linha": "Para o economista-chefe de pesquisa do Itaú, parte da carga sai da indústria e vai para os serviços, o que pode encarecer serviços no início da transição.",
+      "trecho": "A reforma tributária pode pressionar a inflação e os preços de serviços em 2027, apesar de ter potencial para reduzir custos e aumentar a eficiência da economia no longo prazo.",
+      "por_que_importa": "É avaliação de um economista, não norma. Mas acende o alerta para o prestador de serviço: em 2027 a CBS começa a ser cobrada, e quem vende serviço precisa rever preço e contratos antes da virada.",
+      "ideia_post": "Seu cabeleireiro, seu contador e sua academia vão subir o preço por causa da reforma? O que está por trás.",
+      "origem": "rss"
+    },
+    {
+      "chave": "1b8dcf07c93def71",
+      "tema": "pessoas",
+      "titulo": "Prêmio da Mega-Sena vai ficar menor com MP de Lula? Veja o que muda para o apostador",
+      "fonte": "Exame",
+      "url": "https://exame.com/invest/minhas-financas/premio-da-mega-sena-vai-ficar-menor-com-mp-de-lula-veja-o-que-muda-para-o-apostador/",
+      "publicado_em": "2026-12-12T11:27:51-03:00",
+      "linha": "Uma MP já em vigor tira parte da arrecadação das loterias dos prêmios e manda para o esporte e a Embratur.",
+      "trecho": "São R$ 21,1 mil a menos por milhão, uma redução de cerca de 4,8% no montante destinado à premiação.",
+      "por_que_importa": "A fatia dos prêmios (somada ao IR) cai de 43,79% para 41,68% da arrecadação das loterias numéricas, desde a publicação da MP. Ainda precisa passar pela Câmara e pelo Senado.",
+      "ideia_post": "A Mega-Sena da Virada vai pagar menos? Quanto o apostador perde por milhão arrecadado.",
+      "origem": "rss"
+    }
+  ],
+  "lidas": 105
+}
