@@ -871,7 +871,7 @@
    "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false",
    "metodo": null,
    "http_status": null,
-   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
    "total": 0,
    "itens": []
@@ -881,7 +881,7 @@
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ECxaPvwFHQE=",
    "metodo": null,
    "http_status": null,
-   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
    "total": 0,
    "itens": []
@@ -891,7 +891,7 @@
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXHrw4cadF8=",
    "metodo": null,
    "http_status": null,
-   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
    "total": 0,
    "itens": []
@@ -901,7 +901,7 @@
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
    "metodo": null,
    "http_status": null,
-   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
    "total": 0,
    "itens": []
@@ -911,7 +911,7 @@
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=",
    "metodo": null,
    "http_status": null,
-   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+   "erro": "http: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
    "erro_browser": null,
    "total": 0,
    "itens": []
