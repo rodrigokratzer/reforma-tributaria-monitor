@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-13",
+ "turno": "noturna",
+ "manchete": "Itaú BBA estima que a troca do PIS/Cofins pela CBS encareça serviços e barateie alimentos em 2027",
+ "em_30_segundos": [
+  "Para o Itaú BBA, a CBS deve deixar telefone, internet e luz mais caros em 2027 e a comida um pouco mais barata.",
+  "A partir de amanhã (14/12), pedir passaporte exige conta gov.br própria, inclusive para crianças.",
+  "O brasileiro deve comer menos carne de boi e mais frango em 2027, aponta estudo do Itaú BBA.",
+  "Computador está ficando mais caro no mundo por causa da corrida da inteligência artificial.",
+  "Nenhuma norma nova da reforma hoje; amanhã (14/12) entram em produção as notas técnicas da NF-e."
+ ],
+ "noticias": [
+  {
+   "chave": "aa8dff12268fced3",
+   "tema": "reforma",
+   "titulo": "Reforma tributária deve encarecer serviços e baratear alimentos em 2027, estima Itaú BBA",
+   "fonte": "Exame",
+   "url": "https://exame.com/economia/reforma-tributaria-deve-encarecer-servicos-e-baratear-alimentos-em-2027-estima-itau-bba/",
+   "publicado_em": "2026-12-13T13:15:53-03:00",
+   "linha": "O Itaú BBA estima que a troca do PIS/Cofins pela CBS em 2027 suba a inflação, puxada por telecomunicações e energia, enquanto alimentos ficam mais baratos.",
+   "trecho": "Substituição do PIS e Cofins pela CBS deve elevar inflação 0,55 p.p. em 2027",
+   "por_que_importa": "É estimativa do banco, não regra: a conta supõe que as empresas repassem 80% das altas de imposto e só 50% das reduções. Pelo estudo, o grosso do efeito vem no 1º trimestre de 2027, com comunicação e habitação (conta de luz) subindo e alimentação caindo por causa da isenção da cesta básica. Para quem vende serviço, é hora de refazer a conta do preço com a CBS.",
+   "ideia_post": "\"A reforma vai deixar minha conta de internet mais cara?\" O que o estudo diz, o que é só estimativa e por que a comida pode ficar mais barata.",
+   "origem": "rss"
+  },
+  {
+   "chave": "40af7f702615132d",
+   "tema": "pessoas",
+   "titulo": "PF passa a exigir conta individual no gov.br para emissão de passaporte",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/pf-passa-a-exigir-conta-individual-no-gov-br-para-emissao-de-passaporte/",
+   "publicado_em": "2026-12-13T16:48:51-03:00",
+   "linha": "Quem for pedir passaporte a partir de 14/12 precisa de conta gov.br própria, de nível bronze ou superior, inclusive para filhos menores.",
+   "trecho": "A Polícia Federal (PF) passará a exigir uma conta individual na plataforma gov.br para quem solicitar a emissão de passaporte no Brasil.",
+   "por_que_importa": "A regra vale a partir de 14 de dezembro e também para crianças e adolescentes, que precisam de cadastro próprio. Quem vai viajar nas férias deve criar a conta gov.br de cada filho antes de agendar.",
+   "ideia_post": "\"Vai tirar passaporte do seu filho nas férias? Ele precisa de gov.br\": passo a passo antes de agendar na PF.",
+   "origem": "rss"
+  },
+  {
+   "chave": "01de83091c470d7c",
+   "tema": "pessoas",
+   "titulo": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
+   "publicado_em": "2026-12-13T05:00:00-03:00",
+   "linha": "Estudo do Itaú BBA prevê que o brasileiro coma menos carne bovina em 2027, movido pela oferta e pelo preço das proteínas.",
+   "trecho": "Segundo o levantamento, cada brasileiro deve consumir, em média, 31,4 quilos de carne bovina em 2026, contra 32,2 quilos em 2025. Em 2027, o volume deve cair ainda mais, para 29,7 quilos.",
+   "por_que_importa": "É projeção da consultoria do banco: o boi perde espaço no prato e o frango ganha. Para restaurante, marmita e açougue de bairro, é sinal para rever cardápio e margem com a carne bovina.",
+   "ideia_post": "\"Picanha ou frango em 2027?\" Como a troca de proteína pesa no orçamento da família e no cardápio de quem vende comida.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5315db9b1936c0cc",
+   "tema": "empreendedor",
+   "titulo": "Avanço da IA impulsiona alta recorde nos preços de computadores",
+   "fonte": "Folha",
+   "url": "https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-impulsiona-alta-recorde-nos-precos-de-computadores.shtml",
+   "publicado_em": "2026-12-13T09:59:00-03:00",
+   "linha": "A corrida dos data centers de IA por chips de memória está encarecendo computadores no mundo todo.",
+   "trecho": "A disparada na demanda por chips de memória por parte dos data centers de inteligência artificial (IA) está elevando os preços dos computadores no ritmo mais rápido já registrado, revertendo anos de barateamento da tecnologia de consumo e aumentando as pressões inflacionárias enfrentadas pelos bancos centrais.",
+   "por_que_importa": "Quem planeja trocar o computador da loja ou do escritório pode pagar mais caro do que pagaria há alguns meses. A matéria trata do mercado mundial e não traz número para o Brasil.",
+   "ideia_post": "\"Vale comprar o notebook agora ou esperar?\" Por que a IA está encarecendo o computador de quem nem usa IA.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 66
+}
