@@ -1,0 +1,105 @@
+{
+ "data": "2026-12-13",
+ "turno": "matinal",
+ "manchete": "Escala 5x2 começa na quarta e o governo pediu ao STF que não adie; fornecedores do governo terão contratos revistos pela reforma",
+ "em_30_segundos": [
+  "A escala 5x2 começa na quarta (16/12), e a AGU pediu ao STF que mantenha a data.",
+  "Mais de 218 mil contratos com o governo federal vão ter o preço revisto por causa da reforma tributária.",
+  "O ajuste fiscal mira o BPC concedido pela Justiça e pode cortar 20% dos benefícios fiscais das empresas.",
+  "Nenhuma norma nova da reforma hoje; amanhã (14/12) entram em produção as notas técnicas da NF-e."
+ ],
+ "noticias": [
+  {
+   "chave": "80d3f54d42ff129b",
+   "tema": "reforma",
+   "titulo": "Governo federal terá de revisar mais de 218 mil contratos com valor de R$ 538 bi devido à reforma tributária",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria.shtml",
+   "publicado_em": "2026-12-12T23:00:00-03:00",
+   "linha": "Quem vende serviço ou produto para o governo federal vai ter o preço do contrato revisto por causa da reforma tributária.",
+   "trecho": "Mais de 218 mil contratos de prestação de serviços e fornecimento de bens ao governo federal, incluindo limpeza, vigilância, manutenção predial e tecnologia, terão seus valores revisados devido à reforma tributária, que prevê alíquota reduzida de 6,3% para compras governamentais.",
+   "por_que_importa": "Empresas de limpeza, vigilância, manutenção e tecnologia que têm contrato com a União vão ter o valor recalculado com a alíquota reduzida das compras públicas. Quem fornece ao governo precisa refazer a conta do imposto embutido no preço antes de negociar a revisão.",
+   "ideia_post": "\"Vendo para o governo: meu contrato vai encolher em 2027?\" Explicar por que a reforma obriga a revisar o preço e o que o fornecedor deve levar para a negociação.",
+   "origem": "rss"
+  },
+  {
+   "chave": "eb849886d6c686b3",
+   "tema": "empreendedor",
+   "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml",
+   "publicado_em": "2026-12-12T21:45:36-03:00",
+   "linha": "O governo pediu ao STF que não adie a escala 5x2, que começa na quarta-feira (16/12).",
+   "trecho": "Segundo a emenda aprovada, as novas regras devem começar a ser implementadas no dia 16 de dezembro (quarta).",
+   "por_que_importa": "A PGR e as confederações de empresas pediram adiamento; a AGU defende manter a data e os atos que já regulamentam a escala. Até o STF decidir, o empregador deve tratar 16/12 como data de partida e ter a nova escala da equipe pronta.",
+   "ideia_post": "\"Faltam três dias: minha escala já está pronta?\" Checklist rápido para o pequeno empregador que ainda espera o STF adiar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b6c8113e468f7830",
+   "tema": "pessoas",
+   "titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
+   "publicado_em": "2026-12-13",
+   "linha": "O pacote de ajuste fiscal do governo mira o BPC concedido pela Justiça, hoje mais de um em cada cinco benefícios novos.",
+   "trecho": "Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 resultou de decisão judicial. Em 2025, as concessões do benefício por determinação da Justiça representaram 35,5% do total.",
+   "por_que_importa": "Quem pede o BPC (idoso ou pessoa com deficiência de baixa renda) e pensa em recorrer à Justiça depois de um não do INSS deve acompanhar o pacote: o caminho judicial é o alvo da proposta. Ainda é proposta, não regra em vigor.",
+   "ideia_post": "\"O INSS negou meu BPC: ainda vale ir à Justiça?\" Explicar o que está em discussão sem prometer o que vai mudar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "c99aafe9f1a34f4a",
+   "tema": "empreendedor",
+   "titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml",
+   "publicado_em": "2026-12-12T20:30:00-03:00",
+   "linha": "O corte de 20% nos benefícios tributários pode ser a medida que mais arrecada no pacote de ajuste fiscal.",
+   "trecho": "A redução de 20% dos benefícios tributários pode se transformar na iniciativa de maior potência fiscal do pacote de ajuste nas contas públicas do governo.",
+   "por_que_importa": "Empresa que paga menos imposto por causa de incentivo fiscal pode ver parte desse desconto sumir. O ritmo depende de como a equipe econômica vai aplicar a medida; vale perguntar ao contador se algum benefício do negócio entra na conta.",
+   "ideia_post": "\"Meu negócio tem benefício fiscal e eu nem sei\": como descobrir se o corte de 20% chega até você.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b9b634f6b5d1a59e",
+   "tema": "pessoas",
+   "titulo": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
+   "publicado_em": "2026-12-13",
+   "linha": "Parcelar dá a sensação de gastar menos, mesmo quando o total é o mesmo, e as parcelas se acumulam no fim do ano.",
+   "trecho": "Segundo a economia comportamental, dividir o pagamento reduz a percepção do gasto. Com isso, o cérebro tende a dar mais peso ao valor da parcela do que ao custo total da compra, influenciando a decisão do consumidor (saiba mais no vídeo acima).",
+   "por_que_importa": "Em plena temporada de compras de Natal, é a armadilha clássica: várias parcelas \"pequenas\" que, somadas, comprometem o salário dos próximos meses.",
+   "ideia_post": "\"Dez de cem não é cem\": somar na tela todas as parcelas que já estão no cartão antes da próxima compra de Natal.",
+   "origem": "rss"
+  },
+  {
+   "chave": "ef5219d446865d94",
+   "tema": "pessoas",
+   "titulo": "Além de Fernando de Noronha: outra ilha paradisíaca de Pernambuco passa a cobrar turistas",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/alem-de-fernando-de-noronha-outra-ilha-paradisiaca-de-pernambuco-passa-a-cobrar-turistas/",
+   "publicado_em": "2026-12-12T19:56:13-03:00",
+   "linha": "A Ilha de Santo Aleixo (PE) passou a cobrar R$ 20 por dia de turistas a partir de 12 anos.",
+   "trecho": "O valor é de 20 reais por dia para turistas a partir de 12 anos.",
+   "por_que_importa": "Quem vai ao litoral sul de Pernambuco nas férias precisa pôr a taxa no orçamento. A cobrança vale desde 20 de novembro.",
+   "ideia_post": "Taxas de turismo que pegam o viajante de surpresa: some antes de fechar o pacote.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7ee3f0b3abe8ba42",
+   "tema": "pessoas",
+   "titulo": "Governo Lula afirma ter bloqueado mais de 126 mil sites irregulares de bets em 2026",
+   "fonte": "Folha",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/governo-lula-afima-ter-bloqueado-mais-de-126-mil-sites-irregulares-de-bets-em-2026.shtml",
+   "publicado_em": "2026-12-12T21:32:00-03:00",
+   "linha": "O Ministério da Justiça bloqueou mais de 126 mil sites de apostas irregulares e 383 aplicativos neste ano.",
+   "trecho": "O Ministério da Justiça e Segurança Pública bloqueou mais de 126 mil sites irregulares de bets e retirou do ar 383 aplicativos ao longo de 2026, em operações de combate ao mercado ilegal.",
+   "por_que_importa": "Site de aposta sem autorização não garante o saque do dinheiro e é porta para golpe. Antes de apostar ou depositar, confira se a casa é autorizada.",
+   "ideia_post": "\"Como saber se a bet é legal antes de depositar\": o sinal que separa casa autorizada de golpe.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 58
+}
