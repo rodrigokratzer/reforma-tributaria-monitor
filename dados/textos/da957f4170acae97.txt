@@ -1,0 +1,656 @@
+Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.
+
+Empresas que possuírem, em 31 de dezembro de 2026, saldos credores da não-cumulatividade de PIS/Pasep e Cofins ainda não utilizados poderão empregá-los na compensação de débitos próprios da Contribuição sobre Bens e Serviços (CBS). As regras foram estabelecidas pela Instrução Normativa RFB nº 2.355, de 4 de dezembro de 2026, que regulamenta o Pedido de Utilização de Créditos (PUC).
+
+A nova sistemática integra as medidas de transição previstas no art. 378 da Lei Complementar nº 214, de 2025, e cria um procedimento específico para que esses créditos da não-cumulatividade possam ser utilizados na CBS com maior segurança jurídica, rastreabilidade e controle.
+
+O uso do PUC é necessário, pois o art. 378 da LC 214/2025 permite ao contribuinte escolher entre a compensação com os valores devidos da CBS ou solicitar o ressarcimento e compensar com outros tributos, quando admitido pela legislação.
+
+Dessa forma, os contribuintes têm a garantia de que seus créditos da não-cumulatividade continuarão válidos e passíveis de aproveitamento mesmo após a extinção do PIS/Pasep e da Cofins.
+
+Para auxiliar na realização do procedimento do PUC, foi disponibilizado um manual que pode ser acessado neste link. 
+
+O que muda na prática
+
+• Empresas com saldos credores da não cumulatividade do PIS/Pasep e de Cofins, válidos e disponíveis em 31 de dezembro de 2026 poderão utilizá-los para compensar débitos próprios da CBS.
+
+• O aproveitamento desses créditos da não-cumulatividade dependerá da apresentação prévia do Pedido de Utilização de Créditos (PUC).
+
+• O pedido deverá ser transmitido por meio do programa PER/DCOMP (Pedido Eletrônico de Restituição, Ressarcimento ou Reembolso e Declaração de Compensação) e estará vinculado aos créditos da não-cumulatividade registrados na Escrituração Fiscal Digital das Contribuições (EFD-Contribuições).
+
+• Após o deferimento pela Receita Federal, a utilização dos créditos da não-cumulatividade ocorrerá automaticamente na apuração assistida da CBS, sem necessidade de novos procedimentos por parte do contribuinte.
+
+• O sistema contará com mecanismos de controle para prevenir aproveitamentos indevidos, evitar a utilização da mesma parcela de crédito em mais de uma modalidade e assegurar a correta utilização dos créditos da não-cumulatividade.
+
+Como funcionará o novo procedimento
+
+O PUC deverá contemplar a totalidade do saldo credor remanescente de cada trimestre-calendário que será utilizado para compensação dos débitos da CBS. O valor informado deverá corresponder ao montante efetivamente disponível, considerando eventuais utilizações anteriores, ressarcimentos, estornos e demais reduções do crédito.
+
+A parcela destinada à compensação com a CBS será objeto do PUC. Já os créditos da não-cumulatividade que permanecerem sujeitos às regras de ressarcimento vigentes até 31 de dezembro de 2026 poderão continuar a ser objeto de pedido de ressarcimento, observadas as condições previstas na legislação.
+
+Integração de sistemas e maior controle
+
+Um dos principais aspectos da nova regulamentação é a integração entre o Pedido de Utilização de Créditos (PUC), a EFD-Contribuições e a Apuração Assistida da CBS.
+
+Integração PUC e EFD-Contribuições: ao preencher os dados iniciais do PUC, especialmente identificando o tributo (PIS ou Cofins) e o trimestre, o programa recuperará automaticamente as informações dos saldos credores da não-cumulatividade informados na EFD-Contribuições referente a dezembro de 2026.
+
+Integração PUC e Apuração Assistida da CBS: o valor do PUC deferido para utilização, será automaticamente disponibilizado para utilização na Apuração Assistida, permitindo a compensação prioritária de débitos da CBS do período atual e, restando saldo, dos períodos futuros.
+
+Esse modelo permitirá verificar a existência de saldo disponível, impedir a utilização da mesma parcela de crédito em mais de uma modalidade, registrar compensações efetuadas e controlar retificações, cancelamentos e eventuais glosas.
+
+A medida fortalece os mecanismos de controle da Administração Tributária, ao mesmo tempo em que oferece maior previsibilidade aos contribuintes quanto à utilização de créditos acumulados da não-cumulatividade.
+
+Utilização automática após o deferimento
+
+Uma vez deferido o pedido, a utilização dos créditos da não-cumulatividade ocorrerá automaticamente na apuração assistida da CBS. Dessa forma, não será necessária nova solicitação para cada compensação realizada.
+
+A expectativa é que o novo procedimento contribua para conferir maior liquidez aos créditos acumulados da não-cumulatividade e simplifique sua utilização, especialmente no período inicial da transição para o novo modelo de tributação do consumo.
+
+Garantias ao contribuinte
+
+A norma assegura ao contribuinte o direito de apresentar manifestação de inconformidade nos casos de indeferimento do pedido de utilização de créditos da não-cumulatividade, em linha com as garantias já existentes para outros procedimentos administrados pela Receita Federal.
+
+A regulamentação também esclarece que a apresentação do PUC não constitui novo crédito nem reinicia prazos relacionados ao direito creditório. Além disso, a natureza, a origem e as limitações legais dos créditos da não-cumulatividade de PIS/Pasep e Cofins permanecem preservadas.
+
+Com a publicação da nova norma, a Receita Federal estabelece as regras para utilização dos créditos acumulados dos tributos que serão substituídos pela CBS, reforçando a segurança jurídica, a conformidade tributária e a correta utilização dos créditos da não-cumulatividade durante o período de transição para o novo sistema tributário.
+
+===== ANEXO: https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/puc-pedido-de-utilizacao-de-credito.pdf =====
+[pagina 1]
+Receita Federal
+
+Pedido de Utilização de Créditos da Contribuição
+para o PIS/Pasep e da Cofins para Compensação
+com Débitos da CBS — PUC
+
+Brasília/DF, 7 de dezembro de 2026
+
+[pagina 2]
+Sumário
+
+Sumário
+
+
+1. Introdução............................................................................................................................. 3
+2. Prazos .................................................................................................................................... 4
+3. Acesso ao serviço .................................................................................................................. 5
+4. Identificar Documento.......................................................................................................... 7
+5. Identificação do Crédito ....................................................................................................... 9
+6. Detalhamento do Crédito ................................................................................................... 11
+ 6.1 Valor do saldo EFD-Contribuições............................................................................. 11
+ 6.2 Valor solicitado em PER/DCOMP .............................................................................. 11
+ 6.3 Saldo do crédito passível de utilização ..................................................................... 12
+ 6.4 Valor do Pedido de Utilização ................................................................................... 13
+7. Demonstrativo do Crédito .................................................................................................. 14
+8. Informar Dados Gerais, Verificar Pendências e Enviar Documento .................................. 15
+9. Utilização do crédito na Apuração Assistida ...................................................................... 16
+10. Histórico de alterações .................................................................................................. 17
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 2
+
+[pagina 3]
+Sumário
+
+1. Introdução
+A reforma tributária do consumo instituiu a Contribuição Social sobre Bens e Serviços (CBS), que
+substitui as contribuições para o PIS/Pasep e a Cofins. Nesse contexto de transição para o novo
+sistema tributário, foram estabelecidas formas de utilização dos créditos de PIS/Pasep e Cofins
+não cumulativos remanescentes ao final de 2026, observadas a natureza do crédito e as
+condições previstas na legislação, em especial no art. 378 da Lei Complementar nº 214, de 16 de
+janeiro de 2025.
+
+Em relação a esses créditos, será possível:
+
+ • solicitar o ressarcimento ou compensação com outros tributos administrados pela
+ Receita Federal, mediante a apresentação de Pedido Eletrônico de Ressarcimento (PER)
+ ou Declaração de Compensação (DCOMP), desde que o crédito seja passível de
+ ressarcimento de acordo com a legislação vigente em 31 de dezembro de 2026,
+ observados, na data do pedido ou da declaração, as condições e limites vigentes para
+ ressarcimento ou compensação; ou
+
+ • utilizá-los na compensação com a CBS, mediante a apresentação do Pedido de Utilização
+ de Crédito (PUC), nos termos dos artigos 56-A a 56-F da Instrução Normativa RFB nº
+ 2.055, de 6 de dezembro de 2021.
+
+Este manual apresenta as orientações necessárias para a elaboração do PUC, desde o acesso ao
+PER/DCOMP Web até a identificação e o detalhamento do crédito, a informação do valor
+pretendido, a transmissão do pedido e sua efetiva utilização por meio da compensação com
+débitos da CBS no sistema Apuração Assistida.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 3
+
+[pagina 4]
+Sumário
+
+2. Prazos
+O PUC poderá ser apresentado no prazo de cinco anos, contado do encerramento do trimestre
+de apuração do crédito.
+
+A substituição do PIS/Pasep e da Cofins pela CBS não interrompe ou suspende esse prazo.
+Portanto, deverão ser considerados a data de apuração original do crédito e o período ainda
+disponível para sua utilização.
+
+Exemplo: para o crédito apurado no 3º trimestre de 2023, encerrado em 30 de setembro de
+2023, o prazo termina em 30 de setembro de 2028, inclusive para os créditos referentes aos
+meses de julho e agosto de 2023.
+
+Atenção! Créditos cujo prazo de utilização tenha expirado antes da apresentação do PUC não
+poderão ser utilizados para compensação com débitos da CBS.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 4
+
+[pagina 5]
+Sumário
+
+3. Acesso ao serviço
+Para elaborar o PUC, acesse o portal Serviços da Receita Federal e clique em “Entrar com gov.br”.
+A conta gov.br deve possuir nível Ouro, caso o acesso seja por Pessoa Jurídica, e Prata ou Ouro,
+caso o acesso seja por Pessoa Física.
+
+
+
+
+Após a autenticação, caso seja necessário representar outro contribuinte, clique no campo
+localizado no canto superior direito da página para acessar o menu de representação.
+
+
+
+
+No menu “Representar”, informe o CPF ou o CNPJ do contribuinte, selecione o perfil de
+representação correspondente e clique em “Representar”.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 5
+
+[pagina 6]
+Sumário
+
+Acesse a aba “Negócios”. Na seção “Serviços para Empresas e Equiparadas”, localize a opção
+“Restituição e Compensação” e clique em “Acessar”.
+
+Cidadão Negócios Simples Nacional MEI Imóveis Certidões e Validações
+
+( (a) &) &) ( (6)
+Minhas Empresas e eSocial DCTFWeb - eCAC Minhas Dívidas e Gerar DARF Minhas Meus Processos (1) Certidões Federais
+Negócios Pendências Negociações de (CND)
+Dividas
+
+Serviços para Empresas e Equiparadas
+
+CNPJ e CAEPF
+
+Cadastros
+
+Inscreva, consulte. atualize e baixe o
+comprov
+
+Acessar
+
+Restituição e Compensação
+Direito Creditório
+
+Compense débitos com créditos tributários ou
+
+solicite a restituição. n
+reembolso de valores
+
+sarcimento ou
+
+te de inscrição no CNPJ e CAEPF.
+
+Regimes de Tributação
+
+Regimes Tributação
+
+Solicite a habilitação de sua empresa em
+regimes especiais de tributação e declare os
+valores de beneficios fiscais.
+
+Acessar
+
+Processos
+
+Documentos Digitais
+
+Consulte documentos e abra e acompanhe o
+andamento de processos digitais junto à
+Receita Federal
+
+Declarações e Escriturações
+Obrigações Acessórias
+
+Preencha. entregue e consulte documentos
+fiscais escriturações e declarações relativas
+ao seu negócio, incluindo as do SPED
+
+Acessar
+
+Inteligência de Dados
+
+Indicadores Econômicos
+
+Acesse indicadores de desempenho
+econômico da sua empresa e compare com as
+do seu setor
+
+Pagamentos e Dívidas
+
+Cobrança e Fiscalização
+
+Consulte pendências e regularize impostos
+por meio de pagamento, parcelamento ou
+compensação e peça restituição de valores.
+
+Acessar
+
+Controle de Acesso
+
+Acesso e Compartilhamento
+
+Permita que outras pessoas ou entidades
+tenham acesso a seus dados fiscais por meio
+de procurações ou compartilhamento.
+
+4—
+
+Acessar Acessar Acessar Acessar
+
+Na página “Restituição e Compensação”, clique em “Pedir Restituição ou Compensar
+PER/DCOMP” para acessar o PER/DCOMP Web.
+
+Restituição e Compensação
+
+Compense débitos com créditos tributários ou solicite a restituição, ressarcimento ou reembolso de valores.
+
+PIO O (a)
+
+& U
+
+Pedir Restituição Minhas Consultar Análise Consultar Consultar Decisão Alterar Conta Consultar
+ou Compensar Compensações de Preliminar Processamento de de Per/Dcomp Bancária para Intimação de
+Per/Dcomp Ofício Per/Dcomp Per/Dcomp Restituição Per/Dcomp
+
+Pedido de Utilização de Crédito (PUC)
+6
+
+[pagina 7]
+Sumário
+
+4. Identificar Documento
+No PER/DCOMP Web, selecione “Pedido de Utilização de Crédito”.
+
+
+
+
+ Documento Retificador?
+
+Responda "Sim" apenas se o PER/DCOMP está sendo elaborado para corrigir as informações de
+um outro PER/DCOMP que já foi transmitido. Caso contrário, responda "Não".
+
+Se respondido "Sim", será necessário também informar o número do PER/DCOMP que se deseja
+retificar. Nessa situação, caso seja informado o número de um documento que também seja
+retificador, o PER/DCOMP Web irá recuperar o número do documento original correspondente,
+que é o que deve constar no campo.
+
+
+
+
+Atenção! É permitida a retificação para aumentar ou reduzir o valor dos créditos e do pedido de
+utilização, assim como o próprio detalhamento do crédito, incluindo ou excluindo códigos de
+crédito, desde que observada a última EFD-Contribuições transmitida referente ao mês de
+dezembro de 2026. No entanto, o PER/DCOMP não poderá ser retificado se já tiver sido analisado
+pela Receita Federal ou se o contribuinte tiver sido intimado para apresentar documentos ou
+esclarecimentos relativos ao PER/DCOMP. Nesse caso, não sendo possível a retificação pelo
+PER/DCOMP para aumentar o valor do pedido, o contribuinte poderá fazer um novo PUC por
+meio do sistema Requerimentos Web.
+
+
+
+ Tipo de Crédito
+
+No campo “Tipo de Crédito”, selecione uma das opções:
+
+ • Cofins Não-Cumulativa - Compensação com CBS; ou
+ • PIS/Pasep Não-Cumulativo - Compensação com CBS.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 7
+
+[pagina 8]
+Sumário
+
+ Apelido para Identificação do Documento
+
+Trata-se de texto livre, que ajuda o contribuinte a identificar o documento que está sendo
+preenchido. Com o apelido, será mais fácil localizar o documento na área Visualizar
+Documentos.
+
+
+
+
+ Detalhamento do Crédito
+
+No Pedido de Utilização de Crédito, a única possibilidade é indicar que o crédito será detalhado
+neste documento.
+
+
+
+
+Atenção! Deve ser transmitido um único PUC por trimestre e tributo (Cofins ou PIS) solicitando
+a integralidade dos créditos que deverão ser utilizados para compensação de débitos de CBS.
+
+Ressalta-se que o contribuinte pode fazer o PUC com valores parciais caso tenha interesse em
+fazer pedido de ressarcimento.
+
+
+
+ Crédito com fundamento em inconstitucionalidade de lei
+
+Depois de clicar em "Prosseguir", será exibida esta pergunta, que elenca situações em que não
+é permitido o PUC. Se o crédito a ser informado não se enquadrar nas situações descritas,
+responda "Não" e selecione "OK" para prosseguir.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 8
+
+[pagina 9]
+Sumário
+
+5. Identificação do Crédito
+
+
+
+
+ Detentor do Crédito
+
+Se o crédito foi apurado originariamente pela pessoa jurídica que acessou o PER/DCOMP Web,
+selecione “Crédito apurado pelo próprio contribuinte”.
+
+Se o crédito pertence originariamente a um CNPJ sucedido pela Pessoa Jurídica que acessou o
+PER/DCOMP Web, selecione "Crédito apurado por empresa sucedida".
+
+Nesse caso, será necessário informar os dados do evento de sucessão (incorporação, fusão, cisão
+total ou cisão parcial). Os dados informados serão confirmados no cadastro CNPJ. Por isso, é
+necessário que o evento de sucessão tenha sido previamente informado à Receita Federal pelos
+meios próprios.
+
+
+
+
+ Crédito de SCP?
+
+No campo “Crédito de SCP?”, selecione “Sim” caso o crédito tenha sido apurado por uma
+Sociedade em Conta de Participação (SCP) da qual a pessoa jurídica identificada no pedido seja
+sócia ostensiva. Em seguida, informe o número de inscrição da sociedade no campo “CNPJ da
+SCP”.
+
+Caso o crédito não tenha sido apurado por uma Sociedade em Conta de Participação, mantenha
+selecionada a opção “Não”.
+
+Atenção! Deve ser apresentado PUC específico para cada SCP, em separado do PUC do sócio
+ostensivo.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 9
+
+[pagina 10]
+Sumário
+
+Período de Apuração
+
+Informe o ano e o trimestre de apuração do crédito.
+
+Ano” Trimestre”
+
+Selecione... ” Selecione... ”
+
+Existência de litígio
+
+O PUC só poderá ser apresentado caso o valor do crédito não esteja sendo discutido em processo
+judicial ou administrativo. O contribuinte deverá atestar tal condição assinalando o campo
+abaixo.
+
+O Contribuinte não está litigando em Processo Judicial ou Administrativo sobre matéria que possa alterar o valor a ser utilizado em compensação com CBS
+
+Pedido de Utilização de Crédito (PUC)
+10
+
+[pagina 11]
+Sumário
+
+6. Detalhamento do Crédito
+Após concluir o preenchimento da aba “Identificação do Crédito”, selecione a aba
+“Detalhamento do Crédito”.
+
+
+
+
+6.1 Valor do saldo EFD-Contribuições
+O “Valor do saldo EFD-Contribuições” é recuperado automaticamente da última EFD-
+Contribuições transmitida referente ao mês de dezembro de 2026.
+
+A recuperação considera os meses do trimestre e o ano informados na aba “Identificação do
+Crédito”, a partir do campo 18 (SLD_CRED_FIM) do registro 1100, para crédito de PIS/Pasep, ou
+do registro 1500, para crédito de Cofins.
+
+Em caso de crédito apurado por empresa sucedida, serão recuperados os saldos cujo CNPJ do
+campo 04 dos registros 1100 e 1500 seja igual ao CNPJ da sucedida informado na aba
+“Identificação do Crédito”.
+
+Atenção! Esse campo não é editável no PUC. Se o valor exibido estiver incorreto, o contribuinte
+deve retificar a EFD-Contribuições de 12/2026, aguardar o processamento e clicar em
+"Recarregar informações" na tela do PUC.
+
+
+
+
+6.2 Valor solicitado em PER/DCOMP
+Os PER/DCOMP apresentados após dezembro de 2026 não serão registrados na EFD-
+Contribuições e, portanto, não alterarão os saldos constantes da escrituração referente a esse
+mês.
+
+Assim, caso a empresa tenha feito um pedido de ressarcimento (PER) após dezembro de 2026,
+deverá informar, no campo específico, o valor do pedido de ressarcimento a ser abatido, para
+que o PUC considere apenas o saldo remanescente após o pedido de ressarcimento.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 11
+
+[pagina 12]
+Sumário
+
+Exemplo: No PUC de Cofins referente ao 1º trimestre/2025 consta, para determinado código de
+crédito:
+ Janeiro Fevereiro Março Total
+ Valor do saldo na EFD-Contribuições 150,00 200,00 50,00 400,00
+
+
+
+Contudo, em 2027, antes da apresentação do PUC, foi transmitido PER para o mesmo tributo,
+trimestre e código de crédito, no valor de R$ 150,00, assim distribuído entre os meses do
+trimestre:
+ Janeiro Fevereiro Março Total
+ Valor do PER 50,00 50,00 50,00 150,00
+
+
+
+Nesse cenário, o preenchimento do PUC se daria da seguinte forma:
+ Janeiro Fevereiro Março Total
+ Valor do saldo na EFD-Contribuições 150,00 200,00 50,00 400,00
+ Valor solicitado em PER/DCOMP 50,00 50,00 50,00 150,00
+ Saldo do crédito passível de utilização 100,00 150,00 0,00 250,00
+
+
+
+Observe que é irrelevante se foram ou não apresentadas declarações de compensação (DCOMP)
+para consumo do crédito informado no PER ou se o PER já foi pago ou não.
+
+A mera apresentação do PER é suficiente para que o crédito nele informado seja considerado
+não passível de utilização no PUC.
+
+Atenção! Caso algum PER/DCOMP apresentado até dezembro de 2026 ainda não tenha sido
+informado no controle de créditos da EFD-Contribuições, a empresa deverá retificar as
+escriturações dos períodos correspondentes e a escrituração de dezembro de 2026, incluindo as
+informações faltantes. Após o processamento das escriturações retificadoras, deverá acessar
+novamente o PUC e selecionar “Recarregar Informações”.
+
+
+
+
+6.3 Saldo do crédito passível de utilização
+O “Saldo do crédito passível de utilização” é calculado automaticamente pelo sistema mediante
+a seguinte operação:
+
+Saldo do crédito passível de utilização = Valor do saldo EFD-Contribuições - Valor solicitado em
+PER/DCOMP
+
+O resultado corresponde ao limite disponível para utilização no PUC, em cada mês e para cada
+código de crédito.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 12
+
+[pagina 13]
+Sumário
+
+6.4 Valor do Pedido de Utilização
+No campo “Valor do Pedido de Utilização”, informe o valor do crédito que pretende utilizar para
+compensação com débitos da CBS. O valor informado para cada mês não poderá ser superior ao
+respectivo “Saldo do crédito passível de utilização”.
+
+Ao final da tela, confira o Total do Saldo do Crédito Passível de Utilização e o Total do Pedido de
+Utilização para Compensação com CBS. Estando as informações corretas, clique em Prosseguir.
+
+
+
+
+Atenção! O mesmo valor de crédito não deve ser destinado simultaneamente ao ressarcimento
+e à utilização em compensação com a CBS.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 13
+
+[pagina 14]
+Sumário
+
+7. Demonstrativo do Crédito
+
+
+
+
+Nessa aba, o sistema apresenta os seguintes valores:
+ • Crédito Passível de Utilização: corresponde ao somatório dos saldos de crédito passíveis
+ de utilização apurados na aba “Detalhamento do Crédito”, após a dedução dos valores
+ informados como solicitados em PER/DCOMP.
+ • Valor do Pedido de Utilização para Compensação com CBS: corresponde ao somatório
+ dos valores informados na linha “Valor do Pedido de Utilização”, na aba “Detalhamento
+ do Crédito”.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 14
+
+[pagina 15]
+Sumário
+
+8. Informar Dados Gerais, Verificar Pendências e Enviar Documento
+Após conferir o Demonstrativo do Crédito, clique em Prosseguir e preencha as informações
+solicitadas na aba Informar Dados Gerais.
+
+Concluído o preenchimento, acesse Verificar Pendências. O sistema poderá apresentar:
+
+ • alertas, que permitem a transmissão, mas devem ser conferidos pelo contribuinte:
+
+
+
+ • erros, que impedem a transmissão e devem ser corrigidos:
+
+
+
+
+Após realizar as correções necessárias, verifique novamente as pendências. Não havendo erros
+impeditivos, acesse a aba Enviar Documento, confira o resumo das informações e clique em
+Enviar para transmitir o PUC.
+
+Se houver alertas, é necessário clicar em “Não” na mensagem a seguir:
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 15
+
+[pagina 16]
+Sumário
+
+9. Utilização do crédito na Apuração Assistida
+Após a transmissão, o crédito informado no PUC será submetido à análise de risco e às validações
+aplicáveis. Caso o pedido de utilização seja deferido, o valor reconhecido será disponibilizado
+automaticamente na Apuração Assistida da CBS.
+
+Na Apuração Assistida, o crédito oriundo do PUC poderá ser consultado inicialmente na aba
+Outras Informações, na linha Créditos de PIS e Cofins.
+
+Havendo débitos da CBS a recolher, a própria Apuração Assistida utilizará o saldo disponível para
+compensá-los, observada a prioridade de aproveitamento dos créditos prevista na legislação.
+
+
+
+
+O valor efetivamente utilizado em compensações será demonstrado na aba “Resultado do
+Período”, na linha Créditos de PIS e Cofins utilizados e integrará o Resultado da apuração.
+
+A parcela não utilizada permanecerá disponível para os períodos seguintes, enquanto o crédito
+não estiver prescrito.
+
+
+
+
+ Pedido de Utilização de Crédito (PUC)
+ 16
+
+[pagina 17]
+— >>> y——um
+
+Sumário
+
+10. Histórico de alterações
+
+07/12/2026 | Versão inicial.
+
+Pedido de Utilização de Crédito (PUC)
+17

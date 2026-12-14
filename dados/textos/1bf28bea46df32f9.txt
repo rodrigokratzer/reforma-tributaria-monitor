@@ -1,0 +1,806 @@
+Orientações operacionais para implementação da devolução personalizada da Contribuição 
+sobre Bens e Serviços (CBS), na modalidade Cashback Desconto, pelos prestadores de serviços 
+de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento 
+sanitário, gás canalizado e telecomunicações.
+
+1. ESCOPO 
+
+1.1. Este comunicado estabelece orientações operacionais para implementação do Cashback Desconto da Contribuição sobre Bens e Serviços (CBS) pelos prestadores dos serviços alcançados pelo benefício, nos termos da Lei Complementar nº 214, de 16 de janeiro de 2025, e do Decreto nº 12.955, de 2026.
+
+1.2. As disposições constantes deste documento destinam-se a viabilizar a adequação dos sistemas de faturamento, arrecadação, emissão de documentos fiscais eletrônicos e integração tecnológica dos prestadores responsáveis pela operacionalização do cashback relativamente às faturas emitidas a partir de 1º de janeiro de 2027.
+
+1.3. Os procedimentos previstos neste comunicado deverão ser observados até a entrada em vigor de ato normativo superveniente da Secretaria Especial da Receita Federal do Brasil (RFB) que discipline a matéria de forma definitiva.
+
+2.CONTEXTO E OBJETIVO 
+
+2.1. A Lei Complementar nº 214, de 16 de janeiro de 2025, instituiu mecanismo de devolução personalizada de tributos incidentes sobre o consumo destinado às famílias de baixa renda, denominado Cashback, com o objetivo de reduzir a regressividade da tributação sobre o consumo e promover maior justiça fiscal.
+
+2.2. No âmbito dos serviços de fornecimento de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações, a referida Lei Complementar estabeleceu hipóteses específicas de concessão do benefício mediante aplicação de desconto direto na cobrança dos serviços prestados aos beneficiários elegíveis.
+
+2.3. A operacionalização do Cashback Desconto depende da identificação prévia dos beneficiários elegíveis, da observância dos limites e critérios definidos pela Secretaria Especial da Receita Federal do Brasil (RFB) e da implementação de procedimentos padronizados pelos prestadores de serviços e respectivos sistemas de faturamento.
+
+2.4. Nesse contexto, este documento tem por objetivo estabelecer orientações operacionais, regras de negócio, procedimentos de validação, critérios de elegibilidade, bem como especificações técnicas necessárias à implementação, aplicação, registro e controle do Cashback Desconto pelos prestadores de serviços abrangidos.
+
+2.5. As orientações constantes neste comunicado destinam-se a promover a uniformidade de implementação do benefício, preservar a integridade das informações utilizadas no processo de concessão do Cashback e assegurar a adequada execução das disposições previstas na legislação tributária aplicável.
+
+3. SERVIÇOS ALCANÇADOS 
+
+3.1. O Cashback Desconto aplica-se aos seguintes serviços de fornecimento domiciliar:
+
+I – fornecimento domiciliar de energia elétrica; 
+ II – abastecimento de água; 
+ III – esgotamento sanitário; 
+ IV – fornecimento de gás canalizado; e 
+ V – serviços de telecomunicações.
+
+3.2. Não se aplica a modalidade Cashback Desconto aos serviços de telefonia móvel na modalidade pré-paga, bem como aos demais bens e serviços acessórios não compreendidos nos códigos cClass elegíveis (dispostos no Anexo II deste comunicado), cuja devolução será efetuada pela Administração Tributária mediante a modalidade Cashback Devolução, observada a indicação do CPF do adquirente no respectivo documento fiscal.
+
+4. IDENTIFICAÇÃO DOS BENEFICIÁRIOS E DISPONIBILIZAÇÃO DE DADOS 
+
+4.1. Os beneficiários elegíveis serão identificados exclusivamente mediante consulta às informações disponibilizadas pela RFB por meio do serviço de exportação de indicadores (API TabMestre / Integra), na forma do Anexo I.
+
+4.2. Os prestadores deverão submeter à consulta a integralidade de sua base ativa de consumidores titulares (NIs/CPFs), abstendo-se de restringir a requisição a cadastros preexistentes de programas sociais setoriais, dada a autonomia dos critérios legais de elegibilidade do cashback.
+
+4.3. A base de elegibilidade será disponibilizada mensalmente pela RFB a partir do dia 20 (vinte) de cada mês, devendo os prestadores informar, na requisição, a competência subsequente (mês e ano) correspondente à emissão das faturas.
+
+4.4. As informações retornadas pela RFB possuem validade integral para o período de vigência da competência consultada (dIniIndCB a dFimIndCB), devendo os prestadores observar estritamente o retorno da consulta vigente para o respectivo mês de faturamento, independentemente de alterações cadastrais supervenientes ocorridas no curso do período.
+
+4.5. As informações disponibilizadas pela RFB destinam-se exclusivamente à operacionalização do cashback, sendo vedada sua utilização ou compartilhamento para finalidades incompatíveis,sem prejuízo de sua conservação pelo prazo necessário ao cumprimento de obrigações legais, fiscais, regulatórias, de controle e de auditoria.
+
+5. REGRAS DE ELEGIBILIDADE, UNICIDADE E EXCEÇÕES 
+
+5.1. O Cashback Desconto somente será concedido quando observados, cumulativamente, os seguintes requisitos:
+
+I – o CPF constar com status OK e indicador indCashback = true nas informações disponibilizadas pela RFB para a competência do faturamento; 
+ II – o documento fiscal estiver emitido em nome de pessoa integrante da unidade familiar identificada pela RFB como elegível ao cashback; 
+ III – o item da operação estiver classificado em código cClass elegível constante da tabela divulgada pela RFB; 
+ IV – o fornecimento destinar-se a consumo domiciliar/residencial, vedada a aplicação a unidades classificadas como comerciais, industriais ou de finalidade econômica; e 
+ V – observância das demais disposições desta Nota Técnica.
+
+5.2. Para os serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário e gás canalizado, a concessão do benefício fica condicionada à compatibilidade entre o código do município da unidade consumidora e o código do município informado pela RFB (codMunDom).
+
+5.3. A divergência de município não poderá ser suprida por documentação apresentada pelo consumidor, devendo prevalecer exclusivamente a informação disponibilizada pela RFB.
+
+5.4. O disposto no item 5.2 não se aplica ao serviço de telefonia móvel.
+
+5.5. É admissível a concessão do Cashback Desconto a unidades consumidoras situadas em zona rural, desde que a unidade familiar atenda aos requisitos de elegibilidade e o fornecimento destine-se ao consumo residencial/domiciliar, observada a classificação cadastral vigente na data do faturamento.
+
+5.6. Para cada unidade familiar (idFamilia), será admitida apenas uma concessão do benefício por mês e por tipo de serviço domiciliar, ressalvada a telefonia móvel e excetuadas as hipóteses em que documentos fiscais relativos ao mesmo fornecimento domiciliar forem emitidos no mesmo mês em decorrência de períodos de aferição distintos do fornecimento, na forma do § 1º do art. 495 do Decreto nº 12.955, de 2026, especialmente nas situações de:
+
+I – faturamento postergado ou acumulado referente a período de aferição anterior;
+
+II – refaturamento ou substituição de documento fiscal, desde que o documento anteriormente emitido seja cancelado ou substituído; ou
+
+III – encerramento do fornecimento no curso do período de aferição.
+
+5.7. Admite-se também a concessão do Cashback Desconto em mais de um documento fiscal relativo ao mesmo período de aferição na hipótese de faturamento conjunto de serviços prestados por fornecedores distintos, desde que cada documento corresponda ao serviço efetivamente prestado e não haja duplicidade da base de cálculo, da CBS incidente ou do benefício concedido.
+
+5.8. Na hipótese de existência de mais de um integrante da mesma unidade familiar vinculado ao mesmo tipo de serviço no mesmo município, observar-se-á a seguinte ordem de prioridade:
+
+I – terá prioridade o Responsável Familiar identificado pela RFB (responsavel = true); e 
+ II – inexistindo documento fiscal emitido em nome do Responsável Familiar, ou havendo mais de uma instalação vinculada ao mesmo titular elegível mantida pelo mesmo prestador, terá prioridade a unidade consumidora vinculada ao contrato ativo mais antigo dentre os elegíveis.
+
+5.9. Nas hipóteses de pluralidade de emissões referidas no item 5.6, a apuração do Cashback Desconto observará o respectivo período de aferição de cada fornecimento e as demais condições de elegibilidade aplicáveis à unidade familiar beneficiária.
+
+5.10. Na modalidade de telefonia móvel pós-paga, o Cashback Desconto será concedido em relação a uma única linha telefônica por CPF elegível.
+
+6. LIMITE DE FLAGRANTE DESPROPORÇÃO 
+
+6.1. O valor do Cashback Desconto da CBS fica sujeito ao Limite de Flagrante Desproporção (LFD), estabelecido com fundamento no § 1º do art. 114 da Lei Complementar nº 214, de 16 de janeiro de 2025, e no art. 494 do Decreto nº 12.955, de 2026.
+
+6.2. O Limite de Flagrante Desproporção fica fixado em R$ 37,00 (trinta e sete reais) por documento fiscal, para cada um dos serviços essenciais abrangidos pelo cashback desconto.
+
+6.3. O limite previsto no item 6.2 corresponde ao valor máximo do Cashback Desconto da CBS a ser concedido no documento fiscal, não se confundindo com o valor do consumo, da operação, da base de cálculo ou da fatura.
+
+6.4. Quando o valor do Cashback Desconto da CBS apurado no documento fiscal:
+
+I – for igual ou inferior a R$ 37,00 (trinta e sete reais), o benefício será concedido integralmente; ou 
+ II – for superior a R$ 37,00 (trinta e sete reais), o benefício ficará limitado a esse valor.
+
+6.5. O prestador aplicará o limite previsto no item 6.2 diretamente no documento fiscal, independentemente da quantidade de integrantes da unidade familiar beneficiária e do volume de consumo faturado.
+
+6.6. O valor do Cashback Desconto concedido não poderá superar:
+
+I – o Limite de Flagrante Desproporção previsto no item 6.2; e 
+ II – o valor líquido da CBS incidente sobre os itens elegíveis do documento fiscal, antes da aplicação do benefício.
+
+6.7. Para fins do inciso II do item 6.6, deverão ser considerados os descontos incondicionais, as deduções, os itens com efeito negativo e os demais ajustes que reduzam a base de cálculo ou o valor da CBS incidente na operação.
+
+6.8. Para fins de parametrização dos sistemas, o prestador poderá converter o Limite de Flagrante Desproporção em quantidade equivalente de consumo, considerando a tarifa aplicável e a correspondente incidência da CBS, desde que o Cashback Desconto efetivamente concedido não ultrapasse R$ 37,00 (trinta e sete reais) nem o valor líquido da CBS incidente sobre os itens elegíveis do documento fiscal.
+
+6.9. Os prestadores deverão manter memória de cálculo auditável que permita identificar, por documento fiscal e período de aferição:
+
+I – o valor da CBS incidente sobre os itens elegíveis; II – o percentual de Cashback da CBS aplicado;
+
+III – o valor do Cashback Desconto apurado antes da aplicação do limite; e IV – o valor efetivamente concedido após a aplicação do limite.
+
+6.10. A RFB poderá realizar, em seus sistemas de controle, o monitoramento das operações com valor de Cashback Desconto superior aos padrões ordinários, inclusive para fins de seleção e análise pela malha fiscal, sem prejuízo da concessão do benefício no documento fiscal, observado o limite previsto no item 6.2.
+
+7. IDENTIFICAÇÃO DOS SERVIÇOS MEDIANTE CCLASS E FATURAMENTO CONJUNTO 
+
+7.1. A identificação das operações sujeitas ao Cashback Desconto será realizada mediante o código de classificação da operação (cClass) informado no documento fiscal eletrônico, conforme tabela constante do Anexo II.
+
+7.2. Somente os itens classificados nos códigos cClass constantes da tabela divulgada pela RFB poderão gerar Cashback Desconto, cabendo ao prestador a responsabilidade pela correta classificação fiscal das operações.
+
+7.3. A tabela de códigos cClass elegíveis poderá ser atualizada pela RFB independentemente de alteração desta Nota Técnica.
+
+7.4. O Cashback Desconto será calculado individualmente para cada item elegível constante do documento fiscal, observado o Limite de Flagrante Desproporção aplicável ao documento.
+
+7.4.1. Quando o documento fiscal contiver mais de um item elegível, o limite será aplicado sucessivamente, na ordem em que os itens constarem do documento, mediante dedução do valor concedido em cada item até o seu esgotamento.
+
+7.4.2. Não será exigida a distribuição proporcional do limite entre os itens elegíveis.
+
+7.5. Nas operações de faturamento conjunto (cofaturamento) de que trata o item 5.7, em que serviços prestados por empresas distintas são cobrados em um único documento auxiliar de cobrança vinculado a documentos fiscais eletrônicos próprios, cada prestador emitirá seu respectivo documento fiscal e aplicará o Cashback Desconto exclusivamente sobre os itens elegíveis de sua competência.
+
+7.5.1. O Limite de Flagrante Desproporção será aplicado separadamente a cada documento fiscal emitido pelos prestadores dos respectivos serviços.
+
+8. APLICAÇÃO, ESCRITURAÇÃO E DESTAQUE DO CASHBACK DESCONTO 
+
+8.1. O Cashback Desconto corresponderá ao produto entre:
+
+I – o valor líquido da CBS incidente sobre os itens elegíveis do documento fiscal; e II – o percentual informado pela RFB no campo percentualCashbackCBS (observado o Limite de Flagrante Desproporção previsto no item 6.2).
+
+8.2. O valor do Cashback Desconto deverá ser escriturado por item no grupo específico de devolução de tributos (gDevTrib) do documento fiscal eletrônico, conforme leiaute e regras de validação vigentes na respectiva Nota Técnica do DF-e, deduzindo-se diretamente do valor da CBS devida no item e do valor total líquido da operação.
+
+8.3. Enquanto não houver campo visual específico nos leiautes dos documentos auxiliares (DANFE, DANF3E, DANFAG e congêneres), o prestador deverá informar, no campo de Informações Complementares / Informações Adicionais do documento fiscal ou do respectivo item, o demonstrativo explícito do valor concedido a título de Cashback Desconto da CBS, de modo a assegurar transparência ao consumidor beneficiário.
+
+8.4. O valor do cashback reduzirá diretamente o montante financeiro devido pelo beneficiário no correspondente instrumento de cobrança.
+
+9. PROCEDIMENTOS IRREGULARES, FRAUDES E IMPOSSIBILIDADE DE OPERACIONALIZAÇÃO 
+
+9.1. Não será concedido Cashback Desconto em faturas decorrentes de procedimentos irregulares ou da constatação de fraude no consumo.
+
+9.2. Na hipótese de constatação posterior de fraude referente a competência em que o benefício tenha sido concedido de boa-fé conforme as informações vigentes à época da emissão, a recuperação dos valores indevidamente usufruídos observará procedimento específico da Administração Tributária, não cabendo ao prestador efetuar a cobrança retroativa do benefício.
+
+9.3. Na impossibilidade de aplicação integral ou parcial do Cashback Desconto por motivos operacionais, sistêmicos ou tecnológicos, o prestador deverá manter registros auditáveis que permitam identificar:
+
+I – o CPF do beneficiário; 
+ II – a competência do faturamento; 
+ III – o valor do benefício não concedido; e 
+ IV – a justificativa técnica ou operacional da ocorrência.
+
+9.4. Os valores do benefício não concedidos nas hipóteses do item 9.3 não implicam perda do direito pelo beneficiário e serão tratados pela RFB mediante sistemática própria de Cashback Devolução.
+
+ANEXO I – INTEGRAÇÃO COM O SERVIÇO DE INDICADOR DE CASHBACK (API TABMESTRE / INTEGRA)
+
+1. Credenciamento e Autenticação 
+
+O acesso à API requer credenciais (client_id e client_secret) vinculadas ao CNPJ do prestador, geradas no portal Integra.
+
+A autenticação utiliza protocolo OAuth2, com emissão de token válido por 1 (uma) hora e limite máximo de 3 (três) emissões de token dentro da mesma hora.
+
+2. Solicitação de Exportação em Lote 
+
+Endpoint: POST /tabmestre/v1/exportacoes/indicador_cashback
+
+Host de Produção: https://api.receitafederal.gov.br/
+
+Limites operacionais: mínimo de 1 (um) CPF e máximo de 100.000 (cem mil) CPFs por requisição (suporte global de até 1.000 requisições simultâneas).
+
+Campo
+
+Obrigatório
+
+Descrição
+
+nis
+
+Sim
+
+Lista de CPFs dos titulares ativos
+
+urlRetorno
+
+Não
+
+URL HTTPS válida para notificação assíncrona (webhook)
+
+mes
+
+Sim
+
+Mês de competência do faturamento (subsequente à consulta)
+
+ano
+
+Sim
+
+Ano de competência do faturamento
+
+3. Retorno Assíncrono e Disponibilidade do Arquivo CSV 
+
+Concluído o processamento do protocolo (ticket), o resultado em formato CSV será notificado via webhook (mediante liberação de firewall para o IP de saída do Serpro) ou obtido via consulta ao endpoint de acompanhamento do ticket.
+
+O link gerado para download possui validade de 3 (três) dias, podendo ser solicitada nova geração de download a qualquer tempo, inclusive para competências pretéritas.
+
+4. Leiaute do Arquivo CSV de Retorno
+
+Campo
+
+Utilização Operacional
+
+ni / niCpf
+
+CPF consultado
+
+status
+
+Situação do processamento do registro
+
+dataHoraAtualizacao
+
+Data e hora de geração do registro
+
+indCashback
+
+Indica elegibilidade do CPF (true ou false)
+
+dIniIndCB
+
+Data/hora inicial de vigência do indicador na competência
+
+dFimIndCB
+
+Data/hora final de vigência do indicador na competência
+
+responsavel
+
+Indica condição de Responsável Familiar (true ou false)
+
+idFamilia
+
+Identificador da unidade familiar para controle de unicidade
+
+codMunDom
+
+Código IBGE do município de domicílio no CadÚnico (validação territorial)
+
+percentualCashbackCBS
+
+Percentual aplicável ao cálculo do desconto da CBS
+
+percentualCashbackIBSEstadual
+
+Percentual aplicável ao IBS Estadual (quando vigente)
+
+percentualCashbackIBSMunicipal
+
+Percentual aplicável ao IBS Municipal (quando vigente)
+
+ 5. Situações possíveis (status)
+
+Status
+
+Significado
+
+Tratamento
+
+OK
+
+Registro                          processado
+
+com sucesso
+
+Aplicar desconto apenas se indCashback = true e observadas as regras do item 5
+
+nao_encontrado
+
+CPF não localizado na base
+
+Não aplicar Cashback Desconto
+
+sem_indicador
+
+CPF      sem               indicador
+
+vigente na competência
+
+Não aplicar Cashback Desconto
+
+ni_invalido
+
+Número de CPF inválido
+
+Não aplicar Cashback Desconto e sanear cadastro
+
+ANEXO II – IDENTIFICAÇÃO DOS SERVIÇOS POR CCLASS E FLUXO DE PROCESSAMENTO 1. Tabelas de Correspondência
+
+1.1 Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom 
+
+Grupo/Código
+
+Descrição
+
+10
+
+Assinatura
+
+100101
+
+Assinatura de serviços de telefonia
+
+100201
+
+Assinatura de serviços de comunicação de dados
+
+100301
+
+Assinatura de serviços de TV por Assinatura
+
+100401
+
+Assinatura de serviços de comunicação multimídia
+
+30
+
+Serviço Medido
+
+300101
+
+Serviço Medido - Chamadas locais
+
+300102
+
+Serviço Medido - Chamadas longa distância nacional
+
+300103
+
+Serviço Medido - Chamadas longa distância internacionais
+
+300104
+
+Serviço Medido - Chamadas originadas em Roaming
+
+300105
+
+Serviço Medido - Chamadas recebidas em Roaming
+
+300106
+
+Serviço Medido - Adicional de chamada
+
+300107
+
+Serviço
+
+Medido
+
+-
+
+Números
+
+Especiais
+
+(0300/0500/0600/0800/etc.)
+
+300108
+
+Serviço Medido - Mensagem SMS
+
+300109
+
+Serviço Medido - Mensagem MMS
+
+300201
+
+Serviço Medido - Comunicação de dados
+
+300401
+
+Serviço Medido - Comunicação multimidia
+
+40
+
+Serviço Não Medido
+
+400101
+
+Serviço Não Medido - Telefonia
+
+400201
+
+Serviço Não Medido - Comunicação de dados
+
+400301
+
+Serviço Não Medido - TV por Assinatura
+
+400401
+
+Serviço Não Medido - Provimento à internet
+
+400501
+
+Serviço Não Medido - Comunicação multimídia
+
+45
+
+Serviços Combinados
+
+450101
+
+Serviços Combinados (dados, voz, mensagens e outros)
+
+1.2 Nota Fiscal de Energia Elétrica Eletrônica - NF3e
+
+60
+
+Consumo
+
+601000
+
+Energia Ativa - Consumo
+
+601001
+
+Energia Ativa - Consumo TE
+
+601002
+
+Energia Ativa - Consumo TUSD
+
+601100
+
+Energia Ativa - Consumo Ponta
+
+601101
+
+Energia Ativa - Consumo Ponta - TE
+
+601102
+
+Energia Ativa - Consumo Ponta - TUSD
+
+601200
+
+Energia Ativa - Consumo Intermediário
+
+601201
+
+Energia Ativa - Consumo Intermediário - TE
+
+601202
+
+Energia Ativa - Consumo Intermediário - TUSD
+
+601300
+
+Energia Ativa - Consumo Fora de Ponta
+
+601301
+
+Energia Ativa - Consumo Fora de Ponta - TE
+
+601302
+
+Energia Ativa - Consumo Fora de Ponta - TUSD
+
+601400
+
+Energia Ativa - Consumo Período Reservado
+
+601401
+
+Energia Ativa - Consumo Período Reservado - TE
+
+601402
+
+Energia Ativa - Consumo Período Reservado - TUSD
+
+601500
+
+Energia Ativa - Consumo Período Reservado - Ponta
+
+601501
+
+Energia Ativa - Consumo Período Reservado Ponta - TE
+
+601502
+
+Energia Ativa - Consumo Período Reservado Ponta - TUSD
+
+601600
+
+Energia Ativa - Consumo Período Reservado Fora de Ponta
+
+601601
+
+Energia Ativa - Consumo Período Reservado Fora de Ponta - TE
+
+601602
+
+Energia Ativa - Consumo Período Reservado Fora de Ponta - TUSD
+
+602100
+
+Energia Ativa - Consumo Baixa Renda 0 - 30 kWh
+
+602101
+
+Energia Ativa - Consumo Baixa Renda 0 - 30 kWh -TE
+
+602102
+
+Energia Ativa - Consumo Baixa Renda 0 - 30 kWh - TUSD
+
+602200
+
+Energia Ativa - Consumo Baixa Renda 31 - 100 kWh
+
+602201
+
+Energia Ativa - Consumo Baixa Renda 31 - 100 kWh - TE
+
+602202
+
+Energia Ativa - Consumo Baixa Renda 31 - 100 kWh - TUSD
+
+602300
+
+Energia Ativa - Consumo Baixa Renda 101 - 220 kWh
+
+602301
+
+Energia Ativa - Consumo Baixa Renda 101 - 220 kWh - TE
+
+602302
+
+Energia Ativa - Consumo Baixa Renda 101 - 220 kWh - TUSD
+
+602400
+
+Energia Ativa - Consumo Baixa Renda superior a 220 kWh
+
+602401
+
+Energia Ativa - Consumo Baixa Renda superior a 220 kWh - TE
+
+602402
+
+Energia Ativa - Consumo Baixa Renda superior a 220 kWh - TUSD
+
+602500
+
+Energia Ativa - Consumo Baixa Renda 0 - 50 kWh
+
+602501
+
+Energia Ativa - Consumo Baixa Renda 0 - 50 kWh -TE
+
+602502
+
+Energia Ativa - Consumo Baixa Renda 0 - 50 kWh - TUSD
+
+602600
+
+Energia Ativa - Consumo Baixa Renda 51 - 100 kWh
+
+602601
+
+Energia Ativa - Consumo Baixa Renda 51 - 100 kWh -TE
+
+602602
+
+Energia Ativa - Consumo Baixa Renda 51 - 100 kWh - TUSD
+
+602700
+
+Energia Ativa – Consumo Baixa Renda – 0 – 80kWh
+
+602701
+
+Energia Ativa - Consumo Baixa Renda 0 - 80 kWh -TE
+
+602702
+
+Energia Ativa - Consumo Baixa Renda 0 - 80 kWh – TUSD
+
+602800
+
+Energia Ativa – Consumo Baixa Renda acima de 80kWh
+
+602801
+
+Energia Ativa – Consumo Baixa Renda acima de 80kWh – TE
+
+602802
+
+Energia Ativa – Consumo Baixa Renda acima de 80 – TUSD
+
+602900
+
+Energia Ativa - Desconto Social consumo até 120kWh
+
+602901
+
+Energia Ativa - Desconto Social consumo até 120kWh - TE
+
+602902
+
+Energia Ativa - Desconto Social consumo até 120kWh - TUSD
+
+602903
+
+Energia Ativa - Desconto Social consumo acima de 120kWh
+
+602904
+
+Energia Ativa - Desconto Social consumo acima de 120kWh - TE
+
+602905
+
+Energia Ativa - Desconto Social consumo acima de 120kWh - TUSD
+
+604000
+
+Subvenção Tarifária
+
+64
+
+Bandeiras Tarifárias
+
+640120
+
+Adicional de Bandeira Amarela
+
+640130
+
+Adicional de Bandeira Vermelha
+
+640131
+
+Adicional de Bandeira Vermelha P1
+
+640132
+
+Adicional de Bandeira Vermelha P2
+
+640150
+
+Adicional de Bandeira Escassez Hídrica
+
+1.3Nota Fiscal de Gás – NFGás 
+
+010
+
+Consumo de Gás Natural
+
+0100101
+
+Gás natural
+
+0100102
+
+Gás natural - termo fixo
+
+0100103
+
+Gás natural - demanda
+
+0100104
+
+Gás natural - sobre demanda (PGU)
+
+0100105
+
+Gás natural - subvenção Tarifária
+
+0100106
+
+Gás natural - consumo mínimo
+
+0100199
+
+Gás natural - demais
+
+011
+
+Consumo de Biometano
+
+0110101
+
+Biometano
+
+0110102
+
+Biometano - termo fixo
+
+0110103
+
+Biometano - demanda
+
+0110104
+
+Biometano - sobre demanda (PGU)
+
+0110105
+
+Biometano - Subvenção Tarifária
+
+0110106
+
+Biometano - consumo mínimo
+
+0110199
+
+Biometano - demais
+
+1.4 Nota Fiscal de Água e Saneamento Eletrônica – NFAg 
+
+60
+
+Saneamento
+
+601001
+
+Água
+
+601002
+
+Esgoto
+
+601003
+
+Resíduos
+
+80
+
+Cobranças Especiais
+
+801004
+
+Cobranças
+
+Retroativas
+
+de
+
+Reajuste de Tarifa
+
+2. Exemplo de Aplicação 
+
+Campo
+
+Descrição do item
+
+cClass 
+
+Valor do item
+
+CBS incidente
+
+Percentual Cashback CBS
+
+Cashback Desconto
+
+3. Fluxo Sequencial de Processamento 
+
+ 
+
+Valor
+
+Fornecimento domiciliar de energia elétrica
+
+601000
+
+R$ 180,00
+
+R$ 21,60
+
+100%
+
+R$ 21,60
+
+3. Fluxo Sequencial de Processamento 
+
+1.Identificar o código cClass de cada item faturado;
+
+2.Verificar se o cClass consta da tabela de serviços elegíveis;
+
+3.Verificar a elegibilidade do CPF mediante o arquivo CSV disponibilizado pela RFB para a      competência (status = OK e indCashback = true);
+
+4.Validar a destinação domiciliar/residencial, a compatibilidade territorial (codMunDom, exceto telefonia móvel) e os critérios de unicidade e prioridade familiar (idFamilia / responsavel / contrato mais antigo), observadas as exceções de período de aferição;
+
+5.Apurar o valor líquido da CBS incidente sobre os itens elegíveis, aplicar o percentual constante do campo percentualCashbackCBS e limitar o valor total do Cashback Desconto a R$ 37,00 (trinta e sete reais) por documento fiscal;
+
+6.Escriturar o valor do Cashback Desconto no grupo gDevTrib do documento fiscal eletrônico e destacá-lo nas informações complementares do documento auxiliar e no instrumento de cobrança.

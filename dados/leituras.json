@@ -885,6 +885,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "1bf28bea46df32f9": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 24980,
+  "lido_em": "2026-12-14T20:04:22Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "1c153ad9c92bbaf1": {
   "chars": 1364,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -1189,6 +1199,18 @@
   "status": "lido",
   "tentativas": 0
  },
+ "23dd994ddad3bf01": {
+  "anexos": [
+   "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 235713,
+  "lido_em": "2026-12-14T20:04:30Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "23e66124806c525e": {
   "chars": 1532,
   "lido_em": "2026-10-13T08:03:53Z",
@@ -1417,6 +1439,16 @@
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
+ },
+ "28a73286848bd609": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 230064,
+  "lido_em": "2026-12-14T20:04:02Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "2902191e06708a5d": {
   "chars": 952,
@@ -4289,6 +4321,16 @@
   "status": "lido",
   "tentativas": 1
  },
+ "85d96ec468a0f796": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 15082,
+  "lido_em": "2026-12-14T20:03:47Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "85f5495496b081e8": {
   "chars": 2860,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -6690,6 +6732,18 @@
   "status": "lido",
   "tentativas": 1
  },
+ "da957f4170acae97": {
+  "anexos": [
+   "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/puc-pedido-de-utilizacao-de-credito.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 24247,
+  "lido_em": "2026-12-14T20:04:20Z",
+  "origem": "html+ocr",
+  "paginas_ocr": 4,
+  "status": "lido",
+  "tentativas": 1
+ },
  "dabdcdbb8f6dc39f": {
   "chars": 1110,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -7490,6 +7544,18 @@
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
+ },
+ "f94e8dee790c5eb5": {
+  "anexos": [
+   "https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 235504,
+  "lido_em": "2026-12-14T20:03:42Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "f97ad746e5556879": {
   "anexos": [],
