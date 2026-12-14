@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-14",
+ "turno": "matinal",
+ "manchete": "STF julga hoje e amanhã se a jornada cai de 44 para 42 horas já na quarta (16), e a Receita publicou o manual de como emitir nota fiscal na reforma tributária",
+ "em_30_segundos": [
+  "Escala 5x2: se o STF rejeitar o pedido da PGR, a jornada cai para 42 horas semanais na quarta (16), com duas folgas por semana.",
+  "Saiu o manual das notas fiscais da reforma: no varejo, a compra só dá crédito de imposto para a empresa que informar o CNPJ na nota.",
+  "MEI e empresas do Simples passam a emitir nota de serviço pelo emissor nacional, mesmo que a prefeitura tenha sistema próprio.",
+  "A segunda parcela do 13º sai na sexta (18), antecipada porque o dia 20 cai num domingo.",
+  "LCI e LCA novas vão pagar 5% de IR sobre o rendimento em 2027."
+ ],
+ "noticias": [
+  {
+   "chave": "01f385f92c4ed1b9",
+   "tema": "empreendedor",
+   "titulo": "Escala 5x2 pode entrar em vigor nesta semana se STF rejeitar pedido da PGR; veja o que muda",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/14/escala-5x2-pode-entrar-em-vigor-nesta-semana-se-stf-rejeitar-pedido-da-pgr-veja-o-que-muda.ghtml",
+   "publicado_em": "2026-12-14T00:00:00-03:00",
+   "linha": "O STF julga entre segunda (14) e terça (15) o pedido da PGR para adiar a escala 5x2; se for negado, a jornada cai de 44 para 42 horas semanais na quarta (16).",
+   "trecho": "Se o pedido da PGR for rejeitado, a jornada de trabalho será reduzida na quarta (16) de 44 para 42 horas semanais, com dois dias obrigatórios de descanso.",
+   "por_que_importa": "Vale para todo empregador com carteira assinada, inclusive o pequeno comércio. O relator, Flávio Dino, votou para manter o início em 16/12, sem corte de salário, e para que, sem acordo coletivo, as 42 horas fiquem em cinco jornadas de até 8h24, sem hora extra pelos 24 minutos além da oitava hora (InfoMoney). Quem tem funcionário precisa refazer a escala desta semana.",
+   "ideia_post": "\"Tenho dois funcionários: o que muda na escala já nesta quarta?\" O que o STF decide até terça e como fica a semana de 42 horas.",
+   "origem": "rss"
+  },
+  {
+   "chave": "02de37d4ba75ec6f",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 12: as regras de emissão de todas as notas fiscais no IBS/CBS",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65",
+   "publicado_em": "2026-12-14",
+   "linha": "Receita e Comitê Gestor publicaram, já em vigor, o manual de quando e como emitir NF-e, NFC-e, NFS-e e demais notas na reforma tributária.",
+   "trecho": "§ 1º As operações registradas em NFC-e somente conferem crédito de CBS e de IBS, nas hipóteses previstas no Decreto nº 12.955, de 29 de abril de 2026, e na Resolução CGIBS nº 6, de 30 de abril de 2026, quando o adquirente for identificado com seu número de inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ.",
+   "por_que_importa": "A empresa que compra no varejo só aproveita o crédito do imposto se pedir o CNPJ na nota do caixa. MEI e Simples emitem nota de serviço pelo emissor nacional, mesmo onde a prefeitura tem sistema próprio. Quem tem perda, roubo ou furto de estoque que gerou crédito precisa emitir nota de débito contra si mesmo e devolver esse crédito.",
+   "ideia_post": "\"Comprou para a empresa no mercado ou na loja? Peça a nota com CNPJ\": por que, com a reforma, a nota sem CNPJ não dá crédito de imposto.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "51c481722ab451a1",
+   "tema": "pessoas",
+   "titulo": "Segunda parcela do 13º é antecipada para sexta (18), e tem descontos; veja valor e quem recebe",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/segunda-parcela-do-13o-e-antecipada-para-sexta-18-e-tem-descontos-veja-valor-e-quem-recebe.shtml",
+   "publicado_em": "2026-12-14T04:00:00-03:00",
+   "linha": "Quem tem carteira assinada e servidores públicos recebem a segunda parcela do 13º na sexta (18), dois dias antes do prazo legal.",
+   "trecho": "O pagamento da gratificação natalina será antecipado neste ano porque o prazo final previsto em lei, 20 de dezembro, cai no domingo.",
+   "por_que_importa": "É na segunda parcela que vêm os descontos, então ela cai na conta menor que a primeira. Para o patrão, o dinheiro precisa estar no caixa até sexta, não até o dia 20.",
+   "ideia_post": "\"Por que a segunda parcela do 13º vem menor?\" Os descontos explicados, e o lembrete para o patrão: o prazo agora é sexta (18).",
+   "origem": "rss"
+  },
+  {
+   "chave": "072132a6c82cd240",
+   "tema": "pessoas",
+   "titulo": "Nova tributação reduz vantagem de títulos incentivados, mas investimentos seguem competitivos",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/nova-tributacao-reduz-vantagem-de-titulos-incentivados-mas-investimentos-seguem-competitivos.shtml",
+   "publicado_em": "2026-12-13T23:00:00-03:00",
+   "linha": "LCI e LCA emitidas a partir de 2027 deixam de ser isentas para pessoa física e pagam 5% de IR sobre o rendimento.",
+   "trecho": "Novas emissões de títulos de renda fixa atualmente isentos, como LCIs (Letras de Crédito Imobiliário) e LCAs (Letras de Crédito do Agronegócio), adquiridos por pessoas físicas, passarão a sofrer a incidência de 5% de Imposto de Renda sobre os rendimentos em 2027, uma medida que demandará taxas maiores ofertadas pelos papéis para compensar a redução do retorno líquido.",
+   "por_que_importa": "A regra atinge as novas emissões. Quem vai aplicar a reserva em LCI ou LCA a partir de janeiro deve comparar a taxa já descontando os 5%.",
+   "ideia_post": "\"LCI e LCA vão pagar imposto: ainda vale a pena?\" Como comparar com CDB e Tesouro a partir de 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "48c89f2c46e5d76b",
+   "tema": "pessoas",
+   "titulo": "Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/",
+   "publicado_em": "2026-12-14T05:00:00-03:00",
+   "linha": "Economistas projetam IPCA de até 5,6% em 2027, acima do teto da meta, com peso do fim da escala 6x1 e da entrada da CBS.",
+   "trecho": "Um estudo do banco Daycoval avalia que o fim da escala 6×1 pode somar 0,5 p.p. ao IPCA em 2027 e 0,4 p.p. ao de 2028.",
+   "por_que_importa": "São estimativas de bancos e consultorias, não certeza. Pela matéria, a alta do custo do trabalho e a CBS devem pesar nos primeiros meses de 2027, e a queda dos alimentos no segundo semestre pode aliviar. Quem vende serviço e tem muita mão de obra deve rever o preço já no começo do ano.",
+   "ideia_post": "\"Por que 2027 deve começar com preço subindo?\" Escala 5x2, CBS e El Niño em um minuto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "77bc54713e423b06",
+   "tema": "empreendedor",
+   "titulo": "Solução de Consulta Cosit nº 231: verba de projeto cultural não entra no faturamento do Simples",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=78",
+   "publicado_em": "2026-12-14",
+   "linha": "Para a Receita, o dinheiro de Termo de Execução Cultural e de patrocínio pela Lei Rouanet não conta como receita bruta da empresa do Simples.",
+   "trecho": "Os valores recebidos em decorrência de Termo de Execução Cultural celebrado nos termos da Lei nº 14.903, de 2024, bem como os recursos provenientes de doações ou patrocínios incentivados captados para execução de projetos aprovados nos termos da Lei nº 8.313, de 1991, não integram a receita bruta de que trata o § 1º do art. 3º da Lei Complementar nº 123, de 2006, enquanto constituam recursos vinculados à execução da ação cultural fomentada e não representem contraprestação pela venda de bens ou serviços, nem decorram da exploração econômica da atividade ou do objeto principal do agente cultural.",
+   "por_que_importa": "Produtora, grupo ou artista com empresa no Simples não paga DAS sobre a verba do projeto cultural nem a soma no limite de faturamento, desde que o dinheiro seja usado no projeto. Venda de ingresso ou de serviço continua sendo receita.",
+   "ideia_post": "\"Ganhei edital de cultura: pago imposto do Simples sobre esse dinheiro?\" O que a Receita respondeu.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "11306647060bedbd",
+   "tema": "pessoas",
+   "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online/",
+   "publicado_em": "2026-12-13T17:02:15-03:00",
+   "linha": "Na reta final das compras de Natal, a orientação para não cair em golpe é comprar pelo app oficial, usar cartão virtual e checar o CNPJ da loja.",
+   "trecho": "Especialista orienta uso de app oficial, cartão virtual e checar CNPJ",
+   "por_que_importa": "A pressa da última semana antes do Natal é quando loja falsa e link de promoção mais pegam. As três checagens custam um minuto e evitam perder o dinheiro do presente.",
+   "ideia_post": "\"Três checagens antes de pagar o presente pela internet\": app oficial, cartão virtual e CNPJ da loja.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 97
+}

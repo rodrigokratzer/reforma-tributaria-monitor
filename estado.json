@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-12",
+ "atualizado_em": "2026-12-14",
  "prazos_destaque": [
   {
    "rotulo": "Notas técnicas da reforma entram em produção (NF-e/NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg, NFGas)",
@@ -464,6 +464,11 @@
    "detalhe": "Limpeza das bases para a operação de janeiro/2027; testes seguem na Produção Restrita - Piloto (simulador, pagamento e APIs)"
   },
   {
+   "data": "2026-12-14",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 12: regras de emissão de todos os documentos fiscais do IBS/CBS",
+   "detalhe": "DOU de 14/12/2026, em vigor na publicação. Disciplina NF-e, NFC-e, NFS-e, CT-e, BP-e, MDF-e, NF3e, NFCom, NFGas, NFAg, DC-e, Duimp, DIR, DeRE e NF-e ABI: notas de débito e de crédito, eventos, substituição e ajustes na apuração. MEI e Simples emitem NFS-e pelo emissor nacional; NFC-e só dá crédito com o CNPJ do comprador."
+  },
+  {
    "data": "2026-12-15",
    "titulo": "DeRE — eventos periódicos mensais",
    "detalhe": "Primeira entrega, com os dados de novembro/2026 (balancete, aplicações financeiras, títulos de dívida, reabertura e fechamento). Adiada de 15/11 pelo Ato Conjunto RFB/CGIBS nº 7. Pelo comunicado CGIBS/RFB de 10/12, o plano de contas (D-1011) pode ser entregue com os códigos da Tabela 11 na versão 1.3.0 ou na 1.4.0 (uma só versão por plano); quem usar a 1.3.0 não precisa reenviar os eventos de novembro. O D-1106 de novembro e dezembro segue no leiaute atual."
@@ -557,6 +562,11 @@
    "data": "2027-05-31",
    "titulo": "Prazo para o governo enviar o projeto de lei das alíquotas do IS a partir de 2028",
    "detalhe": "Art. 15 da MP 1.399/2026."
+  },
+  {
+   "data": "2028-01-01",
+   "titulo": "Novos prazos de cancelamento dos documentos fiscais (Ato Conjunto RFB/CGIBS nº 12)",
+   "detalhe": "Art. 208: NF-e em até 24 horas da autorização, NFC-e em até 30 minutos, NFS-e até o 5º dia do mês seguinte ao da emissão, CT-e em até 168 horas, sempre antes de a operação ocorrer; regras equivalentes para os demais DF-e."
   },
   {
    "data": "2029-01-01",
