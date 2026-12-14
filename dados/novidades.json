@@ -1,7 +1,68 @@
 {
  "data": "2026-12-14",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 6,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-14",
+   "fonte": "CGIBS - Noticias",
+   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+   "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-14T20:03:09Z"
+  },
+  {
+   "primeira_vez": "2026-12-14",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 11 (09 12 2026) DOU (1) (.pdf 657,15 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-14T20:03:09Z"
+  },
+  {
+   "primeira_vez": "2026-12-14",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 12 (09 12) DOU 958751507 0 (1) (.pdf 1,56 MBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-14T20:03:09Z"
+  },
+  {
+   "primeira_vez": "2026-12-14",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-14T20:03:09Z"
+  },
+  {
+   "primeira_vez": "2026-12-14",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-14T20:03:09Z"
+  },
+  {
+   "primeira_vez": "2026-12-14",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-14T20:03:09Z"
+  }
+ ],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
