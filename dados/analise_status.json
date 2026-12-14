@@ -1,12 +1,11 @@
 {
  "data": "2026-12-14",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 1,
- "gerado_em": "2026-12-14T08:08:58Z",
- "resumo_curto": "17 publicações no DOU, 1 exige ação: Ato Conjunto 12 fixa as regras de emissão de notas no IBS/CBS",
+ "acoes": 0,
+ "gerado_em": "2026-12-14T20:07:26Z",
+ "resumo_curto": "6 publicações oficiais, nenhuma exige ação; Receita detalha cashback da CBS nas contas de consumo",
  "painel_atualizado": [
-  "Publicado o Ato Conjunto RFB/CGIBS nº 12 (DOU 14/12): regras de emissão de NF-e, NFC-e, NFS-e e demais documentos fiscais no IBS/CBS, em vigor já",
-  "Novos prazos de cancelamento de nota (NF-e 24h, NFC-e 30 min, NFS-e até o 5º dia do mês seguinte) valem a partir de 01/01/2028 (Ato Conjunto nº 12, art. 208)"
+  "Cashback da CBS nas contas de luz, água, esgoto, gás e telecom começa nas faturas de 01/01/2027, com teto de R$ 37 por fatura (comunicado RFB)"
  ]
 }

@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-14",
+  "turno": "noturna",
+  "manchete": "STF já tem 3 votos para manter a jornada de 42 horas a partir de quarta, e a Receita detalhou o desconto do cashback nas contas de luz, água e telefone em 2027",
+  "em_30_segundos": [
+    "Escala 5x2: o STF tem 3 votos a 0 para manter a jornada de 42 horas a partir de quarta (16). O julgamento vai até terça à noite.",
+    "Só 1% das contratações de outubro já foi feita no regime de 42 horas, segundo a Firjan. A maioria das empresas ainda vai ajustar a escala.",
+    "Cashback da reforma: famílias indicadas pela Receita terão desconto de até R$ 37 por conta de luz, água, esgoto, gás ou telefone a partir de janeiro.",
+    "O mercado subiu para 5,2% a previsão de inflação deste ano, acima da meta.",
+    "Fornecedor já começa a repassar custo: uma operadora do Porto de Santos reajusta 15,65% em janeiro e cita a 6x1 e a reforma tributária."
+  ],
+  "noticias": [
+    {
+      "chave": "2749d77371e30fba",
+      "tema": "empreendedor",
+      "titulo": "Cármen e Moraes acompanham Dino e votam para manter fim da escala 6x1",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/14/moraes-acompanha-dino-e-vota-para-manter-fim-da-escala-6x1-nesta-quarta.ghtml",
+      "publicado_em": "2026-12-14",
+      "linha": "O STF tem 3 votos a 0 para manter o calendário: a jornada cai de 44 para 42 horas semanais na quarta (16).",
+      "trecho": "A primeira etapa da mudança, com a redução da jornada de 44 horas para 42 horas semanais, está prevista para começar na quarta-feira (16). A análise do Supremo vai até as 23h59 desta terça-feira (15).",
+      "por_que_importa": "Quem tem funcionário CLT precisa estar com a escala nova pronta para quarta, sem cortar salário. Ainda pode haver pedido de vista ou destaque até terça à noite, mas o placar indica que a regra entra.",
+      "ideia_post": "Quarta-feira muda a jornada: o que o dono de loja ou restaurante precisa ajustar na escala até lá, e o que acontece se não ajustar.",
+      "origem": "rss"
+    },
+    {
+      "chave": "1bf28bea46df32f9",
+      "tema": "reforma",
+      "titulo": "Comunicado da Receita: Cashback Desconto da CBS nas contas de consumo",
+      "fonte": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "publicado_em": "2026-12-14",
+      "linha": "Família indicada pela Receita terá desconto direto da CBS na conta de luz, água, esgoto, gás canalizado e telefone, com teto de R$ 37 por fatura, a partir de janeiro de 2027.",
+      "trecho": "O Limite de Flagrante Desproporção fica fixado em R$ 37,00 (trinta e sete reais) por documento fiscal, para cada um dos serviços essenciais abrangidos pelo cashback desconto.",
+      "por_que_importa": "O desconto vale nas faturas emitidas a partir de 01/01/2027, só para uso residencial e para o CPF que a Receita indicar como elegível. O valor sai direto na conta. Se a empresa não conseguir aplicar, a família não perde: a Receita devolve depois. Unidade comercial não tem o desconto.",
+      "ideia_post": "\"Vou pagar menos na conta de luz em janeiro?\" Quem tem direito ao cashback da reforma, como ele aparece na fatura e por que o comércio fica de fora.",
+      "origem": "oficial"
+    },
+    {
+      "chave": "fad9ff0bcbc7bdc0",
+      "tema": "empreendedor",
+      "titulo": "Apenas 1% das contratações de outubro foram no regime de 42 horas semanais, aponta Firjan",
+      "fonte": "Estadão Economia",
+      "url": "https://www.estadao.com.br/economia/contratacoes-outubro-regime-42-horas-semanais-firjan/",
+      "publicado_em": "2026-12-14",
+      "linha": "Às vésperas da nova jornada, quase todas as empresas ainda contratavam no regime de 44 horas.",
+      "trecho": "Segundo a entidade, oito em cada dez contratações seguem no regime de 44 horas semanais.",
+      "por_que_importa": "Mostra que a maioria das empresas vai ter de ajustar contratos e escalas em cima da hora. Para o pequeno negócio, é o momento de revisar escala, horário e contrato de cada funcionário.",
+      "ideia_post": "Seu contrato de trabalho ainda fala em 44 horas? O que muda no papel e o que muda na prática a partir de quarta.",
+      "origem": "rss"
+    },
+    {
+      "chave": "8aa4b79e184528bc",
+      "tema": "pessoas",
+      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+      "publicado_em": "2026-12-14",
+      "linha": "A previsão de inflação de 2026 subiu de 5,18% para 5,2% e segue acima do teto da meta.",
+      "trecho": "A previsão do mercado financeiro para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), referência oficial da inflação no país, passou de 5,18% para 5,2% este ano.",
+      "por_que_importa": "Inflação acima da meta pesa no preço do mercado e mantém os juros altos, o que encarece cartão, crediário e capital de giro. Pela matéria, câmbio, guerra no Oriente Médio e El Niño são os vilões.",
+      "ideia_post": "Por que o preço não para de subir no fim do ano, e o que o El Niño e o dólar têm a ver com o seu carrinho.",
+      "origem": "rss"
+    },
+    {
+      "chave": "91c69b531bf62b42",
+      "tema": "empreendedor",
+      "titulo": "Fim da 6x1 e tributária fazem operadora do Porto de Santos reajustar em 15,6% seus serviços",
+      "fonte": "Folha Mercado",
+      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/fim-da-6x1-e-tributaria-fazem-operadora-do-portos-de-santos-reajustar-em-156-seus-servicos.shtml",
+      "publicado_em": "2026-12-14",
+      "linha": "Uma operadora do Porto de Santos avisou aos clientes que vai reajustar 15,65% todos os serviços em janeiro, citando a jornada nova e a reforma.",
+      "trecho": "A Bandeirantes Deicmar, empresa fruto da fusão entre a Bandeirantes Logística Integrada e a Deicmar, duas operadoras tradicionais do Porto de Santos, anunciou por meio de comunicado a seus clientes o reajuste anual de 15,65% no preço cobrado por todos os seus serviços, válido a partir de 1º de janeiro de 2027.",
+      "por_que_importa": "É um sinal de que fornecedores vão chegar em janeiro com reajuste justificado pela 6x1 e pela reforma. O pequeno empresário precisa saber separar o que é custo real do que é carona no assunto, e negociar.",
+      "ideia_post": "Seu fornecedor mandou reajuste \"por causa da reforma\"? Três perguntas para fazer antes de aceitar.",
+      "origem": "rss"
+    },
+    {
+      "chave": "bf12b20fa453238a",
+      "tema": "reforma",
+      "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+      "fonte": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+      "publicado_em": "2026-12-14",
+      "linha": "Projeto em debate na Câmara quer impedir que o ICMS seja cobrado em cima da CBS e do IBS durante a transição.",
+      "trecho": "O PLP 16/25 altera as Leis Complementares 87/96 e 214/25.",
+      "por_que_importa": "Na transição (2026 a 2032), ICMS e os novos tributos convivem, e a discussão é se haverá imposto sobre imposto. É só projeto: a audiência é nesta terça (15), às 14h, e nada muda até virar lei.",
+      "ideia_post": "Imposto em cima de imposto na reforma: o que é a briga do ICMS sobre a CBS, explicada em 30 segundos.",
+      "origem": "rss"
+    },
+    {
+      "chave": "df389ce5c0fd5c10",
+      "tema": "pessoas",
+      "titulo": "Fazenda adia prazo para avaliação do impacto do fim da taxa das blusinhas e frustra varejo",
+      "fonte": "Folha Mercado",
+      "url": "https://c-level.folha.uol.com.br/negocios/2026/12/fazenda-adia-prazo-para-avaliacao-do-impacto-do-fim-da-taxa-das-blusinhas-e-frustra-varejo.shtml",
+      "publicado_em": "2026-12-14",
+      "linha": "O governo adiou o estudo sobre o efeito de zerar o imposto de importação das compras internacionais de até US$ 50.",
+      "trecho": "A pasta tinha até a última quinta-feira (10) para apresentar um estudo sobre os efeitos práticos da redução a zero da alíquota do imposto de importação sobre as remessas internacionais de até US$ 50.",
+      "por_que_importa": "Por ora, nada muda para quem compra em sites estrangeiros. O varejo nacional queria o estudo para pressionar por mudança na regra, e o adiamento mantém a dúvida sobre o que vem em 2027.",
+      "ideia_post": "A taxa das blusinhas vai voltar? O que se sabe e o que ainda está em aberto para quem compra em site estrangeiro.",
+      "origem": "rss"
+    }
+  ],
+  "lidas": 204
+}
