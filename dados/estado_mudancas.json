@@ -1,5 +1,26 @@
 [
  {
+  "secao": "prazos_destaque",
+  "tipo": "removido",
+  "descricao": "Notas técnicas da reforma entraram em produção em 14/12; o prazo venceu e o marco fica na linha do tempo",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=85",
+  "em": "2026-12-15-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "incluido",
+  "descricao": "Card novo: em 01/01/2027 a CBS substitui o PIS/Cofins e o Simples entra na reforma",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=85",
+  "em": "2026-12-15-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 13 (DOU 15/12): IPCA corrige redutores sociais de imóveis, limite do produtor rural e UPF, com divulgação mensal",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=85",
+  "em": "2026-12-15-matinal"
+ },
+ {
   "secao": "linha_do_tempo",
   "tipo": "incluido",
   "descricao": "Cashback da CBS nas contas de luz, água, esgoto, gás e telecom começa nas faturas de 01/01/2027, com teto de R$ 37 por fatura (comunicado RFB)",

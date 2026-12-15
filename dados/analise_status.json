@@ -1,11 +1,13 @@
 {
- "data": "2026-12-14",
- "turno": "noturna",
+ "data": "2026-12-15",
+ "turno": "matinal",
  "situacao": "publicada",
  "acoes": 0,
- "gerado_em": "2026-12-14T20:07:26Z",
- "resumo_curto": "6 publicações oficiais, nenhuma exige ação; Receita detalha cashback da CBS nas contas de consumo",
+ "gerado_em": "2026-12-15T08:05:00Z",
+ "resumo_curto": "17 publicações, 1 para acompanhar (IPCA corrige valores do IBS/CBS), nenhuma exige ação",
  "painel_atualizado": [
-  "Cashback da CBS nas contas de luz, água, esgoto, gás e telecom começa nas faturas de 01/01/2027, com teto de R$ 37 por fatura (comunicado RFB)"
+  "Notas técnicas da reforma entraram em produção em 14/12; o prazo venceu e o marco fica na linha do tempo",
+  "Card novo: em 01/01/2027 a CBS substitui o PIS/Cofins e o Simples entra na reforma",
+  "Ato Conjunto RFB/CGIBS nº 13 (DOU 15/12): IPCA corrige redutores sociais de imóveis, limite do produtor rural e UPF, com divulgação mensal"
  ]
 }

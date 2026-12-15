@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-15",
+ "turno": "matinal",
+ "manchete": "A jornada de 42 horas começa amanhã, com o STF em 4 a 0 para manter a data, e o salário mínimo sobe R$ 122 em janeiro",
+ "em_30_segundos": [
+  "Escala 5x2: o STF tem 4 votos a 0 para manter a jornada de 42 horas a partir de quarta (16). O julgamento termina hoje à noite.",
+  "Salário mínimo sobe 7,53% (R$ 122) em janeiro e muda aposentadoria, BPC, seguro-desemprego e abono.",
+  "A segunda parcela do 13º sai na sexta (18), porque o dia 20 cai num domingo.",
+  "Reforma: os descontos sociais do imposto na venda e no aluguel de imóvel residencial passam a ser corrigidos pela inflação, vários deles todo mês.",
+  "Empresas pedem adiamento da reforma por medo de travar a emissão de notas em janeiro; até agora, a data de 1º de janeiro está mantida."
+ ],
+ "noticias": [
+  {
+   "chave": "a4ffc1db4d539338",
+   "tema": "empreendedor",
+   "titulo": "STF tem 4 votos a 0 por manter fim da escala 6x1 nesta quarta (16)",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml",
+   "publicado_em": "2026-12-14T08:03:00-03:00",
+   "linha": "O STF tem 4 votos a 0 para manter o calendário: a jornada cai de 44 para 42 horas semanais e a escala 5x2 começa nesta quarta (16).",
+   "trecho": "A primeira etapa da mudança, com a redução da jornada de 44 horas para 42 horas semanais e adoção da 5x2, está prevista para começar na quarta-feira (16).",
+   "por_que_importa": "Quem tem funcionário CLT precisa estar com a escala nova pronta para amanhã. O julgamento no plenário virtual termina hoje (15) à noite, mas o placar indica que a regra entra.",
+   "ideia_post": "É amanhã: a checklist de última hora do dono de loja ou restaurante para a nova jornada de 42 horas.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a8bf13c50a59e5b1",
+   "tema": "pessoas",
+   "titulo": "Reajuste do salário mínimo: leia as mudanças em valores de benefícios",
+   "fonte": "Poder360 Economia",
+   "url": "https://www.poder360.com.br/poder-economia/reajuste-do-salario-minimo-leia-as-mudancas-em-valores-de-beneficios/",
+   "publicado_em": "2026-12-14T20:57:05-03:00",
+   "linha": "O salário mínimo sobe 7,53%, ou R$ 122, a partir de janeiro, e isso mexe em aposentadoria do INSS, BPC, seguro-desemprego e abono.",
+   "trecho": "Reajuste de 7,53% eleva o piso em R$ 122 a partir de janeiro e altera os valores de aposentadorias do INSS, BPC, seguro-desemprego e abono salarial",
+   "por_que_importa": "Afeta quem ganha o piso, quem recebe benefício atrelado ao mínimo e o patrão que paga salário mínimo, a partir da folha de janeiro.",
+   "ideia_post": "Salário mínimo subiu R$ 122: o que muda no seu benefício do INSS e no custo de quem tem funcionário.",
+   "origem": "rss"
+  },
+  {
+   "chave": "360d76f2d85ef948",
+   "tema": "pessoas",
+   "titulo": "Segunda parcela do 13º é antecipada para sexta (18) e tem descontos; veja valor e quem recebe",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/segunda-parcela-do-13o-e-antecipada-para-sexta-18-e-tem-descontos-veja-valor-e-quem-recebe.shtml",
+   "publicado_em": "2026-12-14T04:00:00-03:00",
+   "linha": "A segunda parcela do 13º cai nesta sexta (18), antes do prazo legal, e vem com os descontos.",
+   "trecho": "O pagamento da gratificação natalina será antecipado neste ano porque o prazo final previsto em lei, 20 de dezembro, cai no domingo.",
+   "por_que_importa": "Vale para carteira assinada e servidor público. Para o empregador, sexta (18) é o último dia útil para pagar sem atraso.",
+   "ideia_post": "Por que a segunda parcela do 13º vem menor que a primeira? Explica os descontos antes de a pessoa se assustar com o extrato.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cb1b2eb6bc47e1cd",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 13: IPCA corrige os valores fixos do IBS/CBS",
+   "fonte": "DOU DO1",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=85",
+   "publicado_em": "2026-12-15",
+   "linha": "Receita e Comitê Gestor decidiram que os valores fixos do IBS/CBS, como o desconto social na venda e no aluguel de imóvel residencial, serão corrigidos pela inflação (IPCA), vários deles todo mês.",
+   "trecho": "Art. 2º Os valores de que trata o art. 1º, observada a periodicidade específica, serão atualizados pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA, divulgado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.",
+   "por_que_importa": "Quem vende ou aluga imóvel residencial no regime regular, o produtor rural perto do limite para não pagar IBS/CBS e quem tem multa em UPF passam a lidar com valores que mudam todo mês. Os novos números saem até o último dia útil de cada mês nos sites da Receita e do Comitê Gestor. O ato não traz valores.",
+   "ideia_post": "O 'desconto social' do imposto no aluguel e na venda de imóvel vai mudar todo mês: onde o dono de imóvel ou a imobiliária confere o valor certo?",
+   "origem": "oficial"
+  },
+  {
+   "chave": "3b644ec71809f5d8",
+   "tema": "reforma",
+   "titulo": "Novo ‘bug do milênio’? Empresas temem caos operacional na estreia da reforma tributária em janeiro",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/novo-bug-do-milenio-empresas-temem-caos-operacional-na-estreia-da-reforma-tributaria-em-janeiro/",
+   "publicado_em": "2026-12-14T05:30:00-03:00",
+   "linha": "Empresas temem não conseguir emitir nota e faturar nos primeiros dias de janeiro, quando a reforma tributária estreia, e pedem adiamento.",
+   "trecho": "O receio de parte das empresas é enfrentar uma espécie de ‘bug do milênio’ tributário, com dificuldades para emitir notas fiscais e faturar nos primeiros dias de janeiro. Como solução, cobram o governo para que adie a entrada em vigor das regras por um ano ou, no mínimo, três meses.",
+   "por_que_importa": "O pedido de adiamento é das empresas; até agora, nenhum ato oficial mudou a data de 01/01/2027. Quem emite nota deve testar o sistema antes da virada, sem contar com prorrogação.",
+   "ideia_post": "Faltam 17 dias para a reforma: e se a nota não sair no dia 2 de janeiro? O que o pequeno negócio pode fazer agora para não parar de vender.",
+   "origem": "rss"
+  },
+  {
+   "chave": "37eaf169f33301f5",
+   "tema": "pessoas",
+   "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+   "publicado_em": "2026-12-14T19:49:52-03:00",
+   "linha": "O Mercado Livre subiu os planos Meli+ em até 40%; o Meli+ Total com Disney+ vai de R$ 19,90 para R$ 27,90.",
+   "trecho": "O maior reajuste ocorre no Meli+ Total com Disney+ com anúncios, cuja mensalidade passa de R$ 19,90 para R$ 27,90, uma alta de 40,2%.",
+   "por_que_importa": "Já vale para novos clientes desde 3 de dezembro; os assinantes atuais pagam o novo preço a partir de 2027, conforme o plano.",
+   "ideia_post": "Hora de revisar as assinaturas: quanto você paga por mês em planos que quase não usa?",
+   "origem": "rss"
+  },
+  {
+   "chave": "f108def4200e26bb",
+   "tema": "pessoas",
+   "titulo": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
+   "publicado_em": "2026-12-15T05:00:00-03:00",
+   "linha": "LCI e LCA emitidas a partir de 2027 terão IR de 5%, e especialistas dizem que correr para comprar as isentas agora nem sempre compensa.",
+   "trecho": "Com IR de 5% sobre títulos emitidos a partir de 2027, travar a isenção só compensa com taxa boa, prazo certo e emissor sólido, dizem especialistas",
+   "por_que_importa": "Quem investe em LCI e LCA ainda pode comprar títulos isentos este ano, mas taxa baixa e prazo longo podem anular a vantagem.",
+   "ideia_post": "Vale correr para a LCI isenta antes da virada? Três perguntas para fazer antes de travar o dinheiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7e1f171b36618ba1",
+   "tema": "pessoas",
+   "titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/orcamento-2027-governo-propoe-reduzir-verbas-de-pe-de-meia-farmacia-popular-e-custeio-apos-pec/",
+   "publicado_em": "2026-12-14T21:15:10-03:00",
+   "linha": "O governo propôs cortar R$ 17,9 bilhões do Orçamento de 2027, com menos verba para Pé-de-Meia e Farmácia Popular.",
+   "trecho": "O governo do presidente Luiz Inácio Lula da Silva (PT) propôs a redução de R$ 17,9 bilhões em gastos no Orçamento de 2027 após a aprovação da Proposta de Emenda à Constituição (PEC) do ajuste fiscal.",
+   "por_que_importa": "Ainda é proposta, e o Congresso vota o Orçamento nos próximos dias. Se passar, programas usados por famílias de baixa renda podem ter menos dinheiro em 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a0954df4048fb35a",
+   "tema": "pessoas",
+   "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+   "publicado_em": "2026-12-15T00:00:00-03:00",
+   "linha": "Pesquisa diz que 55% dos brasileiros chegam ao fim do mês sem dinheiro sobrando ou sem conseguir pagar todas as contas.",
+   "trecho": "Mais da metade dos brasileiros (55%) chega ao fim do mês sem dinheiro sobrando ou sem conseguir pagar todas as contas.",
+   "por_que_importa": "O levantamento da MindMiners ouviu 1.600 pessoas das classes A, B e C. Com 13º e gastos de fim de ano, é a hora em que mais gente decide se quita dívida ou gasta.",
+   "ideia_post": "Recebeu o 13º? Antes das compras de Natal, a ordem certa: dívida cara, conta atrasada, reserva.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 161
+}
