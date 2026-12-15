@@ -1,13 +1,15 @@
 {
  "data": "2026-12-15",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 0,
- "gerado_em": "2026-12-15T08:05:00Z",
- "resumo_curto": "17 publicações, 1 para acompanhar (IPCA corrige valores do IBS/CBS), nenhuma exige ação",
+ "acoes": 1,
+ "gerado_em": "2026-12-15T20:20:00Z",
+ "resumo_curto": "3 publicações, 1 exige ação: cancelar opção pelo Simples 2027 ou pelo regime regular do IBS/CBS só até domingo (20/12)",
  "painel_atualizado": [
-  "Notas técnicas da reforma entraram em produção em 14/12; o prazo venceu e o marco fica na linha do tempo",
-  "Card novo: em 01/01/2027 a CBS substitui o PIS/Cofins e o Simples entra na reforma",
-  "Ato Conjunto RFB/CGIBS nº 13 (DOU 15/12): IPCA corrige redutores sociais de imóveis, limite do produtor rural e UPF, com divulgação mensal"
+  "Prazo de 20/12 confirmado pela Receita: vale também para cancelar a opção pelo Simples 2027, e o cancelamento é irretratável",
+  "DeRE de novembro (15/12): retorno do fechamento sai sem totalizadores por ajuste no sistema; entrega segue normal, sem reenvio",
+  "Nova pendência: sem data para a volta dos totalizadores no retorno do fechamento mensal da DeRE (D-9199)",
+  "DeRE: retorno do fechamento mensal sem totalizadores desde 15/12 (comunicado CGIBS/RFB)",
+  "DeRE de dezembro/2026: entrega até 15/01/2027 (comunicado CGIBS/RFB)"
  ]
 }

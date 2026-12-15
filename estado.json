@@ -6,13 +6,13 @@
    "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
    "data": "2026-12-15",
    "status": "warning",
-   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Desde 10/12 a DeRE aceita o plano de contas (D-1011) com os códigos da versão 1.3.0 ou da 1.4.0, sem misturar; quem entregar novembro na 1.3.0 não precisa reenviar (comunicado CGIBS/RFB). O D-1121 só entra em 15/02/2027. Com o fechamento do ambiente Beta da CBS em 14/12, a DeRE transmitida continua sendo recebida, mas a empresa não verá as atualizações até a virada do ano (Receita, 12/12)"
+   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Desde 10/12 a DeRE aceita o plano de contas (D-1011) com os códigos da versão 1.3.0 ou da 1.4.0, sem misturar; quem entregar novembro na 1.3.0 não precisa reenviar (comunicado CGIBS/RFB). O D-1121 só entra em 15/02/2027. Com o fechamento do ambiente Beta da CBS em 14/12, a DeRE transmitida continua sendo recebida, mas a empresa não verá as atualizações até a virada do ano (Receita, 12/12). Desde 15/12 o retorno do fechamento (D-9199) vem sem os totalizadores, por ajuste no cálculo: o período é fechado normalmente e não é preciso reenviar (comunicado CGIBS/RFB de 15/12)"
   },
   {
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
    "data": "2026-12-20",
    "status": "warning",
-   "nota": "Prazo informado pela Receita em 29/10/2026. Pelo Decreto 13.194 (02/12), quem recebeu ressarcimento de crédito no ano não pode sair do regime regular"
+   "nota": "A Receita reforçou em 15/12: o mesmo prazo vale para cancelar a opção pelo Simples 2027; o cancelamento é irretratável e, como 20/12 cai num domingo, não deve ficar para o último dia. Cancelar o regime regular não tira a empresa do Simples. Pelo Decreto 13.194 (02/12), quem recebeu ressarcimento de crédito no ano não pode sair do regime regular"
   },
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -105,6 +105,12 @@
    "situacao": "CGIBS e Receita informaram em 10/12/2026 que os códigos da 1.3.0 serão descontinuados e que a data será comunicada com antecedência.",
    "status": "warning",
    "prazo": null
+  },
+  {
+   "item": "Volta dos totalizadores no retorno do fechamento mensal da DeRE (D-9199)",
+   "situacao": "Desde 15/12/2026 o D-9199 sai sem os grupos de totalização por regime e com o total geral zerado (aviso MS1271), na Produção (Beta) e na Produção Restrita, enquanto CGIBS e Receita ajustam as regras de cálculo. O fechamento é processado normalmente e não há reenvio. O comunicado não dá data para a volta dos totalizadores.",
+   "prazo": null,
+   "status": "warning"
   }
  ],
  "linha_do_tempo": [
@@ -484,6 +490,11 @@
    "detalhe": "Redutores sociais de imóveis, redutor de ajuste, custo histórico, valor de referência do CIB, limite do produtor rural, receita da pessoa física, patrimônio da comercial exportadora e UPF. Redutores sociais, limites e UPF divulgados até o último dia útil de cada mês nos sites do CGIBS e da Receita; sem IPCA no prazo, índice provisório e nota de ajuste em até 30 dias."
   },
   {
+   "data": "2026-12-15",
+   "titulo": "DeRE: retorno do fechamento mensal (D-9199) passa a sair sem totalizadores, temporariamente",
+   "detalhe": "Comunicado CGIBS/RFB: ajuste nas regras de cálculo da totalização, na Produção (Beta) e na Produção Restrita. O fechamento (D-1199) segue normal, o aviso MS1271 não é erro, não há reenvio e leiaute e XSD não mudam. Em 2026 os totais são só informativos."
+  },
+  {
    "data": "2026-12-20",
    "titulo": "Prazo final para cancelar a opção pelo regime regular do IBS/CBS",
    "detalhe": "Para optantes do Simples que optaram pelo regime regular e querem reconsiderar (Receita Federal, 29/10/2026)."
@@ -522,6 +533,11 @@
    "data": "2027-01-01",
    "titulo": "Cashback Desconto da CBS nas contas de luz, água, esgoto, gás canalizado e telecom",
    "detalhe": "Comunicado da Receita (dez/2026): vale para as faturas emitidas a partir de 01/01/2027, só em uso residencial e para o CPF indicado pela Receita. Teto de R$ 37,00 por documento fiscal e por serviço. O celular pré-pago fica com o Cashback Devolução. É uma regra provisória até sair um ato normativo definitivo."
+  },
+  {
+   "data": "2027-01-15",
+   "titulo": "DeRE — entrega dos eventos periódicos de dezembro/2026",
+   "detalhe": "Segundo e último período de apuração da DeRE em 2026 (comunicado CGIBS/RFB de 15/12/2026). Os valores totalizados de 2026 são informativos, sem recolhimento de IBS/CBS para quem cumpre as obrigações acessórias."
   },
   {
    "data": "2027-01-18",

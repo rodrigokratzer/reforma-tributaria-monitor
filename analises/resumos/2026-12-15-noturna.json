@@ -1,0 +1,92 @@
+{
+ "data": "2026-12-15",
+ "turno": "noturna",
+ "manchete": "A jornada de 42 horas começa nesta quarta com aval do STF, e quem quer desistir do Simples ou do regime regular do IBS/CBS só tem até domingo",
+ "em_30_segundos": [
+  "Escala 5x2: o STF formou maioria e a jornada de 42 horas, com duas folgas por semana, vale a partir desta quarta (16). Não pode haver corte de salário.",
+  "Simples: domingo (20) é o último dia para cancelar a opção pelo Simples 2027 ou pelo regime regular do IBS/CBS. Cancelou, não tem volta.",
+  "A Câmara pode votar nesta semana o projeto que sobe o teto do Simples de R$ 4,8 milhões para R$ 7 milhões em três anos. A equipe econômica resiste.",
+  "Desenrola 3.0 passou na comissão do Congresso com os MEIs incluídos na renegociação de dívidas. Ainda falta votar na Câmara e no Senado.",
+  "Reforma: na correção de uma nota que deu crédito ao comprador, o fornecedor só recupera o imposto depois do aceite do cliente."
+ ],
+ "noticias": [
+  {
+   "chave": "fe199028105455fa",
+   "tema": "empreendedor",
+   "titulo": "STF forma maioria por nova jornada a partir desta 4ª; entenda a decisão ponto a ponto",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/stf-forma-maioria-por-nova-jornada-a-partir-desta-4a-entenda-a-decisao-ponto-a-ponto/",
+   "publicado_em": "2026-12-15T16:54:10-03:00",
+   "linha": "O STF formou maioria para manter o calendário: a jornada cai de 44 para 42 horas semanais, com duas folgas, a partir desta quarta (16), sem corte de salário.",
+   "trecho": "Flávio Dino prevê jornada de até 8h24 na transição, revisão de acordos em 90 dias e proíbe redução salarial",
+   "por_que_importa": "Quem tem funcionário CLT precisa rodar a escala nova já amanhã. Pela matéria, a empresa sem acordo coletivo pode dividir as 42 horas em cinco dias de até 8h24 sem pagar hora extra pelos 24 minutos, e micro e pequenas empresas seguem a regra geral. O julgamento virtual termina hoje às 23h59.",
+   "ideia_post": "Começou: o que o dono de loja, bar ou salão pode e não pode fazer na escala a partir de hoje (8h24 por dia vale? pode mexer no salário?).",
+   "origem": "rss"
+  },
+  {
+   "chave": "02e3a10cbd739bf2",
+   "tema": "reforma",
+   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "publicado_em": "2026-12-15",
+   "linha": "Domingo (20/12) é o último dia para a micro ou pequena empresa cancelar a opção pelo Simples 2027 ou a opção de pagar IBS e CBS fora do DAS.",
+   "trecho": "Em ambas as situações, o cancelamento da opção é realizado em caráter irretratável, não sendo possível formalizar nova solicitação de opção para o mesmo período.",
+   "por_que_importa": "Quem escolheu o 'Simples híbrido' (IBS e CBS por fora do DAS no primeiro semestre de 2027) e se arrependeu pode voltar ao Simples puro até domingo, sem sair do Simples. Quem quer manter o que escolheu não precisa fazer nada. Depois de cancelar, não dá para optar de novo.",
+   "ideia_post": "Simples puro ou híbrido: você tem até domingo para mudar de ideia. Como saber se a sua empresa escolheu certo?",
+   "origem": "oficial"
+  },
+  {
+   "chave": "ae088fcb9c49b201",
+   "tema": "empreendedor",
+   "titulo": "Câmara pode votar nesta semana projeto que amplia teto do Simples",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/15/camara-pode-votar-nesta-semana-projeto-que-amplia-teto-do-simples.ghtml",
+   "publicado_em": "2026-12-15T11:18:25-03:00",
+   "linha": "O projeto que sobe o teto do Simples de R$ 4,8 milhões para R$ 7 milhões, em três anos, entrou na pauta da Câmara desta terça (15).",
+   "trecho": "Ao fim desse processo, o limite anual de faturamento das empresas de pequeno porte (EPP) deverá passar dos atuais R$ 4,8 milhões para R$ 7 milhões.",
+   "por_que_importa": "Ainda é projeto: precisa passar na Câmara e no Senado, e a equipe econômica é contra por causa do impacto fiscal. Se virar lei, a empresa que está perto do limite ganha fôlego para crescer sem sair do Simples, com atualização gradual das faixas.",
+   "ideia_post": "Teto do Simples pode ir a R$ 7 milhões? Calma: o que é projeto e o que já vale para 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cb4fb0552b8b7bf3",
+   "tema": "pessoas",
+   "titulo": "Comissão aprova Desenrola 3.0 e inclui MEIs na renegociação de dívidas",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/comissao-aprova-desenrola-3-0-e-inclui-meis-na-renegociacao-de-dividas",
+   "publicado_em": "2026-12-15T16:36:48-03:00",
+   "linha": "A comissão do Congresso aprovou o Desenrola 3.0 com os MEIs incluídos e até R$ 15 bilhões da União para renegociar dívidas antigas de até R$ 10 mil.",
+   "trecho": "A medida autoriza a União a destinar até R$ 15 bilhões ao Desenrola.",
+   "por_que_importa": "Entram dívidas com valor original abaixo de R$ 10 mil e atraso longo (mais de 720 dias em 25/09/2026); juros e prazos do parcelamento ainda serão definidos pelo CMN. O texto também prorroga o Auxílio Gás do Povo até 19 de novembro de 2031. Falta a votação nos plenários da Câmara e do Senado, e a matéria não detalha regras próprias para o MEI.",
+   "ideia_post": "MEI com nome sujo vai poder entrar no Desenrola? O que já se sabe e o que ainda falta ser votado.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8587fda202a142aa",
+   "tema": "reforma",
+   "titulo": "Às vésperas da CBS, novas regras para notas fiscais fazem crédito depender do aceite do cliente",
+   "fonte": "Exame",
+   "url": "https://exame.com/economia/as-vesperas-da-cbs-novas-regras-para-notas-fiscais-fazem-credito-depender-do-aceite-do-cliente/",
+   "publicado_em": "2026-12-15T16:32:13-03:00",
+   "linha": "Pelas novas regras de notas fiscais do IBS/CBS, o fornecedor que corrige uma nota que deu crédito ao comprador só recupera o imposto depois do aceite do cliente.",
+   "trecho": "O Ato Conjunto nº 12, divulgado na segunda-feira , 14, define quem emite cada nota, em que situação e como corrigir erros.",
+   "por_que_importa": "Errou a nota para mais? A devolução do imposto pago a maior passa a depender de o cliente registrar o aceite, o que mexe no caixa de quem vende para empresa. A matéria ressalva que nem todo crédito depende de aceite. Outro ponto: compra com NFC-e só dá crédito se a nota levar o CNPJ do comprador.",
+   "ideia_post": "Emitiu a nota com valor errado? Em 2027, corrigir vai depender do seu cliente. Como combinar isso com ele antes de a dor de cabeça chegar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "923816cd5beb0a5c",
+   "tema": "reforma",
+   "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+   "fonte": "CGIBS",
+   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+   "publicado_em": "2026-12-15",
+   "linha": "A declaração da reforma entregue por bancos, seguradoras e planos de saúde (DeRE) está devolvendo o fechamento do mês sem os totais, por ajuste no sistema.",
+   "trecho": "Entrega no prazo: basta concluir a entrega dos eventos do período no prazo, sem nenhuma providência adicional e sem necessidade de reenviar os eventos depois.",
+   "por_que_importa": "Não muda nada no bolso: em 2026 os valores da DeRE são só informativos e não há imposto a recolher. Interessa a quem cuida do sistema dessas empresas, que não deve tomar o total zerado como valor apurado. Não há data para os totais voltarem.",
+   "origem": "oficial"
+  }
+ ],
+ "lidas": 232
+}

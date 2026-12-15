@@ -1,6 +1,41 @@
 [
  {
   "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Prazo de 20/12 confirmado pela Receita: vale também para cancelar a opção pelo Simples 2027, e o cancelamento é irretratável",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+  "em": "2026-12-15-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "DeRE de novembro (15/12): retorno do fechamento sai sem totalizadores por ajuste no sistema; entrega segue normal, sem reenvio",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+  "em": "2026-12-15-noturna"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "incluido",
+  "descricao": "Nova pendência: sem data para a volta dos totalizadores no retorno do fechamento mensal da DeRE (D-9199)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+  "em": "2026-12-15-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "DeRE: retorno do fechamento mensal sem totalizadores desde 15/12 (comunicado CGIBS/RFB)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+  "em": "2026-12-15-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "DeRE de dezembro/2026: entrega até 15/01/2027 (comunicado CGIBS/RFB)",
+  "fonte": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+  "em": "2026-12-15-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
   "tipo": "removido",
   "descricao": "Notas técnicas da reforma entraram em produção em 14/12; o prazo venceu e o marco fica na linha do tempo",
   "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=85",
