@@ -1,6 +1,76 @@
 [
  {
   "secao": "prazos_destaque",
+  "tipo": "removido",
+  "descricao": "Prazo da primeira DeRE mensal (15/12) venceu e saiu dos destaques; o marco continua na linha do tempo",
+  "fonte": "",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Alíquotas do Imposto Seletivo viraram lei (Lei 15.588, DOU 16/12); efeitos mantidos em 02/02/2027",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=515&pagina=7",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "incluido",
+  "descricao": "Novo prazo: CBS de janeiro/2027 tem primeiro recolhimento, por estimativa, até 26/02/2027 (Ato Conjunto RFB/CGIBS nº 15)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Imposto Seletivo: a conversão da MP 1.399 em lei está resolvida (Lei 15.588); faltam o regulamento e as alíquotas de 2028",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=515&pagina=7",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 15: CBS e IBS de janeiro a outubro de 2027 recolhidos em duas etapas, a primeira por estimativa",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 14: margens presumidas para IBS/CBS na importação de serviços financeiros, a partir de 01/01/2027",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Lei 15.588 (DOU 16/12) converte em lei as alíquotas do Imposto Seletivo da MP 1.399",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=515&pagina=7",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "TCU (Acórdão 3290/2026) fixa referenciais para revisar contratos de terceirização pela reforma",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=515&pagina=173",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Novas datas de 2027: saldo estimado da CBS de janeiro em 26/02, saldo definitivo em 31/03 e IBS de janeiro a março em 30/04 (Ato Conjunto nº 15)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "Marcos de 02/02/2027 e 31/05/2027 do Imposto Seletivo passam a citar a Lei 15.588 no lugar da MP 1.399",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=515&pagina=7",
+  "em": "2026-12-16-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "Prazo de 20/12 confirmado pela Receita: vale também para cancelar a opção pelo Simples 2027, e o cancelamento é irretratável",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",

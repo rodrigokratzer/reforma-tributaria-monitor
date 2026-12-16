@@ -1,13 +1,7 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-15",
+ "atualizado_em": "2026-12-16",
  "prazos_destaque": [
-  {
-   "rotulo": "DeRE: primeira entrega dos eventos periódicos mensais (dados de novembro/2026)",
-   "data": "2026-12-15",
-   "status": "warning",
-   "nota": "Adiada de 15/11 pelo Ato Conjunto nº 7. Desde 10/12 a DeRE aceita o plano de contas (D-1011) com os códigos da versão 1.3.0 ou da 1.4.0, sem misturar; quem entregar novembro na 1.3.0 não precisa reenviar (comunicado CGIBS/RFB). O D-1121 só entra em 15/02/2027. Com o fechamento do ambiente Beta da CBS em 14/12, a DeRE transmitida continua sendo recebida, mas a empresa não verá as atualizações até a virada do ano (Receita, 12/12). Desde 15/12 o retorno do fechamento (D-9199) vem sem os totalizadores, por ajuste no cálculo: o período é fechado normalmente e não é preciso reenviar (comunicado CGIBS/RFB de 15/12)"
-  },
   {
    "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
    "data": "2026-12-20",
@@ -33,10 +27,16 @@
    "nota": "Alíquota de referência da CBS de 2027 fixada em 10,5% (Resolução do Senado nº 61). IBS segue em alíquota de teste"
   },
   {
-   "rotulo": "Imposto Seletivo: alíquotas da MP 1.399 começam a produzir efeitos",
+   "rotulo": "Imposto Seletivo: alíquotas da Lei 15.588 (antes MP 1.399) começam a produzir efeitos",
    "data": "2027-02-02",
    "status": "serious",
-   "nota": "MP 1.399/2026 (DOU 04/11). Bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com alíquota zero até 31/12/2027"
+   "nota": "Lei nº 15.588 (DOU 16/12/2026), Capítulo IV, converteu o regime da MP 1.399. Bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com alíquota zero até 31/12/2027"
+  },
+  {
+   "rotulo": "CBS de janeiro/2027: primeiro recolhimento, pelo saldo estimado",
+   "data": "2027-02-26",
+   "status": "serious",
+   "nota": "Ato Conjunto RFB/CGIBS nº 15 (DOU extra 15/12/2026): de janeiro a outubro de 2027, saldo estimado até o último dia útil do mês seguinte e saldo definitivo até o último dia útil do 2º mês seguinte (31/03 para janeiro). Quem paga tudo na primeira data fica dispensado da estimativa. Data pelo calendário nacional; feriado local pode antecipar"
   }
  ],
  "pendencias": [
@@ -48,7 +48,7 @@
   },
   {
    "item": "Alíquotas do Imposto Seletivo",
-   "situacao": "A MP nº 1.399, de 04/11/2026, fixou as alíquotas do IS para 2027, com efeitos a partir de 02/02/2027. Seguem em aberto: o que vale entre 01/01 e 01/02/2027, a conversão da MP em lei pelo Congresso, o regulamento (apuração assistida, abatimento, arredondamento), as estimativas da RFB que podem reduzir os fatores de conversão e as alíquotas de 2028, que dependem de projeto de lei a ser enviado até 31/05/2027.",
+   "situacao": "A Lei nº 15.588 (DOU 16/12/2026) converteu em lei o regime da MP nº 1.399: alíquotas do IS para 2027 com efeitos a partir de 02/02/2027, válidas até a lei das alíquotas de 2028. Seguem em aberto: o que vale entre 01/01 e 01/02/2027, o regulamento (apuração assistida, abatimento por nota cancelada, arredondamento), as estimativas da RFB que podem reduzir os fatores de conversão e as alíquotas de 2028, que dependem de projeto de lei a ser enviado até 31/05/2027 (art. 31).",
    "prazo": "2027-05-31",
    "status": "serious"
   },
@@ -495,6 +495,26 @@
    "detalhe": "Comunicado CGIBS/RFB: ajuste nas regras de cálculo da totalização, na Produção (Beta) e na Produção Restrita. O fechamento (D-1199) segue normal, o aviso MS1271 não é erro, não há reenvio e leiaute e XSD não mudam. Em 2026 os totais são só informativos."
   },
   {
+   "data": "2026-12-15",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 15: recolhimento da CBS e do IBS de janeiro a outubro de 2027 em duas etapas",
+   "detalhe": "DOU extra de 15/12/2026. Saldo estimado até o último dia útil do mês seguinte ao da apuração; saldo definitivo até o último dia útil do 2º mês seguinte (janeiro a maio) ou até o dia 15 do 2º mês seguinte (junho a outubro). IBS de janeiro a março vence de uma vez no último dia útil de abril. Não vale para importação de bens materiais."
+  },
+  {
+   "data": "2026-12-15",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 14: margens presumidas na importação de serviços financeiros",
+   "detalhe": "Margem presumida de 15% (crédito e títulos), 65% (arrendamento mercantil financeiro), 40% (securitização e faturização), 42% (seguros), 21% (previdência e vida por sobrevivência) e 37% (capitalização) sobre a receita do fornecedor no exterior. Efeitos a partir de 01/01/2027."
+  },
+  {
+   "data": "2026-12-16",
+   "titulo": "Lei nº 15.588 converte em lei as alíquotas do Imposto Seletivo da MP 1.399",
+   "detalhe": "Capítulo IV, com efeitos a partir de 02/02/2027 e vigência até a lei das alíquotas de 2028. A mesma lei garante o crédito de PIS/Cofins do estoque de bebidas frias comprado até 31/12/2026 e revendido a partir de 2027 (art. 39), cria a CIDE-Digital e o IR de 5% sobre LCI/LCA emitidas a partir de 2027."
+  },
+  {
+   "data": "2026-12-16",
+   "titulo": "TCU fixa referenciais para revisão de contratos de terceirização pela reforma",
+   "detalhe": "Acórdão 3290/2026-Plenário (sessão de 02/12): Apêndices A e B do voto servem de referência de controle até haver regulamentação; processo de acompanhamento sobre os efeitos da reforma nas contratações federais."
+  },
+  {
    "data": "2026-12-20",
    "titulo": "Prazo final para cancelar a opção pelo regime regular do IBS/CBS",
    "detalhe": "Para optantes do Simples que optaram pelo regime regular e querem reconsiderar (Receita Federal, 29/10/2026)."
@@ -547,12 +567,17 @@
   {
    "data": "2027-02-02",
    "titulo": "Imposto Seletivo: alíquotas da MP 1.399 começam a produzir efeitos",
-   "detalhe": "Art. 19 da MP 1.399/2026."
+   "detalhe": "Art. 40, III, da Lei nº 15.588/2026, que converteu a MP 1.399/2026 (art. 19)."
   },
   {
    "data": "2027-02-15",
    "titulo": "DeRE — primeira entrega da relação de deduções (D-1121) e dos cotistas de fundos (D-2102)",
    "detalhe": "Com os dados de janeiro/2027. Ato Conjunto RFB/CGIBS nº 7."
+  },
+  {
+   "data": "2027-02-26",
+   "titulo": "CBS de janeiro/2027: recolhimento do saldo estimado",
+   "detalhe": "Último dia útil de fevereiro (calendário nacional). Ato Conjunto RFB/CGIBS nº 15, art. 4º. Dispensado quem pagar o saldo integral nesta data."
   },
   {
    "data": "2027-03-01",
@@ -580,14 +605,24 @@
    "detalhe": "Entrega pelo módulo do PGDAS-D 2018 (art. 144-F da Res. CGSN 140, incluído pela Res. CGSN 196)."
   },
   {
+   "data": "2027-03-31",
+   "titulo": "CBS de janeiro/2027: recolhimento do saldo definitivo",
+   "detalhe": "Último dia útil do 2º mês seguinte ao da apuração. Ato Conjunto RFB/CGIBS nº 15, art. 3º, I."
+  },
+  {
    "data": "2027-04-26",
    "titulo": "NF-e/NFC-e: 2º lote de validações em produção, com total da nota com IBS/CBS obrigatório (NT 2025.002 v1.60)",
    "detalhe": "Homologação a partir de 29/03/2027. Regras VB01-05 e W60-05/W60-10: vItem e vNFTot obrigatórios, e o total precisa bater com a soma dos itens. Ato Técnico Conjunto nº 14."
   },
   {
+   "data": "2027-04-30",
+   "titulo": "IBS de janeiro a março/2027: recolhimento do saldo",
+   "detalhe": "Último dia útil de abril. Ato Conjunto RFB/CGIBS nº 15, art. 2º."
+  },
+  {
    "data": "2027-05-31",
    "titulo": "Prazo para o governo enviar o projeto de lei das alíquotas do IS a partir de 2028",
-   "detalhe": "Art. 15 da MP 1.399/2026."
+   "detalhe": "Art. 31 da Lei nº 15.588/2026 (antes art. 15 da MP 1.399/2026)."
   },
   {
    "data": "2028-01-01",
