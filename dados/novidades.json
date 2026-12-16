@@ -1,38 +1,7 @@
 {
- "data": "2026-12-15",
- "quantidade": 3,
- "itens": [
-  {
-   "primeira_vez": "2026-12-15",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-   "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-15T20:02:01Z"
-  },
-  {
-   "primeira_vez": "2026-12-15",
-   "fonte": "CGIBS - Atos Conjuntos",
-   "titulo": "ato conjunto rfb cgibs 13 (.pdf 1,93 MBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-15T20:02:01Z"
-  },
-  {
-   "primeira_vez": "2026-12-15",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-15T20:02:01Z"
-  }
- ],
+ "data": "2026-12-16",
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
