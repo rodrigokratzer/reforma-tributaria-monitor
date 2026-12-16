@@ -117277,5 +117277,61 @@
   "pasta_arquivo": null,
   "alerta": null,
   "visto_em": "2026-12-15T20:02:01Z"
+ },
+ "c62e17cb38987b9b": {
+  "primeira_vez": "2026-12-16",
+  "fonte": "DOU DO1E",
+  "titulo": "PORTARIA CONJUNTA STN/SOF Nº 15, DE 11 DE DEZEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "data": "2026-12-15",
+  "orgao": "Ministério da Fazenda/Secretaria do Tesouro Nacional",
+  "ementa": "Aprova a Parte I - Procedimentos Contábeis Orçamentários da décima segunda edição do Manual de Contabilidade Aplicada ao Setor Público.",
+  "balde": "revisar",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-16T04:44:04Z"
+ },
+ "c3e00c25c7eda823": {
+  "primeira_vez": "2026-12-16",
+  "fonte": "DOU DO1E",
+  "titulo": "PORTARIA STN/MF Nº 3.676, DE 11 DE DEZEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=16",
+  "data": "2026-12-15",
+  "orgao": "Ministério da Fazenda/Secretaria do Tesouro Nacional",
+  "ementa": "Aprova a Parte Geral e as Partes II, III, IV e V da décima segunda edição do Manual de Contabilidade Aplicada ao Setor Público.",
+  "balde": "revisar",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-16T04:44:04Z"
+ },
+ "f6e8325380210659": {
+  "primeira_vez": "2026-12-16",
+  "fonte": "DOU DO1E",
+  "titulo": "ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "data": "2026-12-15",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "ementa": "Fixa os fatores de redução e as margens presumidas aplicáveis à base de cálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS na importação de serviços financeiros remunerados por margem.",
+  "balde": "forte",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-16T04:44:04Z"
+ },
+ "680295ff298ae69d": {
+  "primeira_vez": "2026-12-16",
+  "fonte": "DOU DO1E",
+  "titulo": "ATO CONJUNTO RFB/CGIBS Nº 15, DE 14 DE dezembro DE 2026",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=15",
+  "data": "2026-12-15",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "ementa": "Dispõe sobre regime transitório de recolhimento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) aplicável aos períodos de apuração de janeiro a outubro de 2027.",
+  "balde": "forte",
+  "continuacao": false,
+  "alerta": null,
+  "pasta_arquivo": null,
+  "visto_em": "2026-12-16T04:44:04Z"
  }
 }
