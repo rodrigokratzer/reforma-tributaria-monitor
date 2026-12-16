@@ -1,6 +1,20 @@
 [
  {
   "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Prazo de 20/12 passa a incluir a conferência das Receitas Anteriores à Opção no PGDAS-D, para quem entra no Simples em 01/01/2027 (aviso da Receita de 16/12)",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+  "em": "2026-12-16-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "20/01/2027: prazo para informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção do Simples",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+  "em": "2026-12-16-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
   "tipo": "removido",
   "descricao": "Prazo da primeira DeRE mensal (15/12) venceu e saiu dos destaques; o marco continua na linha do tempo",
   "fonte": "",

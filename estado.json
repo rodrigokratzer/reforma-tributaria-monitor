@@ -3,10 +3,10 @@
  "atualizado_em": "2026-12-16",
  "prazos_destaque": [
   {
-   "rotulo": "Cancelamento da opção pelo regime regular do IBS/CBS (quem saiu do Simples)",
+   "rotulo": "Simples 2027: cancelar opção (Simples ou regime regular do IBS/CBS) e conferir receitas anteriores no PGDAS-D",
    "data": "2026-12-20",
    "status": "warning",
-   "nota": "A Receita reforçou em 15/12: o mesmo prazo vale para cancelar a opção pelo Simples 2027; o cancelamento é irretratável e, como 20/12 cai num domingo, não deve ficar para o último dia. Cancelar o regime regular não tira a empresa do Simples. Pelo Decreto 13.194 (02/12), quem recebeu ressarcimento de crédito no ano não pode sair do regime regular"
+   "nota": "Cancelamento: irretratável; cancelar o regime regular não tira a empresa do Simples; pelo Decreto 13.194 (02/12), quem recebeu ressarcimento de crédito no ano não pode sair do regime regular. Receitas Anteriores à Opção (RFB, 16/12): quem entra no Simples em 01/01/2027 confere receita bruta e folha de dez/2025 a nov/2026 até 20/12 e de dez/2026 até 20/01/2027; sem manifestação, valem os valores pré-preenchidos. 20/12 cai num domingo"
   },
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -563,6 +563,11 @@
    "data": "2027-01-18",
    "titulo": "NF-e: primeiros eventos novos da apuração assistida entram em produção (NT 2026.011)",
    "detalhe": "Inclui a apropriação de crédito de CBS em devolução de vendas anteriores a 2027 e o aceite de crédito por nota de débito. O segundo grupo (pagamento antecipado, estornos de crédito presumido) entra em 05/04/2027. Ato Técnico Conjunto nº 14."
+  },
+  {
+   "data": "2027-01-20",
+   "titulo": "Simples 2027: prazo para informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
+   "detalhe": "Para quem ingressa no Simples em 01/01/2027 e não esteve no regime o ano todo em 2026 (inclui desenquadrados do Simei). O período de dez/2025 a nov/2026 vence em 20/12/2026. Os dados entram no cálculo da alíquota efetiva repassada aos emissores de documentos fiscais."
   },
   {
    "data": "2027-02-02",

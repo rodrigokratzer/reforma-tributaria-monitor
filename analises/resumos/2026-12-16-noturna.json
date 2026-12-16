@@ -1,0 +1,105 @@
+{
+ "data": "2026-12-16",
+ "turno": "noturna",
+ "manchete": "O STF manteve a reforma para 1º de janeiro, e quem entra no Simples em 2027 tem até domingo para conferir as receitas de 2026",
+ "em_30_segundos": [
+  "Reforma não foi adiada: Toffoli negou o pedido das confederações. A CBS começa em 1º de janeiro; o plenário do STF confirma até sexta.",
+  "Vai entrar no Simples em janeiro? Confira receita e folha de 2026 no PGDAS-D até domingo (20). Sem conferência, vale o número que o sistema preencheu.",
+  "Teto maior do Simples: o governo indica que vai vetar a ampliação se o Congresso aprovar sem compensação.",
+  "Vazaram dados cadastrais de chaves Pix por um sistema do MP do Paraná. O BC e os bancos não vão mandar mensagem a ninguém: desconfie.",
+  "Fim da 6x1: 89% dos bares e restaurantes de SP dizem que vão subir preços, segundo a Abrasel."
+ ],
+ "noticias": [
+  {
+   "chave": "89c48df4b5a6d488",
+   "tema": "reforma",
+   "titulo": "Toffoli mantém cronograma da reforma tributária, que entra em vigor em 1º de janeiro",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/toffoli-mantem-cronograma-reforma-tributaria/",
+   "publicado_em": "2026-12-16T10:42:24-03:00",
+   "linha": "O STF negou o pedido de adiamento, e a CBS segue começando em 1º de janeiro de 2027.",
+   "trecho": "O ministro do Supremo Tribunal Federal (STF) Dias Toffoli rejeitou um pedido feito por confederações e manteve o cronograma da reforma tributária do consumo. A decisão ainda precisa ser referendada pelo plenário virtual.",
+   "por_que_importa": "Quem esperava ganhar tempo com uma decisão judicial não tem mais essa saída: as notas de janeiro já saem no modelo novo. O plenário virtual analisa a decisão entre quinta (17) e sexta (18).",
+   "ideia_post": "\"Ainda dá pra adiar a reforma?\" Não deu: o STF manteve 1º de janeiro. O que o pequeno negócio precisa ter pronto até lá.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0c8e68bd98d595e6",
+   "tema": "reforma",
+   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+   "publicado_em": "2026-12-16",
+   "linha": "Quem entra no Simples em janeiro tem até 20/12 para conferir receita e folha de dez/2025 a nov/2026, que definem a alíquota que vai na nota.",
+   "trecho": "Na ausência de manifestação do contribuinte, os valores eventualmente pré-preenchidos no sistema serão utilizados no cálculo da alíquota efetiva.",
+   "por_que_importa": "Vale para quem não estava no Simples em 2026, ficou só parte do ano ou foi desenquadrado do MEI. Número errado vira alíquota errada nas notas de 2027 e pode gerar diferença a pagar. Dezembro de 2026 se informa até 20/01/2027.",
+   "ideia_post": "Saiu do MEI e vai para o Simples em janeiro? Tem uma tarefa até domingo que ninguém te contou. O passo a passo no Portal do Simples.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "82c6cd5cbfa1562f",
+   "tema": "empreendedor",
+   "titulo": "Governo indica veto à ampliação do Simples sem compensação fiscal",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/16/governo-indica-veto-ampliao-do-simples-sem-compensao-fiscal.ghtml",
+   "publicado_em": "2026-12-16T14:45:58-03:00",
+   "linha": "Mesmo que a Câmara aprove teto maior do Simples, o governo sinaliza veto se não houver compensação da perda de arrecadação.",
+   "trecho": "O governo federal deverá vetar, por inconstitucionalidade, a ampliação do limite de faturamento das empresas enquadradas no Simples Nacional caso a medida seja aprovada pelo Congresso Nacional sem compensação pela perda de arrecadação, apurou o Valor.",
+   "por_que_importa": "Quem conta com um teto maior para continuar no Simples não deve planejar 2027 com isso. Por enquanto, valem os limites atuais.",
+   "ideia_post": "\"O teto do Simples vai subir?\" Por que ainda não dá para contar com isso no planejamento de 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "430bcf4e8232022c",
+   "tema": "pessoas",
+   "titulo": "Banco Central informa incidente de segurança envolvendo dados de Pix",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-informa-incidente-de-seguranca-envolvendo-dados-de-pix/",
+   "publicado_em": "2026-12-16T13:48:46-03:00",
+   "linha": "Dados cadastrais ligados a chaves Pix vazaram por acessos indevidos a um sistema do MP do Paraná; saldo e senha não foram expostos.",
+   "trecho": "Autoridade monetária certificou que informações obtidas foram de natureza cadastral e que não foram expostos dados sensíveis",
+   "por_que_importa": "Dado cadastral vazado é matéria-prima de golpe. O BC e os bancos não vão contatar os afetados por mensagem, ligação, SMS ou e-mail; a consulta será indicada no site do MP do Paraná.",
+   "ideia_post": "Te ligaram falando do vazamento do Pix? É golpe. O BC já avisou que não procura ninguém.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8c6f9d2106eaf80e",
+   "tema": "pessoas",
+   "titulo": "Fim da 6x1: 89% dos bares e restaurantes de SP projetam aumentar preços, diz Abrasel",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/fim-da-6x1-89-dos-bares-e-restaurantes-de-sp-projetam-aumentar-precos-diz-abrasel/",
+   "publicado_em": "2026-12-16T16:56:08-03:00",
+   "linha": "Pesquisa da Abrasel indica cardápio mais caro e menos horário de funcionamento com a nova jornada.",
+   "trecho": "Entre os empresários que planejam aumentar os preços, 65% estimam reajustes entre 5% e 15%.",
+   "por_que_importa": "Para o consumidor, sinal de conta de restaurante mais cara em 2027. Para o dono do bar, é a pesquisa do próprio setor: 38% pretendem reduzir dias ou horários, e a estimativa da Abrasel é de folha cerca de 20% mais cara.",
+   "ideia_post": "Seu restaurante vai subir o preço por causa da 5x2? Como fazer a conta antes de mexer no cardápio.",
+   "origem": "rss"
+  },
+  {
+   "chave": "17e8413325e63216",
+   "tema": "pessoas",
+   "titulo": "O que acontece com quem não cadastrar biometria do INSS até o fim do ano?",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/o-que-pode-acontecer-com-quem-nao-cadastrar-biometria-do-inss-ate-o-fim-do-ano.ghtm",
+   "publicado_em": "2026-12-16",
+   "linha": "Quem não tem biometria em base oficial do governo precisa regularizar até 31/12 para não ter problema com benefício do INSS.",
+   "trecho": "Quem ainda não tem biometria registrada em uma base oficial do governo precisa regularizar o cadastro até 31 de dezembro para evitar problemas em pedidos, manutenção e renovação de benefícios do INSS (Instituto Nacional do Seguro Social).",
+   "por_que_importa": "Afeta aposentados, pensionistas e quem vai pedir benefício. O prazo é 31 de dezembro.",
+   "ideia_post": "Seus pais já cadastraram a biometria? Sem isso, o benefício do INSS pode travar em 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "3cc58a74972821b8",
+   "tema": "pessoas",
+   "titulo": "MP do Desenrola estabelece multas de até R$ 500 milhões por aumento abusivo de preços de combustíveis",
+   "fonte": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1330158-mp-do-desenrola-estabelece-multas-de-ate-r-500-milhoes-por-aumento-abusivo-de-precos-de-combustiveis",
+   "publicado_em": "2026-12-16T10:05:00-03:00",
+   "linha": "O texto do Desenrola 3.0 aprovado pela Câmara eleva as multas por aumento abusivo de preço de combustível.",
+   "trecho": "Importadores, distribuidores e transportadores estarão sujeitos a multas de R$ 20 milhões a R$ 500 milhões.",
+   "por_que_importa": "Para os postos, a multa vai de R$ 5 mil a R$ 1 milhão, e a ANP vai definir o que é conduta abusiva. O texto ainda depende do Senado.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 208
+}

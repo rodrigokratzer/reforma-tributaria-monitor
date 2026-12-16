@@ -1,20 +1,12 @@
 {
  "data": "2026-12-16",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
  "acoes": 1,
- "gerado_em": "2026-12-16T08:06:47Z",
- "resumo_curto": "14 publicações, 1 exige ação: CBS e IBS de janeiro a outubro de 2027 terão recolhimento por estimativa, o primeiro até 26/02; Imposto Seletivo virou lei",
+ "gerado_em": "2026-12-16T20:07:38Z",
+ "resumo_curto": "7 publicações, 1 exige ação: Simples 2027 tem prazo até 20/12 para conferir receitas anteriores",
  "painel_atualizado": [
-  "Prazo da primeira DeRE mensal (15/12) venceu e saiu dos destaques; o marco continua na linha do tempo",
-  "Alíquotas do Imposto Seletivo viraram lei (Lei 15.588, DOU 16/12); efeitos mantidos em 02/02/2027",
-  "Novo prazo: CBS de janeiro/2027 tem primeiro recolhimento, por estimativa, até 26/02/2027 (Ato Conjunto RFB/CGIBS nº 15)",
-  "Imposto Seletivo: a conversão da MP 1.399 em lei está resolvida (Lei 15.588); faltam o regulamento e as alíquotas de 2028",
-  "Ato Conjunto RFB/CGIBS nº 15: CBS e IBS de janeiro a outubro de 2027 recolhidos em duas etapas, a primeira por estimativa",
-  "Ato Conjunto RFB/CGIBS nº 14: margens presumidas para IBS/CBS na importação de serviços financeiros, a partir de 01/01/2027",
-  "Lei 15.588 (DOU 16/12) converte em lei as alíquotas do Imposto Seletivo da MP 1.399",
-  "TCU (Acórdão 3290/2026) fixa referenciais para revisar contratos de terceirização pela reforma",
-  "Novas datas de 2027: saldo estimado da CBS de janeiro em 26/02, saldo definitivo em 31/03 e IBS de janeiro a março em 30/04 (Ato Conjunto nº 15)",
-  "Marcos de 02/02/2027 e 31/05/2027 do Imposto Seletivo passam a citar a Lei 15.588 no lugar da MP 1.399"
+  "Prazo de 20/12 passa a incluir a conferência das Receitas Anteriores à Opção no PGDAS-D, para quem entra no Simples em 01/01/2027 (aviso da Receita de 16/12)",
+  "20/01/2027: prazo para informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção do Simples"
  ]
 }
