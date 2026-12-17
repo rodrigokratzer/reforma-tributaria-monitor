@@ -1,58 +1,7 @@
 {
- "data": "2026-12-16",
- "quantidade": 5,
- "itens": [
-  {
-   "primeira_vez": "2026-12-16",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-   "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-16T20:04:35Z"
-  },
-  {
-   "primeira_vez": "2026-12-16",
-   "fonte": "CGIBS - Atos Conjuntos",
-   "titulo": "Ato Conjunto RFB CGIBS 14 (.pdf 1,92 MBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-16T20:04:35Z"
-  },
-  {
-   "primeira_vez": "2026-12-16",
-   "fonte": "CGIBS - Atos Conjuntos",
-   "titulo": "Ato Conjunto RFB CGIBS 15 (14 12) DOU (.pdf 643,74 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-16T20:04:35Z"
-  },
-  {
-   "primeira_vez": "2026-12-16",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-16T20:04:35Z"
-  },
-  {
-   "primeira_vez": "2026-12-16",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-16T20:04:35Z"
-  }
- ],
+ "data": "2026-12-17",
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
