@@ -2285,6 +2285,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "41dbe4fbb20c3a6c": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 3700,
+  "lido_em": "2026-12-17T20:01:38Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "421d8598da7e3c06": {
   "anexos": [],
   "anexos_falhos": [],
@@ -6476,6 +6486,16 @@
   "status": "lido",
   "tentativas": 1
  },
+ "c8157cfb1a8e7a2e": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 6860,
+  "lido_em": "2026-12-17T20:01:41Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "c8411608425a6612": {
   "chars": 1534,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -7094,6 +7114,16 @@
   "origem": "coleta",
   "status": "lido",
   "tentativas": 0
+ },
+ "dc23965fd519f140": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 3070,
+  "lido_em": "2026-12-17T20:01:40Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "dd08fe5d067cd444": {
   "chars": 3332,
