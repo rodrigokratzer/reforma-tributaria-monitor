@@ -1,5 +1,33 @@
 [
  {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Crédito presumido de 2027 definido: frete de autônomo/MEI 4,48% CBS e 0,054% IBS; compras de produtor rural de 2,32% a 4,36% de CBS por produto (Portarias Conjuntas MF/CGIBS 16 e 17)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=603&pagina=16",
+  "em": "2026-12-18-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Habilitações de regimes especiais e autorizações de carro com isenção de IPI continuam valendo para a CBS sem novo pedido (ADI RFB nº 9)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=207",
+  "em": "2026-12-18-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Drawback: habilitação no IBS/CBS dispensada até 30/06/2027 (Ato Conjunto RFB/CGIBS nº 17)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=601&pagina=2",
+  "em": "2026-12-18-noturna"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Regras de validação dos DF-e: NT 2025.002 v1.61 ajusta regras pontuais e mantém os lotes de 22/03 e 26/04/2027 (Ato Técnico Conjunto nº 16)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=603&pagina=67",
+  "em": "2026-12-18-noturna"
+ },
+ {
   "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "Prazo de 20/12 passa a incluir a conferência das Receitas Anteriores à Opção no PGDAS-D, para quem entra no Simples em 01/01/2027 (aviso da Receita de 16/12)",
