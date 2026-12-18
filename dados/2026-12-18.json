@@ -419,7 +419,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 13,
+   "total": 15,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -508,6 +508,20 @@
     {
      "titulo": "Ato Tecnico Conjunto n 15 NFSe vf (.pdf 940,13 KBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Tecnico Conjunto ATC 16 assinado CGIBS e RFB (2) (.zip 807,74 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18123402-ato-tecnico-conjunto-atc-16-assinado-cgibs-e-rfb-2.zip",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Acesse a NT 2025 002 v1 61 RTC NF e IBS CBS IS ATC 16 CGIBS e RFB (1) (.pdf 2,01 MBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf",
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
@@ -700,10 +714,10 @@
   {
    "fonte": "RFB - Reforma do Consumo",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/noticias",
-   "metodo": "browser",
-   "http_status": null,
+   "metodo": "http",
+   "http_status": 200,
    "erro": null,
-   "erro_browser": null,
+   "erro_browser": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-",
    "total": 19,
    "itens": [
     {
