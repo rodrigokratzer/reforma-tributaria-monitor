@@ -1,0 +1,13 @@
+{
+ "data": "2026-12-18",
+ "fontes": [
+  {
+   "fonte": "DOU (INLABS)",
+   "url": "https://inlabs.in.gov.br/",
+   "metodo": null,
+   "total": 0,
+   "itens": [],
+   "erro": "INLABS: login do INLABS falhou apos 30 tentativas: 200 sem cookie de sessao, sem mencao a manutencao no corpo — pode ser credencial invalida, mas ja vimos isso ser manutencao sem aviso explicito. Repete mesmo | Leitura do Jornal: RuntimeError: Leitura do Jornal indisponivel: 2026-12-17 DO1: ValueError: pagina sem bloco params; 2026-12-17 DO3: ValueError: pagina sem bloco params; 2026-12-17 D"
+  }
+ ]
+}
