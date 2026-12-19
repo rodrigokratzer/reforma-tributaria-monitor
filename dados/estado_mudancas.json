@@ -1,5 +1,19 @@
 [
  {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Aviação regional: a LC 242 troca a redução de 40% por rota pela redução por empresa aérea (lista em ato conjunto CGIBS/RFB), a partir de 01/01/2027",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=601&pagina=1",
+  "em": "2026-12-19-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "LC 242 (DOU 18/12): passagem aérea com alíquota do dia da emissão e crédito presumido de CBS de 9,5% na compra de recicláveis de catadores, a partir de 01/01/2027",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=601&pagina=1",
+  "em": "2026-12-19-matinal"
+ },
+ {
   "secao": "linha_do_tempo",
   "tipo": "incluido",
   "descricao": "Crédito presumido de 2027 definido: frete de autônomo/MEI 4,48% CBS e 0,054% IBS; compras de produtor rural de 2,32% a 4,36% de CBS por produto (Portarias Conjuntas MF/CGIBS 16 e 17)",

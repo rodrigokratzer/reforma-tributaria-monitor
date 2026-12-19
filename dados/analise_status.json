@@ -1,14 +1,12 @@
 {
- "data": "2026-12-18",
- "turno": "noturna",
+ "data": "2026-12-19",
+ "turno": "matinal",
  "situacao": "publicada",
- "acoes": 2,
- "gerado_em": "2026-12-18T20:06:28Z",
- "resumo_curto": "58 publicações, 4 relevantes; 2 exigem ação: crédito presumido de 2027 na compra de produtor rural e no frete de autônomo/MEI",
+ "acoes": 1,
+ "gerado_em": "2026-12-19T08:04:23Z",
+ "resumo_curto": "2 publicações, 1 exige ação: LC 242 muda IBS/CBS de passagem aérea e reciclagem em 2027",
  "painel_atualizado": [
-  "Crédito presumido de 2027 definido: frete de autônomo/MEI 4,48% CBS e 0,054% IBS; compras de produtor rural de 2,32% a 4,36% de CBS por produto (Portarias Conjuntas MF/CGIBS 16 e 17)",
-  "Habilitações de regimes especiais e autorizações de carro com isenção de IPI continuam valendo para a CBS sem novo pedido (ADI RFB nº 9)",
-  "Drawback: habilitação no IBS/CBS dispensada até 30/06/2027 (Ato Conjunto RFB/CGIBS nº 17)",
-  "Regras de validação dos DF-e: NT 2025.002 v1.61 ajusta regras pontuais e mantém os lotes de 22/03 e 26/04/2027 (Ato Técnico Conjunto nº 16)"
+  "Aviação regional: a LC 242 troca a redução de 40% por rota pela redução por empresa aérea (lista em ato conjunto CGIBS/RFB), a partir de 01/01/2027",
+  "LC 242 (DOU 18/12): passagem aérea com alíquota do dia da emissão e crédito presumido de CBS de 9,5% na compra de recicláveis de catadores, a partir de 01/01/2027"
  ]
 }

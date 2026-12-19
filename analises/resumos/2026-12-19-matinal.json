@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-19",
+ "turno": "matinal",
+ "manchete": "A partir de março, dinheiro que cair na conta à noite ou no fim de semana terá limite de R$ 7 mil para pessoa física e empresário individual, e uma nova lei complementar muda o imposto da passagem aérea em 2027",
+ "em_30_segundos": [
+  "Banco Central: a partir de 1º de março, quem receber dinheiro entre 20h e 6h ou no fim de semana só poderá movimentar até R$ 7 mil; o resto libera às 6h do próximo dia útil.",
+  "Amanhã, domingo (20/12), é o último dia para desfazer a escolha do Simples \"híbrido\" para 2027.",
+  "Receita diz que a CBS, que começa em janeiro, não pode ser paga com créditos de outros impostos federais como antes, o que pesa no caixa das empresas.",
+  "Nova lei complementar (LC 242): em 2027, o imposto da passagem aérea fica travado no dia da compra, e quem compra reciclável de catador ganha crédito de 9,5% de CBS.",
+  "Boato: o Pix não vai ser taxado em 2027, diz a Receita."
+ ],
+ "noticias": [
+  {
+   "chave": "1d74a3f33e0f6066",
+   "tema": "pessoas",
+   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+   "publicado_em": "2026-12-18T19:46:00-03:00",
+   "linha": "Dinheiro recebido entre 20h e 6h, no fim de semana ou no feriado terá limite de uso de R$ 7 mil para pessoa física e empresário individual e de R$ 30 mil para empresa, a partir de 1º de março de 2027.",
+   "trecho": "Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte.",
+   "por_que_importa": "É contra golpe: dificulta que o dinheiro roubado passe de conta em conta durante a madrugada. Mas pega também quem vende à noite e no fim de semana, como o MEI de delivery ou de eventos, que é empresário individual e cai no limite de R$ 7 mil. Dá para pedir limite maior ao banco, que faz análise de risco antes de liberar; os bancos avisam os clientes entre janeiro e fevereiro.",
+   "ideia_post": "\"Vendi R$ 10 mil no sábado à noite e o dinheiro ficou preso?\" Explicar o que trava, até quando, e como pedir aumento de limite ao banco antes de março.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f285560e138c70a7",
+   "tema": "empreendedor",
+   "titulo": "Escolheu o Simples 'híbrido' e quer trocar? Prazo termina no domingo",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/empreendedorismo/noticias/redacao/2026/12/18/escolheu-o-simples-hibrido-e-quer-trocar-prazo-esta-acabando.ghtm",
+   "publicado_em": "2026-12-18",
+   "linha": "Quem optou pelo modelo híbrido do Simples (IBS/CBS pelo regime regular) para 2027 tem até domingo, 20/12, para voltar atrás.",
+   "trecho": "O prazo para trocar o enquadramento no Simples Nacional termina neste domingo, 20 de dezembro. O empreendedor enquadrado no Simples Nacional que optou pelo modelo híbrido, mas se arrependeu, tem até essa data para voltar atrás.",
+   "por_que_importa": "Depois de domingo a escolha vale para todo o 2027. O híbrido costuma compensar para quem vende para outras empresas que querem crédito; para quem vende ao consumidor final, o Simples tradicional tende a ser mais simples. O cancelamento é irretratável.",
+   "ideia_post": "Último aviso: \"Você marcou o Simples híbrido sem saber? Tem até domingo para desfazer.\"",
+   "origem": "rss"
+  },
+  {
+   "chave": "f0c93f67324b1b5c",
+   "tema": "empreendedor",
+   "titulo": "Receita Federal limita uso de outros tributos para compensar CBS",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml",
+   "publicado_em": "2026-12-18T19:31:00-03:00",
+   "linha": "Pela Receita, a CBS não poderá ser abatida com créditos de outros tributos federais pelas regras de compensação de hoje, o que tira uma fonte de caixa das empresas a partir de janeiro.",
+   "trecho": "A Receita Federal divulgou parecer no qual afirma que as regras atuais de compensação de tributos federais não se aplicam integralmente à CBS (Contribuição sobre Bens e Serviços), que começa a ser cobrada em 1º de janeiro com a implementação da reforma tributária. Advogados tributaristas preveem impacto relevante no caixa das empresas a partir desse entendimento.",
+   "por_que_importa": "Empresa que contava em pagar a CBS de janeiro com saldo credor de IRPJ, CSLL ou outro tributo federal precisa refazer o planejamento de caixa e ter dinheiro para o recolhimento. O crédito escritural de PIS/Cofins tem regra própria para ser usado na CBS (pedido pela IN RFB 2.355).",
+   "ideia_post": "\"Tenho crédito na Receita, posso usar para pagar o imposto novo?\" Nem sempre: o que muda no caixa da empresa em janeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "50ddb9f5cfed8c29",
+   "tema": "reforma",
+   "titulo": "Lei Complementar nº 242: passagem aérea, reciclagem, aviação regional e fomento cultural no Simples",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=601&pagina=1",
+   "publicado_em": "2026-12-18",
+   "linha": "A partir de 01/01/2027, a passagem aérea paga IBS/CBS pela alíquota do dia da emissão, a compra de reciclável de catador dá crédito de CBS de 9,5% e o dinheiro de edital cultural deixa de contar como receita do Simples.",
+   "trecho": "Nas operações de transporte aéreo regular de passageiros, a alíquota aplicável ao IBS e à CBS será aquela vigente na data da confirmação da emissão do bilhete de passagem aérea, ainda que haja pagamento antecipado, integral ou parcial, e independentemente da data do início do transporte, vedada a exigência de complementação ou restituição exclusivamente em razão de alterações supervenientes das alíquotas.",
+   "por_que_importa": "Quem compra hoje uma viagem para 2028 não paga diferença se o imposto subir depois. Empresas que compram passagem de companhia aérea regional não poderão tomar crédito. A indústria que compra de catador e cooperativa ganha crédito de CBS de 9,5% em 2027, e a produtora cultural no Simples não paga DAS sobre o recurso do edital, exceto sobre a parte que remunera o próprio agente ou sócio.",
+   "ideia_post": "\"Comprei a passagem antes da reforma, vou pagar mais imposto?\" Não: a lei trava a alíquota no dia da emissão.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "2eea860e253ec68e",
+   "tema": "pessoas",
+   "titulo": "Pix vai ser taxado em 2027? O que diz a Receita sobre boatos nas redes",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/pix-vai-ser-taxado-em-2027-entenda-como-vai-funcionar-sistema-de-pagamento.ghtm",
+   "publicado_em": "2026-12-18",
+   "linha": "A Receita desmentiu que o split payment da reforma vá criar imposto sobre o Pix em 2027.",
+   "trecho": "O Pix não será taxado em 2027. A Receita Federal desmentiu os boatos que circulam nas redes sociais e esclareceu que a implementação do split payment, prevista na Reforma Tributária, não criará impostos sobre transferências feitas pelo sistema de pagamentos.",
+   "por_que_importa": "Transferência entre pessoas não paga imposto. O split payment só separa, na hora do pagamento de uma venda, o imposto que já é devido sobre ela; não é tributo novo sobre o Pix.",
+   "ideia_post": "Desmentir o boato com calma: o que é o split payment e por que ele não é \"taxa do Pix\".",
+   "origem": "rss"
+  },
+  {
+   "chave": "ab021c24611b3876",
+   "tema": "empreendedor",
+   "titulo": "Portaria PGFN/MF nº 3.759: prazos de defesa na dívida ativa suspensos de 20/12 a 20/01",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=612&pagina=5",
+   "publicado_em": "2026-12-18",
+   "linha": "Quem tem dívida ativa com a União ou o FGTS ganha uma pausa nos prazos para se defender ou recorrer, mas as parcelas continuam vencendo.",
+   "trecho": "Ficam suspensos os prazos para manifestação administrativa concedidos aos sujeitos passivos e terceiros interessados nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.",
+   "por_que_importa": "Prazo de impugnação, recurso e pedido de revisão da dívida para em 20/12 e volta no primeiro dia útil depois de 20/01. A pausa não vale para pagar: parcelas de parcelamento e de transação e o prazo final de editais de adesão seguem normais (art. 4º).",
+   "ideia_post": "\"Recebi notificação de dívida ativa no fim do ano, e agora?\" O prazo para contestar só começa a correr depois de 20/01, mas a parcela não espera.",
+   "origem": "oficial"
+  }
+ ],
+ "lidas": 122
+}
