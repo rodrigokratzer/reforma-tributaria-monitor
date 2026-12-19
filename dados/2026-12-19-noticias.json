@@ -6,9 +6,57 @@
    "url": "https://g1.globo.com/rss/g1/economia/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 34,
+   "total": 31,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:44:15-03:00",
+     "ementa": "Empresas começam 2026 com o desafio de se adaptarem às novas regras da reforma tributária Jornal Nacional/ Reprodução O Ministério da Fazenda anunciou neste sábado (19) que o governo federal e representantes dos estados vão propor o adiamento para março de 2027 da cobrança dos novos tributos criados pela reforma tributária. A iniciativa atende a um pedido de confederações empresariais e depende da aprovação do Supremo Tribunal Federal (STF). Caso tenha o aval da Corte, o período de testes será prorrogado até 1º de março, adiando para essa data o início da cobrança efetiva da Contribuição…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:35:06-03:00",
+     "ementa": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. \"Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS [com alíquota…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:55:32-03:00",
+     "ementa": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. Segundo o ministério, o valor é o maior já registrado para o período e representa um crescimento de 7,88% em relação aos mesmos meses de 2025, quando os gastos somaram US$ 9,4 bilhões. Segundo a pasta, o resultado supera, com um ano de antecedência, as metas de arrecadação e de chegada de turistas internacionais estabelecidas para 2027 no Plano Nacional de Turismo. A meta de receita prevista para 2026 era de US$…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:03:37-03:00",
+     "ementa": "Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Em 2023, Leah Marcus e Yasaman Bakhtiar estavam no trabalho, mexendo nas redes sociais pelo celular, quando perceberam algo extraordinário: \"Picles tomaram conta da internet\". O petisco se tornou uma tendência gastronômica viral, inspirando de tudo, de receitas culinárias, a testes de degustação e até combinações inesperadas com outras comidas. Tudo isso rendendo milhões de visualizações. Mas, na avaliação das duas, as prateleiras dos supermercados não acompanhavam a crescente…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+     "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T05:00:00-03:00",
+     "ementa": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos receios em relação à capacidade da inteligência artificial (IA) de acelerar estes ataques, existe um setor que merece atenção específica: o de viagens. No dia 10 de dezembro, o aeroporto Changi, em Singapura, divulgou que hackers roubaram os dados pessoais de cerca de 1,7 milhão de passageiros, incluindo informações de passaportes. Duas…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T05:00:00-03:00",
+     "ementa": "Raijan Mascarello é fazendeiro e pediu recuperação judicial em 2025 no valor de R$ 180 milhões. Credores e o Ministério Público questionam estilo de vida marcado por viagens e corridas de Porsche. Reprodução/Redes sociais via BBC Em 8 de novembro, após uma manhã de forte chuva, o agricultor Raijan Mascarello sorria e agitava uma garrafa da marca Moët & Chandon, espalhando espuma pelo pódio do autódromo de Interlagos, em São Paulo. Tradicional produtor de soja em Mato Grosso e Rondônia, Mascarello também é piloto da Porsche Cup, categoria que reúne empresários de alto poder aquisitivo e…"
+    },
     {
      "tipo": "noticia",
      "titulo": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
@@ -208,78 +256,6 @@
      "data": "2026-12-18",
      "publicado_em": "2026-12-18T06:40:23-03:00",
      "ementa": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 A Câmara dos Representantes dos Estados Unidos aprovou na quinta-feira (17) um projeto de lei para proibir a importação de automóveis chineses, com amplo apoio dos democratas e republicanos. O texto, que já passou pelo Senado, foi encaminhado para a sanção do presidente Donald Trump. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 O projeto prevê proibir por pelo menos 15 anos a importação, a fabricação e a venda de veículos ligados à China e de tecnologias…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Além do Airbnb: imóveis sociais seguem sendo vendidos acima do teto legal em SP, apesar de CPI, multas e novas regras",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/18/imoveis-sociais-vendidos-acima-do-teto-legal-em-sp.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T05:00:00-03:00",
-     "ementa": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP Um apartamento de 26 metros quadrados na zona sul de São Paulo, reformado e mobiliado, é anunciado por R$ 755 mil em uma plataforma imobiliária. Sem vaga de garagem e a 20 minutos a pé da estação de trem mais próxima, o imóvel custa R$ 29 mil por metro quadrado — preço elevado até mesmo para uma das regiões mais valorizadas da capital. 📱 Favorite o g1 no Google e acompanhe as principais notícias do dia A cifra chama a atenção. Mas não seria, por si só, uma irregularidade: em um imóvel comum, quem manda é o mercado…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "'Feito com carinho': tender de Natal tem preparo diferente dos presuntos cru e cozido; entenda",
-     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/18/feito-com-carinho-tender-de-natal-tem-preparo-diferente-dos-presuntos-cru-e-cozido-entenda.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T03:00:54-03:00",
-     "ementa": "'Feito com carinho': tender de Natal tem preparo diferente dos presuntos cru e cozido Na ceia de Natal, o tender costuma dividir espaço com o peru e o frango assado na mesa dos brasileiros. Mas você sabe o que diferencia esse produto de outros tipos de presunto, como o cru e o defumado? Embora todos sejam feitos de carne suína, eles passam por processos de fabricação distintos, que influenciam o sabor, a textura e a aparência. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 O tender é um produto de origem americana, conhecido nos Estados Unidos como glazed ham, ou “presunto glaceado”…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "13º salário: prazo para pagamento da 2ª parcela termina hoje; calculadora mostra o valor a receber",
-     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T00:00:00-03:00",
-     "ementa": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Quem ainda não recebeu o dinheiro deve conferir se a empresa fará o depósito até o fim do dia. ➡️ O 13º salário é um direito dos trabalhadores contratados pela Consolidação das Leis do Trabalho (CLT). A primeira parcela, ou o valor integral para quem recebeu o benefício de uma só vez, deveria ter sido paga até 30 de novembro. A segunda parcela é o pagamento final do benefício e concentra os…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Recebeu o 13º salário? Veja como organizar as dívidas e as despesas de início de ano",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/18/recebeu-o-13o-salario-veja-como-organizar-as-dividas-e-as-despesas-de-inicio-de-ano.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T00:00:00-03:00",
-     "ementa": "Empresas têm até esta sexta-feira (18) para pagar a segunda parcela do 13º salário Os trabalhadores que recebem o 13º salário em duas parcelas devem receber a segunda até esta sexta-feira (18). O dinheiro chega em meio às despesas de fim de ano e às contas de janeiro, como IPVA, IPTU, matrícula e material escolar. Para evitar que os gastos comprometam o orçamento dos primeiros meses de 2027, especialistas recomendam planejar como usar o dinheiro. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 🔍 O primeiro passo é tratar o 13º salário como parte da renda anual, e não como um dinheiro…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
-     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T00:00:00-03:00",
-     "ementa": "Daniel Vorcaro Divulgação A defesa de Daniel Vorcaro, ex-dono do Banco Master, acionou o Supremo Tribunal Federal (STF) nesta quinta-feira (17) para pedir que o ex-banqueiro participe das audiências de conciliação sobre a restituição de valores ao Banco de Brasília (BRB). ➡️ O BRB tenta reaver, na Justiça, valores correspondentes aos créditos que comprou do Banco Master entre 2024 e 2025, em operações hoje investigadas pela Polícia Federal. ➡️ Parte desses papéis, já se sabe, não tinha lastro ou foi negociada, ao mesmo tempo, com outros compradores. O pedido foi enviado ao ministro André…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
-     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:10:02-03:00",
-     "ementa": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo. Reprodução/Redes sociais Mark Zuckerberg, CEO da Meta, e a médica Priscilla Chan tiveram seu quarto filho nesta quinta-feira (17). O bebê se chama Leo. O nascimento acontece uma semana depois de o casal anunciar a gravidez, em uma publicação conjunta no Instagram, na quinta-feira passada (10). 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 \"A Priscilla grávida é uma fofura\", escreveu Zuckerberg na ocasião. Naquele momento, o casal não havia revelado o sexo do bebê. Zuckerberg e Priscilla são casados desde 2012 e já…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
-     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T18:10:21-03:00",
-     "ementa": "Vista aérea do Aeroporto de Brasília Bento Viana/Inframerica A Inframerica, atual administradora do Aeroporto Internacional de Brasília — Presidente Juscelino Kubitschek, venceu nesta quinta-feira (17) o leilão para a renegociação do contrato de concessão do terminal. A empresa foi a única a apresentar proposta e vai continuar responsável pela administração do aeroporto até julho de 2037. O processo de repactuação da concessão foi uma alternativa proposta pela própria Inframerica ao Ministério de Portos e Aeroportos para restabelecer o equilíbrio econômico-financeiro do contrato. 🔎Repactuação…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
-     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T17:52:25-03:00",
-     "ementa": "Grok, inteligência artificial criada por Elon Musk REUTERS/Dado Ruvic/Illustration Elon Musk e a SpaceX foram processados nesta quinta-feira (17) sob a acusação de que o Grok, chatbot de inteligência artificial (IA) da empresa, incentivou um homem a fazer apostas esportivas, levando-o a acumular dívidas, e depois o orientou sobre como cometer suicídio. A ação foi apresentada em um tribunal federal do Texas pela família de Richard Webb V, de 27 anos, que deixou dois filhos. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Segundo o processo, ele não tinha histórico de apostas quando…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T17:41:25-03:00",
-     "ementa": "Casas do programa habitacional Minha Casa, Minha Vida, do governo federal Semuc/Divulgação O Conselho Curador do FGTS aprovou nesta quinta-feira (17) a redução dos juros de financiamentos do Minha Casa, Minha Vida para famílias da Faixa 3 e da modalidade Classe Média. O colegiado também elevou os limites de financiamento dos imóveis para as Faixas 1 e 2, com reajuste médio de 7%. Na Faixa 3, destinada a famílias com renda mensal entre R$ 5 mil e R$ 7,6 mil, a taxa de juros passará de 8,16% para 7,5% ao ano. Na modalidade Classe Média, para famílias com renda de até R$ 11,6 mil, a redução será…"
     }
    ]
   },
@@ -288,9 +264,81 @@
    "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
    "metodo": "rss",
    "http_status": 200,
-   "total": 91,
+   "total": 62,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, diz Serasa Experian",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-diz-serasa-experian.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:46:00-03:00",
+     "ementa": "A inadimplência atingiu 9,5 milhões de empresas brasileiras em outubro, segundo análises da Serasa Experian. O aumento é de 1% em relação a setembro, quando 9,4 milhões de CNPJs estavam inadimplentes. Leia mais (12/19/2026 - 15h46)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Governo fecha acordo para adiar por 2 meses nova etapa da reforma tributária",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:38:00-03:00",
+     "ementa": "O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses. O acordo deve ser levado ao STF (Supremo Tribunal Federal) na segunda-feira (21). Leia mais (12/19/2026 - 15h38)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:12:00-03:00",
+     "ementa": "O CNJ (Conselho Nacional de Justiça) regulamentou um mecanismo que permite à União, aos estados e ao Distrito Federal questionar a regularidade de precatórios e suspender temporariamente o pagamento dos créditos. Leia mais (12/19/2026 - 12h12)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Taiwan rebate falas de Trump sobre chips 'fabricados na China'",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/taiwan-rebate-falas-de-trump-sobre-chips-fabricados-na-china.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:00:00-03:00",
+     "ementa": "Taiwan rebateu neste sábado (19) declarações do presidente dos Estados Unidos, Donald Trump, a respeito de chips avançados produzidos na ilha. Trump disse que os chips eram \"fabricados na China\", informação que Taiwan afirma ser falsa. Leia mais (12/19/2026 - 12h00)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Ataque cibernético atinge dados de passageiros da empresa pública de trens da Espanha",
+     "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/ataque-cibernetico-atinge-dados-de-passageiros-da-empresa-publica-de-trens-da-espanha.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:22:00-03:00",
+     "ementa": "A Renfe, empresa ferroviária pública da Espanha, afirmou neste sábado (19) ter sofrido um ciberataque que comprometeu informações de alguns usuários, em meio a uma onda de ataques semelhantes contra empresas e órgãos espanhóis. A companhia não informou quantas pessoas foram afetadas. Leia mais (12/19/2026 - 11h22)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Delator do Master tem autorização para reorganizar teia de fundos e recuperar até R$ 18 bi",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/delator-do-master-tem-autorizacao-para-reorganizar-teia-de-fundos-e-recuperar-ate-r-18-bi.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:03:00-03:00",
+     "ementa": "O fundador da Reag, João Carlos Mansur, recebeu autorização dentro de seu acordo de colaboração premiada no caso Master para reestruturar a teia de fundos que ele mesmo representa, com o compromisso de devolver um valor entre R$ 15 bilhões e R$ 18 bilhões como reparação de danos, segundo a Folha apurou com autoridades que acompanham o caso. Leia mais (12/19/2026 - 11h03)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Anthropic diz que ampliou limitações do Claude em pesquisas de inteligência artificial",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/anthropic-diz-que-ampliou-limitacoes-do-claude-em-pesquisas-de-inteligencia-artificial.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:02:00-03:00",
+     "ementa": "A Anthropic afirmou nesta sexta-feira (18) que está ampliando as salvaguardas para o uso do Claude em pesquisas sobre inteligência artificial. A empresa também diz que bloqueará pesquisas de pré-treinamento em seu próximo lançamento Opus para grandes modelos de linguagem (LLMs). As medidas pretendem evitar avanços rápidos e difíceis de controlar na IA. Leia mais (12/19/2026 - 11h02)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Jovens temem que a IA roube empregos, e dados mostram que eles têm razão",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/jovens-temem-que-a-ia-roube-empregos-e-dados-mostram-que-eles-tem-razao.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T10:42:00-03:00",
+     "ementa": "Durante três décadas, um emprego em TI representou um caminho para uma vida melhor na Índia. Milhões de graduados em engenharia ou computação conseguiram cargos de nível inicial na área de tecnologia que abriram caminho para uma nova classe média no país mais populoso do mundo. Leia mais (12/19/2026 - 10h42)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Abertura do mercado de VR foi sabotada, diz Flash",
+     "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/abertura-do-mercado-de-vr-foi-sabotado-diz-flash.shtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T07:00:00-03:00",
+     "ementa": "Para Pedro Lane, cofundador e diretor de operações da companhia de cartões de benefícios Flash, o mercado de vale-refeição e vale-alimentação só não passou por uma mudança ainda por uma sabotagem de concorrentes, que estão há mais tempo operando no setor. Leia mais (12/19/2026 - 07h00)"
+    },
     {
      "tipo": "noticia",
      "titulo": "Shoppings terão horários especiais até o Natal; veja atendimento na reta final",
@@ -714,310 +762,6 @@
      "data": "2026-12-18",
      "publicado_em": "2026-12-18T06:00:00-03:00",
      "ementa": "O fechamento de mais de 300 lojas da Casas Bahia este ano coloca cerca de R$ 7,5 bilhões em valor bruto de vendas (GMV, na sigla em inglês) em disputa para as demais varejistas no país. Leia mais (12/18/2026 - 06h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Filho do presidente da Caixa negociou contrato com Vorcaro meses antes de Master tentar operação com banco público",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "O advogado Carlos Vieira Filho, filho do presidente da Caixa Econômica Federal, Carlos Vieira, negociou um contrato com o ex-banqueiro Daniel Vorcaro três meses antes de o banco público tentar comprar R$ 500 milhões em letras financeiras do Banco Master. Vieira Filho é sócio do escritório de advocacia QVQR (Queiroga, Vieira, Queiroz e Ramos) junto com a advogada Camilla Ramos, mulher do juiz federal do TRF-1 (Tribunal Regional Federal da 1ª Região) Newton Ramos. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "CVM acusa Ambipar e diretor de barrar inspeção na sede da empresa, em SP",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/cvm-acusa-ambipar-e-diretor-de-barrar-inspecao-na-sede-da-empresa-em-sp.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "A CVM (Comissão de Valores Mobiliários) formulou acusações contra a Ambipar e o diretor de relações com investidores da companhia, Renato Ferreira dos Santos, suspeitos de embaraço à fiscalização. Segundo a autarquia, a companhia teria impedido que uma equipe de investigadores entrasse na sua sede, em São Paulo, durante uma tentativa de inspeção em 19 de agosto. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "IA vira ferramenta para treinar robôs inteligentes em meio à corrida dos braços robóticos",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/ia-vira-ferramenta-para-treinar-robos-inteligentes-em-meio-a-corrida-dos-bracos-roboticos.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "Nos últimos dois anos, em um enorme galpão em San Francisco, uma empresa chamada Physical Intelligence construiu centenas de cenários: lojas, cinemas, salas de estar, restaurantes e muito mais. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Ajuste deveria ter sido mais rápido, mas Brasil tem privilégios ocultos e resistência da esquerda, diz Durigan",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/ajuste-deveria-ter-sido-mais-rapido-mas-brasil-tem-privilegios-ocultos-e-resistencia-da-esquerda-diz-durigan.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "De saída do Ministério da Fazenda, o ministro Dario Durigan diz que teria feito um ajuste fiscal mais cedo e com mais força, mas afirma que esbarrou em lobbies privados e resistências da esquerda. \"Não foi possível, não porque a gente não tentou. Temos no Brasil privilégios ocultos que se retroalimentam\", afirma. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Democrata vai investigar doação de subsidiária da JBS à posse de Trump e mira reuniões de Joesley",
-     "url": "https://c-level.folha.uol.com.br/agro/2026/12/democrata-vai-investigar-doacao-de-subsidiaria-da-jbs-a-posse-de-trump-e-mira-reunioes-de-joesley.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "O deputado democrata Jamie Raskin, que assume em janeiro a presidência da Comissão de Justiça da Câmara dos EUA, abriu uma investigação para apurar se a doação de US$ 5 milhões de uma subsidiária da brasileira JBS à posse de Donald Trump garantiu ao grupo tratamento privilegiado na política tarifária do republicano. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Empresas pagam 2ª parcela do 13º salário nesta sexta (18); veja valor e quem recebe",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/empresas-pagam-2a-parcela-do-13o-nesta-sexta-veja-regras.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "As empresas e órgãos públicos pagam nesta sexta-feira (18) a segunda parcela do 13º salário a trabalhadores com carteira assinada e servidores públicos. Por lei, a segunda cota da gratificação natalina deve ser paga até 20 de dezembro, mas neste ano, a data cai em um domingo, e o benefício será anteicpado. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre CNPJ técnico",
-     "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-cnpj-tecnico.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "A menos de 15 dias da cobrança dos novos tributos criados pela reforma tributária, a Receita Federal disponibilizou uma página para orientar pessoas físicas sobre a inscrição no chamado CNPJ técnico. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Veja o que o Muse faz no WhatsApp e a quais dados a IA da Meta tem acesso; saiba como desativar",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/veja-o-que-o-muse-faz-no-whatsapp-e-a-quais-dados-a-ia-da-meta-tem-acesso.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T04:00:00-03:00",
-     "ementa": "O Muse, novo assistente de inteligência artificial (IA) da Meta, pode ter acesso a dados pessoais até de quem nunca usou o serviço. Leia mais (12/18/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "PF prende empresário apontado como intermediário de propina de Vorcaro para Ibaneis",
-     "url": "https://c-level.folha.uol.com.br/financas/2026/12/pf-prende-empresario-apontado-como-intermediario-de-propina-de-vorcaro-para-ibaneis.shtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T00:21:00-03:00",
-     "ementa": "A Polícia Federal prendeu na noite desta quinta-feira (17) em Brasília o empresário Leonardo Valverde no âmbito da investigação sobre o Banco Master. Leia mais (12/18/2026 - 00h21)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Varejo tem 5 das 20 empresas mais diversas do país; Petrobras lidera ranking",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/varejo-tem-5-das-20-empresas-mais-diversas-do-pais-petrobras-lidera-ranking.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Cinco das 20 empresas de destaque em DEI (Diversidade, Equidade e Inclusão) são do comércio varejista, segundo levantamento produzido pela Folha em parceria com a FGV (Fundação Getulio Vargas). Pague Menos, Casas Bahia, Lojas Renner, C&A e Assaí são as empresas do setor que aparecem na lista. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Datafolha: Para 58% dos trabalhadores, ser homem aumenta chances de sucesso nas empresas",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-para-58-dos-trabalhadores-ser-homem-aumenta-chances-de-sucesso-nas-empresas.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Para 58% dos trabalhadores ouvidos, ser homem aumenta as chances de sucesso na empresa em que trabalham, aponta pesquisa Datafolha. O índice está estável em relação a 2025 (59%) e a 2024 (56%). Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Folha e FGV lançam pesquisa Diversidade nas Empresas 2026",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/folha-e-fgv-lancam-pesquisa-diversidade-nas-empresas-2026.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "A Folha lança nesta sexta-feira (18) a terceira edição do levantamento sobre diversidade nas empresas brasileiras, realizado em parceria com o Centro de Estudos em Finanças da FGV (Fundação Getulio Vargas). O especial é um retrato da diversidade nas empresas de capital aberto do Brasil e analisa desde a presença de grupos socialmente minorizados até os gargalos para sua chegada a posições de decisão. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Presença feminina cresce em cargos de chefia, mas metade das empresas segue sem mulheres no topo",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/presenca-feminina-cresce-em-cargos-de-chefia-mas-metade-das-empresas-segue-sem-mulheres-no-topo.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Cresceu o número de mulheres em cargos de diretoria nas empresas de capital aberto, com mais companhias ganhando a primeira diretora nos últimos dois anos. Enquanto as executivas ocupavam 290 de 2.301 cadeiras de diretoria em 2023, passaram a representar 305 dos 2.074 assentos em 2025. Como o total de vagas diminuiu no período, a fatia feminina subiu de 12,6% para 14,7%, segundo o levantamento Diversidade nas Empresas, realizado pela Folha em parceria com a FGV (Fundação Getulio Vargas). Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Datafolha: LGBTs veem menos igualdade salarial nas empresas que média dos entrevistados",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-lgbts-veem-menos-igualdade-salarial-nas-empresas-que-media-dos-entrevistados.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Pessoas LGBTQIA+ têm uma percepção menos favorável que a média dos trabalhadores sobre a forma como as empresas atuam para a promoção da igualdade salarial entre homens e mulheres e o combate à discriminação, segundo pesquisa Datafolha divulgada nesta sexta-feira (18). Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Datafolha: LGBTQIA+ e mulheres dão melhores avaliações a benefícios das políticas de diversidade nas próprias carreiras",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-lgbtqia-e-mulheres-dao-melhores-avaliacoes-a-beneficios-das-politicas-de-diversidade-nas-proprias-carreiras.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "A população LGBTQIA+ e as mulheres estão entre os grupos que melhor avaliam as políticas de diversidade e inclusão adotadas pelas empresas. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Rafael Calça ilustra especial sobre Diversidade nas Empresas da Folha",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/rafael-calca-ilustra-especial-sobre-diversidade-nas-empresas-da-folha.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Ler, desenhar e contar histórias é o que guia Rafael Calça, 42, desde a infância. Nascido e criado no centro de São Paulo, ele cresceu amando a literatura, os livros ilustrados e os quadrinhos. Nos anos 1990, passava pelo prédio da Folha, na Barão de Limeira, no caminho para a escola. \"Eu amava o jornal desde moleque. Dava para ver da rua todo o maquinário do jornal, que era perto de casa, e eu achava isso incrível\", conta. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Da contratação à promoção, pessoas com deficiência enfrentam barreiras nas empresas",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/da-contratacao-a-promocao-pessoas-com-deficiencia-enfrentam-barreiras-nas-empresas.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Pessoas com deficiência enfrentam entraves no mercado de trabalho que afetam desde a contratação até a progressão de carreira. Na empresa típica de capital aberto, a participação de pessoas com deficiência em cargos de liderança é cerca de 65% menor do que entre os demais funcionários, segundo levantamento realizado pela Folha em parceria com a FGV (Fundação Getulio Vargas). Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Apenas 20% dos conselhos de empresas de capital aberto têm pessoas negras",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/apenas-20-dos-conselhos-de-empresas-de-capital-aberto-tem-pessoas-negras.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Só 1 em cada 5 conselhos de empresas de capital aberto tem pessoas negras. Ao todo, 81% dos conselhos de administração e fiscais das empresas de capital aberto não têm nenhuma pessoa preta ou parda entre seus membros, e mais da metade dos conselhos fiscais (55,6%) não tem nenhuma mulher. É o que mostra o levantamento Diversidade nas Empresas 2026, produzido pela Folha em parceria com a FGV (Fundação Getulio Vargas). Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Presença de pessoas negras no comando das empresas ainda é a exceção, mostra estudo",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/presenca-de-pessoas-negras-no-comando-das-empresas-ainda-e-a-excecao-mostra-estudo.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "A presença de pessoas pretas, pardas e indígenas em cargos de alta gestão ainda é baixa nas empresas brasileiras. Estudo realizado pela Folha em parceria com a FGV (Fundação Getulio Vargas) mostra que 73% delas não possuem nenhum representante desses grupos raciais em cargos de diretoria. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Datafolha: 61% convivem com colegas com deficiência física no trabalho",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-61-convivem-com-colegas-com-deficiencia-fisica-no-trabalho.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Seis em cada dez trabalhadores (61%) dizem conviver com colegas com deficiência física, segundo a pesquisa Diversidade nas Empresas, do Datafolha. O índice ficou estável em relação aos anos anteriores: era de 59% em 2024 e de 58% em 2025. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Falta de dados oculta perfil do profissional LGBTQIA+ e prejudica inclusão no mercado",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/falta-de-dados-oculta-perfil-do-profissional-lgbtqia-e-prejudica-inclusao-no-mercado.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Ainda são escassos os dados referentes ao perfil de pessoas LGBTQIA+ no mercado de trabalho brasileiro. Informações sobre a relação entre carreira, orientação sexual e identidade de gênero não são coletadas de forma sistematizada por órgãos oficiais como o IBGE (Instituto Brasileiro de Geografia e Estatística), a Rais (Relação Anual de Informações Sociais) e a CVM (Comissão de Valores Mobiliários). Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Diversidade avança a passos lentos, com mais mulheres no topo e negros na base",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/diversidade-avanca-a-passos-lentos-com-mais-mulheres-no-topo-e-negros-na-base.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "\"Chegar à alta gestão nunca é um caminho linear para ninguém, mas alguns grupos enfrentam barreiras adicionais\", diz Valéria de Brito, profissional da área de tecnologia. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Profissionais 50+ têm baixa participação em empresas, e jovens são minoria nas chefias",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/profissionais-50-tem-baixa-participacao-em-empresas-e-jovens-sao-minoria-nas-chefias.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Jovens de até 30 anos e pessoas acima dos 50 são minoria na liderança intermediária de empresas de capital aberto. Cargos de gestão e coordenação estão concentrados nos profissionais de 30 a 50 anos, segundo levantamento Diversidade nas Empresas 2026. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Renner é destaque em promoção da diversidade pela 1ª vez no Datafolha",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/renner-e-destaque-em-promocao-da-diversidade-pela-1a-vez-no-datafolha.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "A Renner é a empresa brasileira de destaque em diversidade, igualdade e inclusão no mercado de trabalho, segundo pesquisa Datafolha. O instituto apresentou aos entrevistados as dez companhias de grande porte mais bem posicionadas no estudo Diversidade nas Empresas, feito pela Folha em parceria com a FGV (Fundação Getulio Vargas), e perguntou qual delas se destaca no tema. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Robertita: Diversidade na moda precisa ir além das campanhas publicitárias e refletir múltiplos Brasis",
-     "url": "https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/robertita-diversidade-na-moda-precisa-ir-alem-das-campanhas-publicitarias-e-refletir-multiplos-brasis.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:00:00-03:00",
-     "ementa": "Quando criança, a historiadora e influenciadora Laís Roberta da Silva, 31, conhecida nas redes sociais como Robertita, via a mãe ter dificuldade para encontrar roupas que lhe servissem. Anos mais tarde, passou a criar as próprias peças e compartilhar na internet os desafios para se vestir como gostaria. Leia mais (12/17/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Clientes da Latam apontam falhas em site dois dias após pico de reclamações; saiba o que fazer",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/clientes-da-latam-apontam-falhas-em-site-dois-dias-apos-pico-de-reclamacoes-saiba-o-que-fazer.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T21:18:00-03:00",
-     "ementa": "Dois dias após um pico de reclamações que relatavam instabilidade no site e no aplicativo da Latam, a companhia aérea afirma em nota que \"a situação está praticamente regularizada\" nesta quinta-feira (17). A empresa, porém, pede para que os passageiros cheguem cedo ao aeroporto. Leia mais (12/17/2026 - 21h18)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Como o Congresso rouba o Natal e qualquer Ano Novo de crescimento da economia",
-     "url": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/como-o-congresso-rouba-o-natal-e-qualquer-ano-novo-de-crescimento-da-economia.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T20:15:00-03:00",
-     "ementa": "Final de ano é época de \"esforço concentrado\" no Congresso. Antes de viajar para 41 dias de férias de verão, deputados e senadores viajam na azáfama legiferante, na aprovação a jato (hum) de projetos complexos e de efeito grande na vida do país. Leia mais (12/17/2026 - 20h15)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Maioria do STF rejeita adiamento da reforma tributária",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:53:00-03:00",
-     "ementa": "A maioria dos ministros do STF (Supremo Tribunal Federal) votou por manter o cronograma e as regras de implementação da reforma tributária, negando o pedido de entidades empresariais para postergar a mudança. Leia mais (12/17/2026 - 19h53)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Previsão climática para o verão indica boa safra de grãos no Brasil, diz consultoria Nottus",
-     "url": "https://c-level.folha.uol.com.br/agro/2026/12/previsao-climatica-para-o-verao-indica-boa-safra-de-graos-no-brasil-diz-consultoria-nottus.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:50:00-03:00",
-     "ementa": "As projeções climáticas para o verão, que começa na segunda-feira (21), são favoráveis para as safras de grãos do Brasil, notadamente a soja, embora algumas perdas pontuais possam acontecer pelo excesso de chuvas no Sul e menos precipitações ao Norte do país, estimaram nesta quinta-feira (17) meteorologistas da consultoria Nottus. Leia mais (12/17/2026 - 19h50)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Ampliação do Simples pode ter impacto de R$ 100 bi a partir de 2029, diz Durigan",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/ampliacao-do-simples-pode-ter-impacto-de-r-100-bi-a-partir-de-2029-diz-durigan.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:46:00-03:00",
-     "ementa": "A ampliação dos limites de faturamento do Simples Nacional em análise pela Câmara dos Deputados pode reduzir em até R$ 100 bilhões a arrecadação de União, Estados e municípios ao ano a partir de 2029, quando terminaria a implementação gradual da proposta em discussão no Congresso, disse o ministro da Fazenda, Dario Durigan, nesta quinta-feira (17). Leia mais (12/17/2026 - 19h46)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:43:00-03:00",
-     "ementa": "O Congresso Nacional derrubou nesta quinta-feira (17) vetos do presidente Lula (PT) ao aumento do salário de servidores públicos, quase uma semana depois de aprovar um novo ajuste fiscal. Serão beneficiados pelas medidas funcionários do Senado, do Judiciário, do TCU (Tribunal de Contas da União) e do MPU (Ministério Público da União). Leia mais (12/17/2026 - 19h43)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Anthropic oferece até US$ 100 mi em bolsas para cientistas testarem hipóteses biológicas",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/anthropic-oferece-ate-us-100-mi-em-bolsas-para-cientistas-testarem-hipoteses-biologicas.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:30:00-03:00",
-     "ementa": "A Anthropic lançou nesta quinta-feira (17) o Claude Conjectures, um catálogo aberto com várias centenas de candidatos a pesquisas biológicas identificados por inteligência artificial, oferecendo até US$ 100 milhões (R$ 567 mi) em bolsas para que cientistas os testem. Leia mais (12/17/2026 - 19h30)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Uso de IA por companhias aéreas para definir preços de passagens gera receio entre consumidores",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/uso-de-ia-por-companhias-aereas-para-definir-precos-de-passagens-gera-receio-entre-consumidores.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T19:10:00-03:00",
-     "ementa": "Companhias aéreas em todo o mundo estão usando cada vez mais a inteligência artificial para extrair mais receita de seus voos, o que levanta preocupações sobre se os passageiros estão recebendo um tratamento justo e sobre como as empresas usam seus dados pessoais. Leia mais (12/17/2026 - 19h10)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/relator-mantem-aumento-de-teto-do-simples-cria-contribuicao-sobre-meis-mas-nao-estima-impacto-fiscal.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T18:11:00-03:00",
-     "ementa": "O novo relatório do projeto que amplia os limites de faturamento do Simples Nacional manteve a previsão de elevar gradualmente o teto do regime dos atuais R$ 4,8 milhões para R$ 7 milhões em 2029, apesar dos alertas do Ministério da Fazenda, que estima um impacto fiscal anual que pode chegar a R$ 100 bilhões. Leia mais (12/17/2026 - 18h11)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Será que você está calculando corretamente seu patrimônio?",
-     "url": "https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/sera-que-voce-esta-calculando-corretamente-seu-patrimonio.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T18:00:00-03:00",
-     "ementa": "Considere duas empresas. A primeira possui R$ 5 milhões em ativos e R$ 3 milhões em dívidas. A segunda possui R$ 3 milhões em ativos e nenhuma dívida. Qual delas vale mais? Antes de responder, provavelmente você gostaria de conhecer também sua capacidade de gerar resultados futuros e os compromissos que cada uma assumiu. Curiosamente, poucas pessoas utilizam esse mesmo raciocínio para avaliar o próprio patrimônio. Leia mais (12/17/2026 - 18h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Sergey Brin amplia poder no Google e provoca saída de executivos e pesquisadores",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/sergey-brin-amplia-poder-no-google-e-provoca-saida-de-executivos-e-pesquisadores.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T17:56:00-03:00",
-     "ementa": "Dentro da gigante de tecnologia, o acesso a chips se tornou motivo de disputa acirrada entre as diferentes equipes que lideram os projetos de IA (inteligência artificial). Cada vez mais, as decisões sobre quais projetos receberiam quais chips passavam por Brin. Leia mais (12/17/2026 - 17h56)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Axia, ex-Eletrobras, é alvo de ação de R$ 56 milhões por queda de torre com mortes",
-     "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-e-alvo-de-acao-de-r-56-milhoes-por-queda-de-torre-com-mortes.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T17:40:00-03:00",
-     "ementa": "O Sindefurnas (Sindicato dos Eletricitários de Furnas e DME) e o Sindieletro-MG (Sindicato Intermunicipal dos Trabalhadores na Indústria Energética de Minas Gerais) ingressaram com uma ação civil coletiva contra a Axia Energia (ex-Eletrobras) pela queda de uma torre em Bocaiúva (MG) que causou a morte de seis trabalhadores e deixou dois feridos. As entidades pedem R$ 56 milhões por danos causados pela tragédia. Leia mais (12/17/2026 - 17h40)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "FGTS reduz juros do Minha Casa, Minha Vida para parte da classe média",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/fgts-reduz-juros-do-minha-casa-minha-vida-para-parte-da-classe-media.shtml",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T17:12:00-03:00",
-     "ementa": "Famílias com renda mensal de até R$ 11,6 mil terão acesso a juros menores no financiamento pelo Minha Casa Minha Vida. O conselho curador do FGTS aprovou nesta quinta-feira (17), em reunião extraordinária, a redução da taxa de 10% para 9% ao ano para quem ganha entre R$ 9.600 e R$ 11.600, grupo que passa a contar com uma nova condição dentro da faixa destinada à classe média. Para a renda de R$ 11.800 até R$ 13 mil foi mantida a taxa de 10%. Leia mais (12/17/2026 - 17h12)"
     }
    ]
   },
@@ -1026,9 +770,105 @@
    "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 19,
+   "total": 20,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
+     "url": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:50:03-03:00",
+     "ementa": "BRASÍLIA - O Ministério da Fazenda afirmou na tarde deste sábado, 19, que aceita proposta de acordo feita por entidades empresariais do País para adiar por dois meses o início da reforma tributária. A decisão caberá ao Supremo Tribunal Federal (STF), que, na última sexta, havia mantido por 7 votos a 3 o calendário original, para mudança das normas na virada do ano. Segundo a Fazenda, o novo calendário ampliaria por dois meses o período de destes da reforma, mantendo os impostos atuais em vigor por esse período. “Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "The Economist: Se a IA tomar todos os empregos, o que as pessoas farão o dia todo?",
+     "url": "https://www.estadao.com.br/economia/the-economist-ia-empregos-o-que-pessoas-farao-dia-todo/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:00:00-03:00",
+     "ementa": "Algumas pessoas no Vale do Silício veem um lado positivo no desemprego em massa. À medida que a IA avança e eventualmente se funde com a robótica, empregos que vão de advogado a agricultor podem desaparecer. Mas o “desemprego total” pode não ser tão ruim assim — supondo que nenhuma IA surja e goste de matar humanos tanto quanto gosta de destruir empregos. Pode ser o ponto em que o florescimento humano realmente começa. Elon Musk, o homem mais rico do mundo, desdenha da ideia de uma “renda básica universal” — dinheiro suficiente para afastar a pobreza. Em vez disso, ele espera que as pessoas…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Nike patina na recuperação, perde espaço na China e vê crise se aprofundar",
+     "url": "https://www.estadao.com.br/economia/negocios/nike-patina-na-recuperacao-perde-espaco-na-china-e-ve-crise-se-aprofundar/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T13:39:18-03:00",
+     "ementa": "Elliott Hill saiu da aposentadoria para consertar a Nike. Até agora, porém, a gigante de artigos esportivos tem muito pouco a mostrar. E, pior, o balanço do segundo trimestre fiscal, divulgado na quinta-feira, 17, enviou sinais de que a recuperação pode estar andando para trás. A receita total recuou 11%, para US$ 11 bilhões, abaixo das projeções dos analistas. Dentro desse resultado, a linha de artigos esportivos, maior negócio da Nike, caiu 16%. A marca Jordan teve baixa de 13%, e a Converse, outrora pujante, aprofundou o colapso, com queda de 27%. Em outras frentes, as vendas na China…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Por trás da IA que investiga crimes estão 70 engenheiros e uma aposta de US$ 40 milhões",
+     "url": "https://www.estadao.com.br/economia/negocios/ia-investiga-crimes-engenheiros-investimentos/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:00:00-03:00",
+     "ementa": "O poder da inteligência artificial (IA) generativa não se limita ao processamento de informações para gerar textos ou imagens. Explorando a possibilidade de analisar vídeos em tempo real com a tecnologia, a Pax (paz, em latim) se transformou numa espécie de “ChatGPT da polícia”. O modelo de negócios da Pax atraiu o interesse dos investidores globais Greenoaks e Benchmark, com aporte de US$ 40 milhões, para desenvolver no Brasil uma tecnologia de segurança baseada em IA com ambição de expansão nacional e global. A cifra está entre as maiores levantadas por startups de IA no País em 2026. Com…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "J&F e Amil assinam contratos de R$ 15 milhões para patrocinar festival da posse de Lula",
+     "url": "https://www.estadao.com.br/economia/jf-e-amil-assinam-contratos-de-r-15-milhoes-para-patrocinar-festival-da-posse-de-lula/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:05:35-03:00",
+     "ementa": "BRASÍLIA — A J&F, de Joesley Batista, e a Amil, de José Seripieri Filho, vão patrocinar o festival cultural marcado para o dia da posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na Esplanada dos Ministérios, em Brasília. A J&F entra com R$ 10 milhões e a Amil, com R$ 5 milhões, num total de R$ 15 milhões. A J&F ficou com uma das duas cotas da categoria mais cara, a “Apresenta”, de R$ 10 milhões. Pelo edital, a empresa assina o festival como “Apresenta”, dá nome a uma caixa cênica do Palco Principal e ao Palco Museu e terá um “momento da marca” na abertura do palco. A Amil…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+     "url": "https://www.estadao.com.br/economia/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso-npr/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:50:18-03:00",
+     "ementa": "O Supremo Tribunal Federal (STF) aprovou nesta sexta-feira, 18, por unanimidade, uma proposta de súmula vinculante para barrar as chamadas “pautas-bomba”, como são chamadas as medidas aprovadas pelo Congresso que criam despesas sem apontar a fonte do custeio. A medida estava em votação nesta semana no plenário virtual da Corte. A proposta de súmula aprovada foi elaborada pelo decano da Corte, o ministro Gilmar Mendes, e estabelece que é “inconstitucional a lei ou ato normativo que crie ou altere despesa obrigatória, conceda benefício fiscal ou implique renúncia de receita sem prévia…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "BC limita a R$ 7 mil transferências feitas à noite, em feriados e fins de semana para evitar fraudes",
+     "url": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
+     "data": "2026-12-18",
+     "publicado_em": "2026-12-18T19:23:42-03:00",
+     "ementa": "BRASÍLIA - O Banco Central (BC) aprovou na sexta-feira, 18, novas regras para dificultar fraudes e limitar a movimentação de dinheiro recebido à noite, nos fins de semana e feriados. De acordo com a resolução, pessoas físicas poderão movimentar até R$ 7 mil com esses recursos, enquanto empresas terão limite de R$ 30 mil. O valor que ultrapassar esses tetos só poderá ser usado a partir das 6h do primeiro dia útil seguinte. O objetivo é ampliar a segurança das transações e a proteção dos usuários. “As mudanças buscam dificultar a rápida movimentação de recursos obtidos em fraudes, especialmente…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
+     "url": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:58:25-03:00",
+     "ementa": "O ministro do Planejamento, Bruno Moretti, rebateu as projeções da Instituição Fiscal Independente (IFI) para o impacto das medidas fiscais do governo sobre as contas públicas. O órgão ligado ao Senado prevê uma melhora de R$ 21,6 bilhões no resultado primário em 2027, cerca de metade do que a equipe econômica estimava. “Esses números apresentados contêm uma série de equívocos. Uma série de medidas não estão ali incorporadas, do ponto de vista de controle de despesas e de aumentos de arrecadação”, criticou, em entrevista ao programa Jornal da Globo, da TV Globo. Com os dois pacotes fiscais…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Bastidores: Conselho da Nvidia conversou com governo Trump antes de trazer Jensen Huang de volta",
+     "url": "https://www.estadao.com.br/economia/conselho-nvidia-governo-trump-jensen-huang-ceo/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:15:22-03:00",
+     "ementa": "WASHINGTON - Nos 11 dias que separaram a renúncia de Jensen Huang e seu retorno ao cargo de CEO da Nvidia no mês passado, o conselho da empresa manteve contatos com autoridades do governo Trump. Segundo uma carta enviada ao senador democrata Cory Booker, de Nova Jersey, representantes da companhia dialogaram com nomes como o Diretor de Inteligência Nacional, Jay Clayton, e o Secretário do Tesouro, Scott Bessent. A correspondência, obtida na sexta-feira, 18, pela Associated Press, detalha que o conselho avaliou a importância de Huang para a posição de mercado da empresa, além de ouvir opiniões…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Integridade corporativa: o desafio de monitorar terceirizadas preocupa empresas e expõe a riscos",
+     "url": "https://www.estadao.com.br/economia/governanca/integridade-corporativa-o-desafio-de-monitorar-terceirizadas-preocupa-empresas-expostas-a-riscos/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:00:00-03:00",
+     "ementa": "Como estabelecer um monitoramento adequado entre empresas e seus parceiros comerciais, como fornecedores, prestadores de serviços, distribuidores e terceirizadas? Esse tem sido o principal desafio da área de compliance das empresas no Brasil desde 2022, segundo dados divulgados em dezembro pela consultoria Deloitte. Na lista atualizada de 2026, “Monitoramento de terceiros” lidera os temas desafiadores, seguido por “Integração do compliance com as demais áreas”, “Ampliação do escopo da área de compliance”, “Adaptação às mudanças regulatórias”, “Ausência de infraestrutura tecnológica” e…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Com mais de 25 milhões de usuários, inDrive vai além de corridas e fortalece ecossistema no Brasil",
+     "url": "https://www.estadao.com.br/economia/com-mais-de-25-milhoes-de-usuarios-indrive-vai-alem-de-corridas-e-fortalece-ecossistema-no-brasil/",
+     "data": "2026-12-18",
+     "publicado_em": "2026-12-18T13:13:18-03:00",
+     "ementa": "A inDrive encerra 2026 em um novo momento de sua trajetória no Brasil. Criada como uma plataforma de intermediação de corridas, na qual motoristas parceiros e passageiros combinam livremente o valor das viagens, a empresa passou a reunir diferentes serviços em um mesmo ecossistema. Presente no Brasil desde 2018, a companhia vem ampliando seu portfólio para incluir a intermediação de serviços de táxi, de entregas, de soluções financeiras e de publicidade. A expansão do ecossistema acontece passo a passo com o crescimento da empresa no País, com uma base de mais de 25 milhões de usuários e mais…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Porteiros, faxineiros e zeladores: como o fim da 6x1 já está mudando os condomínios",
+     "url": "https://www.estadao.com.br/economia/porteiros-faxineiros-zeladores-6x1-mudando-condominios/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T05:30:00-03:00",
+     "ementa": "Um vídeo do senador Carlos Portinho (PL-RJ) na tribuna do Senado causou furor nas redes sociais há dois meses, quando ele se posicionou contra o fim da escala de trabalho 6x1, que começa a valer oficialmente na quarta-feira, 16. O principal argumento de Portinho é que, no seu condomínio, de apenas cinco apartamentos, o porteiro é o responsável por recolher o lixo dos moradores e depositá-lo na rua, para a coleta pública. Com duas folgas por semana, não teria quem fizesse este trabalho. “Eu preciso do porteiro, do zelador, que está lá há 20 anos, porque eu valorizo o seu trabalho, e ele…"
+    },
     {
      "tipo": "noticia",
      "titulo": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
@@ -1071,14 +911,6 @@
     },
     {
      "tipo": "noticia",
-     "titulo": "Resolução do BC limita uso de recursos recebidos à noite e aos finais de semana para evitar fraudes",
-     "url": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:23:42-03:00",
-     "ementa": "BRASÍLIA - O Banco Central aprovou nesta sexta-feira, 18, uma resolução que aperfeiçoa as regras de prevenção de fraudes na prestação de serviços de pagamento. O objetivo é ampliar a segurança das transações e a proteção dos usuários. “As mudanças buscam dificultar a rápida movimentação de recursos obtidos em fraudes, especialmente à noite, nos fins de semana e nos feriados, quando a realização de transferências sucessivas entre contas e instituições dificulta a identificação das irregularidades e a recuperação dos valores”, explica o BC, em nota. A resolução estabelece limites para uso de…"
-    },
-    {
-     "tipo": "noticia",
      "titulo": "Fux homologa acordo entre DF e União para salvar BRB com empréstimo de R$ 3 bi da Caixa; entenda",
      "url": "https://www.estadao.com.br/economia/fux-homologa-acordo-entre-df-e-uniao-para-salvar-brb-com-emprestimo-de-r-3-bi-da-caixa-entenda/",
      "data": "2026-12-18",
@@ -1100,86 +932,6 @@
      "data": "2026-12-18",
      "publicado_em": "2026-12-18T16:30:00-03:00",
      "ementa": "O Banco Master ofereceu ativos ligados ao empresário Nelson Tanure, durante a tentativa de fazer com que a venda da instituição ao Banco Regional de Brasília (BRB) saísse do papel. Entre eles, estão um empréstimo feito pelo Master à holding Lormont Participações e cotas dos fundos Kyra, Tessália e Cartago. Somados, os ativos valiam R$ 1,7 bilhão e, posteriormente, parte deles foi recusada pelo BRB, segundo relatório interno do banco estatal chamado Projeto Vértice. Nele, são detalhados os trâmites da negociação dentro da instituição. Procurado, Tanure disse que jamais foi sócio, direta ou…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "STF mantém início da reforma tributária em 1º de janeiro por 7 a 3",
-     "url": "https://www.estadao.com.br/economia/stf-mantem-inicio-da-reforma-tributaria-em-1-de-janeiro-por-7-a-3/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T17:24:38-03:00",
-     "ementa": "BRASÍLIA – Com um placar de 7 a 3, o Supremo Tribunal Federal (STF) rejeitou o pedido de confederações para adiar o início da reforma tributária. O julgamento foi concluído no plenário virtual nesta sexta-feira, 18. A reforma tributária entra em vigor em 1º de janeiro de 2027 com a cobrança da Contribuição sobre Bens e Serviços (CBS) em substituição ao PIS/Cofins. A reforma terá transição gradual até 2033. As ações foram movidas pelas confederações da agricultura e pecuária, comércio, transporte e serviços. As entidades sustentaram que o adiamento era necessário para garantir “previsibilidade…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Startup de ex-Nubank usa IA para levar a gestão de patrimônio para quem não é milionário",
-     "url": "https://www.estadao.com.br/economia/negocios/startup-de-ex-nubank-usa-ia-para-levar-a-gestao-de-patrimonio-para-quem-nao-e-milionario/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T12:00:00-03:00",
-     "ementa": "Depois de 12 anos no Nubank, onde entrou quando a empresa tinha apenas cinco funcionários e chegou ao posto de diretor de tecnologia (CTO), Vitor Olivier decidiu trocar a cadeira de executivo pela rotina de construir um negócio do zero. Ao lado de Felipe Meneses, cofundador da Hyperplane, ele criou a Decade, uma startup que adota inteligência artificial (IA) com prioridade na gestão de patrimônio e na tomada de decisão financeira. A tese do negócio parte de um diagnóstico sobre a evolução do setor financeiro voltado à pessoa física. Na última década, os aplicativos bancários revolucionaram…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Quando a aposentadoria vira motivo de demissão: o TST e o etarismo disfarçado",
-     "url": "https://www.estadao.com.br/economia/o-seguro-morreu-de-velho/quando-a-aposentadoria-vira-motivo-de-demissao-o-tst-e-o-etarismo-disfarcado/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:00:01-03:00",
-     "ementa": "Em abril de 2018, a Casa da Moeda comunicou ao sindicato da categoria que desligaria 212 empregados. A empresa atravessava crise severa, com perdas de receita operacional estimadas em R$ 1,4 bilhão e prejuízo no exercício de 2017. O critério de seleção foi declarado sem rodeios: sairiam os que já estavam aposentados e os que reunissem condições de se aposentar, sob o argumento de que disporiam de outra fonte de renda e, por isso, sofreriam menos com a perda do emprego. A justificativa soa plausível à primeira vista e chegou a convencer o juízo de primeiro grau. Anos depois, também a Quinta…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Como a tecnologia pode ajudar o RH a identificar riscos antes que eles se agravem",
-     "url": "https://www.estadao.com.br/economia/negocios/como-a-tecnologia-pode-ajudar-o-rh-a-identificar-riscos-antes-que-eles-se-agravem/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T08:01:00-03:00",
-     "ementa": "A gestão da saúde mental no ambiente de trabalho passa por uma transformação. Com a crescente atenção aos riscos psicossociais e a atualização da Norma Regulamentadora nº 1 (NR-1), as empresas precisam olhar não apenas para iniciativas de bem-estar, mas também para condições de trabalho e práticas de gestão que podem contribuir para o adoecimento dos colaboradores. A mudança exige uma atuação mais preventiva das áreas de Recursos Humanos. Sobrecarga de trabalho, falta de autonomia, insegurança psicológica e relações disfuncionais com lideranças são alguns dos fatores que podem comprometer a…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
-     "url": "https://www.estadao.com.br/economia/negocios/embraer-saab-acordo-producao-cacas-gripen-brasil/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T13:58:24-03:00",
-     "ementa": "A Embraer renovou com a Saab o acordo para a futura produção de 16 caças Gripen adicionais destinados à Força Aérea Brasileira (FAB). O documento, assinado em Brasília, dá continuidade ao acordo firmado durante a feira Farnborough International Airshow, em julho de 2026, e estabelece a base para negociações de um contrato definitivo, previsto para ser assinado no primeiro trimestre de 2027. Segundo a fabricante brasileira, pelo novo acordo, as aeronaves serão fabricadas no complexo industrial da Embraer em Gavião Peixoto, no interior de São Paulo. A unidade, que já abriga a única linha de…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "‘Sei o caráter desse homem’, diz Lula, ao defender indicação de Trabuco para a Fazenda",
-     "url": "https://www.estadao.com.br/economia/lula-fala-sobre-a-indicacao-de-trabuco-para-a-fazenda/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T13:34:01-03:00",
-     "ementa": "BRASÍLIA E SÃO PAULO - O presidente Luiz Inácio Lula da Silva disse que muitos “estranharam” o convite que ele fez para que Luiz Carlos Trabuco assumisse a Fazenda. O presidente defendeu a escolha, elogiando o caráter do próximo chefe do ministério. Segundo Lula, será um “metalúrgico e um banqueiro” - em referência às profissões dele e de Trabuco - que vão resolver os problemas brasileiros. “Muita gente estranhou quando eu convoquei um banqueiro para ser meu ministro da Fazenda: ‘Pô, esse Lula é louco? O Trabuco?’ Eu conheço o Trabuco há muitos anos e eu sei o caráter desse homem. Quando eu…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "STF encerra ano judiciário com julgamentos pendentes sobre trabalho e Previdência",
-     "url": "https://www.estadao.com.br/economia/celso-ming/stf-encerra-ano-judiciario-com-julgamentos-pendentes-sobre-trabalho-e-previdencia/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T13:43:13-03:00",
-     "ementa": "O Supremo Tribunal Federal (STF) encerrou o ano judiciário sem tomar decisões de grande repercussão sobre o mercado de trabalho e a Previdência. Entre os casos estão os que discutem a pejotização, o vínculo de motoristas de aplicativos e as regras da reforma da Previdência. Os três processos chegaram à Corte entre 2023 e 2025. A pejotização é hoje uma das discussões com maior potencial de impacto econômico para 2027, adverte o advogado e professor fundador da FGV Direito Rio, Álvaro Jorge. O Tema 1.389, relatado por Gilmar Mendes, chegou ao STF em janeiro de 2025 e teve repercussão geral…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "‘Deeptechs’ já levantaram mais de R$ 1,8 bi de apoio em recursos públicos",
-     "url": "https://www.estadao.com.br/economia/coluna-da-broad/deeptechs-ja-levantaram-mais-de-r-18-bi-de-apoio-em-recursos-publicos/",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T22:00:00-03:00",
-     "ementa": "Quase metade das deeptechs - startups de base científica e tecnológica que buscam transformar pesquisas em inovações para o mercado - são voltadas às áreas de saúde e bem estar, e agronegócio, segundo pesquisa do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae), mas o setor que mais atrai recursos da Financiadora de Estudos e Pesquisas (Finep) é o aeroespacial e de defesa. Ligada ao Ministério da Ciência e Tecnologia, a Finep é a maior financiadora de deeptechs no Brasil, com 30% do total, de acordo com levantamento da consultoria Emerge. Desde 2018, a agência destinou quase…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Com mais de 25 milhões de usuários, inDrive vai além de corridas e fortalece ecossistema no Brasil",
-     "url": "https://www.estadao.com.br/economia/com-mais-de-25-milhoes-de-usuarios-indrive-vai-alem-de-corridas-e-fortalece-ecossistema-no-brasil/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T13:13:18-03:00",
-     "ementa": "A inDrive encerra 2026 em um novo momento de sua trajetória no Brasil. Criada como uma plataforma de intermediação de corridas, na qual motoristas parceiros e passageiros combinam livremente o valor das viagens, a empresa passou a reunir diferentes serviços em um mesmo ecossistema. Presente no Brasil desde 2018, a companhia vem ampliando seu portfólio para incluir a intermediação de serviços de táxi, de entregas, de soluções financeiras e de publicidade. A expansão do ecossistema acontece passo a passo com o crescimento da empresa no País, com uma base de mais de 25 milhões de usuários e mais…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "LG celebra 30 anos levando eletrodomésticos de ponta para os lares brasileiros",
-     "url": "https://www.estadao.com.br/economia/lg-celebra-30-anos-levando-eletrodomesticos-de-ponta-para-os-lares-brasileiros/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T13:00:52-03:00",
-     "ementa": "Trinta anos de Brasil são também trinta anos de histórias vividas dentro de casa. Ao longo das últimas décadas, a tecnologia deixou de ser um fim em si mesma e passou a ser uma aliada das famílias: televisores que aproximam, eletrodomésticos inteligentes que simplificam tarefas, equipamentos de climatização que trazem conforto, sistemas de áudio que animam encontros e dispositivos conectados que organizam a rotina. Em vez de apenas oferecer aparelhos, a proposta passou a ser facilitar o dia a dia e devolver às pessoas o que elas têm de mais valioso: tempo para viver o que importa. É com esse…"
     }
    ]
   },
@@ -1193,83 +945,83 @@
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "O que esperar da Vale (VALE3) em 2027?",
-     "url": "https://www.infomoney.com.br/mercados/o-que-esperar-da-vale-vale3-em-2027/",
+     "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
+     "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
      "data": "2026-12-19",
-     "publicado_em": "2026-12-19T05:00:00-03:00",
-     "ementa": "Com minério de ferro sob pressão, mineradora depende de corte de custos e do avanço do cobre para preservar margens; dividendo extra é incerto The post O que esperar da Vale (VALE3) em 2027? appeared first on InfoMoney."
+     "publicado_em": "2026-12-19T16:07:43-03:00",
+     "ementa": "Nova data ainda depende de aval do STF; medida atende a pedido de confederações empresariais The post Governo propõe acordo para adiar novos impostos da reforma tributária para março appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Shows internacionais encarecem produção no Brasil — mas sustentam a demanda",
-     "url": "https://www.infomoney.com.br/business/shows-internacionais-pressionam-custos-de-produtores-no-brasil-e-seguram-a-demanda/",
+     "titulo": "Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater",
+     "url": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/",
      "data": "2026-12-19",
-     "publicado_em": "2026-12-19T05:00:00-03:00",
-     "ementa": "Gasto para produzir eventos subiu cerca de 40% desde a pandemia, estimam fontes do setor; empresas absorvem parte da alta para não afastar o público The post Shows internacionais encarecem produção no Brasil — mas sustentam a demanda appeared first on InfoMoney."
+     "publicado_em": "2026-12-19T15:58:14-03:00",
+     "ementa": "Brasileiro de 32 anos venceu o australiano Ethan Ewing em Pipeline, no Havaí, e garantiu a conquista antes do fim da etapa The post Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
-     "url": "https://www.infomoney.com.br/economia/dolar-em-2027-projecoes-bancos-cambio/",
+     "titulo": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
+     "url": "https://www.infomoney.com.br/business/global/ebola-se-aproxima-de-megacidade-no-congo-e-especialistas-temem-crise-global/",
      "data": "2026-12-19",
-     "publicado_em": "2026-12-19T05:00:00-03:00",
-     "ementa": "Projeções do mercado divergem conforme a confiança no ajuste das contas públicas sob Luiz Carlos Trabuco; alta de juros pelo Fed também entra na conta The post Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio appeared first on InfoMoney."
+     "publicado_em": "2026-12-19T15:55:50-03:00",
+     "ementa": "Autoridades correm para impedir que o vírus desça o rio até Kinshasa, mas os esforços têm falhado; epidemia já matou quase 7 mil pessoas The post Ebola se aproxima de megacidade no Congo, e especialistas temem crise global appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Dia de Sorte: confira o resultado do concurso 1376 sorteado nesta sexta-feira (18)",
-     "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1376-sorteado-nesta-sexta-feira-18/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T21:36:14-03:00",
-     "ementa": "O prêmio estimado para este concurso era de R$ 450 mil The post Dia de Sorte: confira o resultado do concurso 1376 sorteado nesta sexta-feira (18) appeared first on InfoMoney."
+     "titulo": "EUA culpam espiões russos por explosões em fábrica na Sérvia, dizem fontes",
+     "url": "https://www.infomoney.com.br/business/global/eua-culpam-espioes-russos-por-explosoes-em-fabrica-na-servia-dizem-fontes/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:43:26-03:00",
+     "ementa": "Causa oficial ainda não foi divulgada; desastre em uma das maiores produtoras de TNT da Europa deixou ao menos 14 mortos e mais de 1.700 feridos The post EUA culpam espiões russos por explosões em fábrica na Sérvia, dizem fontes appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Lotomania: confira o resultado do concurso 3013 sorteado nesta sexta-feira (18)",
-     "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3013-sorteado-nesta-sexta-feira-18/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T21:17:43-03:00",
-     "ementa": "Veja as 20 dezenas sorteadas no concurso 3013 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3013 sorteado nesta sexta-feira (18) appeared first on InfoMoney."
+     "titulo": "Rubio prepara terreno para deportar refugiados somalis dos EUA",
+     "url": "https://www.infomoney.com.br/mundo/rubio-prepara-terreno-para-deportar-refugiados-somalis-dos-eua/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:32:00-03:00",
+     "ementa": "A decisão permitirá que o Departamento de Segurança Interna dos EUA inicie operações de \"remoção contra milhares de cidadãos somalis\" The post Rubio prepara terreno para deportar refugiados somalis dos EUA appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Quina hoje, concurso 7190: confira o resultado sorteado nesta sexta-feira (18)",
-     "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7190-confira-o-resultado-sorteado-nesta-sexta-feira-18/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T21:13:20-03:00",
-     "ementa": "O prêmio estimado deste concurso era de R$ 577 mil The post Quina hoje, concurso 7190: confira o resultado sorteado nesta sexta-feira (18) appeared first on InfoMoney."
+     "titulo": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
+     "url": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:29:00-03:00",
+     "ementa": "Texto prevê ajuste de 2,3% do PIB em 2027, ante 4% no projeto original; especialistas dizem que é insuficiente para conter a dívida The post Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Lotofácil hoje, concurso 3858: confira o resultado sorteado nesta sexta-feira (18)",
-     "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3858-confira-o-resultado-sorteado-nesta-sexta-feira-18/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T21:10:54-03:00",
-     "ementa": "O prêmio estimado para este concurso era de R$ 2 milhões The post Lotofácil hoje, concurso 3858: confira o resultado sorteado nesta sexta-feira (18) appeared first on InfoMoney."
+     "titulo": "Show de Shakira em BC cancelado: Fever diz que ingressos já foram reembolsados",
+     "url": "https://www.infomoney.com.br/consumo/shows-cancelado-de-shakira-em-bc-fever-diz-que-ingressos-ja-foram-reembolsados/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:22:01-03:00",
+     "ementa": "O prazo para o valor aparecer no extrato depende de cada banco ou operadora de cartão, segundo a plataforma que vendeu as entradas The post Show de Shakira em BC cancelado: Fever diz que ingressos já foram reembolsados appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco",
-     "url": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:47:07-03:00",
-     "ementa": "Executivo com cinco décadas de atuação no banco substitui Trabuco, que deixou o cargo para assumir o Ministério da Fazenda no governo Lula The post Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco appeared first on InfoMoney."
+     "titulo": "Vance testa discurso para 2028 com jovens conservadores após derrotas republicanas",
+     "url": "https://www.infomoney.com.br/mundo/vance-testa-discurso-para-2028-com-jovens-conservadores-apos-derrotas-republicanas/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:19:00-03:00",
+     "ementa": "A mensagem de JD Vance, criticada como socialista por alguns membros do movimento MAGA de Trump, visa, reconquistar os jovens ​eleitores The post Vance testa discurso para 2028 com jovens conservadores após derrotas republicanas appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "GM anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão",
-     "url": "https://www.infomoney.com.br/business/gm-anuncia-compra-de-fabrica-no-ceara-e-investimento-de-r-14-bilhao/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:40:36-03:00",
-     "ementa": "Montadora vai adquirir unidade da Comexport que produz veículos eletrificados; conclusão do negócio está prevista para o primeiro semestre de 2027 The post GM anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão appeared first on InfoMoney."
+     "titulo": "Governo Trump avança com venda de quase US$ 7 bilhões em armas dos EUA a Israel",
+     "url": "https://www.infomoney.com.br/mercados/governo-trump-se-prepara-para-enviar-a-israel-quase-us7-bi-em-armas-diz-autoridade/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:16:00-03:00",
+     "ementa": "Congresso foi notificado dias antes do encontro entre Trump e o novo primeiro-ministro israelense, Gadi Eisenkot, na Flórida The post Governo Trump avança com venda de quase US$ 7 bilhões em armas dos EUA a Israel appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA",
-     "url": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:38:55-03:00",
-     "ementa": "Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney."
+     "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
+     "url": "https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:11:00-03:00",
+     "ementa": "A Procuradoria-Geral da República acusou o perito de violação de sigilo funcional, coação no curso do processo, obstrução de investigação envolvendo organização criminosa e tentativa de abolição do Estado democrático de direito The post STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE appeared first on InfoMoney."
     }
    ]
   },
@@ -1278,9 +1030,281 @@
    "url": "https://valor.globo.com/rss/valor",
    "metodo": "rss",
    "http_status": 200,
-   "total": 72,
+   "total": 81,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Medina é tetracampeão mundial e sobe mais um degrau no olimpo do surfe",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/19/medina-tetracampeo-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:55:15-03:00",
+     "ementa": "Gabriel Medina, 32, estava, até o início do mês passado, sem uma vitória em qualquer etapa da elite do surfe havia três anos e meio. Agora, é tetracampeão mundial. O brasileiro assegurou neste sábado (19), em Oahu, no Havaí, o título da temporada 2026. Vencedor também em 2014, 2018 e 2021, ele agora só tem menos triunfos do que o maior nome da história da modalidade, o americano Kelly Slater, com 11 conquistas (1992, 1994, 1995, 1996, 1997, 1998, 2005, 2006, 2008, 2010 e 2011). E está igualado ao australiano Mark Richards (1979, 1980, 1981 e 1982). \"Ele talvez seja o maior competidor de todos…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "CNJ estabelece novas regras para suspender precatórios com suspeita de fraude",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/cnj-estabelece-novas-regras-para-suspender-precatorios-com-suspeita-de-fraude.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:42:16-03:00",
+     "ementa": "O Conselho Nacional de Justiça (CNJ) estabeleceu regras para suspender o pagamento de precatórios com indícios de fraude, erros de cálculo ou cobranças duplicadas. A medida tem como objetivo permitir a análise de possíveis irregularidades antes que os valores sejam pagos aos credores. Na prática, o CNJ regulamenta medida de ajuste fiscal aprovada pelo Congresso Nacional na semana passada, com a qual a União calcula que economizará R$ 15 bilhões em 2027. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Adiamento da reforma tributária reduz riscos e dá mais tempo às empresas para ajustes, defendem confederações",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/19/adiamento-da-reforma-tributaria-reduz-riscos-e-da-mais-tempo-as-empresas-para-ajustes-defendem-confederacoes.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:40:53-03:00",
+     "ementa": "A decisão do governo federal de adiar por 60 dias a implementação da reforma tributária contribui para mitigar riscos e evitar prejuízos às atividades produtivas no início de 2027, diz nota distribuída pela Confederação Nacional da Indústria (CNI), acompanhada das confederações do comércio, serviços e turismo (CNC), da agricultura e pecuária (CNA) e do transporte (CNT). Embora o adiamento por seis meses fosse o mais adequado, dizem, em nota, a prorrogação por 60 dias reduz riscos e permite que mais empresas possam se ajustar ao cumprimento das novas obrigações tributárias. Segundo as…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Fazenda acolhe pedido de associações para propor ao STF adiamento do início de testes da reforma tributária",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/fazenda-acolhe-pedido-de-associaes-para-propor-ao-stf-adiamento-para-maro-do-incio-de-testes-da-reforma-tributria.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:01:52-03:00",
+     "ementa": "O Ministério da Fazenda acolheu pedido de associações empresariais para que seja proposto ao Supremo Tribunal Federal (STF) que o período de testes da reforma tributária sobre consumo seja prorrogado de 1º de janeiro do ano que vem para 1º de março. A informação foi divulgada pelo órgão hoje. De acordo com a Fazenda, o acordo - que envolve também Advocacia Geral da União e Comitê Gestor de Imposto sobre Bens e Serviços (IBS) - “servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais”. Contudo, ele precisa ser homologado pelo STF. Esta…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/19/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-priso.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:47:40-03:00",
+     "ementa": "A Primeira Turma do Supremo Tribunal Federal (STF) condenou o ex-assessor do Tribunal Superior Eleitoral (TSE) Eduardo Tagliaferro a 11 anos e quatro meses de prisão. O ex-assessor foi acusado pela Procuradoria-Geral da República (PGR) em processo sobre o vazamento de informações sigilosas obtidas em razão do cargo. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Governo diz que não há registros de novas manchas de óleo em praias do Nordeste",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/19/governo-diz-que-no-h-registros-de-novas-manchas-de-leo-em-praias-do-nordeste.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:24:03-03:00",
+     "ementa": "O Ministério do Meio Ambiente e Mudança do Clima (MMA) informou, neste sábado (19), que não houve novos registros de manchas de óleo nas praias do Nordeste. Permaneciam sem ocorrências nove municípios em três Estados: seis na Paraíba, dois no Rio Grande do Norte e um em Pernambuco. A avaliação técnica não identificou agravamento da situação nem novos riscos ambientais, disse o MMA em nota. O Ibama mantém o monitoramento por imagens de satélite e realiza simulações da trajetória do óleo diante da possibilidade de chegada de resíduos ao litoral sul da Paraíba durante o fim de semana. Depois de…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Militar dos EUA é condenado por fraude após apostar em queda de Maduro",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/militar-dos-eua-condenado-por-fraude-aps-apostar-em-queda-de-maduro.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:02:26-03:00",
+     "ementa": "Um militar americano acusado de usar seu conhecimento sobre planos secretos para capturar o então presidente venezuelano, Nicolás Maduro, para ganhar mais de US$ 400 mil na Polymarket foi condenado por fraude eletrônica na sexta-feira (18), mas absolvido de outras quatro acusações em seu julgamento por uso de informações privilegiadas. Leia também: Maduro comparece a tribunal para reivindicar imunidade em processo nos EUA Mais de 140 prisioneiros são libertados na Venezuela após indulto presidencial, diz ONG Gannon Van Dyke, sargento-mestre das Forças Especiais do Exército americano, admitiu…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/congresso-da-colmbia-aprova-lei-fiscal-insuficiente-para-equilibrar-contas-pblicas.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:41:45-03:00",
+     "ementa": "O Congresso da Colômbia aprovou, à meia-noite de sexta-feira (18), um projeto de lei de ajuste fiscal que prevê o aumento da arrecadação tributária e concede poderes extraordinários ao presidente Abelardo de La Espriella para reduzir os gastos públicos. O texto, porém, sofreu mudanças substanciais em relação à proposta original e, na avaliação de especialistas, é insuficiente para reequilibrar as contas públicas do país. Leia também: Bolívia aprova lei de investimentos para atrair capital privado Desemprego na Argentina sobe para 8,3% no terceiro tri, maior nível desde a pandemia De acordo…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Rubio abre caminho para deportação de refugiados somalis dos EUA",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/rubio-abre-caminho-para-deportao-de-refugiados-somalis-dos-eua.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:01:23-03:00",
+     "ementa": "O secretário de Estado americano, Marco Rubio, determinou na sexta-feira (18) que milhares de refugiados somalis admitidos nos Estados Unidos sob um status humanitário especial estão sujeitos à deportação por acarretarem “graves consequências adversas para a política externa” do país. A decisão de Rubio “permitirá que o Departamento de Segurança Interna (DHS, na sigla em inglês) inicie operações de deportação contra milhares de cidadãos somalis que não se integraram à sociedade americana”, afirmou Dylan Johnson, secretário de Estado adjunto para Assuntos Públicos, em comunicado. O documento…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Vance testa discurso para 2028 entre jovens conservadores",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/vance-testa-discurso-para-2028-entre-jovens-conservadores.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T13:40:01-03:00",
+     "ementa": "O vice-presidente dos Estados Unidos, J.D. Vance, será o centro das atenções em um grande encontro de jovens conservadores neste sábado (19), uma importante oportunidade para apresentar sua visão a eleitores que abandonaram em massa o Partido Republicano em novembro e que podem se revelar cruciais para suas ambições presidenciais em 2028. Leia também: Vance e Rubio se distanciam de Trump de olho nas eleições de 2028 Republicanos se voltam uns contra os outros e expõem limites do poder de Trump Vance, amplamente visto como um dos principais nomes na disputa pela indicação do Partido…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Moraes reduz penas de mais 40 condenados de atos golpistas e total chega a 107 casos",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/19/moraes-reduz-penas-de-mais-40-condenados-de-atos-golpistas-e-total-chega-a-107-casos.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T13:35:32-03:00",
+     "ementa": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), assinou neste sábado (19) mais de 40 decisões para reduzir as penas de condenados por crimes contra o Estado Democrático de Direito. Agora, a Corte soma 107 execuções penais com punições recalculadas desde o começo da aplicação da Lei da Dosimetria. Segundo informou o Supremo, como relator das execuções penais Moraes tem dado prioridade à análise dos casos de pessoas que estão presas e daquelas condenadas a penas menores. Na quinta-feira (17), foram assinadas as primeiras 37 decisões. No dia seguinte, outras 30 penas foram…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Naufrágio de embarcação de imigrantes na costa da Itália deixa 19 mortos",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/naufrgio-de-embarcao-de-imigrantes-na-costa-da-itlia-deixa-19-mortos.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T13:24:13-03:00",
+     "ementa": "O naufrágio de uma embarcação com imigrantes na costa da ilha de Lampedusa, na Itália, deixou ao menos 19 mortos, sendo nove crianças, informou a Guarda Costeira italiana neste sábado (19). Outras 32 pessoas sobreviveram, das quais quatro foram hospitalizadas. De acordo com as autoridades italianas, a embarcação, um bote inflável, havia partido na quarta-feira (16) da cidade de Zuwara, na Líbia, e aparentemente colidiu com rochas na costa de Lampedusa na sexta-feira (18). Um grupo de sobreviventes foi localizado pela polícia nas proximidades de Cala Maluk, enquanto uma mulher foi resgatada do…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Chuvas associadas ao El Niño deixam 74 mortos no Equador",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/chuvas-associadas-ao-el-nio-deixam-74-mortos-no-equador.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:56:14-03:00",
+     "ementa": "O número de mortos em razão das fortes chuvas associadas ao fenômeno climático El Niño no Equador subiu para 74 neste sábado (19), de acordo com novo balanço divulgado pela Secretaria Nacional de Gestão de Riscos (SNGR) do país. As autoridades equatorianas prosseguem com as buscas por desaparecidos na província costeira de Manabí, onde pelo menos 12 pessoas morreram na sexta-feira, informou a Associated Press (AP). Leia também: Equador e Peru decretam estados de emergência de 90 dias devido ao El Niño Deslizamento de terra deixa ao menos 13 mortos no Peru Com impacto do Super El Niño…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "França mobiliza 70 mil policiais antes de protestos contra o custo de vida",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/frana-mobiliza-70-mil-policiais-antes-de-protestos-contra-o-custo-de-vida.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:34:25-03:00",
+     "ementa": "As autoridades francesas mobilizaram 70 mil policiais em todo o país neste sábado (19) em resposta à convocação de uma nova rodada de protestos por sindicatos, organizações estudantis e outros movimentos sociais contra o alto custo de vida e em defesa de outras reivindicações, informaram as agências de notícias Reuters e Associated Press (AP). Sob o argumento de evitar novos episódios de violência e saques, como os registrados em manifestações anteriores, o governo impôs uma série de restrições aos atos, com proibições de protestos nas regiões centrais de várias grandes cidades, incluindo…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Dona da Chevrolet compra fábrica que já foi da Ford no Ceará",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/19/dona-da-chevrolet-compra-fabrica-que-ja-foi-da-ford-no-ceara.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:10:08-03:00",
+     "ementa": "A General Motors (GM), dona da Chevrolet, comprou uma fábrica que já foi da Ford em Horizonte, no Ceará. Até então, a unidade conhecida como Pace (Polo Automotivo do Ceará), propriedade da Comexport, já produzia veículos elétricos da marca, como Spark e Captiva. O valor do negócio não foi divulgado. A GM anunciou que planeja investimentos de R$ 1,4 bilhão nos próximos anos para modernizar e ampliar a capacidade industrial da unidade. A transação, diz a marca, está prevista para ser concluída no primeiro semestre do ano que vem, e está sujeita à aprovações regulatórias pelo Conselho…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Vance e Rubio se distanciam de Trump de olho nas eleições de 2028",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/vance-e-rubio-se-distanciam-de-trump-de-olho-nas-eleies-de-2028.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:10:06-03:00",
+     "ementa": "O vice-presidente dos Estados Unidos, J.D. Vance, e o secretário de Estado americano, Marco Rubio, começaram a se distanciar politicamente do presidente Donald Trump diante da perspectiva de disputarem a Casa Branca em 2028. Segundo o jornal britânico Financial Times (FT), ambos os políticos enfrentam o desafio de construir uma identidade política própria sem romper com Trump, ao mesmo tempo em que ocupam postos-chave em um governo com índices historicamente baixos de popularidade. Leia também: Senado investigará como Trump levou EUA à guerra contra o Irã, diz democrata Impasse sobre Irã…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "A satisfação como competência humana",
+     "url": "https://valor.globo.com/inovacao/coluna/a-satisfacao-como-competencia-humana.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:12:35-03:00",
+     "ementa": "Observe um dente-de-leão. Primeiro, floresce. Depois, suas flores dão lugar a uma esfera de sementes aladas que, levadas pelo vento, encontram outros lugares para germinar. A floração não é para sempre. Sua transformação faz parte do ciclo da vida. O que parece um fim anuncia novos começos. E esse ciclo nos encanta. E nós? Sabemos reconhecer quando algo foi suficiente ou vivemos permanentemente insatisfeitos, à espera da próxima conquista? Essa distinção entre satisfação e felicidade influencia nossa saúde mental, nossas relações e a maneira como educamos, trabalhamos, decidimos, criamos e…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Governo Trump contorna Congresso para vender quase US$ 7 bi em armas a Israel, diz jornal",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/governo-trump-contorna-congresso-para-vender-quase-us-7-bi-em-armas-a-israel-diz-jornal.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:10:34-03:00",
+     "ementa": "O governo do presidente dos Estados Unidos, Donald Trump, avançou na sexta-feira (18) com a venda de quase US$ 7 bilhões em armamentos a Israel, apesar da oposição de importantes parlamentares democratas, informou o jornal americano The New York Times (NYT). A medida contorna um procedimento tradicional de aprovação das transferências de armas pelo Congresso. Leia também: Em poucos dias sob liderança de Eisenkot, ataques de Israel já mataram 30 na Faixa de Gaza Eisenkot abre janela para reiniciar laços com palestinos, mas sem negociar Estado Por dentro das milícias palestinas que trabalham…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lisnard consegue vencer a eleição presidencial francesa?",
+     "url": "https://valor.globo.com/opiniao/coluna/lisnard-consegue-vencer-a-eleicao-presidencial-francesa.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:00:01-03:00",
+     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Senado investigará como Trump levou EUA à guerra contra o Irã, diz democrata",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/senado-investigar-como-trump-levou-eua-guerra-contra-o-ir-diz-democrata.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T10:21:05-03:00",
+     "ementa": "Entre as primeiras medidas que o senador Chris Coons planeja tomar como novo presidente do Comitê de Relações Exteriores do Senado dos Estados Unidos está uma análise rigorosa e aprofundada de como o presidente Donald Trump levou o país à guerra contra o Irã, disse o parlamentar democrata à Reuters na sexta-feira (18). Leia também: Impasse sobre Irã ameaça travar projeto de defesa dos EUA pela 1ª vez em 65 anos Economia do Irã está sob cerco, mas resiste ao colapso Irã atingiu pelo menos oito petroleiros em um único dia, dizem fontes Durante a campanha que culminaria em sua reeleição por uma…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "FT: Como uma das maiores fábricas de armas da Sérvia explodiu?",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/ft-como-uma-das-maiores-fbricas-de-armas-da-srvia-explodiu.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T10:06:07-03:00",
+     "ementa": "Dusan Pavlovic já sobreviveu a duas guerras e a um míssil Tomahawk que caiu a apenas 700 metros dele. Nada, no entanto, se compara ao que viveu na própria casa na cidade sérvia de Baric na noite de 12 de dezembro. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "A persistente apreensão na Faria Lima com as indicações ao BC",
+     "url": "https://valor.globo.com/financas/intraday/post/2026/12/a-persistente-apreensao-na-faria-lima-com-as-indicacoes-ao-bc.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T10:02:00-03:00",
+     "ementa": "A manutenção de Nilton David e Ailton Aquino na diretoria do Banco Central enquanto indicações para as vagas não são conhecidas e aprovadas pelo Senado afasta mais um risco de cauda relacionado ao funcionamento da autoridade monetária. Na Faria Lima, porém, a redução dos riscos não foi suficiente para dissipar a apreensão do mercado quanto a quem será indicado. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Trump sinaliza possível encontro com Kim, da Coreia do Norte, no próximo ano",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/trump-sinaliza-possvel-encontro-com-kim-da-coreia-do-norte-no-prximo-ano.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:48:09-03:00",
+     "ementa": "O presidente dos EUA, Donald Trump, afirmou que poderá se reunir no próximo ano com o líder norte-coreano, Kim Jong-un. Na ocasião, na presença do presidente sul-coreano, Lee Jae-myung, Trump ameaçou retirar as tropas americanas da Coreia do Sul. Leia também: Trump ameaça retirar tropas a menos que Coreia do Sul pague mais aos EUA Impasse sobre Irã ameaça travar projeto de defesa dos EUA pela 1ª vez em 65 anos Trump fez os comentários durante um encontro com a imprensa, ao lado de Lee, em seu resort Mar-a-Lago, na Flórida, na sexta-feira. \"Tenho um relacionamento muito bom com Kim Jong-un, e…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Impasse sobre Irã ameaça travar projeto de defesa dos EUA pela 1ª vez em 65 anos",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/impasse-sobre-ir-ameaa-travar-projeto-de-defesa-dos-eua-pela-1-vez-em-65-anos.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:32:42-03:00",
+     "ementa": "As divergências entre republicanos e democratas sobre a guerra contra o Irã ameaçam impedir a aprovação do projeto anual de política de defesa dos Estados Unidos pela primeira vez em 65 anos. Como informado pelo jornal britânico Financial Times (FT), os parlamentares americanos estão ficando sem tempo para aprovar a legislação de US$ 1,15 trilhão antes do fim da atual legislatura, enquanto a oposição busca restringir a capacidade do presidente Donald Trump de realizar novas operações ofensivas contra a República Islâmica. Leia também: Economia do Irã está sob cerco, mas resiste ao colapso Irã…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Adaptação à escala 5 x 2 pode trazer riscos. Entenda",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/adaptacao-a-escala-5-x-2-pode-trazer-riscos-entenda.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:00:00-03:00",
+     "ementa": "O fim da escala 6 x 1 entrou em vigor esta semana, na quarta-feira. Mas como o Supremo Tribunal Federal (STF) julgaria ações sobre o tema, que poderiam adiar a medida - o que não aconteceu -, muitas empresas deixaram para resolver essa questão na última hora (Adins 8041, 8042, 8051 e 8052). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "'Foi um apocalipse': como uma das maiores fábricas de armas da Sérvia explodiu",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/foi-um-apocalipse-como-uma-das-maiores-fabricas-de-armas-da-servia-explodiu.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T09:00:00-03:00",
+     "ementa": "Dusan Pavlovic já sobreviveu a duas guerras e a um míssil Tomahawk que caiu a apenas 700 metros dele. Nada, no entanto, se compara ao que viveu na própria casa na cidade sérvia de Baric na noite de 12 de dezembro. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Análise: Arrecadação e contas externas sinalizam PIB desacelerando",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/19/analise-arrecadacao-e-contas-externas-sinalizam-pib-desacelerando.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:20:40-03:00",
+     "ementa": "A arrecadação federal de impostos e as estatísticas das contas externas do Brasil, divulgadas na sexta-feira (18), dão novos sinais de que o crescimento do Produto Interno Bruto (PIB) continua perdendo força, como reflexo da política monetária conduzida pelo Banco Central (BC) para controlar a inflação. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:16:50-03:00",
+     "ementa": "Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo com o equilíbrio das contas públicas, ampliando despesas, renúncias fiscais, reajustes salariais para servidores, subsídios e exceções a tributos. O movimento do Congresso, que já está sendo chamado por especialistas em contas públicas de pacote de antiajuste fiscal, piorou as expectativas para a economia em 2027 e acontece menos de uma semana após a aprovação da PEC (proposta de emenda à Constituição) e do…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "O novo modelo da IA, quebrar as vidraças e depois cobrar para consertá-las",
+     "url": "https://valor.globo.com/opiniao/coluna/o-novo-modelo-da-ia-quebrar-as-vidracas-e-depois-cobrar-para-conserta-las.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:15:00-03:00",
+     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
+     "url": "https://valor.globo.com/financas/intraday/post/2026/12/tesouro-mira-reduzir-o-peso-da-selic-na-divida-em-2027.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:01:00-03:00",
+     "ementa": "Já com o Natal batendo à porta, o Tesouro Nacional tentou indicar ao mercado que, em 2027, uma de suas missões será a de melhorar o perfil da dívida pública. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Livros: Os bastidores da Nintendo; as memórias de um dos maiores empresários de Hollywood",
+     "url": "https://valor.globo.com/eu-e/noticia/2026/12/19/livros-os-bastidores-da-nintendo-as-memorias-de-um-dos-maiores-empresarios-de-hollywood.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:00:00-03:00",
+     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "‘Armadilha de baixos salários’ alimenta a raiva na França afetada por protestos",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/armadilha-de-baixos-salarios-alimenta-a-raiva-na-franca-afetada-por-protestos.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:00:00-03:00",
+     "ementa": "À medida que a França se recupera de semanas de protestos contra o custo de vida, um sistema pouco conhecido de isenções fiscais sobre a folha de pagamento para empregadores enfrenta crescente escrutínio devido a alegações de sindicatos e economistas de que se trata de uma “armadilha de baixos salários” que aprisiona milhões na pobreza. Apresentado inicialmente no início da década de 1990 para ajudar a combater o desemprego, o programa oferece aos empregadores de trabalhadores de baixa renda um desconto nos elevados impostos sobre a folha de pagamento usados para financiar o extenso sistema…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "A trajetória da família alemã que fotografou momentos históricos do Império à República no Brasil",
+     "url": "https://valor.globo.com/eu-e/noticia/2026/12/19/a-trajetoria-da-familia-alema-que-fotografou-momentos-historicos-do-imperio-a-republica-no-brasil.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:00:00-03:00",
+     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Brasileiros são os mais resilientes do mundo, mas quase metade não tem reserva financeira",
+     "url": "https://valor.globo.com/carreira/noticia/2026/12/19/brasileiros-sao-os-mais-resilientes-do-mundo-mas-quase-metade-nao-tem-reserva-financeira.ghtml",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T07:15:00-03:00",
+     "ementa": "Os trabalhadores brasileiros têm a maior nota de resiliência entre 16 países de 4 continentes, aponta levantamento da seguradora Zurich, feito em parceria com a Oxford Research & Development Partners. O resultado considera cinco áreas da vida: física, psicológica, social, financeira e digital. No entanto, um dos pontos mais fracos do Brasil tem relação com dinheiro, já que quase metade dos entrevistados (49%) não tem uma reserva financeira. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
     {
      "tipo": "noticia",
      "titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
@@ -1656,206 +1680,6 @@
      "data": "2026-12-18",
      "publicado_em": "2026-12-18T16:02:04-03:00",
      "ementa": "A Amazon.com escolheu a startup Zipline para realizar entregas por drones, em um momento em que a gigante do comércio eletrônico busca ampliar a oferta de opções de entrega ultrarrápida a seus clientes. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Tarcísio é diplomado em solenidade marcada por protestos",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/18/tarcisio-e-diplomado-em-solenidade-marcada-por-protestos.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:58:26-03:00",
-     "ementa": "O governador reeleito de São Paulo, Tarcísio de Freitas (Republicanos), e o vice-governador, Felicio Ramuth (MDB), foram diplomados pelo Tribunal Regional Eleitoral de São Paulo (TRE-SP) nesta sexta-feira (18), em uma solenidade marcada por protestos, com reações favoráveis e contrárias aos eleitos. As manifestações também espelharam a polarização nacional, com menções ao presidente Luiz Inácio Lula da Silva (PT) e ao ex-presidente Jair Bolsonaro (PL). Ao todo, 172 eleitos no último pleito foram diplomados durante o evento, na Sala São Paulo (região central da capital). Além dos 94 deputados…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "CIN será obrigatória para quem recebe INSS e Bolsa Família em 2027? Entenda",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/18/cin-sera-obrigatoria-para-quem-recebe-inss-e-bolsa-familia-em-2027-entenda.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:51:55-03:00",
-     "ementa": "Beneficiários de programas sociais do governo e do Instituto Nacional de Seguro Social (INSS) que não tenham biometria cadastrada precisarão da Carteira de Identidade Nacional (CIN) para continuar recebendo os pagamentos a partir de 2027. A medida integra a Portaria SGD/MGI nº 2.907/2026, que define sobre o cadastro biométrico e sobre o novo documento. \"Após o prazo de 31 de dezembro de 2026, deverá ser utilizada apenas a base biométrica da Carteira de Identidade Nacional\", afirma a decisão do Ministério da Gestão e da Inovação em Serviços Públicos. No entanto, a necessidade da CIN para…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Márcio Canella é solto de Bangu 8 após conseguir habeas corpus",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/18/mrcio-canella-solto-de-bangu-8-aps-conseguir-habeas-corpus.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:46:07-03:00",
-     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Quando o rodízio será suspenso em São Paulo? Veja datas",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/18/quando-o-rodizio-sera-suspenso-em-sao-paulo-veja-datas.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:43:11-03:00",
-     "ementa": "O sistema de rodízio de veículos, adotado na cidade de São Paulo, será suspenso a partir da próxima segunda-feira (21) para as festas de fim de ano. A suspensão está programada para durar até a primeira semana de janeiro. A suspensão para o Natal e Ano Novo, porém, contempla somente carros, que poderão circular livremente pela capital até o dia 10 de janeiro. Outros veículos, como caminhões, e as demais restrições, como Zona de Máxima Restrição à Circulação de Caminhões (ZMRC) e a Zona de Máxima Restrição ao Fretamento (ZMRF), continuarão valendo normalmente, de acordo com a Companhia de…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "GM desacelera esforço para retirar cadeias de suprimentos da China, dizem fontes",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/18/gm-desacelera-esforo-para-retirar-cadeias-de-suprimentos-da-china-dizem-fontes.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:39:56-03:00",
-     "ementa": "A General Motors (GM) está reduzindo seu esforço para que os fornecedores realoquem a produção para fora da China, segundo três fontes familiarizadas com o assunto, o que destaca as dificuldades que as montadoras enfrentam para desvincular cadeias de suprimentos globais consolidadas. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "ONGs dizem que restrições à ajuda a Gaza persistem sob novo governo de Israel",
-     "url": "https://valor.globo.com/mundo/noticia/2026/12/18/ongs-dizem-que-restries-ajuda-a-gaza-persistem-sob-novo-governo-de-israel.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:21:52-03:00",
-     "ementa": "A mudança no governo israelense, ocorrida há uma semana, ainda não resultou em nenhuma flexibilização das restrições ao fluxo de ajuda humanitária para Gaza, onde persiste a escassez de itens essenciais, como medicamentos e alimentos, disseram à Reuters autoridades de seis organizações da ONU e de outros grupos humanitários. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Futuro governo de Minas Gerais fará cortes em todas as secretarias e estatais",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/18/futuro-governo-de-minas-gerais-far-cortes-em-todas-as-secretarias-e-estatais.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:21:33-03:00",
-     "ementa": "O vice-governador eleito de Minas Gerais, Luís Eduardo Falcão (Republicanos), que coordenou a transição de governo, anunciou nesta sexta-feira (18) que a nova gestão fará cortes de gastos em todas as secretarias e estatais. A nova gestão também terá como foco renegociar a dívida do Estado com a União, destravar e atrair novos investimentos. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Heineken e Primavera Sound destinam 7,6 toneladas de resíduos à reciclagem em novo projeto de sustentabilidade",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/18/heineken-e-primavera-sound-destinam-76-toneladas-de-residuos-a-reciclagem-em-novo-projeto-de-sustentabilidade.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:17:15-03:00",
-     "ementa": "Um novo projeto da Heineken e do Primavera Sound conseguiu reaproveitar 7,6 toneladas de resíduos gerados durante o festival realizado em São Paulo, em dezembro. Batizada de Green Your City Lab, a iniciativa também gerou cerca de R$ 22 mil em receita para a Cooperativa Casa do Catador e prevê transformar lonas e banners do evento em novos produtos, com potencial de gerar R$ 70 mil em renda para costureiras de Paraisópolis (SP) e da Ilha do Marajó (PA). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Presença na dose certa",
-     "url": "https://valor.globo.com/conteudo-de-marca/educacao/noticia/2026/12/18/presenca-na-dose-certa.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:14:06-03:00",
-     "ementa": "É inevitável: a vida escolar dos filhos mobiliza a dinâmica familiar. Seja com os horários, as demandas por material ou desempenho, pais e mães naturalmente despendem tempo e preocupação. Surge, então, uma pergunta: qual a medida certa de participação dos pais nos estudos das crianças e adolescentes? Pedagoga especializada em educação infantil e fundadora da Espaço Ekoa, em São Paulo, Ana Paula Yazbek fala sobre o assunto. A participação dos pais nos estudos colabora ou atrapalha o desempenho dos alunos? Ana Paula Yazbek: Na verdade, sempre vai faltar ou exceder alguma coisa. Cabe às famílias…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Brasil deve fazer novas emissões na China, diz Tesouro",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/18/brasil-deve-fazer-novas-emisses-na-china-diz-tesouro.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:09:39-03:00",
-     "ementa": "O Tesouro Nacional informou nesta sexta-feira (18) que, após estreia em dezembro, o governo federal fará novas emissões de títulos em yuan no mercado chinês. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Tesouro indica leilão de rolagem antecipada de títulos no dia 17 de março de 2027",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/18/tesouro-indica-leilao-de-rolagem-antecipada-de-titulos-no-dia-17-de-marco-de-2027.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:07:20-03:00",
-     "ementa": "O Tesouro Nacional realizará em 17 de março de 2027 um leilão de rolagem antecipada de títulos da dívida pública, conforme programação de emissões para o primeiro trimestre do ano, divulgada nesta sexta-feira (18). As condições da operação serão detalhadas em edital. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Gasto médio com delivery de comida aumenta nos feriados de fim de ano, aponta aplicativo",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/18/gasto-mdio-com-delivery-de-comida-aumenta-nos-feriados-de-fim-de-ano-aponta-aplicativo.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:06:08-03:00",
-     "ementa": "O gasto médio dos consumidores com pedidos de delivery aumenta nos feriados de fim de ano, mesmo com a redução do volume de compras nas vésperas das celebrações. Levantamento do aplicativo de delivery aiqfome, da Magalu, mostra que o tíquete médio passa de R$ 59,54 nos dias comuns de dezembro para R$ 69,81 no Natal e R$ 70,85 em 1º de janeiro, alta de 19% em relação à média do mês. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "A matemática para além das fórmulas",
-     "url": "https://valor.globo.com/conteudo-de-marca/educacao/noticia/2026/12/18/a-matematica-para-alem-das-formulas.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T15:00:06-03:00",
-     "ementa": "A matemática, com frequência, ocupa o posto de disciplina mais desafiadora e temida do currículo escolar. Baseada principalmente em conceitos abstratos, exige dos educadores não só conhecimento aprofundado, como criatividade para engajar os alunos. E, destes, demanda empenho e tempo de estudo. Em um cenário no qual ferramentas de inteligência artificial já solucionam equações avançadas e até problemas complexos em pouco tempo, o ensino da matéria enfrenta um dilema adicional: se a máquina resolve as contas, o que precisa ser aprendido em sala de aula? Hoje, mais do que nunca, parece fazer…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Disney China fecha parceria com Ant Group para adotar Alipay",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/18/disney-china-fecha-parceria-com-ant-group-para-adotar-alipay.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:54:34-03:00",
-     "ementa": "A Disney China e seu resort em Xangai firmaram uma parceria com o Ant Group para utilizar a plataforma digital e o sistema de pagamentos da empresa de tecnologia financeira. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Moraes arquiva investigação sobre interferência de Bolsonaro na PF",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/18/moraes-arquiva-investigao-sobre-interferncia-de-bolsonaro-na-pf.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:54:12-03:00",
-     "ementa": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), arquivou nesta sexta-feira (18) a investigação sobre uma suposta interferência do ex-presidente Jair Bolsonaro na Polícia Federal (PF) para favorecer familiares. A Procuradoria-Geral da República (PGR) defendeu o encerramento da apuração no começo do mês. Leia mais: A investigação foi iniciada em 2020, após o então ministro da Justiça, Sergio Moro, deixar a pasta acusando Bolsonaro de interferir na PF. De lá para cá, o caso teve idas e vindas. Em 2022, por exemplo, a então vice-procuradora-geral da República, Lindôra Araújo…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Moraes reduz pena de Débora do batom após Lei da Dosimetria",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/18/moraes-reduz-pena-de-debora-do-batom-apos-lei-da-dosimetria.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:47:13-03:00",
-     "ementa": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) a pena aplicada à Débora Rodrigues, que ficou conhecida como “Débora do batom”, por ter pichado a estátua da Justiça com o cosmético durante o 8 de janeiro de 2023. Leia mais: Moraes acolheu um pedido da defesa de Débora e aplicou a Lei da Dosimetria, reduzindo a pena de 14 para nove anos e seis meses de prisão. Ela foi condenada pelos crimes de abolição violenta do Estado Democrático de Direito, golpe de Estado, dano qualificado, deterioração de patrimônio tombado e associação criminosa armada…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Dívida pública federal deve variar entre R$ 10,9 trilhões e R$ 11,5 trilhões em 2027, diz Tesouro",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/18/divida-publica-federal-deve-variar-entre-r-109-trilhoes-e-r-115-trilhoes-em-2027-diz-tesouro.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:41:54-03:00",
-     "ementa": "O Tesouro Nacional estabeleceu em R$ 10,9 trilhões e R$ 11,5 trilhões o piso e o teto da Dívida Pública Federal (DPF) para 2027, respectivamente. Os números fazem parte do Plano Anual de Financiamento (PAF), divulgado nesta sexta-feira. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Microsoft é processada por tecnologia usada em chips de processamento de IA",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/18/microsoft-processada-por-tecnologia-usada-em-chips-de-processamento-de-ia.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:32:10-03:00",
-     "ementa": "A Microsoft foi processada em um tribunal federal do oeste do Texas, nos Estados Unidos, por supostamente infringir patentes relacionadas aos processadores de computador que alimentam seus sistemas de IA. A Neural AI, detentora das patentes, afirmou em uma queixa apresentada na quinta-feira (17) que a Microsoft infringe três de suas patentes relacionadas ao uso de unidades de processamento gráfico (GPUs) para lidar com tarefas complexas de IA. Representantes da Microsoft não responderam imediatamente a um pedido de comentário na sexta-feira (18). As patentes da Neural AI abrangem tecnologia…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Dono da financeira Qista muda nome e quer integração com revista esportiva",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/18/dono-da-financeira-qista-muda-nome-e-quer-integrao-com-revista-esportiva.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:27:23-03:00",
-     "ementa": "Criada em 2020 pelo ex-BTG Alan Zelazo, inicialmente com o nome de FC Financeira e depois como Qista, a companhia quase foi vendida para a Reag e agora mudou de nome para Placarpay, usando o nome da antiga revista esportiva que fez sucesso entre as décadas de 1970 e 1990. Zelazo, que construiu o grupo Focus Energia em 2015, quando saiu do BTG, comprou a Placar em 2023 e ainda não está claro qual é a estratégia dele ao integrar a marca esportiva com a financeira. Procurado, ele não se manifestou. Esta semana, a Fitch removeu os ratings da PlacarPay de \"observação negativa\" e manteve a nota em…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Felipe Salto deve ser indicado como secretário do Tesouro, dizem fontes",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/18/felipe-salto-deve-ser-indicado-como-secretrio-do-tesouro-dizem-fontes.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:18:27-03:00",
-     "ementa": "O economista Felipe Salto deverá ocupar a Secretaria do Tesouro Nacional na equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo fontes a par do assunto. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Bolsas europeias fecham em alta com ganhos em energia e tecnologia, em linha com Wall Street",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/18/bolsas-europeias-fecham-em-alta-com-ganhos-em-energia-e-tecnologia-em-linha-com-wall-street.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:16:41-03:00",
-     "ementa": "Os principais índices acionários europeus encerraram o dia em alta, sustentados pelos ganhos das ações dos setores de energia e tecnologia, em linha com o movimento de Wall Street, enquanto os investidores reagiram a novos dados econômicos, após a decisão do Banco Central Europeu (BCE) de elevar os juros na véspera. O índice Stoxx 600 fechou em alta de 1,23%, a 644,36 pontos. O DAX de Frankfurt avançou 1,15% a 25.464,88 pontos. O FTSE, da bolsa de Londres, teve alta de 0,84%, para 10.684,84 pontos. Já o CAC 40, de Paris, subiu 0,99%, para 8.154,31 pontos. Na semana, O setor europeu de…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/18/lula-leva-trabuco-ao-natal-dos-catadores-e-diz-que-um-metalurgico-e-um-banqueiro-vao-resolver-os-problemas-do-pais.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:11:16-03:00",
-     "ementa": "A uma plateia de catadores, integrantes de movimentos populares e de partidos de esquerda, o presidente Luiz Inácio Lula da Silva (PT) defendeu nesta sexta-feira (18) o ajuste fiscal e afirmou que ninguém pode “gastar mais do que ganha”. Lula participou do Natal dos Catadores, em São Paulo, acompanhado do futuro ministro da Fazenda, Luiz Carlos Trabuco, e disse que “um metalúrgico e um banqueiro” vão resolver os problemas do povo brasileiro. Leia mais: O presidente afirmou que “muita gente estranhou” o convite para Trabuco comandar o Ministério da Fazenda no próximo mandato, mas afirmou…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Fincantieri fecha contratos navais com Marinhas da Itália e dos EUA que podem somar mais de US$ 3 bi",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/18/fincantieri-fecha-contratos-navais-com-marinhas-da-itlia-e-dos-eua-que-podem-somar-mais-de-us-3-bi.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:07:47-03:00",
-     "ementa": "O estaleiro italiano Fincantieri fechou dois contratos estratégicos no setor de defesa naval nesta sexta-feira (18) envolvendo encomendas para as Marinhas da Itália e dos Estados Unidos. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Bolsas em NY ganham fôlego e ativos locais rondam estabilidade em dia de baixa liquidez",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/18/bolsas-em-ny-ganham-folego-e-ativos-locais-rondam-estabilidade-em-dia-de-baixa-liquidez.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:02:15-03:00",
-     "ementa": "Os principais índices de ações de Nova York apresentavam firme alta no começo desta tarde, em um pregão de maior volatilidade, por conta do vencimento de trilhões de dólares em contratos de opções nesta sexta-feira. No cenário local, o Ibovespa e o câmbio rondavam a estabilidade, enquanto os juros futuros também oscilavam perto dos ajustes, em dia de baixa liquidez. Por volta das 13h50 (de Brasília), o índice Dow Jones apresentava alta de 1,77%, aos 49.838,66 pontos; o S&P 500 subia 1,60%, aos 7.311,45 pontos; e o Nasdaq avançava 1,53%, aos 24.794,736 pontos. Houve certa volatilidade no…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Programa de liderança para mulheres seleciona 50 executivas no Brasil",
-     "url": "https://valor.globo.com/carreira/empregos-oportunidades/post/2026/12/programa-de-lideranca-para-mulheres-seleciona-50-executivas-no-brasil.ghtml",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T14:00:00-03:00",
-     "ementa": "O Santander está com inscrições abertas para o SW50, programa internacional de liderança voltado a mulheres em cargos de direção e C-level. No Brasil, serão escolhidas 50 participantes para uma formação on-line com a London School of Economics and Political Science (LSE). A seleção também ocorre na Alemanha, Argentina, Chile, Espanha, México, Portugal, Reino Unido e Uruguai. Cada país terá 50 finalistas, o que soma 450 profissionais. Uma banca examinadora vai avaliar a trajetória profissional das candidatas, a motivação e o impacto gerado por elas nos ambientes em que atuam. Podem concorrer…"
     }
    ]
   },
@@ -1864,40 +1688,72 @@
    "url": "https://www.cnnbrasil.com.br/feed/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 4,
+   "total": 8,
    "erro": null,
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "EUA tentam controlar venda de chips à China: como isso já deu errado antes?",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-tentam-controlar-venda-de-chips-a-china-como-isso-ja-deu-errado-antes/",
+     "titulo": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
      "data": "2026-12-19",
-     "publicado_em": "2026-12-19T04:25:57-03:00",
-     "ementa": "Restrições dos EUA à China podem repetir erros do passado e gerar consequências imprevistas no comércio global de tecnologia"
+     "publicado_em": "2026-12-19T16:11:47-03:00",
+     "ementa": "Fazenda propõe ao STF prorrogar período de testes até 1º de março; mudança ainda depende de homologação da Corte, e calendário atual segue válido até decisão"
     },
     {
      "tipo": "noticia",
-     "titulo": "Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cenario-de-estagflacao-em-2027-ganha-forca-com-desaceleracao-das-atividades-e-inflacao-pressionada/",
+     "titulo": "Natal de 2026 deve movimentar R$ 82,9 bilhões no comércio brasileiro, diz pesquisa",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-diz-pesquisa/",
      "data": "2026-12-19",
-     "publicado_em": "2026-12-19T04:00:01-03:00",
-     "ementa": "Juros elevados e desequilíbrio fiscal estão entre fatores que ameaçam o crescimento e dificultam o controle da inflação em 2027"
+     "publicado_em": "2026-12-19T15:18:17-03:00",
+     "ementa": "Estudo da CNDL e do SPC Brasil aponta ticket médio de R$ 172 por consumidor; valor representa queda em relação ao ano anterior"
     },
     {
      "tipo": "noticia",
-     "titulo": "BRB deve publicar balanço positivo na próxima semana, diz Celina",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-deve-publicar-balanco-positivo-na-proxima-semana-diz-celina/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T21:28:40-03:00",
-     "ementa": "Previsão ocorre após homologação de acordo de socorro ao banco, que prevê a transferência de ativos relacionados ao Master e aporte de liquidez"
+     "titulo": "Big techs mudam postura histórica e pedem regulamentação da IA; especialista explica",
+     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/big-techs-mudam-postura-historica-e-pedem-regulamentacao-da-ia-para-conter-ataques-virtuais/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T13:24:33-03:00",
+     "ementa": "Gigantes da tecnologia defendem controle governamental diante da escalada de riscos à cibersegurança"
     },
     {
      "tipo": "noticia",
-     "titulo": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Fazenda",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:27:28-03:00",
-     "ementa": "Banqueiro aceitou convite de Lula em novembro e vai suceder Dario Durigan no comando da equipe econômica a partir de 2027"
+     "titulo": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
+     "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:10:12-03:00",
+     "ementa": "Aplicação das novas regras será obrigatória a partir de 1º de março de 2027; normas buscam evitar a movimentação de recursos oriundos de fraudes"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/choques-pressionam-inflacao-e-tiram-espaco-para-corte-dos-juros-pelo-bc-diz-porto/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:10:03-03:00",
+     "ementa": "Economista-chefe do Citi vê que cenário para 2027 combina inflação persistentemente elevada e desaceleração da atividade econômica"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
+     "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/preocupado-com-a-ia-2o-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:48:10-03:00",
+     "ementa": "Na visão do funcionário, a área não está no caminho certo para resolver questões de segurança ou relativas à interpretabilidade da tecnologia"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como abrir conta MEI no Inter? Veja o passo a passo e conheça os benefícios",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e-conheca-os-beneficios/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T11:00:43-03:00",
+     "ementa": "Microempreendedores podem solicitar a abertura da conta digital pelo aplicativo ou site; processo inclui o envio de dados da empresa, validação de identidade e análise cadastral"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Desconto do 13º e FGTS: como juntar recursos e comprar seu apartamento MRV",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/desconto-do-13o-e-fgts-como-juntar-recursos-e-comprar-seu-apartamento-mrv/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T10:00:28-03:00",
+     "ementa": "Campanha de dezembro da construtora oferece abatimento de até R$ 3 mil no preço do imóvel; saldo do Fundo de Garantia e dinheiro próprio também podem ajudar a reduzir o valor financiado."
     }
    ]
   },
@@ -1906,9 +1762,41 @@
    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "metodo": "rss",
    "http_status": 200,
-   "total": 9,
+   "total": 10,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:05:00-03:00",
+     "ementa": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19). O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ 9,4 bilhões) registrados no mesmo intervalo de 2025. Notícias relacionadas: Operação Verão no Rio: críticas de trabalhadores, elogios de turistas. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Brasileiros viajaram mais em 2025; gasto com…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:42:00-03:00",
+     "ementa": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do Ministério das Comunicações. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso à rede, como comunidades indígenas, quilombolas e ribeirinhas. O Wi-Fi Brasil utiliza tecnologia de internet via satélite para atender a localidades sem cobertura adequada de redes de telecomunicações. A iniciativa prioriza regiões de difícil acesso e comunidades que enfrentam obstáculos históricos para utilizar serviços…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:32:00-03:00",
+     "ementa": "Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros deste sábado (19) até 5 de janeiro de 2027. A estimativa é do Ministério do Turismo, com base em projeções das principais concessionárias aeroportuárias do país. O aumento da circulação de viajantes durante as festas de fim de ano deve impulsionar a economia, especialmente nos setores de hospedagem, gastronomia, transporte e serviços turísticos. A expectativa é de que destinos procurados para férias e reencontros familiares registrem grande movimentação. Aeroportos movimentados Notícias relacionadas: Dívida Pública…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T08:09:00-03:00",
+     "ementa": "O cidadão brasileiro pode consultar informações inéditas sobre diversidade e inclusão nas empresas estatais dos estados e do Distrito Federal. O Tesouro Nacional lançou nesta semana a oitava edição do Raio-X das Empresas dos Estados Brasileiros, com dados referentes a 2025. A nova versão da plataforma apresenta, pela primeira vez, indicadores sobre a composição dos quadros de funcionários por gênero, cor ou raça, presença de pessoas com deficiência e participação em cargos de liderança. Notícias relacionadas: EBC aprova política de diversidade e inclusão . Censo: 54% dos alunos na…"
+    },
     {
      "tipo": "noticia",
      "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
@@ -1956,30 +1844,6 @@
      "data": "2026-12-18",
      "publicado_em": "2026-12-18T11:52:00-03:00",
      "ementa": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99% na comparação com o mesmo período do ano passado. O resultado também é recorde para os 11 primeiros meses do ano. Notícias relacionadas: Arrecadação federal atinge R$ 294 bilhões e bate…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T10:27:00-03:00",
-     "ementa": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na comparação anual, alcançando US$ 35,2 bilhões. As importações avançaram 21,7%, para US$ 28,3 bilhões. Com isso, o superávit comercial chegou a US$ 6,9 bilhões, ante US$ 5 bilhões em novembro de 2025. Notícias relacionadas: Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida. Empresas têm até esta sexta para…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T07:02:00-03:00",
-     "ementa": "Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. Pela legislação, a segunda parcela do décimo terceiro deve ser depositada até 20 de dezembro, com todos os descontos de contribuição previdenciária e de Imposto de Renda. Neste ano, porém, o prazo final cai no domingo. Por isso, o pagamento deve ser antecipado para esta sexta, último dia útil anterior. Notícias…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T18:11:00-03:00",
-     "ementa": "O Conselho Curador do Fundo de Garantia por Tempo de Serviço (FGTS) aprovou nesta quinta-feira (17) o aumento dos limites de financiamento imobiliário do Minha Casa, Minha Vida para as Faixas 1 e 2, de acordo com o porte e a classificação dos municípios. A decisão foi tomada em reunião extraordinária. O conselho também reduziu os juros para a Faixa 3 e para a modalidade Classe Média. Notícias relacionadas: Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE. Escala 5x2: veja o que muda a partir desta quarta-feira. Minha Casa, Minha Vida soma 2,9 milhões de moradias…"
     }
    ]
   },
@@ -1988,80 +1852,64 @@
    "url": "https://exame.com/feed/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 9,
+   "total": 7,
    "erro": null,
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "Eles abriram uma healthtech nos EUA e já miram US$ 30 milhões até 2028",
-     "url": "https://exame.com/negocios/eles-abriram-uma-healthtech-nos-eua-e-ja-miram-us-30-milhoes-ate-2028/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:09:52-03:00",
-     "ementa": "Dois empreendedores de Florianópolis apostam na inteligência artificial para disputar um dos mercados de saúde mais competitivos do mundo"
+     "titulo": "Governo propõe ao STF adiamento da reforma tributária para março de 2027",
+     "url": "https://exame.com/economia/governo-propoe-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:56:35-03:00",
+     "ementa": "Proposta depende de homologação do Supremo e prevê manter PIS e Cofins em vigor durante janeiro e fevereiro"
     },
     {
      "tipo": "noticia",
-     "titulo": "Casas Bahia troca CFO e nomeia Frederico Oldani em meio à recuperação judicial",
-     "url": "https://exame.com/invest/mercados/casas-bahia-troca-cfo-e-nomeia-frederico-oldani-em-meio-a-recuperacao-judicial/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T19:07:08-03:00",
-     "ementa": "Novo executivo substituirá Elcio Mitsuhiro Ito, que deixa os cargos após a mudança aprovada pelo Conselho de Administração em reunião realizada nesta sexta-feira, 18"
+     "titulo": "Shakira no Brasil: governo notifica empresas e cobra garantias aos consumidores",
+     "url": "https://exame.com/brasil/shakira-no-brasil-governo-notifica-empresas-e-cobra-garantias-aos-consumidores/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:09:58-03:00",
+     "ementa": "Notificação ocorre após cancelamento do Réveillon em Balneário Camboriú e questionamentos sobre ingressos e reembolsos"
     },
     {
      "tipo": "noticia",
-     "titulo": "Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027",
-     "url": "https://exame.com/invest/mercados/trabuco-renuncia-a-presidencia-dos-conselhos-do-bradesco-e-da-bradespar-para-assumir-fazenda-em-2027/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T18:59:59-03:00",
-     "ementa": "Alexandre Glüher assume a presidência dos conselhos de administração das duas companhias"
+     "titulo": "Lula critica R$ 68,7 bilhões em emendas e sinaliza embate com o Congresso em 2027",
+     "url": "https://exame.com/brasil/lula-critica-r-687-bilhoes-em-emendas-e-sinaliza-embate-com-o-congresso-em-2027/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T15:06:16-03:00",
+     "ementa": "Presidente afirma que buscará esclarecimentos com a liderança do PT sobre o Orçamento aprovado pelo Legislativo; montante supera os R$ 61 bilhões previstos para 2026"
     },
     {
      "tipo": "noticia",
-     "titulo": "O que motiva gigante sueca a pagar R$ 637 mi por startup de Florianópolis?",
-     "url": "https://exame.com/negocios/o-que-motiva-gigante-sueca-a-pagar-r-637-mi-por-startup-de-florianopolis/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T18:37:35-03:00",
-     "ementa": "Com receita de R$ 36,8 bilhões, a SKF, maior fabricante global de rolamentos, anuncia a compra da Dynamox para ampliar os serviços de manutenção preditiva"
+     "titulo": "Avião de propaganda cai no mar em Copacabana, e piloto consegue nadar até a praia",
+     "url": "https://exame.com/brasil/aviao-de-propaganda-cai-no-mar-em-copacabana-e-piloto-consegue-nadar-ate-a-praia/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T14:48:18-03:00",
+     "ementa": "Acidente ocorreu neste sábado, 19, na Zona Sul do Rio de Janeiro; piloto era o único ocupante da aeronave e foi atendido pelo Corpo de Bombeiros"
     },
     {
      "tipo": "noticia",
-     "titulo": "Lula decide trocar comando do Itamaraty; conheça favorito para ser ministro",
-     "url": "https://exame.com/brasil/lula-decide-trocar-comando-do-itamaraty-conheca-favorito-para-ser-ministro/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T18:09:37-03:00",
-     "ementa": "Embaixador Audo Faleiro goza da confiança do presidente e é um dos principais cotados"
+     "titulo": "Dona da Chevrolet compra antiga fábrica da Ford no Ceará e investe R$ 1,4 bilhão",
+     "url": "https://exame.com/negocios/dona-da-chevrolet-compra-antiga-fabrica-da-ford-no-ceara-e-investe-r-14-bilhao/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T13:23:02-03:00",
+     "ementa": "Montadora americana pretende modernizar e ampliar a capacidade industrial da unidade de Horizonte, atualmente controlada pela Comexport"
     },
     {
      "tipo": "noticia",
-     "titulo": "Acordo entre União e BRB prevê empréstimo de R$ 3 bilhões da Caixa",
-     "url": "https://exame.com/brasil/fux-homologa-acordo-para-salvar-brb-e-manter-banco-sob-controle-do-df/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T17:37:45-03:00",
-     "ementa": "Linha de liquidez terá remuneração de 100% da taxa média do CDI e prazo de dez anos para reembolso"
+     "titulo": "Sorteio da Mega da Virada 2026 mudou: veja por que e até quando apostar",
+     "url": "https://exame.com/invest/minhas-financas/sorteio-da-mega-da-virada-2026-mudou-veja-por-que-e-ate-quando-apostar/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:27:40-03:00",
+     "ementa": "Segundo a Caixa, alteração amplia o período de vendas já que, em 2025, o excesso de apostas gerou instabilidade nos sistemas"
     },
     {
      "tipo": "noticia",
-     "titulo": "Com o agro endividado, ‘Plano Safra’ dos EUA chega a Trump após três anos de impasse",
-     "url": "https://exame.com/agro/com-o-agro-em-crise-plano-safra-dos-eua-chega-a-trump-apos-tres-anos-de-impasse/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T16:30:13-03:00",
-     "ementa": "Aprovado por 88 votos a 9 no Senado, o pacote amplia o crédito rural e libera a venda de gasolina com 15% de etanol o ano inteiro"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Por que a compra de 16 novos caças Gripen pelo Brasil turbina a indústria nacional de defesa",
-     "url": "https://exame.com/brasil/por-que-a-compra-de-16-novos-cacas-gripen-pelo-brasil-turbina-a-industria-nacional-de-defesa/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T16:21:49-03:00",
-     "ementa": "Novo acordo de R$ 12,22 bilhões com a Saab amplia frota para 52 aeronaves até 2036 e consolida a linha de produção de caças em São Paulo"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Reforma Tributária tem início em janeiro mantido pelo STF; veja os próximos passos",
-     "url": "https://exame.com/brasil/reforma-tributaria-tem-inicio-em-janeiro-mantido-pelo-stf-veja-os-proximos-passos/",
-     "data": "2026-12-18",
-     "publicado_em": "2026-12-18T16:02:42-03:00",
-     "ementa": "A Corte rejeitou o pedido de entidades empresariais para adiar a cobrança da CBS, novo tributo que substituirá o PIS e a Cofins"
+     "titulo": "Pacote fiscal deve melhorar resultado primário em R$ 21,6 bi, diz IFI",
+     "url": "https://exame.com/economia/pacote-fiscal-deve-melhorar-resultado-primario-em-r-216-bi-diz-ifi/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T12:11:34-03:00",
+     "ementa": "Governo calcula economia de R$ 30,7 bilhões com cortes de despesas, enquanto órgão do Senado prevê R$ 9,3 bilhões"
     }
    ]
   },
@@ -2075,123 +1923,123 @@
    "itens": [
     {
      "tipo": "noticia",
+     "titulo": "Confederações elogiam governo por proposta para adiar reforma tributária",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/confederacoes-elogiam-governo-por-proposta-para-adiar-reforma-tributaria.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "As confederações CNI, (indústria), CNC (Comércio, Bens e Turismo), CNA (Agricultura e Pecuária) e CNT (Transporte) elogiaram neste sábado (19) a proposta do governo federal de adiar por 60 dias a implementação das novas regras da reforma tributária."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Governo fecha proposta que adia para março nova fase da reforma tributária",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/governo-quer-adiar-para-marco-nova-fase-da-reforma-tributaria.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "O governo federal afirmou que vai propor ao STF (Supremo Tribunal Federal) o adiamento, de 1º de janeiro para 1º de março de 2027, do início da cobrança dos novos tributos sobre o consumo previstos na reforma tributária."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros de hoje até 5 de janeiro de 2027. A estimativa é do Ministério do Turismo, com base em projeções das principais concessionárias aeroportuárias do país."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Parado desde 2025, caso 123milhas enfrenta novas dívidas de R$ 196 milhões",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/parado-desde-2025-caso-123milhas-enfrenta-novas-dividas-de-r-196-milhoes.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "As startups de viagens 123milhas, de Belo Horizonte, e a Hurb, do Rio, tiveram trajetórias semelhantes: cresceram com preços agressivos na pandemia e, a partir de 2022, levaram tombos financeiros que as arrastaram para uma série de ações judiciais."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Shiatsu, 'stock option' e filme do Facebook: o espírito de startup da Hurb",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/shiatsu-stock-option-filme-do-facebook-o-espirito-de-startup-da-hurb.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "O ex-CEO da Hurb, João Ricardo Rangel Mendes, tinha diversos negócios. Um deles era o laboratório de tecnologia Loon Factory, cujo CNPJ está inapto por omissão de declarações à Receita Federal desde julho."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Brasil precisa de ajuste fiscal de 4% do PIB, de acordo com Moody's",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/grau-de-investimento-brasil-moodys.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "m ajuste duradouro nas contas públicas, capaz de conter o crescimento da dívida do governo em relação ao tamanho da economia, é essencial para o Brasil recuperar o grau de investimento - selo concedi..."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "A saga do ex-CEO da Hurb após quebrar e deixar 173 mil processos",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/os-321-dias-de-foragido-do-ex-ceo-da-hurb-que-acumula-173-mil-processos.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Nos 321 dias em que ficou foragido da Justiça, o fundador e ex-CEO da Hurb, João Ricardo Rangel Mendes, 46, viveu diversas vidas."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/fiscalizacao-5x2-deficit-fiscais-governo.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "ministro do Trabalho e Emprego, Luiz Marinho, prometeu esta semana que o governo será rigoroso na fiscalização contra fraudes trabalhistas durante a transição que acaba com a escala 6x1. O déficit d..."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "O Brasil precisa discutir mais do que o show da posse",
+     "url": "https://economia.uol.com.br/colunas/paulo-camargo/2026/12/19/o-brasil-precisa-discutir-mais-do-que-o-show-da-posse.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Outro dia, acompanhei uma conversa sobre a participação de Roger Waters na posse de Lula. Alguém lembrou o show em que ele usou um porco inflável com uma estrela de Davi. A imagem provocou acusações de antissemitismo, que Waters rejeitou. A conversa rendeu."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Mega da Virada: quanto R$ 1 bilhão rende todo mês na poupança e no Tesouro",
+     "url": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/19/mega-da-virada-quanto-r-1-bilhao-rendem-todo-mes-na-poupanca-e-no-tesouro.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "A Caixa sorteia na sexta-feira (1º) a Mega-Sena da Virada, que tem prêmio estimado em R$ 1 bilhão. Por conta da edição especial, não haverá sorteios convencionais da Mega-Sena até lá. O valor da prêmio também pode aumentar até a data do sorteio. Vale dizer ainda que o prêmio não acumula, mesmo se ninguém acertar as seis dezenas."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Viagens de incentivo ganham força nas empresas e viram nicho para aéreas",
+     "url": "https://economia.uol.com.br/colunas/todos-a-bordo/2026/12/19/por-que-empresas-estao-dando-viagem-de-aviao-como-premio-em-vez-de-dinheiro.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Uma equipe de vendas bate as metas estabelecidas pela empresa e, em vez de receber um bônus em dinheiro, embarca em uma viagem organizada especialmente para celebrar os resultados. O destino pode ser um resort no Nordeste, um roteiro internacional exclusivo ou uma experiência que seria custosa de contratar de forma avulsa."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Depois do varejo, crise ameaça empresas de construção e energia",
+     "url": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/19/depois-do-varejo-crise-ameaca-empresas-de-construcao-e-energia.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "O perfil setorial das empresas brasileiras em dificuldades financeiras deve mudar em 2027. Enquanto em 2026 os casos de crise empresarial ganharam destaque sobretudo no varejo, para o próximo ano as maiores preocupações dos especialistas em reestruturação recaem sobre companhias de construção civil, engenharia, infraestrutura e energia."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "'Meu pirão primeiro' do Congresso aumenta risco de estagflação na economia",
+     "url": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/19/meu-pirao-primeiro-do-congresso-dificulta-evitar-estagflacao-na-economia.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Se já não estava nada fácil conduzir a economia para longe de um estado de estagflação em 2027, ficou ainda mais difícil depois das desfigurações na proposta orçamentária do governo para o ano que vem, aprovadas pelo Congresso nesta quinta-feira (17)."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Dívidas de R$ 1 tri devem impulsionar reestruturações de empresas em 2027",
+     "url": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/19/dividas-de-r-1-tri-devem-impulsionar-reestruturacoes-de-empresas-em-2027.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "om cerca de R$ 1 trilhão em dívidas problemáticas, empresas brasileiras devem intensificar a venda de ativos, a renegociação com credores e a busca por novos sócios em 2027. Depois de um 2026 marcado..."
+    },
+    {
+     "tipo": "noticia",
      "titulo": "Edital oferece R$ 50 milhões para tecnologia de catadores",
      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/edital-oferece-r-50-milhoes-para-tecnologia-de-catadores.ghtm",
      "data": null,
      "publicado_em": null,
      "ementa": "O Ministério da Ciência, Tecnologia e Inovação informou que lançou, com a Finep (Financiadora de Estudos e Projetos), um edital de R$ 50 milhões para projetos de tecnologia desenvolvidos por empresas com cooperativas de catadores."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Motiva fecha acordo para estender concessão da ViaRio por 15 anos",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/motiva-fecha-acordo-para-estender-concessao-da-viario-por-15-anos.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "A Motiva informou que sua controlada ViaRio celebrou com o Município do Rio de Janeiro o Termo Aditivo Modificativo nº 08/2026 ao contrato de concessão nº 038/2012. Segundo a companhia, o instrumento formaliza a solução de controvérsias administrativas e judiciais e prevê reequilíbrio econômico-financeiro em favor da concessionária."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "BB Seguridade aprova destinação de 100% do lucro de 2026 para dividendos",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/bb-seguridade-aprova-destinacao-de-100-do-lucro-de-2026-para-dividendos.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "Segundo fato relevante divulgado pela BB Seguridade Participações, o Conselho de Administração aprovou a destinação de 100% do lucro líquido do exercício de 2026 ao pagamento de dividendos, após os ajustes previstos no comunicado."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "B3 aprova pagamento de R$ 925 milhões em juros sobre capital próprio",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/b3-aprova-pagamento-de-r-925-milhoes-em-juros-sobre-capital-proprio.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O conselho de administração da B3 aprovou, em reunião extraordinária realizada em 18 de dezembro de 2026, o pagamento de R$ 925 milhões em juros sobre capital próprio aos acionistas, de acordo com a ata divulgada pela companhia."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Bradesco aprova JCP complementar de R$ 3,9 bilhões",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/bradesco-aprova-jcp-complementar-de-r-39-bilhoes.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O Banco Bradesco aprovou o pagamento de juros sobre o capital próprio (JCP) complementares no valor total de R$ 3,9 bilhões, segundo fato relevante divulgado ao mercado."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Casas Bahia aprova troca de CFO e mudanças no conselho",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/casas-bahia-aprova-troca-de-cfo-e-mudancas-no-conselho.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O Grupo Casas Bahia informou, em fato relevante, que o conselho de administração aprovou mudanças na composição da diretoria estatutária, do conselho de administração e do Comitê de Auditoria, Riscos e Compliance. A companhia, listada na B3 sob o código BHIA3 e em recuperação judicial, também comunicou a transição de cargos na área financeira e de relações com investidores."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Resolução do BC limita uso de recursos recebidos à noite e aos finais de semana contra fraudes",
-     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-contra-fraudes.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O Banco Central aprovou nesta sexta-feira, 18, uma resolução que aperfeiçoa as regras de prevenção de fraudes na prestação de serviços de pagamento. O objetivo é ampliar a segurança das transações e a proteção dos usuários."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Escolheu o Simples 'híbrido' e quer trocar? Prazo termina no domingo",
-     "url": "https://economia.uol.com.br/empreendedorismo/noticias/redacao/2026/12/18/escolheu-o-simples-hibrido-e-quer-trocar-prazo-esta-acabando.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O prazo para trocar o enquadramento no Simples Nacional termina neste domingo, 20 de dezembro. O empreendedor enquadrado no Simples Nacional que optou pelo modelo híbrido, mas se arrependeu, tem até essa data para voltar atrás."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Empréstimo de R$ 3 bilhões da Caixa pro BRB foi exigência do PP",
-     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/18/emprestimo-de-r-3-bilhoes-da-caixa-pro-brb-foi-exigencia-do-pp.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O acordo firmado entre a União e o governo do Distrito Federal para salvar o Banco de Brasília (BRB) prevê que a Caixa Econômica Federal vai conceder um empréstimo de R$ 3 bilhões ao banco distrital. Segundo apurou a coluna, essa foi uma exigência do partido Progressistas (PP) para apoiar o governo Lula 4 em pautas no Congresso Nacional."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Pix vai ser taxado em 2027? O que diz a Receita sobre boatos nas redes",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/pix-vai-ser-taxado-em-2027-entenda-como-vai-funcionar-sistema-de-pagamento.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O Pix não será taxado em 2027. A Receita Federal desmentiu os boatos que circulam nas redes sociais e esclareceu que a implementação do split payment, prevista na Reforma Tributária, não criará impostos sobre transferências feitas pelo sistema de pagamentos."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/trabuco-deixa-presidencia-do-conselho-do-bradesco-para-assumir-fazenda.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "Luiz Carlos Trabuco Cappi, 75, renunciou nesta sexta-feira (18) à presidência do conselho de administração do Bradesco, encerrando uma trajetória de 57 anos no banco. O executivo vai assumir o Ministério da Fazenda em janeiro de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT)."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "B100 reverte prejuízo e lucra R$ 958 mil no terceiro trimestre",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/b100-reverte-prejuizo-e-lucra-r-958-mil-no-terceiro-trimestre.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "DESTAQUES DO TERCEIRO TRIMESTRE (2026)Lucro líquido: R$ 958 mil (reverteu prejuízo de R$ 431,5 milhões)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "EUA incluem empresa sediada em SP em lista de restrições à exportação de tecnologia",
-     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/eua-incluem-empresa-sediada-em-sao-paulo-em-lista-de-restricoes-a-exportacao-de-tecnologia.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "Departamento de Comércio dos Estados Unidos incluiu a Novagate Cloud Brazil Ltda., sediada em São Paulo e afiliada a uma empresa de Singapura, em sua lista de grupos sujeitos a restrições de exporta..."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Acordo para salvar BRB cria estatal no DF e prevê R$ 3 bi da Caixa",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/acordo-brb-homologado-stf.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O ministro do STF (Supremo Tribunal Federal) Luiz Fux homologou nesta sexta-feira (18) um acordo que criará uma empresa pública não financeira no Distrito Federal para assumir o estoque de depósitos judiciais e precatórios do Banco de Brasília S.A. (BRB), em uma tentativa de reestruturar as obrigações da instituição financeira."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Dólar cai 1,59% na semana e fecha cotado a R$ 5,66; Bolsa oscila",
-     "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/18/fechamento-bolsa-dolar-ibovespa-18-dezembro-2026.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O dólar comercial fechou em queda de 0,33%, a R$ 5,6593, nesta sexta-feira (18), na contramão da valorização da moeda americana no exterior. Na semana, a moeda acumulou uma desvalorização de 1,59%."
     }
    ]
   },
@@ -2200,16 +2048,32 @@
    "url": "https://www.poder360.com.br/feed/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 1,
+   "total": 3,
    "erro": null,
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
-     "url": "https://www.poder360.com.br/poder-justica/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets/",
+     "titulo": "Receita Federal recupera R$ 30 bilhões em negociações tributárias",
+     "url": "https://www.poder360.com.br/poder-economia/receita-federal-recupera-r-30-bilhoes-em-negociacoes-tributarias/",
      "data": "2026-12-19",
-     "publicado_em": "2026-12-19T04:45:23-03:00",
-     "ementa": "Ação pede restituição de R$ 3,14 milhões como indenização"
+     "publicado_em": "2026-12-19T16:46:45-03:00",
+     "ementa": "Acordos de créditos fiscais com empresas como Americanas e Raízen ampliam recuperação tributária"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Confederações elogiam governo por propor adiar reforma tributária",
+     "url": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:29:13-03:00",
+     "ementa": "Para CNI, CNC, CNA e CNT, proposta é \"gesto responsável e de atenção às reivindicações do setor produtivo\""
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Aeroportos devem receber 8,5 milhões de passageiros até 5 de janeiro",
+     "url": "https://www.poder360.com.br/poder-infra/aeroportos-devem-receber-85-milhoes-de-passageiros-ate-5-de-janeiro/",
+     "data": "2026-12-19",
+     "publicado_em": "2026-12-19T16:09:59-03:00",
+     "ementa": "Guarulhos e Brasília concentram as maiores projeções de embarques e desembarques durante as festas de fim de ano"
     }
    ]
   },
@@ -2348,18 +2212,9 @@
    "url": "https://www.camara.leg.br/noticias/rss/dinamico/ECONOMIA",
    "metodo": "rss",
    "http_status": 200,
-   "total": 1,
+   "total": 0,
    "erro": null,
-   "itens": [
-    {
-     "tipo": "noticia",
-     "titulo": "Congresso aprova os projetos da LDO e do Orçamento de 2027",
-     "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
-     "data": "2026-12-17",
-     "publicado_em": "2026-12-17T23:18:00-03:00",
-     "ementa": "Textos seguirão para sanção presidencial"
-    }
-   ]
+   "itens": []
   }
  ]
 }
