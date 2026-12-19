@@ -6291,6 +6291,16 @@
   "status": "lido",
   "tentativas": 1
  },
+ "b907a4c1bda84e57": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 1398,
+  "lido_em": "2026-12-19T20:01:36Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "b94777938ab6dd04": {
   "anexos": [],
   "anexos_falhos": [],
@@ -8350,8 +8360,8 @@
  "faffd98c3e556daa": {
   "erro": "ErroLeitura: sem conteudo legivel",
   "status": "falhou",
-  "tentado_em": "2026-12-19T08:01:40Z",
-  "tentativas": 2
+  "tentado_em": "2026-12-19T20:01:38Z",
+  "tentativas": 3
  },
  "fb20f6e3cb066001": {
   "chars": 10434,
