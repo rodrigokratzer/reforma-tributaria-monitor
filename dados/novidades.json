@@ -1,28 +1,7 @@
 {
- "data": "2026-12-18",
- "quantidade": 2,
- "itens": [
-  {
-   "primeira_vez": "2026-12-18",
-   "fonte": "CGIBS - Atos Tecnicos Conj.",
-   "titulo": "Ato Tecnico Conjunto ATC 16 assinado CGIBS e RFB (2) (.zip 807,74 KBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18123402-ato-tecnico-conjunto-atc-16-assinado-cgibs-e-rfb-2.zip",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-18T20:01:48Z"
-  },
-  {
-   "primeira_vez": "2026-12-18",
-   "fonte": "CGIBS - Atos Tecnicos Conj.",
-   "titulo": "Acesse a NT 2025 002 v1 61 RTC NF e IBS CBS IS ATC 16 CGIBS e RFB (1) (.pdf 2,01 MBytes)",
-   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf",
-   "data": null,
-   "pasta_arquivo": "2026-12",
-   "alerta": null,
-   "visto_em": "2026-12-18T20:01:48Z"
-  }
- ],
+ "data": "2026-12-19",
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
@@ -32,7 +11,6 @@
  ],
  "fontes_sem_itens": [],
  "fontes_via_http": [
-  "RFB - Reforma do Consumo",
   "Portal DF-e SVRS - Noticias"
  ],
  "fontes_puladas": []
