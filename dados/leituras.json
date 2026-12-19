@@ -2880,6 +2880,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "50ddb9f5cfed8c29": {
+  "chars": 16656,
+  "lido_em": "2026-12-19T08:01:39Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "51d7cd79a19056c1": {
   "chars": 20992,
   "lido_em": "2026-10-05T12:33:59Z",
@@ -5919,6 +5926,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "ab021c24611b3876": {
+  "chars": 7124,
+  "lido_em": "2026-12-19T08:01:39Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "ac360ee50b2812a9": {
   "anexos": [],
   "anexos_falhos": [],
@@ -8336,8 +8350,8 @@
  "faffd98c3e556daa": {
   "erro": "ErroLeitura: sem conteudo legivel",
   "status": "falhou",
-  "tentado_em": "2026-12-18T20:02:01Z",
-  "tentativas": 1
+  "tentado_em": "2026-12-19T08:01:40Z",
+  "tentativas": 2
  },
  "fb20f6e3cb066001": {
   "chars": 10434,
