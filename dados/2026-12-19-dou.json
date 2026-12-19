@@ -1,0 +1,260 @@
+{
+ "data": "2026-12-19",
+ "fontes": [
+  {
+   "fonte": "DOU (INLABS)",
+   "url": "https://inlabs.in.gov.br/",
+   "metodo": "inlabs",
+   "http_status": null,
+   "erro": null,
+   "total": 20,
+   "itens": [
+    {
+     "titulo": "PORTARIA Nº 1, DE 18 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=213",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Banco do Brasil S.A.",
+     "ementa": "Altera a Portaria nº 1 de 03 de julho de 2026",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 304, de 16 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 305, de 16 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 306, de 17 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA COGER/SUSEP nº 39, de 15 de dezembro de 2026 (*)",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Corregedoria",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGCCR/SUSEP nº 86, de 17 de DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=213",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de C",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 307, de 17 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 308, de 17 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 309, de 17 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 310, de 17 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA CGAUT/SUSEP nº 311, de 17 De DEZEMBRO de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de A",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA SUSEP nº 8.628, de 17 de dezembro de 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Superintendência de Seguros Privados",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "ATO DECLARATÓRIO INTERPRETATIVO RFB Nº 9, DE 10 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=207",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+     "ementa": "Dispõe sobre a manutenção da eficácia de atos declaratórios executivos de habilitação e coabilitação e das autorizações para aquisição de veículos nas hipóteses que especifica, para fins de fruição dos benefícios fiscais e regimes especiais de tributação disciplinados pela legislação da Contribuição",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA MCOM Nº 25.587, DE 16 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=17",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério das Comunicações/Gabinete do Ministro",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "ATO COTEPE/ICMS Nº 137, DE 17 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=206",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+     "ementa": "Altera o Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, que divulga relação de contribuintes credenciados pelas Unidades Federadas para usufruir dos benefícios fiscais previstos no Convênio ICMS 03/18.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CMN Nº 5.360, DE 17 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=205",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Conselho Monetário Nacional",
+     "ementa": "Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédit",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "ATO COTEPE/ICMS Nº 138, DE 17 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=206",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1",
+     "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+     "ementa": "Altera o Ato COTEPE/ICMS n° 36, de 30 de junho de 2021, que divulga relação de contribuintes credenciados e anuídos pelas Unidades Federadas para usufruir do Regime Especial previsto no Convênio ICMS nº 49/24.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "Direito Tributário: 1. Competência tributária. 2. Limitações constitucionais ao poder de tributar. 2.1. Imunidades. 2.2....",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=150",
+     "data": "2026-12-18",
+     "fonte": "DOU DO3",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Gestão Corporativa",
+     "ementa": "",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "LEI COMPLEMENTAR Nº 242, DE 18 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=601&pagina=1",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1E",
+     "orgao": "Atos do Poder Legislativo",
+     "ementa": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao trans",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "Portaria PGFN/MF Nº 3.759, de 18 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=612&pagina=5",
+     "data": "2026-12-18",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional",
+     "ementa": "Dispõe sobre a suspensão dos prazos para manifestação administrativa concedidos aos sujeitos passivos e terceiros interessados no período compreendido entre 20 de dezembro e 20 de janeiro no âmbito da administração da dívida ativa da União e do Fundo de Garantia do Tempo de Serviço (FGTS).",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    }
+   ],
+   "diagnostico": {
+    "lidas": 3923,
+    "forte": 3,
+    "revisar": 17
+   }
+  }
+ ]
+}
