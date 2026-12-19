@@ -1,6 +1,27 @@
 [
  {
   "secao": "pendencias",
+  "tipo": "incluido",
+  "descricao": "Nova pendência: acordo no STF para adiar CBS, IBS e IS para 01/03/2027 (proposta de Fazenda, AGU e CGIBS); 01/01 vale até a homologação",
+  "fonte": "https://www.cgibs.gov.br/mni",
+  "em": "2026-12-19-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "19/12: Fazenda, AGU e CGIBS anunciam proposta de acordo ao STF para adiar o início da reforma para 01/03/2027",
+  "fonte": "https://www.cgibs.gov.br/mni",
+  "em": "2026-12-19-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Card de 01/01 (CBS e Simples na reforma) passa a citar a proposta de adiamento para 01/03, ainda pendente no STF; data mantida",
+  "fonte": "https://www.cgibs.gov.br/mni",
+  "em": "2026-12-19-noturna"
+ },
+ {
+  "secao": "pendencias",
   "tipo": "alterado",
   "descricao": "Aviação regional: a LC 242 troca a redução de 40% por rota pela redução por empresa aérea (lista em ato conjunto CGIBS/RFB), a partir de 01/01/2027",
   "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=601&pagina=1",

@@ -1,12 +1,13 @@
 {
  "data": "2026-12-19",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 1,
- "gerado_em": "2026-12-19T08:04:23Z",
- "resumo_curto": "2 publicações, 1 exige ação: LC 242 muda IBS/CBS de passagem aérea e reciclagem em 2027",
+ "acoes": 0,
+ "gerado_em": "2026-12-19T20:30:00Z",
+ "resumo_curto": "1 publicação, nenhuma exige ação: governo e estados propõem ao STF adiar a reforma para 01/03; 01/01 segue valendo até homologação",
  "painel_atualizado": [
-  "Aviação regional: a LC 242 troca a redução de 40% por rota pela redução por empresa aérea (lista em ato conjunto CGIBS/RFB), a partir de 01/01/2027",
-  "LC 242 (DOU 18/12): passagem aérea com alíquota do dia da emissão e crédito presumido de CBS de 9,5% na compra de recicláveis de catadores, a partir de 01/01/2027"
+  "Nova pendência: acordo no STF para adiar CBS, IBS e IS para 01/03/2027 (proposta de Fazenda, AGU e CGIBS); 01/01 vale até a homologação",
+  "19/12: Fazenda, AGU e CGIBS anunciam proposta de acordo ao STF para adiar o início da reforma para 01/03/2027",
+  "Card de 01/01 (CBS e Simples na reforma) passa a citar a proposta de adiamento para 01/03, ainda pendente no STF; data mantida"
  ]
 }
