@@ -8359,9 +8359,9 @@
  },
  "faffd98c3e556daa": {
   "erro": "ErroLeitura: sem conteudo legivel",
-  "status": "falhou",
-  "tentado_em": "2026-12-19T20:01:38Z",
-  "tentativas": 3
+  "status": "desistiu",
+  "tentado_em": "2026-12-20T08:01:25Z",
+  "tentativas": 4
  },
  "fb20f6e3cb066001": {
   "chars": 10434,
