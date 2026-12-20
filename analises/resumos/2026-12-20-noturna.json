@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-20",
+ "turno": "noturna",
+ "manchete": "O pedido para adiar a reforma tributária para 1º de março já está no STF, mas, sem decisão, a cobrança continua marcada para 1º de janeiro",
+ "em_30_segundos": [
+  "O acordo para adiar em dois meses a cobrança dos novos impostos foi protocolado no STF no sábado; ainda não há data para a decisão.",
+  "Até o Supremo homologar, vale 1º de janeiro: a empresa precisa continuar se preparando.",
+  "Últimas horas: hoje termina o prazo para o Simples cancelar a escolha de como pagar IBS e CBS em 2027.",
+  "LCI, LCA e outros títulos comprados a partir de 1º de janeiro passam a pagar Imposto de Renda.",
+  "Na Justiça, plataformas de cripto perdem a maioria dos processos por invasão de conta do cliente."
+ ],
+ "noticias": [
+  {
+   "chave": "cf8390730eb623a1",
+   "tema": "reforma",
+   "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/",
+   "publicado_em": "2026-12-20T14:28:33-03:00",
+   "linha": "O pedido para empurrar de 1º de janeiro para 1º de março o início da cobrança de CBS, IBS e Imposto Seletivo já foi entregue ao STF e pode ser decidido antes do fim do ano.",
+   "trecho": "O acordo negociado pelo Ministério da Fazenda, pela Advocacia-Geral da União (AGU) e pelo Comitê Gestor do IBS com entidades do setor produtivo para adiar em dois meses o início da cobrança dos novos tributos da reforma tributária foi protocolado neste sábado, 19, no Supremo Tribunal Federal (STF), segundo apurou o Estadão.",
+   "por_que_importa": "Protocolar não é aprovar: enquanto o STF não homologar, a reforma começa em 1º de janeiro, e nota fiscal e sistema precisam estar prontos para essa data. Se o acordo passar, janeiro e fevereiro seguem com PIS, Cofins e IPI, como hoje.",
+   "ideia_post": "\"Já posso relaxar porque a reforma foi adiada?\" Não: o pedido chegou ao STF, mas ainda não foi aprovado. O que o seu negócio precisa ter pronto até 1º de janeiro, aconteça o que acontecer.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8982758ad5b54ad6",
+   "tema": "empreendedor",
+   "titulo": "Simples Nacional: prazo para cancelar IBS e CBS termina hoje (20)",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/20/simples-nacional-cancelamento-ibs-e-cbs-hoje.ghtm",
+   "publicado_em": "2026-12-20",
+   "linha": "Quem está no Simples tem até o fim deste domingo para cancelar a escolha de como vai pagar IBS e CBS em 2027.",
+   "trecho": "Termina neste domingo (20) o prazo para micro e pequenas empresas optantes pelo Simples Nacional cancelarem a escolha sobre o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS).",
+   "por_que_importa": "É a última chance para micro e pequenas empresas do Simples desfazerem a escolha feita para 2027, e o cancelamento não pode ser desfeito depois.",
+   "ideia_post": "Lembrete de domingo à noite: se você está no Simples e ficou em dúvida sobre a escolha do IBS/CBS, hoje é o último dia para mudar. Fale com o contador antes de meia-noite.",
+   "origem": "rss"
+  },
+  {
+   "chave": "eea09e40d0f0cd4d",
+   "tema": "pessoas",
+   "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+   "publicado_em": "2026-12-20T05:00:00-03:00",
+   "linha": "Títulos de renda fixa que hoje não pagam Imposto de Renda, como LCI e LCA, passam a ser tributados quando comprados a partir de 2027.",
+   "trecho": "A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), terá de pagar Imposto de Renda (IR) sobre os ganhos dessas aplicações, que até então eram livres dessa cobrança.",
+   "por_que_importa": "Vale para quem aplicar em novos títulos a partir de 1º de janeiro, pela Lei nº 15.588; o g1 informa imposto de 5% em 2027.",
+   "ideia_post": "Sua LCI vai começar a pagar imposto? Depende de quando você compra. O que muda em 1º de janeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e2d7ab46731b6a7b",
+   "tema": "pessoas",
+   "titulo": "Empresas cripto perdem sete em cada dez processos por invasão de contas, aponta estudo",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/coluna-da-broad/empresas-cripto-perdem-sete-em-cada-dez-processos-por-invasao-de-contas-aponta-estudo/",
+   "publicado_em": "2026-12-20T04:58:00-03:00",
+   "linha": "Quando a conta do cliente é invadida, a Justiça tem mandado a plataforma de cripto pagar; quando a própria vítima faz a transferência no golpe, a empresa costuma ganhar.",
+   "trecho": "Nos casos em que houve acesso indevido às contas, incluindo invasões por terceiros e operações realizadas após o furto de celulares, 71% dos acórdãos do Superior Tribunal de Justiça (STJ) analisados foram desfavoráveis às companhias.",
+   "por_que_importa": "Quem teve a conta invadida ou o celular roubado tem chance real de reaver o dinheiro na Justiça. Já quem transferiu por conta própria, enganado pelo golpista, tende a perder: o estudo aponta 66,7% de decisões favoráveis às empresas nesses casos.",
+   "ideia_post": "Invadiram sua conta ou você caiu no golpe? Para a Justiça, faz toda a diferença. Explique a diferença em 30 segundos.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cbfec3d9801b7ffc",
+   "tema": "pessoas",
+   "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+   "publicado_em": "2026-12-20T14:16:00-03:00",
+   "linha": "Três em cada quatro pessoas que vão dar presente ainda não fecharam a lista, e a semana do Natal deve concentrar as vendas do varejo.",
+   "trecho": "Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras, outros 40,9% nem começaram a pesquisar e 35,7% precisam complementar os itens já adquiridos.",
+   "por_que_importa": "Para o pequeno lojista, esta é a semana de maior movimento do Natal. Para quem compra, a pressa da última hora é quando aparecem os golpes de site e anúncio falso.",
+   "ideia_post": "Para o lojista: três ações para vender mais na última semana do Natal. Para quem compra: como conferir se a loja online é de verdade antes de pagar.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 92
+}
