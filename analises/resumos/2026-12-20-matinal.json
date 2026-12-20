@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-20",
+ "turno": "matinal",
+ "manchete": "Hoje é o último dia para o pequeno negócio do Simples desistir da forma que escolheu para pagar os novos impostos em 2027",
+ "em_30_segundos": [
+  "Domingo, 20/12, é o último dia para empresas do Simples cancelarem a escolha de como pagar IBS e CBS em 2027; o cancelamento não tem volta.",
+  "O adiamento da reforma para 1º de março ainda depende do STF; até lá, vale 1º de janeiro.",
+  "Tributarista vê dúvida constitucional em manter PIS e Cofins em janeiro e fevereiro só por acordo.",
+  "Compras no Remessa Conforme subiram 64% em novembro após o fim da taxa das blusinhas.",
+  "A Mega da Virada será sorteada em 1º de janeiro, mas as apostas fecham às 22h de 31/12."
+ ],
+ "noticias": [
+  {
+   "chave": "7103ad1747a5c6e8",
+   "tema": "empreendedor",
+   "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+   "publicado_em": "2026-12-20T00:00:01-03:00",
+   "linha": "Hoje (20/12) termina o prazo para empresas do Simples cancelarem a escolha entre pagar IBS e CBS na guia do Simples ou no regime regular.",
+   "trecho": "Segundo as regras divulgadas pelo Comitê Gestor do Simples Nacional (CGSN), o cancelamento é definitivo e não poderá ser desfeito. As decisões passarão a valer em 1º de janeiro de 2027.",
+   "por_que_importa": "Vale para micro e pequenas empresas do Simples; o MEI fica de fora e segue no valor fixo do Simei. Quem vende para outras empresas pode ganhar clientes no regime regular, porque gera mais crédito, mas terá mais trabalho e custo de contabilidade.",
+   "ideia_post": "Último dia: você vende para empresa ou para consumidor final? Essa resposta decide se vale a pena ficar ou sair do regime regular do IBS/CBS. Ligue para o contador hoje.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1cd48fc55d369ee5",
+   "tema": "reforma",
+   "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
+   "publicado_em": "2026-12-19T18:12:22-03:00",
+   "linha": "O acordo para adiar a reforma para 1º de março ainda precisa do aval do STF, e há quem questione se ele pode manter PIS e Cofins por mais dois meses.",
+   "trecho": "Pelo acordo, caso seja homologado pelo Supremo Tribunal Federal (STF), janeiro e fevereiro de 2027 serão utilizados como meses adicionais de testes. Nesse período, PIS, Cofins, IPI e IOF-Seguros continuarão em vigor.",
+   "por_que_importa": "Nada mudou ainda: enquanto o STF não homologar, a reforma começa em 1º de janeiro e a empresa deve seguir se preparando. Se passar, janeiro e fevereiro seguem com os impostos de hoje e a CBS, o IBS e o Imposto Seletivo começam em 1º de março. A tributarista Cristina Câmara avalia que estender PIS e Cofins exigiria mudança constitucional.",
+   "ideia_post": "A reforma foi adiada ou não? Resposta curta: ainda não. Explique em 30 segundos o que depende do STF e por que ninguém deve parar de se preparar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "caeec43ebe547c12",
+   "tema": "pessoas",
+   "titulo": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml",
+   "publicado_em": "2026-12-20T04:00:00-03:00",
+   "linha": "Sem a taxa de 20% sobre compras internacionais de até US$ 50, os brasileiros gastaram muito mais em plataformas estrangeiras.",
+   "trecho": "Segundo dados do governo, o valor dos pedidos feitos pelo programa Remessa Conforme chegou a US$ 523 milhões em novembro, alta de 64% em relação ao mesmo mês de 2025.",
+   "por_que_importa": "Para o consumidor, compras baratas do exterior ficaram mais em conta. Para o pequeno lojista de roupa e acessórios, a concorrência com Shein e Shopee aumentou. Analistas ouvidos pela matéria avaliam que a isenção pode ser revista no próximo mandato.",
+   "ideia_post": "Seu cliente está comprando da Shein em vez de comprar de você? O que o pequeno varejo pode fazer quando o importado fica mais barato.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7d4f3a860a74e285",
+   "tema": "pessoas",
+   "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+   "publicado_em": "2026-12-20T00:00:01-03:00",
+   "linha": "Com vazamentos recentes em empresas como Gol, iFood, Estapar e Caixa Vida e Previdência, a ANPD orienta como reduzir o risco de golpe.",
+   "trecho": "A lista também inclui a Caixa Vida e Previdência, que informou, em novembro, que os CPFs de 7,6 milhões de clientes ativos haviam sido copiados por hackers.",
+   "por_que_importa": "Dado vazado vira matéria-prima de golpe. A ANPD recomenda trocar senhas, ativar a verificação em duas etapas, monitorar as contas e nunca passar senha ou código por ligação ou mensagem inesperada.",
+   "ideia_post": "Seu CPF pode estar entre os vazados. Cinco passos que levam 10 minutos e te protegem do golpe de fim de ano.",
+   "origem": "rss"
+  },
+  {
+   "chave": "772e331935dd04ae",
+   "tema": "empreendedor",
+   "titulo": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
+   "publicado_em": "2026-12-20T00:00:00-03:00",
+   "linha": "Segundo a FGV Agro, a nova escala 5x2 pode encarecer em 6,2% a folha de pagamento do agronegócio.",
+   "trecho": "Por outro lado, a transição para o modelo pode elevar em 6,2% o custo da folha de pagamento do setor.",
+   "por_que_importa": "A escala começou a ser implementada em 16 de dezembro. Pequeno produtor que não pode parar a produção (como quem tira leite todo dia) terá de contratar mais gente, dar mais folgas ou pagar hora extra, e parte disso pode chegar ao preço final.",
+   "ideia_post": "A 5x2 chegou: contratar mais alguém ou pagar hora extra? Como o pequeno empregador faz a conta antes de decidir.",
+   "origem": "rss"
+  },
+  {
+   "chave": "da3931ecfb4f59e2",
+   "tema": "pessoas",
+   "titulo": "Mega da Virada 2026 será sorteada em 1º de janeiro de 2027; entenda",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-sera-sorteada-em-1o-de-janeiro-de-2027-entenda/",
+   "publicado_em": "2026-12-19T17:03:49-03:00",
+   "linha": "O sorteio da Mega da Virada, com prêmio estimado em R$ 1 bilhão, passou para as 11h de 1º de janeiro; as apostas continuam até as 22h de 31/12.",
+   "trecho": "Apesar da mudança na data do sorteio, o prazo para participar permanece até as 22h de 31 de dezembro.",
+   "por_que_importa": "A aposta simples custa R$ 6. Quem deixa para a última hora deve saber que o prazo de aposta não mudou; só bolões comprados pelo portal da Caixa vão até as 9h de 1º de janeiro.",
+   "ideia_post": "Mega da Virada mudou de dia: o que muda para quem aposta (e o que não muda).",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 63
+}
