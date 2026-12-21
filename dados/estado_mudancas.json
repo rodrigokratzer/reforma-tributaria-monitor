@@ -1,6 +1,48 @@
 [
  {
   "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Início da cobrança da CBS e das novas alíquotas do IBS adiado de 01/01 para 01/03/2027 (decisão do ministro Toffoli, STF, 21/12; referendo do plenário até 22/12)",
+  "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+  "em": "2026-12-21-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Imposto Seletivo: início da cobrança passa de 02/02 para 01/03/2027 pelo acordo homologado no STF em 21/12",
+  "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+  "em": "2026-12-21-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "removido",
+  "descricao": "Sai dos cards o recolhimento da CBS de janeiro em 26/02/2027: com o adiamento homologado no STF não há CBS em janeiro; os novos vencimentos dependem de ato da Receita e do CGIBS",
+  "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+  "em": "2026-12-21-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "3ª onda de documentos fiscais em 01/01/2027: data mantida, com aviso de que o adiamento do STF não tratou dos documentos fiscais",
+  "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+  "em": "2026-12-21-noturna"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Adiamento da reforma: acordo homologado por decisão individual no STF em 21/12; faltam o referendo do plenário (até 22/12) e os atos da Receita e do CGIBS com os novos prazos",
+  "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+  "em": "2026-12-21-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "21/12/2026: STF homologa, por decisão do ministro Toffoli, o adiamento do início da reforma para 01/03/2027",
+  "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+  "em": "2026-12-21-noturna"
+ },
+ {
+  "secao": "prazos_destaque",
   "tipo": "removido",
   "descricao": "Sai dos cards o prazo de 20/12 (cancelar opção do Simples/regime regular e conferir receitas anteriores de dez/2025 a nov/2026), já vencido; o marco segue na linha do tempo",
   "fonte": "",

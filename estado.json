@@ -12,13 +12,13 @@
    "rotulo": "3ª onda adiada: NFS-e de locações, condomínios, bens imateriais e demais serviços, NFGas e NFAg",
    "data": "2027-01-01",
    "status": "warning",
-   "nota": "Adiada de 01/12/2026 pelo Ato Conjunto nº 7. Plataformas digitais, BP-e aéreo/semiurbano, NF-e ABI e a maior parte dos documentos do Simples ficam para 01/03/2027"
+   "nota": "Adiada de 01/12/2026 pelo Ato Conjunto nº 7. Plataformas digitais, BP-e aéreo/semiurbano, NF-e ABI e a maior parte dos documentos do Simples ficam para 01/03/2027. A cobertura da decisão do STF de 21/12 não trata dos documentos fiscais: sem ato em contrário, a data segue valendo"
   },
   {
-   "rotulo": "CBS substitui PIS/Cofins e o Simples Nacional entra na reforma",
-   "data": "2027-01-01",
+   "rotulo": "Início da cobrança da CBS (no lugar de PIS/Cofins) e das novas alíquotas do IBS — adiado de 01/01 pelo STF",
+   "data": "2027-03-01",
    "status": "critical",
-   "nota": "Alíquota de referência da CBS de 2027 fixada em 10,5% (Resolução do Senado nº 61). IBS segue em alíquota de teste. Fazenda, AGU e CGIBS vão propor ao STF adiar o início pleno para 01/03/2027 (nota de 19/12); até a homologação, 01/01 continua valendo"
+   "nota": "Decisão do ministro Dias Toffoli de 21/12/2026 homologou o acordo, com efeito imediato; referendo do plenário até 22/12, 18h. Em janeiro e fevereiro valem as regras de 31/12/2026 (PIS/Cofins, IPI, IOF-Seguros). Adiamento único e improrrogável. Fonte: imprensa; faltam os atos da Receita e do CGIBS, inclusive sobre o Simples. Alíquota de referência da CBS: 10,5%"
   },
   {
    "rotulo": "Simples 2027: informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
@@ -27,22 +27,16 @@
    "nota": "Para quem entra no Simples em 01/01/2027 e não esteve no regime o ano todo em 2026 (inclui desenquadrados do Simei). Sem manifestação, valem os valores pré-preenchidos (RFB, 16/12)"
   },
   {
-   "rotulo": "Imposto Seletivo: alíquotas da Lei 15.588 (antes MP 1.399) começam a produzir efeitos",
-   "data": "2027-02-02",
+   "rotulo": "Imposto Seletivo: início da cobrança — adiado pelo STF",
+   "data": "2027-03-01",
    "status": "serious",
-   "nota": "Lei nº 15.588 (DOU 16/12/2026), Capítulo IV, converteu o regime da MP 1.399. Bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com alíquota zero até 31/12/2027"
-  },
-  {
-   "rotulo": "CBS de janeiro/2027: primeiro recolhimento, pelo saldo estimado",
-   "data": "2027-02-26",
-   "status": "serious",
-   "nota": "Ato Conjunto RFB/CGIBS nº 15 (DOU extra 15/12/2026): de janeiro a outubro de 2027, saldo estimado até o último dia útil do mês seguinte e saldo definitivo até o último dia útil do 2º mês seguinte (31/03 para janeiro). Quem paga tudo na primeira data fica dispensado da estimativa. Data pelo calendário nacional; feriado local pode antecipar"
+   "nota": "Pelo acordo homologado em 21/12/2026 (pendente de referendo), o IS começa em março; o IPI segue em janeiro e fevereiro. Alíquotas da Lei nº 15.588 (bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com zero até 31/12/2027), que pela lei valeriam desde 02/02. Fonte: imprensa"
   }
  ],
  "pendencias": [
   {
    "item": "Acordo no STF para adiar o início da cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027",
-   "situacao": "Em 19/12/2026, Fazenda, AGU e Comitê Gestor do IBS acolheram pedido das confederações empresariais e vão propor ao STF um acordo judicial: testes prorrogados até 01/03/2027, com PIS, Cofins, IPI e IOF-Seguros em vigor até 28/02/2027, sem suspender a exigibilidade de tributos. Até a homologação, vale o calendário de 01/01/2027. Em aberto: a decisão do STF e como ficam os prazos já fixados por ato (recolhimento da CBS de janeiro, IS a partir de 02/02, Simples, documentos fiscais).",
+   "situacao": "Em 21/12/2026 o ministro Dias Toffoli homologou o acordo entre União, Comitê Gestor do IBS e confederações (CNI, CNA, CNC, CNT, com adesão da CNS): cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo a partir de 01/03/2027, com as regras de 31/12/2026 em vigor em janeiro e fevereiro (PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS). Segundo a imprensa, a decisão tem efeito imediato e vinculante, o adiamento é único e improrrogável e 2027 será período prioritário de adaptação e conformidade assistida. O plenário analisa o referendo em sessão virtual até 22/12, 18h. Em aberto: o resultado do referendo e os atos da Receita e do CGIBS que adaptam os prazos já fixados (recolhimento da CBS e do IBS, documentos fiscais, Simples, DeRE, alíquotas de combustíveis). Leitura por cobertura de imprensa; o texto da decisão não foi lido.",
    "prazo": null,
    "status": "critical"
   },
@@ -549,6 +543,11 @@
    "data": "2026-12-21",
    "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 17: novas versões da documentação técnica do split payment",
    "detalhe": "Guia Introdutório 1.0.0, Manual de Integração 1.2.0, OpenAPI 1.2.0 e Manuais de Operações, Segurança e Tempos 1.1.0, em consumo.tributos.gov.br e cgibs.gov.br. Vigência na publicação."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "STF: ministro Dias Toffoli homologa o acordo que adia o início da reforma para 01/03/2027",
+   "detalhe": "Decisão individual com efeito imediato, submetida a referendo do plenário em sessão virtual até 22/12, 18h. CBS, novas alíquotas do IBS e Imposto Seletivo a partir de 01/03/2027; em janeiro e fevereiro valem as regras de 31/12/2026. Adiamento único e improrrogável. Fonte: cobertura de imprensa (Agência Brasil, CNN)."
   },
   {
    "data": "2026-12-31",

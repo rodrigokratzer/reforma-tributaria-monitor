@@ -1,0 +1,132 @@
+{
+ "data": "2026-12-21",
+ "turno": "noturna",
+ "manchete": "O STF adiou o início da reforma tributária: a cobrança dos novos impostos passa de 1º de janeiro para 1º de março de 2027",
+ "em_30_segundos": [
+  "O ministro Dias Toffoli homologou o adiamento da reforma para 1º de março; a decisão já vale e o plenário do STF confirma ou não até terça (22).",
+  "Em janeiro e fevereiro, as empresas seguem pagando PIS, Cofins, IPI, ICMS e ISS como hoje; o adiamento é único e não será prorrogado.",
+  "Congresso derruba veto: jovem de 18 a 29 anos no primeiro emprego poderá ser contratado com encargos reduzidos e FGTS menor.",
+  "Receita abre na terça (22) a consulta a um lote extra de restituição do Imposto de Renda, com 141,6 mil pagamentos.",
+  "Justiça libera R$ 2,8 bilhões em atrasados para quem ganhou ação contra o INSS."
+ ],
+ "noticias": [
+  {
+   "chave": "0b35144af25ee58f",
+   "tema": "reforma",
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "publicado_em": "2026-12-21T14:46:00-03:00",
+   "linha": "O ministro Dias Toffoli homologou o acordo que adia de 1º de janeiro para 1º de março de 2027 a cobrança dos novos impostos da reforma; o plenário do STF confirma ou não até terça (22).",
+   "trecho": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte.",
+   "por_que_importa": "Em janeiro e fevereiro a empresa continua pagando PIS, Cofins, IPI, ICMS e ISS como hoje; CBS, novas alíquotas do IBS e Imposto Seletivo ficam para 1º de março. O adiamento foi classificado como único e improrrogável, e Receita e Comitê Gestor ainda vão orientar como ficam os prazos já marcados.",
+   "ideia_post": "\"A reforma foi adiada. Posso relaxar?\" Não: são só dois meses, não tem segunda prorrogação e o período de testes continua. O que fazer com esse tempo extra.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fd1a15a057275a5e",
+   "tema": "reforma",
+   "titulo": "Justiça de SP suspende cobrança da CBS por 90 dias para confecção",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/justica-de-sp-suspende-cobranca-da-cbs-por-90-dias-para-confeccao.ghtm",
+   "publicado_em": "2026-12-21",
+   "linha": "Antes do acordo no STF, uma confecção já tinha conseguido na Justiça Federal de São Paulo suspender a cobrança da CBS por 90 dias.",
+   "trecho": "Antes de o governo decidir encaminhar ao STF (Supremo Tribunal Federal) pedido para adiar o início da cobrança dos novos tributos sobre o consumo previstos na reforma tributária, uma empresa de confecção de roupas havia conseguido na Justiça Federal em São Paulo a suspensão por 90 dias a cobrança da CBS (Contribuição sobre Bens e Serviços).",
+   "por_que_importa": "A decisão vale para a empresa que entrou com a ação, não para todo mundo. Mostra que empresas pequenas e médias já estavam indo à Justiça por falta de tempo para se adaptar; com o adiamento geral homologado no STF, o prazo de todos passou para 1º de março.",
+   "ideia_post": "Vale a pena entrar na Justiça para ganhar tempo na reforma? O caso da confecção e por que o adiamento geral mudou essa conta.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f0f391112767540f",
+   "tema": "empreendedor",
+   "titulo": "Congresso derruba veto e jovem poderá ter FGTS menor no primeiro emprego; entenda",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-veto-e-jovem-podera-ter-fgts-menor-no-primeiro-emprego-entenda.shtml",
+   "publicado_em": "2026-12-21T16:07:00-03:00",
+   "linha": "O Congresso derrubou o veto e criou uma contratação com encargos reduzidos, inclusive FGTS menor, para jovens de 18 a 29 anos no primeiro emprego.",
+   "trecho": "Jovens de 18 a 29 anos que nunca tiveram carteira assinada poderão ter um depósito menor do FGTS (Fundo de Garantia do Tempo de Serviço) no primeiro emprego. O Congresso Nacional derrubou, na quinta-feira (17), o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto que cria uma modalidade de contratação com encargos reduzidos para estimular a entrada de trabalhadores sem experiência no mercado formal.",
+   "por_que_importa": "Para o pequeno negócio, contratar quem nunca teve carteira assinada pode ficar mais barato. Para o jovem, o depósito do FGTS pode ser menor. A regra não vale para contratos em andamento.",
+   "ideia_post": "Contratar o primeiro funcionário vai custar menos? O que muda para quem emprega um jovem sem experiência, e o que o jovem perde no FGTS.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d932cbac407247af",
+   "tema": "empreendedor",
+   "titulo": "Fim da 6x1: quantos domingos de folga por mês sua empresa precisa dar",
+   "fonte": "UOL",
+   "url": "https://economiareal.uol.com.br/noticia/economia/fim-da-6x1-quantos-domingos-de-folga-por-mes-sua-empresa-precisa-dar-2359?utm_source=Feed%20UOL&utm_medium=site&xid=1518",
+   "publicado_em": "2026-12-21",
+   "linha": "Com o fim da escala 6x1, loja e supermercado podem continuar abrindo no fim de semana, mas cada empregado passa a ter duas folgas por semana.",
+   "trecho": "Lojas e supermercados podem continuar abertos no fim de semana com o fim da 6x1, mas cada empregado precisa folgar 2 vezes por semana na nova escala",
+   "por_que_importa": "Quem tem comércio precisa refazer a escala: abrir sábado e domingo continua permitido, mas com mais gente no revezamento ou menos horas de cada um. Isso mexe direto no custo da folha.",
+   "ideia_post": "\"Minha loja pode abrir domingo com a escala 5x2?\" Pode. O que muda é a folga de cada funcionário, e como montar a escala sem estourar a folha.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a67cc575f0c6da29",
+   "tema": "pessoas",
+   "titulo": "Receita abre consulta a lote extra de restituição do Imposto de Renda 2026; veja quem recebe",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-abre-consulta-a-lote-extra-de-restituicao-do-imposto-de-renda-2026-veja-quem-recebe.shtml",
+   "publicado_em": "2026-12-21T10:51:00-03:00",
+   "linha": "A Receita abre na terça (22), às 9h, a consulta a um lote extra de restituição do Imposto de Renda 2026, de R$ 498,5 milhões.",
+   "trecho": "A Receita Federal abre, às 9h desta terça-feira (22), a consulta a um lote extra do Imposto de Renda 2026. Serão pagas 141,6 mil restituições a contribuintes prioritários e não prioritários, com valor total de R$ 498,5 milhões.",
+   "por_que_importa": "São 141,6 mil restituições. Quem caiu na malha e regularizou a declaração pode estar na lista; a consulta é no site ou no aplicativo da Receita.",
+   "ideia_post": "Tem restituição extra saindo antes do Natal. Como consultar em um minuto e por que conferir a chave Pix cadastrada.",
+   "origem": "rss"
+  },
+  {
+   "chave": "01348e0e3aa133e5",
+   "tema": "pessoas",
+   "titulo": "Justiça libera R$ 2,8 bilhões para pagar atrasados do INSS; veja quem recebe",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/justica-libera-r-28-bilhoes-para-pagar-atrasados-do-inss-veja-quem-recebe.shtml",
+   "publicado_em": "2026-12-21T13:28:00-03:00",
+   "linha": "A Justiça Federal liberou R$ 2,8 bilhões para pagar atrasados a quem ganhou ação contra o INSS.",
+   "trecho": "O CJF (Conselho da Justiça Federal) liberou R$ 2,8 bilhões para pagar valores atrasados a segurados do INSS (Instituto Nacional do Seguro Social) que derrotaram o órgão em ações de concessão e revisão de aposentadoria, pensão, auxílios e BPC (Benefício de Prestação Continuada).",
+   "por_que_importa": "Recebe quem venceu na Justiça ação de concessão ou revisão de aposentadoria, pensão, auxílio ou BPC. O dinheiro é pago pelo tribunal da região, não pelo INSS.",
+   "ideia_post": "Ganhou ação contra o INSS? Como saber se o seu atrasado entrou neste lote, e o alerta: ninguém cobra taxa para liberar esse pagamento.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e93d1adb0b48cf73",
+   "tema": "pessoas",
+   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+   "publicado_em": "2026-12-21T10:45:00-03:00",
+   "linha": "O mercado passou a prever inflação maior em 2027 (5,38%) e Selic menor no fim do ano que vem (12,75%); hoje a taxa está em 13,75%.",
+   "trecho": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros.",
+   "por_que_importa": "São projeções do boletim Focus, não decisão. A inflação esperada para 2027 subiu de 5,32% para 5,38%, acima do teto da meta (4,5%), e a Selic prevista para o fim de 2027 caiu de 13% para 12,75%. Para quem toma crédito, o juro segue alto por bastante tempo.",
+   "ideia_post": "Juros a 13,75% e previsão de queda lenta: o que isso quer dizer para quem está pensando em financiar ou pegar capital de giro em 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a3918d74090910c1",
+   "tema": "pessoas",
+   "titulo": "PIX bate novo recorde com 331,3 milhões de transações em um único dia",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+   "publicado_em": "2026-12-21T10:30:27-03:00",
+   "linha": "O Pix bateu novo recorde na sexta (18): 331,3 milhões de transações em um dia, que movimentaram R$ 220,7 bilhões.",
+   "trecho": "O PIX bateu um novo recorde de transações diárias na última sexta-feira (18), com 331,3 milhões de operações que movimentaram R$ 220,7 bilhões.",
+   "por_que_importa": "O recorde anterior, de 330,5 milhões, era de 4 de dezembro. Para o comércio, é a confirmação de que a venda de fim de ano passa pelo Pix; para o consumidor, é a época em que os golpes também aumentam.",
+   "ideia_post": "Recorde de Pix na semana do 13º: três cuidados para não cair em golpe nas compras de Natal.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5d1701cf58595885",
+   "tema": "pessoas",
+   "titulo": "Preço de produtos da ceia de Natal pode variar mais de 180% em São Paulo, diz Procon",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/preco-de-produtos-da-ceia-de-natal-pode-variar-mais-de-180-em-sao-paulo-diz-procon.shtml",
+   "publicado_em": "2026-12-21T10:46:00-03:00",
+   "linha": "O mesmo produto da ceia de Natal chega a custar quase o triplo de um mercado para outro em São Paulo, segundo o Procon.",
+   "trecho": "A caixa de bombons favoritos da Lacta, por exemplo, foi encontrada por R$ 8,49 em um mercado da zona oeste e por R$ 23,99 em um da zona sul, cerca de 182,6% acima, maior diferença registrada.",
+   "por_que_importa": "O levantamento anual do Procon-SP mostra que pesquisar preço antes da ceia faz diferença real no bolso, mesmo em produto idêntico.",
+   "ideia_post": "O mesmo bombom por R$ 8,49 e por R$ 23,99. Quanto dá para economizar na ceia só comparando preço?",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 210
+}
