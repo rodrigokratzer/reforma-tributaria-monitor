@@ -1,0 +1,119 @@
+{
+ "data": "2026-12-21",
+ "turno": "matinal",
+ "manchete": "O STF pode decidir nesta semana se a reforma tributária começa em 1º de janeiro ou em 1º de março",
+ "em_30_segundos": [
+  "O Supremo pode decidir já nesta semana o adiamento da reforma para 1º de março; até lá, vale 1º de janeiro.",
+  "Pela estimativa do governo, adiar custa até R$ 11,3 bilhões aos cofres federais em 2027.",
+  "O Banco Central vai limitar a R$ 7 mil o uso de dinheiro recebido à noite e no fim de semana, inclusive por Pix.",
+  "Com o fim da escala 6x1, vale-refeição, alimentação e transporte podem diminuir.",
+  "IPVA 2027: 14 estados já têm calendário, e alguns dão desconto para quem paga em dezembro."
+ ],
+ "noticias": [
+  {
+   "chave": "426591eab91f41cb",
+   "tema": "reforma",
+   "titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
+   "publicado_em": "2026-12-20T23:00:00-03:00",
+   "linha": "O STF pode decidir já nesta semana se a cobrança de CBS, IBS e Imposto Seletivo fica para 1º de março.",
+   "trecho": "A decisão dos ministros do STF (Supremo Tribunal Federal) de abrir mão de férias durante o recesso do Judiciário neste fim de ano pode viabilizar uma decisão sobre a postergação da reforma tributária nos próximos dias.",
+   "por_que_importa": "Sem decisão, a reforma começa em 1º de janeiro, daqui a 11 dias. Se o Supremo homologar o acordo, janeiro e fevereiro seguem com PIS, Cofins e IPI. A empresa precisa estar pronta para as duas hipóteses.",
+   "ideia_post": "\"Começa em janeiro ou em março?\" O que o dono do negócio deve deixar pronto esta semana, seja qual for a decisão do STF.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d2a58d77c05f18b1",
+   "tema": "reforma",
+   "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+   "publicado_em": "2026-12-20T23:30:50-03:00",
+   "linha": "Pela estimativa preliminar do governo, adiar a reforma por dois meses custa até R$ 11,3 bilhões à União em 2027; quem decide é o ministro Dias Toffoli.",
+   "trecho": "O adiamento por dois meses da cobrança dos novos tributos criados pela reforma tributária pode custar até R$ 11,3 bilhões aos cofres do governo federal em 2027. As estimativas preliminares constam em acordo encaminhado pelo governo ao Supremo Tribunal Federal (STF).",
+   "por_que_importa": "O número é estimativa do próprio governo, não conta que o contribuinte paga. Mostra que o adiamento tem custo e ainda depende do relator no STF.",
+   "ideia_post": "Por que adiar a reforma custa dinheiro ao governo, e o que isso muda (ou não) para quem tem empresa.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d9d29f3f08548ee3",
+   "tema": "reforma",
+   "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 17: novas versões da documentação do split payment",
+   "fonte": "DOU",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=59",
+   "publicado_em": "2026-12-21",
+   "linha": "Receita e Comitê Gestor aprovaram as novas versões dos manuais do split payment, o sistema que vai separar o imposto na hora do pagamento.",
+   "trecho": "Art. 1º Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à Contribuição Social sobre Bens e Serviços - CBS e ao Imposto sobre Bens e Serviços - IBS, referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment",
+   "por_que_importa": "Para a empresa comum não há obrigação nova hoje; quem precisa agir são bancos, maquininhas e sistemas de pagamento. Mas é mais um passo para o imposto passar a ser separado direto no pagamento. A data de ativação ainda não saiu.",
+   "ideia_post": "\"O banco vai ficar com parte do meu dinheiro na venda?\" Explicar o split payment em 30 segundos e o que ainda falta definir.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "d834d952dc05d990",
+   "tema": "pessoas",
+   "titulo": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
+   "publicado_em": "2026-12-21T03:00:01-03:00",
+   "linha": "O Banco Central vai limitar a até R$ 7 mil o uso de dinheiro recebido à noite, em fins de semana e feriados, inclusive via Pix.",
+   "trecho": "O Banco Central (BC) vai estabelecer limites para a movimentação de dinheiro recebido durante a noite (entre 20h e 6h), nos fins de semana e feriados. A norma, anunciada na última semana, vale para todo o Sistema de Pagamentos Brasileiro, inclusive o PIX.",
+   "por_que_importa": "A ideia é dificultar que golpistas espalhem rapidamente o dinheiro de fraudes entre várias contas. Quem recebe valores altos à noite ou no fim de semana pode ter de esperar para movimentar acima do limite.",
+   "ideia_post": "\"Recebi um Pix no sábado e não consigo transferir?\" O que muda com o novo limite do BC e por que ele existe.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f384ae58c03b601a",
+   "tema": "empreendedor",
+   "titulo": "Entenda como fica o pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-de-vr-va-e-vale-transporte-com-o-fim-da-escala-6x1.shtml",
+   "publicado_em": "2026-12-21T04:00:00-03:00",
+   "linha": "Com o fim da escala 6x1, menos dias trabalhados podem significar VR, VA e vale-transporte menores.",
+   "trecho": "Com a adoção da 5x2, na qual se trabalham cinco dias com dois de folga, os profissionais terão menos dias úteis nas empresas, e poderá haver redução no valor de vales alimentação, refeição e transporte.",
+   "por_que_importa": "Afeta a folha de todo pequeno negócio que paga benefício por dia trabalhado, e o bolso do empregado. Antes de mudar o valor, vale conferir contrato e convenção coletiva.",
+   "ideia_post": "\"Mudei para 5x2: posso pagar menos vale-refeição?\" O que o empregador precisa checar antes de mexer no benefício.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8be15525a45b04a5",
+   "tema": "empreendedor",
+   "titulo": "Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem/",
+   "publicado_em": "2026-12-21T05:00:00-03:00",
+   "linha": "O varejo entra em 2027 com consumo fraco, recorde de negativados e hora de trabalho mais cara com o fim da 6x1.",
+   "trecho": "Com recorde de 75,55 milhões de negativados, lojistas enfrentam consumo mais fraco, reforma tributária e custos do fim da escala 6x1",
+   "por_que_importa": "Segundo a matéria, a FecomercioSP calcula que a redução de 44 para 40 horas, com o mesmo salário, eleva em 10% o custo da hora trabalhada, e micro e pequenas empresas devem ser as mais afetadas. Hora de proteger caixa e margem.",
+   "ideia_post": "Três custos que chegam juntos para o comércio em 2027 e como o pequeno lojista pode se preparar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cab40ff1c70c4253",
+   "tema": "pessoas",
+   "titulo": "IPVA 2027: calendário já está disponível em 14 estados; veja datas e quais têm desconto",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/21/ipva-2027-com-desconto.ghtml",
+   "publicado_em": "2026-12-21T03:00:00-03:00",
+   "linha": "14 estados já divulgaram o calendário do IPVA 2027, e em alguns dá para pagar com desconto ainda em dezembro.",
+   "trecho": "Em alguns deles, será possível pagar o imposto antecipadamente, ainda em dezembro de 2026.",
+   "por_que_importa": "Quem tem carro pode garantir o desconto à vista se pagar no prazo do seu estado. Confira o calendário da Secretaria da Fazenda antes de gastar o 13º.",
+   "ideia_post": "\"Vale a pena pagar o IPVA à vista com o 13º?\" Como comparar o desconto com o que o dinheiro rende.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b17aa011a145c240",
+   "tema": "pessoas",
+   "titulo": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
+   "publicado_em": "2026-12-21T03:00:01-03:00",
+   "linha": "O prazo da segunda parcela do 13º terminou na sexta (18); quem não recebeu ou recebeu errado tem como cobrar.",
+   "trecho": "O prazo para as empresas pagarem a segunda parcela do 13º salário terminou nesta sexta-feira (18), mas muitos trabalhadores ainda têm dúvidas sobre o benefício.",
+   "por_que_importa": "Vale para todo trabalhador com carteira assinada. Para o pequeno empregador, atraso no 13º pode gerar multa e ação trabalhista.",
+   "ideia_post": "\"Meu 13º não caiu: e agora?\" Passo a passo do que fazer, e o recado para quem é patrão.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 68
+}

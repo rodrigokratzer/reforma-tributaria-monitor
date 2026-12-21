@@ -1,5 +1,33 @@
 [
  {
+  "secao": "prazos_destaque",
+  "tipo": "removido",
+  "descricao": "Sai dos cards o prazo de 20/12 (cancelar opção do Simples/regime regular e conferir receitas anteriores de dez/2025 a nov/2026), já vencido; o marco segue na linha do tempo",
+  "fonte": "",
+  "em": "2026-12-21-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "incluido",
+  "descricao": "Novo card: Simples 2027 — receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção até 20/01/2027",
+  "fonte": "",
+  "em": "2026-12-21-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Split payment: Ato Técnico Conjunto nº 17 aprova novas versões dos manuais da Plataforma Pública; liquidação e cronograma de 2027 seguem em aberto",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=59",
+  "em": "2026-12-21-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "21/12/2026: Ato Técnico Conjunto RFB/CGIBS nº 17 aprova a documentação técnica atualizada do split payment",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=59",
+  "em": "2026-12-21-matinal"
+ },
+ {
   "secao": "pendencias",
   "tipo": "incluido",
   "descricao": "Nova pendência: acordo no STF para adiar CBS, IBS e IS para 01/03/2027 (proposta de Fazenda, AGU e CGIBS); 01/01 vale até a homologação",

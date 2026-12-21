@@ -1,13 +1,7 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-19",
+ "atualizado_em": "2026-12-21",
  "prazos_destaque": [
-  {
-   "rotulo": "Simples 2027: cancelar opção (Simples ou regime regular do IBS/CBS) e conferir receitas anteriores no PGDAS-D",
-   "data": "2026-12-20",
-   "status": "warning",
-   "nota": "Cancelamento: irretratável; cancelar o regime regular não tira a empresa do Simples; pelo Decreto 13.194 (02/12), quem recebeu ressarcimento de crédito no ano não pode sair do regime regular. Receitas Anteriores à Opção (RFB, 16/12): quem entra no Simples em 01/01/2027 confere receita bruta e folha de dez/2025 a nov/2026 até 20/12 e de dez/2026 até 20/01/2027; sem manifestação, valem os valores pré-preenchidos. 20/12 cai num domingo"
-  },
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
    "data": "2026-12-31",
@@ -25,6 +19,12 @@
    "data": "2027-01-01",
    "status": "critical",
    "nota": "Alíquota de referência da CBS de 2027 fixada em 10,5% (Resolução do Senado nº 61). IBS segue em alíquota de teste. Fazenda, AGU e CGIBS vão propor ao STF adiar o início pleno para 01/03/2027 (nota de 19/12); até a homologação, 01/01 continua valendo"
+  },
+  {
+   "rotulo": "Simples 2027: informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
+   "data": "2027-01-20",
+   "status": "warning",
+   "nota": "Para quem entra no Simples em 01/01/2027 e não esteve no regime o ano todo em 2026 (inclui desenquadrados do Simei). Sem manifestação, valem os valores pré-preenchidos (RFB, 16/12)"
   },
   {
    "rotulo": "Imposto Seletivo: alíquotas da Lei 15.588 (antes MP 1.399) começam a produzir efeitos",
@@ -72,7 +72,7 @@
   },
   {
    "item": "Regulamentação operacional do split payment",
-   "situacao": "Os Atos Técnicos Conjuntos RFB/CGIBS nº 4/2026 (habilitação de participantes e redes) e nº 5/2026 (operação, integração, tempos e segurança) detalham como bancos e processadoras se habilitam. A NT 2026.006 define como o emissor vincula a NF-e à transação de pagamento (grupo YC e evento 110300), com campos opcionais em 2026; o Ato Técnico Conjunto nº 13 (DOU 02/12/2026) aprovou a versão 1.02 e fixou a produção em 14/12/2026. Falta regulamentar a liquidação em si e o cronograma de ativação em 2027.",
+   "situacao": "Os Atos Técnicos Conjuntos RFB/CGIBS nº 4/2026 (habilitação de participantes e redes) e nº 5/2026 (operação, integração, tempos e segurança) detalham como bancos e processadoras se habilitam. O Ato Técnico Conjunto nº 17 (DOU 21/12/2026) aprovou as novas versões da documentação da Plataforma Pública (Guia Introdutório 1.0.0, Manual de Integração e OpenAPI 1.2.0, Manuais de Operações, Segurança e Tempos 1.1.0); correções de erro material e de redação passam a sair sem novo ato. A NT 2026.006 define como o emissor vincula a NF-e à transação de pagamento (grupo YC e evento 110300), em produção desde 14/12/2026. Falta regulamentar a liquidação em si e o cronograma de ativação em 2027.",
    "prazo": null,
    "status": "warning"
   },
@@ -544,6 +544,11 @@
    "data": "2026-12-20",
    "titulo": "Prazo final para cancelar a opção pelo regime regular do IBS/CBS",
    "detalhe": "Para optantes do Simples que optaram pelo regime regular e querem reconsiderar (Receita Federal, 29/10/2026)."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 17: novas versões da documentação técnica do split payment",
+   "detalhe": "Guia Introdutório 1.0.0, Manual de Integração 1.2.0, OpenAPI 1.2.0 e Manuais de Operações, Segurança e Tempos 1.1.0, em consumo.tributos.gov.br e cgibs.gov.br. Vigência na publicação."
   },
   {
    "data": "2026-12-31",

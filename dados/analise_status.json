@@ -1,3 +1,14 @@
-{"data": "2026-12-20", "turno": "noturna", "situacao": "sem_novidade", "acoes": 0,
- "gerado_em": "2026-12-20T20:02:01Z",
- "resumo_curto": "Nenhuma publicação oficial nova; acordo de adiamento da reforma foi protocolado no STF, sem decisão"}
+{
+ "data": "2026-12-21",
+ "turno": "matinal",
+ "situacao": "publicada",
+ "acoes": 0,
+ "gerado_em": "2026-12-21T08:04:03Z",
+ "resumo_curto": "17 publicações oficiais, nenhuma exige ação; split payment ganha novos manuais",
+ "painel_atualizado": [
+  "Sai dos cards o prazo de 20/12 (cancelar opção do Simples/regime regular e conferir receitas anteriores de dez/2025 a nov/2026), já vencido; o marco segue na linha do tempo",
+  "Novo card: Simples 2027 — receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção até 20/01/2027",
+  "Split payment: Ato Técnico Conjunto nº 17 aprova novas versões dos manuais da Plataforma Pública; liquidação e cronograma de 2027 seguem em aberto",
+  "21/12/2026: Ato Técnico Conjunto RFB/CGIBS nº 17 aprova a documentação técnica atualizada do split payment"
+ ]
+}
