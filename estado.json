@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2026-12-22",
  "prazos_destaque": [
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -18,7 +18,7 @@
    "rotulo": "Início da cobrança da CBS (no lugar de PIS/Cofins) e das novas alíquotas do IBS — adiado de 01/01 pelo STF",
    "data": "2027-03-01",
    "status": "critical",
-   "nota": "Decisão do ministro Dias Toffoli de 21/12/2026 homologou o acordo, com efeito imediato; referendo do plenário até 22/12, 18h. Em janeiro e fevereiro valem as regras de 31/12/2026 (PIS/Cofins, IPI, IOF-Seguros). Adiamento único e improrrogável. Fonte: imprensa; faltam os atos da Receita e do CGIBS, inclusive sobre o Simples. Alíquota de referência da CBS: 10,5%"
+   "nota": "Decisão do ministro Dias Toffoli de 21/12/2026 homologou o acordo e segue valendo. O referendo foi interrompido por pedido de destaque do ministro Flávio Dino (placar 3 a 0): vai ao plenário físico, sem data, só depois do recesso (fevereiro). Em janeiro e fevereiro valem as regras de 31/12/2026 (PIS/Cofins, IPI, IOF-Seguros). Adiamento único e improrrogável. Fonte: imprensa; faltam os atos da Receita e do CGIBS, inclusive sobre o Simples. Alíquota de referência da CBS: 10,5%"
   },
   {
    "rotulo": "Simples 2027: informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
@@ -30,13 +30,13 @@
    "rotulo": "Imposto Seletivo: início da cobrança — adiado pelo STF",
    "data": "2027-03-01",
    "status": "serious",
-   "nota": "Pelo acordo homologado em 21/12/2026 (pendente de referendo), o IS começa em março; o IPI segue em janeiro e fevereiro. Alíquotas da Lei nº 15.588 (bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com zero até 31/12/2027), que pela lei valeriam desde 02/02. Fonte: imprensa"
+   "nota": "Pelo acordo homologado em 21/12/2026, o IS começa em março; o IPI segue em janeiro e fevereiro. O referendo do plenário foi interrompido por pedido de destaque e fica para depois do recesso; a decisão segue valendo. Alíquotas da Lei nº 15.588 (bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com zero até 31/12/2027), que pela lei valeriam desde 02/02. Fonte: imprensa"
   }
  ],
  "pendencias": [
   {
    "item": "Acordo no STF para adiar o início da cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027",
-   "situacao": "Em 21/12/2026 o ministro Dias Toffoli homologou o acordo entre União, Comitê Gestor do IBS e confederações (CNI, CNA, CNC, CNT, com adesão da CNS): cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo a partir de 01/03/2027, com as regras de 31/12/2026 em vigor em janeiro e fevereiro (PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS). Segundo a imprensa, a decisão tem efeito imediato e vinculante, o adiamento é único e improrrogável e 2027 será período prioritário de adaptação e conformidade assistida. O plenário analisa o referendo em sessão virtual até 22/12, 18h. Em aberto: o resultado do referendo e os atos da Receita e do CGIBS que adaptam os prazos já fixados (recolhimento da CBS e do IBS, documentos fiscais, Simples, DeRE, alíquotas de combustíveis). Leitura por cobertura de imprensa; o texto da decisão não foi lido.",
+   "situacao": "Em 21/12/2026 o ministro Dias Toffoli homologou o acordo entre União, Comitê Gestor do IBS e confederações (CNI, CNA, CNC, CNT, com adesão da CNS): cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo a partir de 01/03/2027, com as regras de 31/12/2026 em vigor em janeiro e fevereiro (PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS). No mesmo dia, com o placar do referendo em 3 a 0 (Toffoli, Fux e Mendonça), o ministro Flávio Dino pediu destaque: o caso vai ao plenário físico, a votação recomeça do zero e, segundo a imprensa, só pode ocorrer depois do recesso, em fevereiro de 2027, quando o presidente do STF pautar. A decisão individual segue valendo até lá. Em aberto: o julgamento do plenário e os atos da Receita e do CGIBS que adaptam os prazos já fixados (recolhimento da CBS e do IBS, documentos fiscais, Simples, DeRE, alíquotas de combustíveis); os Atos Conjuntos nº 19 a 23 (DOU extra de 21/12) não tratam do adiamento. Leitura por cobertura de imprensa; o texto da decisão não foi lido.",
    "prazo": null,
    "status": "critical"
   },
@@ -109,6 +109,18 @@
   {
    "item": "Volta dos totalizadores no retorno do fechamento mensal da DeRE (D-9199)",
    "situacao": "Desde 15/12/2026 o D-9199 sai sem os grupos de totalização por regime e com o total geral zerado (aviso MS1271), na Produção (Beta) e na Produção Restrita, enquanto CGIBS e Receita ajustam as regras de cálculo. O fechamento é processado normalmente e não há reenvio. O comunicado não dá data para a volta dos totalizadores.",
+   "prazo": null,
+   "status": "warning"
+  },
+  {
+   "item": "CIB-Obra e ato específico de alocação de créditos de IBS/CBS na construção civil",
+   "situacao": "O Ato Conjunto RFB/CGIBS nº 20 (DOU extra de 21/12/2026) manda incorporadoras e loteadoras alocar os créditos por empreendimento, identificado pelo CIB-Obra; até o CIB-Obra entrar em operação vale o CNO. As mesmas diretrizes se aplicam à construção civil, cada obra como um centro de custo, até sair ato específico. Sem data para o CIB-Obra nem para o ato.",
+   "prazo": null,
+   "status": "warning"
+  },
+  {
+   "item": "Ato conjunto RFB/Suframa/CGIBS com o enquadramento dos projetos já aprovados da Zona Franca de Manaus",
+   "situacao": "A Resolução CAS-Suframa nº 540 (DOU extra de 21/12/2026) passou a exigir, nos projetos novos, o enquadramento de cada produto para o crédito presumido de IBS. Para os projetos vigentes aprovados sob a regra anterior, o enquadramento virá na relação de projetos a adequar, em ato conjunto da Receita, da Suframa e do CGIBS (art. 12, § 2º), ainda não publicado.",
    "prazo": null,
    "status": "warning"
   }
@@ -548,6 +560,36 @@
    "data": "2026-12-21",
    "titulo": "STF: ministro Dias Toffoli homologa o acordo que adia o início da reforma para 01/03/2027",
    "detalhe": "Decisão individual com efeito imediato, submetida a referendo do plenário em sessão virtual até 22/12, 18h. CBS, novas alíquotas do IBS e Imposto Seletivo a partir de 01/03/2027; em janeiro e fevereiro valem as regras de 31/12/2026. Adiamento único e improrrogável. Fonte: cobertura de imprensa (Agência Brasil, CNN)."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Atos Conjuntos RFB/CGIBS nº 20 e nº 21: créditos por obra e recálculo do redutor de ajuste no setor imobiliário",
+   "detalhe": "DOU extra de 21/12/2026, em vigor na publicação. Nº 20: incorporadoras e loteadoras alocam créditos de CBS/IBS por empreendimento (CIB-Obra; CNO até lá) com NF-e ABI do tipo Alocação de Créditos, rateio mensal dos custos indiretos e vedação de crédito sobre contrapartidas do redutor; vale também para a construção civil até ato próprio. Nº 21: recálculo até o último dia útil do mês seguinte ao habite-se final e, para terreno pago por percentual das vendas, todo ano até o último dia útil de dezembro."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 19: taxas que integram a base do IBS/CBS na importação",
+   "detalhe": "Taxa de Avaliação da Conformidade e de Serviços Metrológicos (Lei 9.933), TFPC do Exército, TCIF e TS da Suframa e taxas de fiscalização agropecuária (DL 1.899/81), quando cobradas até a liberação. Valor informado na Duimp ou na DIR, em campo próprio, até o rateio automático. DOU extra de 21/12/2026, em vigor na publicação."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 22: laudo e pedido da alíquota zero de CBS/IBS na compra de automóvel por pessoa com deficiência ou autismo",
+   "detalhe": "Laudo conforme modelo nos sites do CGIBS e da Receita (serviço público de saúde, privado integrante do SUS, Detran ou clínica credenciada). Pedido em sistema eletrônico; reconhecimento tácito do IBS em 10 dias úteis após a decisão favorável da CBS; autorização válida por 270 dias. Pedidos de isenção de IPI pendentes em 31/12/2026 são convertidos. Efeitos até 31/12/2027."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 23: base do IBS/CBS nos seguros de ramos elementares e de pessoas sem sobrevivência",
+   "detalhe": "Receitas financeiras de ativos garantidores de provisões técnicas entram na proporção dos períodos em que o ativo ficou nessa condição, a partir de 01/01/2027; valor informado em evento específico da DeRE. DOU extra de 21/12/2026."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Resolução CAS-Suframa nº 540: enquadramento dos produtos da Zona Franca de Manaus para o crédito presumido de IBS",
+   "detalhe": "Novas regras de apresentação, análise e fiscalização dos projetos técnico-econômicos; revoga a Resolução nº 205/2021. O enquadramento (bem de informática, com incentivo estadual integral, intermediário, final ou de capital) integra o ato de aprovação. DOU extra de 21/12/2026, em vigor na publicação."
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "STF: pedido de destaque interrompe o referendo do adiamento da reforma",
+   "detalhe": "O ministro Flávio Dino pediu destaque com o placar em 3 a 0 (Toffoli, Fux e Mendonça). O julgamento vai ao plenário físico, recomeça do zero e depende de pauta do presidente do STF, depois do recesso. A decisão que fixa 01/03/2027 segue valendo. Fonte: cobertura de imprensa (g1, CNN)."
   },
   {
    "data": "2026-12-31",

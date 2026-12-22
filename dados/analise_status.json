@@ -1,16 +1,21 @@
 {
- "data": "2026-12-21",
- "turno": "noturna",
- "situacao": "sem_novidade",
- "acoes": 0,
- "gerado_em": "2026-12-21T20:05:19Z",
- "resumo_curto": "Nenhuma publicação oficial nova; na imprensa, STF homologa adiamento da reforma para 01/03/2027",
+ "data": "2026-12-22",
+ "turno": "matinal",
+ "situacao": "publicada",
+ "acoes": 2,
+ "gerado_em": "2026-12-22T08:07:28Z",
+ "resumo_curto": "22 publicações, 6 relevantes e 2 exigem ação: créditos por obra no setor imobiliário e taxas na base do IBS/CBS da importação",
  "painel_atualizado": [
-  "Início da cobrança da CBS e das novas alíquotas do IBS adiado de 01/01 para 01/03/2027 (decisão do ministro Toffoli, STF, 21/12; referendo do plenário até 22/12)",
-  "Imposto Seletivo: início da cobrança passa de 02/02 para 01/03/2027 pelo acordo homologado no STF em 21/12",
-  "Sai dos cards o recolhimento da CBS de janeiro em 26/02/2027: com o adiamento homologado no STF não há CBS em janeiro; os novos vencimentos dependem de ato da Receita e do CGIBS",
-  "3ª onda de documentos fiscais em 01/01/2027: data mantida, com aviso de que o adiamento do STF não tratou dos documentos fiscais",
-  "Adiamento da reforma: acordo homologado por decisão individual no STF em 21/12; faltam o referendo do plenário (até 22/12) e os atos da Receita e do CGIBS com os novos prazos",
-  "21/12/2026: STF homologa, por decisão do ministro Toffoli, o adiamento do início da reforma para 01/03/2027"
+  "Início da CBS em 01/03/2027 mantido: o julgamento no STF foi interrompido por pedido de destaque (21/12) e só volta no plenário físico depois do recesso; a decisão de Toffoli segue valendo",
+  "Imposto Seletivo em 01/03/2027 mantido: referendo do STF interrompido por pedido de destaque, sem nova data",
+  "Adiamento da reforma: julgamento no STF interrompido por pedido de destaque do ministro Dino; decisão de Toffoli segue valendo e o plenário físico só julga depois do recesso",
+  "Construção civil e incorporação: falta a entrada em operação do CIB-Obra e o ato próprio de alocação de créditos da construção civil (Ato Conjunto RFB/CGIBS nº 20)",
+  "Zona Franca de Manaus: falta o ato conjunto que define o enquadramento dos projetos já aprovados para o crédito presumido de IBS (Res. CAS-Suframa nº 540)",
+  "Atos Conjuntos RFB/CGIBS nº 20 e 21 (DOU extra 21/12): setor imobiliário aloca créditos de IBS/CBS por obra e recalcula o imposto quando o redutor usou estimativa",
+  "Ato Conjunto RFB/CGIBS nº 19 (DOU extra 21/12): taxas do Inmetro, Exército, Suframa e agropecuárias entram na base do IBS/CBS da importação e devem ser informadas na Duimp/DIR",
+  "Ato Conjunto RFB/CGIBS nº 22 (DOU extra 21/12): regras do laudo e do pedido de alíquota zero de CBS/IBS na compra de carro por pessoa com deficiência ou autismo; pedidos de IPI pendentes são convertidos",
+  "Ato Conjunto RFB/CGIBS nº 23 (DOU extra 21/12): critério da receita financeira dos ativos garantidores na base do IBS/CBS das seguradoras, informado na DeRE",
+  "Resolução CAS-Suframa nº 540 (DOU extra 21/12): projetos industriais da ZFM passam a trazer o enquadramento do produto para o crédito presumido de IBS",
+  "21/12/2026: pedido de destaque no STF interrompe o referendo do adiamento da reforma; a data de 01/03/2027 segue valendo"
  ]
 }

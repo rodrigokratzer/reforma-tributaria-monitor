@@ -2,6 +2,83 @@
  {
   "secao": "prazos_destaque",
   "tipo": "alterado",
+  "descricao": "Início da CBS em 01/03/2027 mantido: o julgamento no STF foi interrompido por pedido de destaque (21/12) e só volta no plenário físico depois do recesso; a decisão de Toffoli segue valendo",
+  "fonte": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Imposto Seletivo em 01/03/2027 mantido: referendo do STF interrompido por pedido de destaque, sem nova data",
+  "fonte": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Adiamento da reforma: julgamento no STF interrompido por pedido de destaque do ministro Dino; decisão de Toffoli segue valendo e o plenário físico só julga depois do recesso",
+  "fonte": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "incluido",
+  "descricao": "Construção civil e incorporação: falta a entrada em operação do CIB-Obra e o ato próprio de alocação de créditos da construção civil (Ato Conjunto RFB/CGIBS nº 20)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "incluido",
+  "descricao": "Zona Franca de Manaus: falta o ato conjunto que define o enquadramento dos projetos já aprovados para o crédito presumido de IBS (Res. CAS-Suframa nº 540)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=601&pagina=10",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Atos Conjuntos RFB/CGIBS nº 20 e 21 (DOU extra 21/12): setor imobiliário aloca créditos de IBS/CBS por obra e recalcula o imposto quando o redutor usou estimativa",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 19 (DOU extra 21/12): taxas do Inmetro, Exército, Suframa e agropecuárias entram na base do IBS/CBS da importação e devem ser informadas na Duimp/DIR",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=600&pagina=1",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 22 (DOU extra 21/12): regras do laudo e do pedido de alíquota zero de CBS/IBS na compra de carro por pessoa com deficiência ou autismo; pedidos de IPI pendentes são convertidos",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=600&pagina=2",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 23 (DOU extra 21/12): critério da receita financeira dos ativos garantidores na base do IBS/CBS das seguradoras, informado na DeRE",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=600&pagina=3",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Resolução CAS-Suframa nº 540 (DOU extra 21/12): projetos industriais da ZFM passam a trazer o enquadramento do produto para o crédito presumido de IBS",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=601&pagina=10",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "21/12/2026: pedido de destaque no STF interrompe o referendo do adiamento da reforma; a data de 01/03/2027 segue valendo",
+  "fonte": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+  "em": "2026-12-22-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
   "descricao": "Início da cobrança da CBS e das novas alíquotas do IBS adiado de 01/01 para 01/03/2027 (decisão do ministro Toffoli, STF, 21/12; referendo do plenário até 22/12)",
   "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
   "em": "2026-12-21-noturna"
