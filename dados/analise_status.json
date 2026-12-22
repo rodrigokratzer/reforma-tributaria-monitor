@@ -1,21 +1,8 @@
 {
  "data": "2026-12-22",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 2,
- "gerado_em": "2026-12-22T08:07:28Z",
- "resumo_curto": "22 publicações, 6 relevantes e 2 exigem ação: créditos por obra no setor imobiliário e taxas na base do IBS/CBS da importação",
- "painel_atualizado": [
-  "Início da CBS em 01/03/2027 mantido: o julgamento no STF foi interrompido por pedido de destaque (21/12) e só volta no plenário físico depois do recesso; a decisão de Toffoli segue valendo",
-  "Imposto Seletivo em 01/03/2027 mantido: referendo do STF interrompido por pedido de destaque, sem nova data",
-  "Adiamento da reforma: julgamento no STF interrompido por pedido de destaque do ministro Dino; decisão de Toffoli segue valendo e o plenário físico só julga depois do recesso",
-  "Construção civil e incorporação: falta a entrada em operação do CIB-Obra e o ato próprio de alocação de créditos da construção civil (Ato Conjunto RFB/CGIBS nº 20)",
-  "Zona Franca de Manaus: falta o ato conjunto que define o enquadramento dos projetos já aprovados para o crédito presumido de IBS (Res. CAS-Suframa nº 540)",
-  "Atos Conjuntos RFB/CGIBS nº 20 e 21 (DOU extra 21/12): setor imobiliário aloca créditos de IBS/CBS por obra e recalcula o imposto quando o redutor usou estimativa",
-  "Ato Conjunto RFB/CGIBS nº 19 (DOU extra 21/12): taxas do Inmetro, Exército, Suframa e agropecuárias entram na base do IBS/CBS da importação e devem ser informadas na Duimp/DIR",
-  "Ato Conjunto RFB/CGIBS nº 22 (DOU extra 21/12): regras do laudo e do pedido de alíquota zero de CBS/IBS na compra de carro por pessoa com deficiência ou autismo; pedidos de IPI pendentes são convertidos",
-  "Ato Conjunto RFB/CGIBS nº 23 (DOU extra 21/12): critério da receita financeira dos ativos garantidores na base do IBS/CBS das seguradoras, informado na DeRE",
-  "Resolução CAS-Suframa nº 540 (DOU extra 21/12): projetos industriais da ZFM passam a trazer o enquadramento do produto para o crédito presumido de IBS",
-  "21/12/2026: pedido de destaque no STF interrompe o referendo do adiamento da reforma; a data de 01/03/2027 segue valendo"
- ]
+ "acoes": 0,
+ "gerado_em": "2026-12-22T20:12:00Z",
+ "resumo_curto": "7 publicações, 1 relevante e nenhuma exige ação: vale do Gás do Povo ganha valores para 2027 já contando a CBS do botijão"
 }

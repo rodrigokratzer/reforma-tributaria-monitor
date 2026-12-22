@@ -1,0 +1,117 @@
+{
+ "data": "2026-12-22",
+ "turno": "noturna",
+ "manchete": "Receita paga no dia 30 o lote de dezembro da malha fina, e os bancos fecham em 25, 31 e 1º: quem tem conta ou fornecedor para pagar precisa se antecipar",
+ "em_30_segundos": [
+  "Malha fina: 141.594 contribuintes recebem R$ 498,5 milhões de restituição do Imposto de Renda em 30 de dezembro; a consulta já está aberta.",
+  "Bancos abrem só duas horas no dia 24 e fecham em 25, 31 e 1º. O Pix funciona normalmente; TED e compensação de boletos param nesses dias.",
+  "Reforma: sem ato novo sobre o adiamento para março. O governo publicou os valores do vale do Gás do Povo para 2027, já contando o novo imposto federal sobre o botijão.",
+  "Quem vende em marketplace: a Senacon deu 48 horas para sete plataformas tirarem do ar anúncios de produtos com indício de origem irregular.",
+  "ClickBus confirmou vazamento de nome, e-mail e CPF de clientes: atenção a golpes por mensagem nas viagens de fim de ano."
+ ],
+ "noticias": [
+  {
+   "chave": "5e9defb3cacc588a",
+   "tema": "pessoas",
+   "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+   "publicado_em": "2026-12-22T06:54:00-03:00",
+   "linha": "A Receita abriu a consulta ao lote de dezembro da malha fina: 141.594 contribuintes recebem R$ 498,5 milhões em 30 de dezembro.",
+   "trecho": "O lote também contempla restituições residuais de anos anteriores. Ao todo, 141.594 contribuintes receberão R$ 498,5 milhões.",
+   "por_que_importa": "É dinheiro para quem caiu na malha fina e acertou a pendência. O pagamento sai em 30 de dezembro, na conta ou na chave Pix do tipo CPF informada na declaração. A consulta é feita no site ou no aplicativo da Receita, em Meu Imposto de Renda. Quem não está no lote pode ver o extrato no e-CAC e, se houver pendência, retificar a declaração.",
+   "ideia_post": "\"Caí na malha fina. Ainda recebo a restituição?\" Recebe, depois de acertar a pendência. Como consultar o lote de dezembro e o que fazer se o seu nome não está nele.",
+   "origem": "rss"
+  },
+  {
+   "chave": "21224a011462b00a",
+   "tema": "empreendedor",
+   "titulo": "Bancos terão horários reduzidos no Natal e no Ano Novo; veja como ficam boletos e transferências",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
+   "publicado_em": "2026-12-22T05:00:01-03:00",
+   "linha": "As agências abrem só duas horas na véspera de Natal e fecham em 25 e 31 de dezembro e em 1º de janeiro; TED e compensação param nesses dias.",
+   "trecho": "As agências funcionarão por apenas duas horas na véspera de Natal (24) e ficarão fechadas nos dias 25 e 31 de dezembro e 1º de janeiro.",
+   "por_que_importa": "O Pix continua funcionando normalmente, inclusive nos feriados. Já TED e compensação bancária ficam suspensas nos dias sem expediente. Quem paga fornecedor, folha ou conta por TED ou boleto na última semana do ano precisa se programar antes.",
+   "ideia_post": "Último dia útil de banco em 2026 é 30 de dezembro. O que você precisa pagar ou receber antes disso? E o que dá para resolver por Pix no feriado.",
+   "origem": "rss"
+  },
+  {
+   "chave": "188b5f4e4662a86d",
+   "tema": "reforma",
+   "titulo": "Portaria Interministerial MME/MF nº 7: preço de referência do Gás do Povo passa a contar a CBS do botijão e ganha valores para 2027",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=600&pagina=1",
+   "publicado_em": "2026-12-22",
+   "linha": "O governo publicou os valores do vale do Gás do Povo para janeiro, fevereiro e março de 2027 e passou a incluir o novo imposto federal (CBS) na conta do preço do botijão.",
+   "trecho": "V - a Portaria MF nº 3.074, de 9 de outubro de 2026, e suas alterações posteriores, para as alíquotas da Contribuição Social sobre Bens e Serviços - CBS incidentes nas operações com GLP, ou outro ato que a venha a substituir.",
+   "por_que_importa": "A revenda de gás credenciada no programa recebe pelo vale o preço de referência do seu Estado, e ele muda três vezes no começo do ano. Em fevereiro sobe R$ 0,91 em todos os Estados e, em março, mais R$ 2,39. Em São Paulo vai de R$ 107,02 para R$ 107,93 e depois R$ 110,32. Para a família que recebe o vale, nada muda.",
+   "ideia_post": "Dono de revenda de gás: o valor que o governo paga pelo botijão do Gás do Povo muda em janeiro, fevereiro e março. Você sabe qual é o do seu Estado?",
+   "origem": "oficial"
+  },
+  {
+   "chave": "c3df345f43cbe37e",
+   "tema": "empreendedor",
+   "titulo": "Senacon dá 48h para marketplaces retirarem anúncios de produtos irregulares",
+   "fonte": "UOL",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/senacon-da-48h-para-marketplaces-retirarem-anuncios-de-produtos-irregulares.ghtm",
+   "publicado_em": "2026-12-22",
+   "linha": "A Senacon mandou sete marketplaces tirarem do ar, em até 48 horas, anúncios de produtos com indício de origem irregular.",
+   "trecho": "A Senacon (Secretaria Nacional do Consumidor), do Ministério da Justiça e Segurança Pública, determinou que sete marketplaces retirem do ar, em até 48 horas, anúncios de produtos com indícios de origem irregular.",
+   "por_que_importa": "Quem vende em marketplace pode ter anúncio derrubado nos próximos dias se a plataforma entender que o produto não tem origem comprovada. Vale ter em mãos a nota fiscal de compra e, quando for o caso, a certificação do produto. A linha fina não diz quais são as sete plataformas nem os produtos visados.",
+   "ideia_post": "\"Meu anúncio saiu do ar, e agora?\" O governo deu 48 horas para os marketplaces limparem produtos irregulares. O que o vendedor honesto precisa ter guardado para não ser levado junto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "35283cf661421e11",
+   "tema": "pessoas",
+   "titulo": "Ataque hacker à ClickBus: o que se sabe sobre o caso e como se proteger",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/ataque-hacker-a-clickbus-o-que-se-sabe-sobre-o-caso-e-como-se-proteger/",
+   "publicado_em": "2026-12-22T15:24:16-03:00",
+   "linha": "A ClickBus, que vende passagens de ônibus pela internet, confirmou um ataque que expôs nome, e-mail e CPF de clientes.",
+   "trecho": "Entre os dados expostos estão nomes, endereços de e-mail e CPF dos clientes. Já em uma parcela menor, foram expostas informações bancárias utilizadas para reembolso e dados parciais do cartão de crédito, correspondentes aos seis primeiros e aos quatro últimos dígitos.",
+   "por_que_importa": "Com nome, CPF e e-mail em mãos, o golpista consegue montar mensagem convincente de falso reembolso, falsa remarcação ou falsa cobrança, bem na semana em que muita gente viaja de ônibus. Quem comprou pela plataforma deve desconfiar de contato que peça dado, senha ou pagamento.",
+   "ideia_post": "Comprou passagem de ônibus pela internet? Seus dados podem ter vazado. Três sinais de que a mensagem sobre a sua viagem é golpe.",
+   "origem": "rss"
+  },
+  {
+   "chave": "02ddafbbc32de91e",
+   "tema": "reforma",
+   "titulo": "Adiamento da reforma tributária pode beneficiar microempresas e prejudicar as grandes",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/22/adiamento-da-reforma-tributaria-pode-beneficiar-microempresas-e-prejudicar-as-grandes.ghtml",
+   "publicado_em": "2026-12-22T07:00:00-03:00",
+   "linha": "Especialistas ouvidos pelo Valor dizem que o adiamento da reforma para março dá fôlego às empresas menores e atrapalha as grandes, que já estavam prontas para 1º de janeiro.",
+   "trecho": "Especialistas afirmam que a medida beneficia as pequenas e médias empresas — que ganham tempo para se adaptar —, mas as de maior porte, que já estavam organizadas para a vigência, no próximo dia 1º, podem ser prejudicadas.",
+   "por_que_importa": "O adiamento segue valendo por decisão do ministro Dias Toffoli, mesmo com o julgamento interrompido no STF. Para o pequeno negócio, são dois meses a mais para ajustar sistema, cadastro e preço. Nenhum ato da Receita ou do Comitê Gestor sobre o adiamento apareceu nas publicações oficiais desta edição. A matéria é fechada para assinantes; só a abertura foi lida.",
+   "ideia_post": "Ganhou dois meses, e agora? Três coisas para o pequeno negócio arrumar em janeiro e fevereiro antes de os novos impostos começarem a ser cobrados.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7f9bb2a9c56ad61a",
+   "tema": "reforma",
+   "titulo": "Nova lei altera tributação de passagens aéreas e de projetos culturais",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+   "publicado_em": "2026-12-22T11:18:49-03:00",
+   "linha": "Pela Lei Complementar 242, o imposto da passagem aérea é o que vale no dia da emissão; remarcar não muda o imposto do valor original.",
+   "trecho": "Nas passagens aéreas, as alíquotas do Imposto sobre Bens e Serviços e da Contribuição Social sobre Bens e Serviços serão as vigentes na data da emissão. Em caso de remarcação, a tributação original será mantida.",
+   "por_que_importa": "Passagem comprada antes da mudança de imposto não fica mais cara por causa do imposto novo se for remarcada; só os valores adicionais seguem a alíquota do dia em que forem cobrados. A lei também deixa os incentivos fiscais à cultura, ao audiovisual e ao esporte fora do corte de benefícios tributários. Foi publicada em edição extra do Diário Oficial na sexta (18).",
+   "origem": "rss"
+  },
+  {
+   "chave": "c726a5c1ed1f4f49",
+   "tema": "empreendedor",
+   "titulo": "São Paulo deve perder 224 mil vagas de jovem aprendiz",
+   "fonte": "Folha",
+   "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sao-paulo-deve-perder-224-mil-vagas-de-jovem-aprendiz.shtml",
+   "publicado_em": "2026-12-22T09:36:00-03:00",
+   "linha": "O sindicato dos auditores do trabalho estima que a nova regra de cálculo da cota de aprendizagem atinge quase metade dos jovens aprendizes de São Paulo.",
+   "trecho": "A regra definida pelo Congresso Nacional para o cálculo da cota de aprendizagem em empresas brasileiras atingirá quase metade dos jovens aprendizes com contratos ativos atualmente em São Paulo, segundo um levantamento do Sinait (Sindicato Nacional dos Auditores Fiscais do Trabalho) com dados do Ministério do Trabalho e Emprego.",
+   "por_que_importa": "A cota de aprendizes é obrigação de empresa de médio e grande porte, e a forma de calcular muda quantos jovens cada uma precisa contratar. O número de 224 mil vagas é estimativa do sindicato, não dado oficial. Só a abertura da nota foi lida: confirme em que pé está a regra (sanção e data de início) antes de usar.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 180
+}
