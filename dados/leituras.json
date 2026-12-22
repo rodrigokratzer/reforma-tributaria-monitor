@@ -101,6 +101,16 @@
   "status": "lido",
   "tentativas": 1
  },
+ "02124ce60b4d1524": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 6351,
+  "lido_em": "2026-12-22T20:01:47Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "0219e8fc5550038e": {
   "chars": 1568,
   "lido_em": "2026-10-05T12:24:06Z",
@@ -924,6 +934,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "188b5f4e4662a86d": {
+  "chars": 5035,
+  "lido_em": "2026-12-22T20:01:45Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "189ddf2cfc32ed1b": {
   "anexos": [
    "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/formularios/reforma-tributaria/termo-de-adesao-ao-piloto-rtc-cbs.pdf"
@@ -1349,6 +1366,16 @@
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
+ },
+ "23b92aa77378da8e": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 7486,
+  "lido_em": "2026-12-22T20:01:48Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "23d24a294b612a42": {
   "chars": 2808,
@@ -1811,6 +1838,16 @@
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
+ },
+ "2f0b2e7d22ced690": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 3990,
+  "lido_em": "2026-12-22T20:01:49Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "2f9149d6bf032f3a": {
   "chars": 9033,
@@ -6108,6 +6145,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "ac04c0d9fdbb6394": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 4325,
+  "lido_em": "2026-12-22T20:01:46Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "ac360ee50b2812a9": {
   "anexos": [],
   "anexos_falhos": [],
@@ -6537,6 +6584,16 @@
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
+ },
+ "ba1c7c56e3b04167": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 11754,
+  "lido_em": "2026-12-22T20:01:47Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "ba7977d24895415d": {
   "chars": 1103,
@@ -8400,6 +8457,16 @@
   "origem": "coleta",
   "status": "lido",
   "tentativas": 0
+ },
+ "f4d95104ad447096": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 5387,
+  "lido_em": "2026-12-22T20:01:50Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
  },
  "f511e6205ab35c62": {
   "chars": 2074,
