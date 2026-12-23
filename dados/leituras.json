@@ -48,6 +48,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "01164713464b5b2f": {
+  "chars": 2362,
+  "lido_em": "2026-12-23T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "013499c9e09121c1": {
   "anexos": [
    "https://cgibs.gov.br/upload/arquivos/202512/02192247-comunicado-conjunto-cgibs-e-rfb.pdf"
@@ -446,6 +453,13 @@
   "paginas_ocr": 0,
   "status": "lido",
   "tentativas": 1
+ },
+ "0ccc277cf8c98ce5": {
+  "chars": 5332,
+  "lido_em": "2026-12-23T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
  },
  "0cf2fc35dd2a2582": {
   "chars": 799,
@@ -2886,6 +2900,18 @@
   "status": "lido",
   "tentativas": 0
  },
+ "4db301eba2d186a0": {
+  "anexos": [
+   "https://www.cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf"
+  ],
+  "anexos_falhos": [],
+  "chars": 7945,
+  "lido_em": "2026-12-23T08:01:46Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "4df1533a3bfdb7f6": {
   "chars": 659,
   "lido_em": "2026-10-19T08:02:55Z",
@@ -4683,6 +4709,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "7fcbbf746da72c5d": {
+  "chars": 7362,
+  "lido_em": "2026-12-23T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "7fee6601bcca9860": {
   "chars": 851,
   "lido_em": "2026-11-09T08:01:46Z",
@@ -6428,6 +6461,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "b43fd970831c572a": {
+  "chars": 12868,
+  "lido_em": "2026-12-23T08:01:44Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "b4f7b68cd95acf3f": {
   "anexos": [],
   "anexos_falhos": [],
@@ -6881,6 +6921,13 @@
   "chars": 2035,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "c27ac5c363ac5db9": {
+  "chars": 4093,
+  "lido_em": "2026-12-23T08:01:44Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -7736,6 +7783,13 @@
   "chars": 5637,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "db04f27613897442": {
+  "chars": 5657,
+  "lido_em": "2026-12-23T08:01:44Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
