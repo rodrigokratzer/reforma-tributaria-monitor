@@ -1,18 +1,7 @@
 {
  "data": "2026-12-23",
- "quantidade": 1,
- "itens": [
-  {
-   "primeira_vez": "2026-12-23",
-   "fonte": "CGIBS - Noticias",
-   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-   "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-23T08:01:36Z"
-  }
- ],
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
