@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-23",
+ "turno": "noturna",
+ "manchete": "A prévia da inflação fechou 2026 em 5,08%, acima do teto da meta, com a comida subindo 8,13% no ano",
+ "em_30_segundos": [
+  "Prévia da inflação: 0,67% em dezembro e 5,08% em 2026, acima do teto da meta de 4,5%. A comida subiu 8,13% no ano; tomate, carne e passagem aérea puxaram o mês.",
+  "Quem tem abono salarial de 2026 para receber precisa sacar até 30 de dezembro. Ainda há 240 mil pagamentos parados, somando R$ 263,3 milhões.",
+  "O Congresso derrubou o veto à Lei do Primeiro Emprego: contratar jovem de 18 a 29 anos terá FGTS de 2%, 4% ou 6% e INSS patronal de 10%. Ainda falta a publicação.",
+  "Dias 24 e 31 são dias normais de trabalho na empresa privada. Quem trabalha no dia 25 ou no dia 1º tem direito a folga em outro dia ou pagamento em dobro.",
+  "Reforma tributária: nenhuma publicação nova hoje. A cobrança dos novos impostos segue marcada para 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": "0cc054c8c235b850",
+   "tema": "pessoas",
+   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "publicado_em": "2026-12-23T10:36:00-03:00",
+   "linha": "O IPCA-15, prévia da inflação oficial, subiu 0,67% em dezembro e fechou 2026 em 5,08%, acima do teto da meta, que é de 4,5%.",
+   "trecho": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%.",
+   "por_que_importa": "É o maior resultado de um ano fechado desde 2022. Alimentação e bebidas subiram 1,34% só em dezembro, quase metade do índice do mês, e 8,13% no ano. No mês pesaram passagem aérea (12,47%), tomate (16,52%), carnes (2,47%) e conta de luz (1,39%). Para quem vende comida, o custo do insumo subiu bem mais que a inflação média; para a família, o mercado ficou mais caro que o reajuste médio dos preços. A inflação oficial de 2026 sai em 12 de janeiro.",
+   "ideia_post": "\"A inflação foi 5%, mas meu mercado subiu muito mais. Por quê?\" Porque a comida subiu 8,13% no ano na prévia do IBGE. Para o dono de lanchonete ou restaurante: quando foi a última vez que você refez o custo do prato?",
+   "origem": "rss"
+  },
+  {
+   "chave": "d8d00dee30625014",
+   "tema": "pessoas",
+   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "publicado_em": "2026-12-23T11:40:00-03:00",
+   "linha": "Há 239.683 pagamentos do abono salarial de 2026 parados, somando cerca de R$ 263,3 milhões; o calendário de saque termina em 30 de dezembro.",
+   "trecho": "Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.",
+   "por_que_importa": "O abono vai de R$ 136 a R$ 1.621, conforme os meses trabalhados em 2024, para quem ganhou em média até R$ 2.766 por mês naquele ano e está no PIS/Pasep há pelo menos cinco anos. A consulta é pelo aplicativo Carteira de Trabalho Digital ou pelo gov.br. Quem perder a data não perde o direito, que prescreve em cinco anos, mas passa a depender de regularização no Ministério do Trabalho (telefone 158).",
+   "ideia_post": "\"Será que tem dinheiro meu parado no abono salarial?\" Passo a passo em 30 segundos: Carteira de Trabalho Digital, benefícios, abono salarial. O calendário fecha em 30 de dezembro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1dc0df0fcba035ef",
+   "tema": "empreendedor",
+   "titulo": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+   "publicado_em": "2026-12-23T00:00:00-03:00",
+   "linha": "O Congresso derrubou o veto à Lei do Primeiro Emprego, que reduz o FGTS e a contribuição patronal ao INSS na contratação de jovens de 18 a 29 anos sem experiência.",
+   "trecho": "A lei diminui a alíquota repassada pela empresa para o FGTS do trabalhador, com alíquotas de 2%, 4% ou 6%, a depender do porte da empresa. Além disso, reduz a contribuição previdenciária patronal ao Instituto Nacional do Seguro Social (INSS) de 20% para 10%.",
+   "por_que_importa": "Fica mais barato contratar o primeiro emprego de um jovem: no exemplo de uma advogada ouvida pelo g1, numa microempresa o depósito de FGTS sobre um salário de R$ 2 mil cai de R$ 160 para R$ 40 por mês. Só vale para vaga nova, até 10% do quadro, e a empresa precisa manter a média de empregados do ano anterior. Ainda não está em vigor: depende de promulgação e publicação no Diário Oficial. Para o jovem contratado, o fundo de garantia acumulado será menor.",
+   "ideia_post": "\"Vai ficar mais barato contratar meu primeiro funcionário?\" Se for um jovem no primeiro emprego, sim, mas com regras: vaga nova, limite de 10% do quadro e a lei ainda precisa ser publicada. E não serve para trocar funcionário antigo por um mais barato.",
+   "origem": "rss"
+  },
+  {
+   "chave": "1a51e4ad663200b2",
+   "tema": "empreendedor",
+   "titulo": "Veja quais são os direitos dos trabalhadores no Natal e no Ano-Novo",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-quais-sao-os-direitos-dos-trabalhadores-no-natal-e-no-ano-novo.shtml",
+   "publicado_em": "2026-12-23T04:00:00-03:00",
+   "linha": "Só 25 de dezembro e 1º de janeiro são feriados; nas vésperas a empresa privada pode exigir expediente normal, e quem trabalha no feriado recebe folga em outro dia ou pagamento em dobro.",
+   "trecho": "Para os demais, apenas 25 de dezembro e 1º de janeiro são feriados nacionais. Nos dias 24 e 31 de dezembro, a empresa privada pode exigir expediente normal.",
+   "por_que_importa": "Para quem tem funcionário, escalar no feriado custa uma folga compensatória ou o dia em dobro, conforme a convenção coletiva; a exceção é a escala 12x36. Com a jornada de 42 horas e duas folgas semanais, em vigor desde 16 de dezembro, o feriado se soma às duas folgas e não substitui nenhuma delas, a não ser que caia num dia que já era de folga. Mudar a escala de propósito para a folga cair no feriado não pode, alerta a advogada ouvida pela Folha.",
+   "ideia_post": "\"Meu funcionário trabalha no dia 25. Quanto eu pago?\" Folga em outro dia ou dia em dobro. E dia 24 não é feriado. Vale também o lado de quem é empregado: guarde a escala e o ponto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e263e0f0df08e527",
+   "tema": "empreendedor",
+   "titulo": "Shopping centers montam quebra-cabeça para organizar equipes no primeiro Natal sem escala 6x1",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/shopping-centers-montam-quebra-cabeca-para-organizar-equipes-no-primeiro-natal-sem-escala-6x1.shtml",
+   "publicado_em": "2026-12-23T14:48:00-03:00",
+   "linha": "No primeiro Natal com a escala 5x2, lojistas de shopping recorrem a temporários e banco de horas para cobrir as folgas, e parte dos pequenos reduz a operação ou fecha.",
+   "trecho": "Com a distribuição das 42 horas semanais em cinco dias, os trabalhadores sujeitos a essa carga horária passam a cumprir uma jornada diária de 8h24.",
+   "por_que_importa": "Loja que abre sete dias por semana precisa de mais gente para cobrir a segunda folga. A Folha conta o caso de um dono de quiosque com oito funcionários que calculava ter de contratar mais dois ou três e decidiu vender o negócio. A associação dos lojistas diz que outras lojas vão fechar, mas que a nova jornada se soma a inflação, juros altos e concorrência online, sem ser a única causa.",
+   "ideia_post": "\"Com a 5x2, quantas pessoas eu preciso para manter a loja aberta todo dia?\" Faça a conta da escala antes de janeiro: folgas de segunda a quinta, domingos alternados, sábado com equipe cheia, como relatam os lojistas.",
+   "origem": "rss"
+  },
+  {
+   "chave": "22da1577592ebecc",
+   "tema": "empreendedor",
+   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "publicado_em": "2026-12-23T11:34:00-03:00",
+   "linha": "O Rio de Janeiro criou uma taxa de turismo de até R$ 20 por dia de hospedagem, que hotéis, pousadas, donos de imóvel de temporada e plataformas terão de cobrar e recolher.",
+   "trecho": "Os turistas que moram no exterior terão que pagar R$ 20,00 por dia de hospedagem ou estadia de curta duração, com o limite de até sete dias por permanência em um mesmo período contínuo na capital fluminense.",
+   "por_que_importa": "Quem mora em outro estado paga metade; morador do estado do Rio e menor de 12 anos não pagam. A lei foi publicada em 23 de dezembro e a cobrança precisa esperar no mínimo 90 dias; segundo a Agência Brasil, quem visitar a cidade na Semana Santa já paga. A responsabilidade de cobrar e repassar é de quem hospeda, inclusive a pessoa física que aluga por temporada, ou da plataforma quando é ela que recebe o pagamento. A matéria não detalha como será o recolhimento.",
+   "ideia_post": "\"Alugo um apartamento por temporada no Rio. A taxa do turista é problema meu?\" É: quem hospeda cobra e repassa, ou a plataforma, quando recebe o pagamento. Bom gancho também para quem vai viajar ao Rio em 2027.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 207
+}
