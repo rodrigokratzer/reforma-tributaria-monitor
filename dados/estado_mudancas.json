@@ -1,5 +1,19 @@
 [
  {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Resolução CGSN nº 199 (DOU extra de 22/12) ajusta o Simples de 2027: ex-MEI e optante pendente apuram pela primeira faixa até informar receita e folha; Anexo V ganha a trava do ISS",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6",
+  "em": "2026-12-23-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Simples: login gov.br prata ou ouro só será exigido a partir de 05/04/2027 (Resolução CGSN nº 199, art. 144-J)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6",
+  "em": "2026-12-23-matinal"
+ },
+ {
   "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "Início da CBS em 01/03/2027 mantido: o julgamento no STF foi interrompido por pedido de destaque (21/12) e só volta no plenário físico depois do recesso; a decisão de Toffoli segue valendo",

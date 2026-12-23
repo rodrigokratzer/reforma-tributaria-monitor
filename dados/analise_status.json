@@ -1,8 +1,12 @@
 {
- "data": "2026-12-22",
- "turno": "noturna",
+ "data": "2026-12-23",
+ "turno": "matinal",
  "situacao": "publicada",
  "acoes": 0,
- "gerado_em": "2026-12-22T20:12:00Z",
- "resumo_curto": "7 publicações, 1 relevante e nenhuma exige ação: vale do Gás do Povo ganha valores para 2027 já contando a CBS do botijão"
+ "gerado_em": "2026-12-23T08:10:00Z",
+ "resumo_curto": "7 publicações, 1 relevante e nenhuma exige ação: Resolução CGSN nº 199 ajusta o Simples de 2027 e deixa o login gov.br prata/ouro para 05/04",
+ "painel_atualizado": [
+  "Resolução CGSN nº 199 (DOU extra de 22/12) ajusta o Simples de 2027: ex-MEI e optante pendente apuram pela primeira faixa até informar receita e folha; Anexo V ganha a trava do ISS",
+  "Simples: login gov.br prata ou ouro só será exigido a partir de 05/04/2027 (Resolução CGSN nº 199, art. 144-J)"
+ ]
 }

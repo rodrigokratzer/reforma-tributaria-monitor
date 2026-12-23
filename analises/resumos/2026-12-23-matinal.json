@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-23",
+ "turno": "matinal",
+ "manchete": "Dados de 471 mil chaves Pix de clientes da Neon ficaram expostos, e o Simples ganhou os últimos ajustes para 2027",
+ "em_30_segundos": [
+  "O Banco Central informou a exposição de dados cadastrais de 471.843 chaves Pix de clientes da Neon. Senha e saldo não vazaram; aviso verdadeiro só chega pelo aplicativo.",
+  "Simples 2027: quem sai do MEI começa pagando pela primeira faixa e acerta a diferença depois. O login gov.br prata ou ouro só será exigido a partir de 5 de abril.",
+  "Tirar carteira de moto e carro ficou mais barato: a média caiu de R$ 3.103 para R$ 1.202 em um ano, segundo o governo.",
+  "INSS fecha as agências em 25 de dezembro e 1º de janeiro; nos dias 24 e 31, atendimento só até as 13h.",
+  "A Petrobras adiou para até junho de 2027 o fechamento da conta da sua política de preços de diesel e gasolina; não houve anúncio de reajuste."
+ ],
+ "noticias": [
+  {
+   "chave": "22b3adc14574a2be",
+   "tema": "pessoas",
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "publicado_em": "2026-12-22T19:49:00-03:00",
+   "linha": "O Banco Central informou que dados cadastrais de 471.843 chaves Pix de clientes da Neon ficaram expostos entre 1º de agosto e 27 de novembro.",
+   "trecho": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC).",
+   "por_que_importa": "Ficaram expostos nome, CPF, banco, agência, número e tipo de conta e a chave Pix. Senha, saldo e extrato não, segundo o BC, e ninguém movimenta a conta só com esses dados. O risco é o golpe por mensagem ou ligação com os seus dados corretos. O BC avisa que o cliente afetado será comunicado só pelo aplicativo ou pelo internet banking da Neon; contato por telefone, SMS, WhatsApp ou e-mail deve ser ignorado.",
+   "ideia_post": "\"Ligaram sabendo meu nome, meu CPF e minha conta. É o banco?\" Não é. Depois de um vazamento, o golpista chega com os seus dados certos; o aviso verdadeiro só aparece dentro do aplicativo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b43fd970831c572a",
+   "tema": "reforma",
+   "titulo": "Resolução CGSN nº 199: últimos ajustes do Simples Nacional para 2027",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6",
+   "publicado_em": "2026-12-22",
+   "linha": "O Comitê Gestor do Simples fez os últimos ajustes nas regras de 2027: quem sai do MEI começa pagando pela primeira faixa e acerta depois, e o login gov.br prata ou ouro só será exigido a partir de 5 de abril.",
+   "trecho": "Art. 144-J. A autenticação do usuário na plataforma gov.br, na forma prevista no art. 2º, caput, inciso VI, desta Resolução, somente será exigida a partir de 5 de abril de 2027.",
+   "por_que_importa": "Vale a partir de 1º de janeiro de 2027 para quem está no Simples. Quem foi desenquadrado do MEI, ou teve a opção confirmada depois, apura pela primeira faixa da tabela enquanto não informar receita e folha dos últimos 12 meses; se a alíquota certa for maior, a diferença é cobrada depois. A empresa também passa a ter de corrigir a apuração dos novos impostos quando a nota fiscal estiver errada ou faltando. A resolução não diz como nem quando será feito esse acerto.",
+   "ideia_post": "\"Saí do MEI em janeiro. Quanto vou pagar de Simples?\" No começo, pela primeira faixa. Só que a conta é provisória: informe receita e folha logo para não levar um susto no acerto.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "f742c3c3cee98674",
+   "tema": "pessoas",
+   "titulo": "CNH do Brasil reduz em R$ 8,2 bi gastos de motoristas no primeiro ano de novas regras",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cnh-do-brasil-reduz-em-r-82-bi-gastos-de-motoristas-no-primeiro-ano-de-novas-regras/",
+   "publicado_em": "2026-12-22T18:39:05-03:00",
+   "linha": "Tirar carteira de moto e carro ficou mais barato: o preço médio caiu de R$ 3.103 para R$ 1.202 no primeiro ano das novas regras, segundo a Senatran.",
+   "trecho": "Balanço da Senatran aponta recuo de R$ 3.103 para R$ 1.202 no preço médio da habilitação nas categorias A e B",
+   "por_que_importa": "É uma queda de 61% no custo médio de tirar as categorias A e B juntas, com redução em todos os Estados, segundo o balanço da Secretaria Nacional de Trânsito. O governo calcula em R$ 8,2 bilhões a economia dos candidatos em 12 meses, puxada pelo curso teórico gratuito e pelas aulas práticas mais baratas. Para quem depende de moto ou carro para trabalhar, é uma barreira de entrada menor.",
+   "ideia_post": "\"Quanto custa tirar a CNH hoje?\" Em média R$ 1.202 para moto e carro, contra R$ 3.103 antes das novas regras, pelo balanço do governo. Bom gancho para quem quer começar em entrega ou aplicativo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "8a429777ed24fb7e",
+   "tema": "pessoas",
+   "titulo": "INSS fecha agências no Natal e no Ano-novo e reduz atendimento na véspera; veja como pedir a aposentadoria",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/inss-fecha-agencias-no-natal-e-no-ano-novo-e-reduz-atendimento-na-vespera-veja-como-pedir-a-aposentadoria.shtml",
+   "publicado_em": "2026-12-23T04:00:00-03:00",
+   "linha": "As agências do INSS fecham em 25 de dezembro e 1º de janeiro e atendem só até as 13h nas vésperas, dias 24 e 31.",
+   "trecho": "Nas vésperas, dias 24 e 31, o atendimento terá horário reduzido, até 13h.",
+   "por_que_importa": "Quem tem perícia, entrega de documento ou atendimento presencial para resolver precisa ir até a manhã do dia 24 ou do dia 31, ou deixar para a semana seguinte.",
+   "ideia_post": "Recado rápido de utilidade: \"Precisa ir ao INSS antes do Ano-Novo? Só até as 13h dos dias 24 e 31.\"",
+   "origem": "rss"
+  },
+  {
+   "chave": "0a502c6a664f762e",
+   "tema": "pessoas",
+   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/",
+   "publicado_em": "2026-12-22T20:57:45-03:00",
+   "linha": "A Petrobras ganhou até 30 de junho de 2027 para fechar a conta da sua política de preços de diesel e gasolina de 2026; não é anúncio de reajuste.",
+   "trecho": "Com a decisão, o ciclo de 2026, que terminaria em dezembro, poderá ser acompanhado até 30 de junho de 2027.",
+   "por_que_importa": "A empresa mede, ano a ano, se os preços que cobrou das distribuidoras ficaram dentro do parâmetro da sua estratégia comercial. A conta de 2026 não fechou em dezembro e a diretoria estendeu o prazo, com verificações mensais. O comunicado não fala em mudança de preço na bomba, mas é o termômetro a acompanhar para saber se vem reajuste de diesel ou gasolina no primeiro semestre.",
+   "ideia_post": "\"A gasolina vai subir em janeiro?\" A Petrobras não anunciou reajuste, só adiou o fechamento da conta de 2026. Explique em 30 segundos por que isso mexe com o frete e com o preço no posto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "67c162c8a8ac2563",
+   "tema": "reforma",
+   "titulo": "Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
+   "publicado_em": "2026-12-23T05:00:00-03:00",
+   "linha": "Balanço do InfoMoney: em 2027 a reforma deixa de ser teste de sistema e passa a pesar no caixa, com revisão de preços e contratos.",
+   "trecho": "Após um ano de adaptações tecnológicas, início da cobrança da CBS exigirá revisão de preços, contratos e estratégias financeiras, com impactos distintos sobre os setores da economia",
+   "por_que_importa": "A cobrança dos novos impostos está marcada para 1º de março de 2027. Em pesquisa da Grant Thornton com a Anefac citada pela matéria, feita com 115 empresas entre abril e junho de 2026, 81% esperavam impacto relevante ou moderado no fluxo de caixa e 71% previam mexer nos preços. Para o pequeno, os pontos de atenção são o preço com imposto por fora, os contratos que atravessam 2027 e a pressão de clientes grandes sobre fornecedores do Simples.",
+   "ideia_post": "\"Meu preço muda com a reforma?\" Checklist de março para o pequeno negócio: recalcular preço e margem, rever contratos longos e conversar com os maiores clientes antes que eles liguem.",
+   "origem": "rss"
+  },
+  {
+   "chave": "72b0d2216e2cf82d",
+   "tema": "empreendedor",
+   "titulo": "Previdência lança campanha com foco nos quase 40 milhões de trabalhadores informais",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/previdencia-lanca-campanha-com-foco-nos-quase-40-milhoes-de-trabalhadores-informais.shtml",
+   "publicado_em": "2026-12-22T18:07:00-03:00",
+   "linha": "O Ministério da Previdência lançou campanha nas redes para levar trabalhadores informais, como motoristas de aplicativo e entregadores, a contribuir para o INSS.",
+   "trecho": "O Ministério da Previdência Social dá início a uma campanha nas redes sociais com foco nos quase 40 milhões de trabalhadores informais.",
+   "por_que_importa": "Quem trabalha por conta própria e não contribui fica sem auxílio por doença, salário-maternidade e aposentadoria. A campanha mira principalmente os jovens que vivem de aplicativo. Não há regra nova nem mudança de valor: é chamada para quem ainda está fora.",
+   "ideia_post": "\"Trabalho por aplicativo. Se eu me machucar amanhã, quem me paga?\" Ninguém, se você não contribui. Mostre os caminhos para começar a contribuir, como o MEI.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 131
+}

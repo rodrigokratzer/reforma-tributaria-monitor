@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
  "prazos_destaque": [
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -592,6 +592,11 @@
    "detalhe": "O ministro Flávio Dino pediu destaque com o placar em 3 a 0 (Toffoli, Fux e Mendonça). O julgamento vai ao plenário físico, recomeça do zero e depende de pauta do presidente do STF, depois do recesso. A decisão que fixa 01/03/2027 segue valendo. Fonte: cobertura de imprensa (g1, CNN)."
   },
   {
+   "data": "2026-12-22",
+   "titulo": "Resolução CGSN nº 199 — últimos ajustes do Simples Nacional para 2027",
+   "detalhe": "DOU extra de 22/12/2026, efeitos a partir de 01/01/2027. Desenquadrado do Simei e optante pendente apuram pela primeira faixa (fator \"r\" de 0,28) até informar receita e folha, com ajuste posterior (art. 144-H); ajustes na apuração assistida quando a nota impedir o cálculo (art. 144-I); Anexo V republicado com a trava do ISS (5% em 2027 e 2028, até 3% em 2032); 6ª faixa do comércio a partir de 2029 em 19,00%."
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Limite de retificação no Programa de Conformidade",
    "detalhe": "Critério do art. 2º, §1º do Ato Conjunto nº 5/2026."
@@ -685,6 +690,11 @@
    "data": "2027-03-31",
    "titulo": "CBS de janeiro/2027: recolhimento do saldo definitivo",
    "detalhe": "Último dia útil do 2º mês seguinte ao da apuração. Ato Conjunto RFB/CGIBS nº 15, art. 3º, I."
+  },
+  {
+   "data": "2027-04-05",
+   "titulo": "Simples Nacional: conta gov.br prata ou ouro passa a ser exigida no acesso",
+   "detalhe": "Art. 144-J da Resolução CGSN nº 140, incluído pela Resolução CGSN nº 199 (DOU extra de 22/12/2026): a autenticação na plataforma gov.br só é exigida a partir de 05/04/2027."
   },
   {
    "data": "2027-04-26",
