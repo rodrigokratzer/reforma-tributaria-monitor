@@ -1,7 +1,58 @@
 {
- "data": "2026-12-23",
- "quantidade": 0,
- "itens": [],
+ "data": "2026-12-24",
+ "quantidade": 5,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-24",
+   "fonte": "CGIBS - Noticias",
+   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+   "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-24T08:01:40Z"
+  },
+  {
+   "primeira_vez": "2026-12-24",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "CGIBS 24 (2212) assinado 261223 211848 (.pdf 359,50 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-24T08:01:40Z"
+  },
+  {
+   "primeira_vez": "2026-12-24",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Minuta Ato Conjunto RFB CGIBS 25 assinado 261223 211904 (.pdf 374,60 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-24T08:01:40Z"
+  },
+  {
+   "primeira_vez": "2026-12-24",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Minuta Ato Conjunto RFB CGIBS 26 (2212)pdf 261223 212037 (.pdf 382,30 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-24T08:01:40Z"
+  },
+  {
+   "primeira_vez": "2026-12-24",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 27pdf 261223 212048 (.pdf 361,04 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-24T08:01:40Z"
+  }
+ ],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
