@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-24",
+ "turno": "matinal",
+ "manchete": "Receita e Comitê Gestor confirmam: os impostos novos da reforma só começam a ser cobrados em 1º de março, mas a nota fiscal já muda em janeiro",
+ "em_30_segundos": [
+  "Reforma tributária: a cobrança da CBS, do IBS e do Imposto Seletivo começa em 1º de março de 2027, sem nova prorrogação. Em janeiro e fevereiro, a empresa paga os impostos de sempre.",
+  "A nota fiscal continua saindo com os impostos novos destacados, só como teste. Para aluguel, condomínio e empresa do Simples que não optou pelo regime regular, a nota nova ficou para 1º de março.",
+  "Conta de luz de janeiro sem taxa extra: a bandeira segue verde pelo quarto mês seguido.",
+  "Licença-paternidade sobe para 10 dias em 1º de janeiro. O salário-paternidade pode ser pedido ao INSS, inclusive por MEI e autônomo.",
+  "Abono salarial de 2026: o prazo de saque termina no dia 30. Ainda há quase 240 mil pagamentos parados, cerca de R$ 263,3 milhões."
+ ],
+ "noticias": [
+  {
+   "chave": "37073d472cfb2e30",
+   "tema": "reforma",
+   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+   "fonte": "CGIBS e Receita Federal",
+   "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "publicado_em": "2026-12-23",
+   "linha": "Receita Federal e Comitê Gestor do IBS confirmaram que os novos impostos da reforma só começam a ser cobrados em 1º de março de 2027; até lá, nada muda no que a empresa paga.",
+   "trecho": "O início definitivo e improrrogável da incidência e cobrança da CBS, do IBS e do Imposto Seletivo, novos tributos criados na Reforma Tributária do Consumo, será em 1º de março de 2027.",
+   "por_que_importa": "Em janeiro e fevereiro continuam PIS/Cofins, IPI, ICMS e ISS, com as regras de hoje. A empresa do regime regular segue emitindo nota com CBS e IBS destacados, só como teste e sem pagar, mas a partir de 1º de janeiro com as alíquotas reais (CBS de 10,4% e IBS de 0,1%). A empresa do Simples que não optou pelo regime regular não muda nada até 28 de fevereiro. Erro de preenchimento não gera punição até lá para quem cumpre o programa de conformidade, que será prorrogado; os atos que formalizam os ajustes ainda vão sair.",
+   "ideia_post": "\"A reforma tributária foi adiada. Posso relaxar?\" Não: são dois meses a mais de treino. Em janeiro e fevereiro você paga os impostos de sempre, mas a nota já sai com os impostos novos destacados, e em março é para valer, sem nova prorrogação.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "935a3b190f8e428e",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 27: notas de locação, condomínio e do Simples Nacional passam para 01/03/2027",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=602&pagina=4",
+   "publicado_em": "2026-12-23",
+   "linha": "A nota fiscal com os impostos novos para aluguel, condomínio e para toda empresa do Simples que não optou pelo regime regular foi adiada de 1º de janeiro para 1º de março de 2027.",
+   "trecho": "Para os contribuintes optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional não optantes pelo regime regular da CBS e do IBS, a obrigatoriedade de emissão dos documentos iniciar-se-á em 1º de março de 2027.",
+   "por_que_importa": "Quem aluga imóvel ou bem móvel como contribuinte, administradoras, condomínios e empresas do Simples ganham dois meses para ajustar o emissor de notas. Não foram adiados os demais serviços fora da lista do ISS e as notas de gás e de água e saneamento, que seguem em 1º de janeiro. Quem é do Simples e optou pelo regime regular fica no cronograma geral.",
+   "ideia_post": "\"Sou do Simples. Preciso mudar minha nota fiscal em janeiro?\" Se você não optou pelo regime regular, não: a obrigação começa em 1º de março. Bom momento para perguntar ao contador se o seu sistema emissor já está pronto.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "236b8b250f43a274",
+   "tema": "pessoas",
+   "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+   "publicado_em": "2026-12-23T21:56:00-03:00",
+   "linha": "A conta de luz de janeiro vem sem taxa extra: a Aneel manteve a bandeira verde pelo quarto mês seguido.",
+   "trecho": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido.",
+   "por_que_importa": "Vale para casas, comércio e indústria. Com bandeira verde não há acréscimo; na amarela seriam R$ 1,88 a mais a cada 100 kWh e na vermelha R$ 4,46 ou R$ 7,87, conforme o patamar. Segundo a Aneel, as chuvas e o nível dos reservatórios permitem manter a bandeira, em vigor desde outubro.",
+   "ideia_post": "\"Por que minha conta de luz muda de um mês para o outro se eu gasto igual?\" Explique as bandeiras em 30 segundos e quanto cada cor acrescenta a cada 100 kWh. Em janeiro, nenhuma taxa extra.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fecbb3fac9b57f7a",
+   "tema": "pessoas",
+   "titulo": "Salário-paternidade será liberado em 2027: veja como pedir e quem tem direito",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/salario-paternidade-sera-liberado-em-2027-veja-como-pedir-e-quem-tem-direito.ghtm",
+   "publicado_em": "2026-12-23",
+   "linha": "A licença-paternidade sobe para 10 dias em 1º de janeiro de 2027, e o salário-paternidade poderá ser pedido ao INSS, inclusive por autônomo e MEI.",
+   "trecho": "O salário-paternidade poderá ser solicitado ao INSS a partir de 1º de janeiro de 2027, com pagamento ao segurado durante o afastamento do trabalho para cuidar do filho.",
+   "por_que_importa": "O decreto que regulamenta a lei saiu em 23 de dezembro. São 10 dias em 2027, 15 em 2028 e 20 em 2029, este último conforme condições da lei. Para quem tem carteira assinada, o valor é a remuneração integral, paga pela empresa, que é reembolsada (segundo o Poder360). Para doméstico, autônomo, MEI e facultativo, o INSS paga com base nas contribuições, sem carência, desde que a pessoa esteja segurada. O pai precisa se afastar de toda atividade remunerada; o pedido é pelo Meu INSS ou pelo telefone 135.",
+   "ideia_post": "\"Sou MEI e vou ser pai. Tenho direito a alguma coisa?\" A partir de janeiro, sim: salário-paternidade pelo INSS, sem número mínimo de contribuições, desde que você esteja em dia como segurado. Para o dono de empresa: o funcionário fica 10 dias fora, você paga o salário e é reembolsado.",
+   "origem": "rss"
+  },
+  {
+   "chave": "157e5502ea6de5c5",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 24: habilitação de comerciais exportadoras para a suspensão de CBS e IBS",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=602&pagina=1",
+   "publicado_em": "2026-12-23",
+   "linha": "Empresas comerciais exportadoras com certificação OEA ficam habilitadas automaticamente a comprar sem CBS e IBS para exportar de 1º de janeiro a 31 de março de 2027; depois disso, só com habilitação individual.",
+   "trecho": "A partir de 1º de abril de 2027, a fruição dos efeitos suspensivos da CBS e do IBS dependerá de habilitação concedida nos termos dos arts. 2º a 6º.",
+   "por_que_importa": "Atinge quem vende para comercial exportadora e a própria exportadora. A habilitação provisória depende de a empresa cumprir os demais requisitos, como patrimônio líquido mínimo de R$ 1 milhão e regularidade fiscal; se não cumprir, os impostos suspensos são cobrados com acréscimos. A indústria que compra produto agropecuário in natura para exportar precisa pedir a habilitação à Receita.",
+   "ideia_post": "Conteúdo de nicho, para quem exporta por meio de trading: \"Vendo para uma comercial exportadora. Vou destacar CBS e IBS na nota?\" Depende de ela estar habilitada: peça o comprovante antes de vender com suspensão.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "8399a16e4e053725",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 25: valor de mercado de locação gratuita ou abaixo do mercado e de direitos reais sobre imóveis",
+   "fonte": "Diário Oficial da União",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=602&pagina=2",
+   "publicado_em": "2026-12-23",
+   "linha": "Imóvel cedido de graça ou alugado abaixo do mercado por contribuinte da CBS e do IBS passa a ter base mínima de cálculo: de 0,35% a 1% do valor de referência do imóvel por mês.",
+   "trecho": "I - para os imóveis de uso residencial: mínimo de 0,35% (trinta e cinco centésimos por cento) e máximo de 0,80% (oitenta centésimos por cento), por mês; e II - para os imóveis de uso não residencial: mínimo de 0,45% (quarenta e cinco centésimos por cento) e máximo de 1,00% (um por cento), por mês.",
+   "por_que_importa": "Vale quando não há outro critério para achar o valor de mercado. No imóvel rural arrendado, a faixa é de 0,30% a 0,65% ao mês. Interessa à empresa que cede imóvel a sócio ou a outra empresa do grupo sem cobrar aluguel: a operação passa a ter uma base para os novos impostos, e o fisco pode arbitrar outro percentual dentro da faixa. O ato também fixa percentuais para usufruto e outros direitos sobre imóveis.",
+   "ideia_post": "\"Minha empresa usa um imóvel emprestado, sem aluguel. Isso tem imposto na reforma?\" Pode ter: a regra agora diz quanto vale esse aluguel que ninguém cobra. Vale conversar com o contador antes de março.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "1125442ea34e5ee1",
+   "tema": "pessoas",
+   "titulo": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+   "publicado_em": "2026-12-24T00:00:01-03:00",
+   "linha": "Todas as bombas de combustível do país terão de ser trocadas ou modernizadas até o fim de 2031 para ter proteção contra fraude, e quem fraudar a medição fica sujeito a multa de R$ 1 milhão a R$ 1,5 milhão.",
+   "trecho": "Pelas novas regras aprovadas pelo Conselho Nacional de Metrologia, Normalização e Qualidade Industrial (Conmetro), todas as bombas do país terão de ser trocadas ou modernizadas até 31 de dezembro de 2031.",
+   "por_que_importa": "Para o motorista, a bomba regular terá a etiqueta \"BOMBA COM PROTEÇÃO DE SOFTWARE\" perto do visor, e o Inmetro tem 180 dias para criar um código de consulta. Para o dono de posto, a troca é gradual, com prazo mais curto para as bombas mais antigas; posto inaugurado a partir de 180 dias após a publicação das regras já precisa do equipamento novo; reforma só com empresa autorizada pelo Inmetro e não adia o prazo. A matéria não informa o custo da troca.",
+   "ideia_post": "\"Como saber se a bomba do posto está me roubando?\" Mostre a etiqueta que vai aparecer no visor e a consulta que o Inmetro promete. Para o dono de posto: o prazo depende do ano de fabricação da bomba, e fraude confirmada obriga a trocar todas.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 143
+}

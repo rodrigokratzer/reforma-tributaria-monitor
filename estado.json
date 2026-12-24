@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24",
  "prazos_destaque": [
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -9,16 +9,16 @@
    "nota": "Res. CGSN nº 196 (DOU 24/11), art. 144-C. Inclui parcelas não vencidas; a partir de 2027 a receita vale na emissão da nota"
   },
   {
-   "rotulo": "3ª onda adiada: NFS-e de locações, condomínios, bens imateriais e demais serviços, NFGas e NFAg",
+   "rotulo": "Notas com CBS de 10,4% e IBS de 0,1% (teste, sem recolhimento); entram demais serviços fora da lista do ISS, NFGas e NFAg",
    "data": "2027-01-01",
    "status": "warning",
-   "nota": "Adiada de 01/12/2026 pelo Ato Conjunto nº 7. Plataformas digitais, BP-e aéreo/semiurbano, NF-e ABI e a maior parte dos documentos do Simples ficam para 01/03/2027. A cobertura da decisão do STF de 21/12 não trata dos documentos fiscais: sem ato em contrário, a data segue valendo"
+   "nota": "Comunicado RFB/CGIBS de 23/12: cronograma de documentos mantido, destaque com as alíquotas reais a partir de 01/01, sem cobrança até 28/02. O Ato Conjunto nº 27 (DOU extra 23/12) tirou desta data locações, condomínios, bens imateriais e o Simples não optante pelo regime regular: ficam para 01/03/2027"
   },
   {
    "rotulo": "Início da cobrança da CBS (no lugar de PIS/Cofins) e das novas alíquotas do IBS — adiado de 01/01 pelo STF",
    "data": "2027-03-01",
    "status": "critical",
-   "nota": "Decisão do ministro Dias Toffoli de 21/12/2026 homologou o acordo e segue valendo. O referendo foi interrompido por pedido de destaque do ministro Flávio Dino (placar 3 a 0): vai ao plenário físico, sem data, só depois do recesso (fevereiro). Em janeiro e fevereiro valem as regras de 31/12/2026 (PIS/Cofins, IPI, IOF-Seguros). Adiamento único e improrrogável. Fonte: imprensa; faltam os atos da Receita e do CGIBS, inclusive sobre o Simples. Alíquota de referência da CBS: 10,5%"
+   "nota": "Confirmado em comunicado conjunto da Receita e do CGIBS (23/12/2026): início definitivo e improrrogável em 01/03/2027. Até 28/02 valem PIS/Cofins, IPI e IOF-Seguros, com as escriturações atuais. O Programa de Conformidade de 2026 será prorrogado até 28/02 e o crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS (atos ainda não publicados). Referendo do plenário do STF pendente, depois do recesso. CBS destacada na nota: 10,4%; IBS: 0,1%"
   },
   {
    "rotulo": "Simples 2027: informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
@@ -30,15 +30,27 @@
    "rotulo": "Imposto Seletivo: início da cobrança — adiado pelo STF",
    "data": "2027-03-01",
    "status": "serious",
-   "nota": "Pelo acordo homologado em 21/12/2026, o IS começa em março; o IPI segue em janeiro e fevereiro. O referendo do plenário foi interrompido por pedido de destaque e fica para depois do recesso; a decisão segue valendo. Alíquotas da Lei nº 15.588 (bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com zero até 31/12/2027), que pela lei valeriam desde 02/02. Fonte: imprensa"
+   "nota": "Comunicado RFB/CGIBS de 23/12/2026: o destaque do IS na nota e a cobrança começam em 01/03/2027; até lá, só IPI. Alíquotas da Lei nº 15.588 (bebidas, fumo, veículos, barcos, aeronaves e apostas; minerais com zero até 31/12/2027). Referendo do plenário do STF pendente"
+  },
+  {
+   "rotulo": "Notas de locação, condomínio e bens imateriais e documentos do Simples não optante pelo regime regular passam a exigir CBS/IBS",
+   "data": "2027-03-01",
+   "status": "serious",
+   "nota": "Adiados de 01/01/2027 pelo Ato Conjunto RFB/CGIBS nº 27 (DOU extra 23/12/2026). Na mesma data: plataformas digitais, BP-e aéreo e semiurbano e NF-e ABI (Ato Conjunto nº 7)"
   }
  ],
  "pendencias": [
   {
    "item": "Acordo no STF para adiar o início da cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027",
-   "situacao": "Em 21/12/2026 o ministro Dias Toffoli homologou o acordo entre União, Comitê Gestor do IBS e confederações (CNI, CNA, CNC, CNT, com adesão da CNS): cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo a partir de 01/03/2027, com as regras de 31/12/2026 em vigor em janeiro e fevereiro (PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS). No mesmo dia, com o placar do referendo em 3 a 0 (Toffoli, Fux e Mendonça), o ministro Flávio Dino pediu destaque: o caso vai ao plenário físico, a votação recomeça do zero e, segundo a imprensa, só pode ocorrer depois do recesso, em fevereiro de 2027, quando o presidente do STF pautar. A decisão individual segue valendo até lá. Em aberto: o julgamento do plenário e os atos da Receita e do CGIBS que adaptam os prazos já fixados (recolhimento da CBS e do IBS, documentos fiscais, Simples, DeRE, alíquotas de combustíveis); os Atos Conjuntos nº 19 a 23 (DOU extra de 21/12) não tratam do adiamento. Leitura por cobertura de imprensa; o texto da decisão não foi lido.",
+   "situacao": "Em 21/12/2026 o ministro Dias Toffoli homologou o acordo entre União, Comitê Gestor do IBS e confederações: cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo a partir de 01/03/2027. O referendo foi interrompido por pedido de destaque do ministro Flávio Dino (placar 3 a 0) e vai ao plenário físico depois do recesso; a decisão individual segue valendo. Em 23/12 a Receita e o CGIBS publicaram comunicado conjunto em cumprimento ao acordo, confirmando a data como definitiva e improrrogável e mantendo PIS/Cofins, IPI e IOF-Seguros até 28/02/2027. Em aberto: o julgamento do plenário. O texto da decisão não foi lido; o comunicado, sim.",
    "prazo": null,
    "status": "critical"
+  },
+  {
+   "item": "Atos de ajuste ao adiamento da cobrança para 01/03/2027",
+   "situacao": "O comunicado RFB/CGIBS de 23/12/2026 promete para os próximos dias os ajustes nos atos normativos e técnicos já publicados. Já saiu o Ato Conjunto nº 27 (documentos fiscais). Faltam: a prorrogação do Programa de Conformidade de 2026 até 28/02/2027; o ajuste da instrução normativa para usar na CBS o crédito de PIS/Cofins de janeiro e fevereiro; o calendário de recolhimento do Ato Conjunto nº 15, que ainda fala em CBS e IBS de janeiro; as datas das portarias de combustíveis; e qualquer orientação sobre as regras do Simples Nacional de 2027 (Resoluções CGSN nº 196 e 199), que o comunicado não cita.",
+   "prazo": null,
+   "status": "serious"
   },
   {
    "item": "Nova data para as regras de validação dos DF-e",
@@ -54,7 +66,7 @@
   },
   {
    "item": "Mecânica de adesão ao Programa de Conformidade",
-   "situacao": "Para 2027, o Ato Conjunto RFB/CGIBS nº 9 (DOU 02/12/2026) resolveu a adesão: o enquadramento no PNCT é automático para todo contribuinte do IBS/CBS, sem requerimento, salvo recusa expressa. Permanece quem age de boa-fé, responde às comunicações e corrige as inconsistências no prazo; interpretação razoável e fundamentada em dúvida relevante não gera penalidade. Para 2026 vale o Ato Conjunto nº 5, com retificação até 31/12/2026 como critério.",
+   "situacao": "Para 2026 vale o Ato Conjunto nº 5, com retificação até 31/12/2026 como critério. O comunicado RFB/CGIBS de 23/12/2026 anuncia que esse programa será prorrogado até 28/02/2027, sem responsabilização por erros (inclusive na alíquota destacada) para quem cumpre os requisitos, em especial o aumento contínuo de notas com destaque correto; o ato da prorrogação ainda não foi publicado. Para 2027, o Ato Conjunto nº 9 (DOU 02/12/2026) prevê enquadramento automático no PNCT para todo contribuinte do IBS/CBS, salvo recusa expressa.",
    "prazo": "2026-12-31",
    "status": "warning"
   },
@@ -597,19 +609,44 @@
    "detalhe": "DOU extra de 22/12/2026, efeitos a partir de 01/01/2027. Desenquadrado do Simei e optante pendente apuram pela primeira faixa (fator \"r\" de 0,28) até informar receita e folha, com ajuste posterior (art. 144-H); ajustes na apuração assistida quando a nota impedir o cálculo (art. 144-I); Anexo V republicado com a trava do ISS (5% em 2027 e 2028, até 3% em 2032); 6ª faixa do comércio a partir de 2029 em 19,00%."
   },
   {
+   "data": "2026-12-23",
+   "titulo": "Receita e CGIBS confirmam em comunicado conjunto: cobrança de CBS, IBS e Imposto Seletivo só em 01/03/2027",
+   "detalhe": "Em cumprimento ao acordo homologado no STF. Até 28/02/2027 valem PIS/Cofins, IPI e IOF-Seguros; documentos fiscais seguem com destaque de CBS (10,4%) e IBS (0,1%) como teste; Programa de Conformidade de 2026 será prorrogado até 28/02; crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS; cashback a partir de março."
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 27 — locações, condomínios, bens imateriais e Simples não optante passam para 01/03/2027",
+   "detalhe": "Altera o Ato Conjunto nº 4: as alíneas \"e\", \"f\" e \"g\" do inciso III saem de 01/01 para 01/03/2027, e o optante do Simples que não escolheu o regime regular só emite os documentos com CBS/IBS a partir de 01/03/2027. DOU extra de 23/12/2026, em vigor na publicação."
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 24: habilitação de comerciais exportadoras e de indústrias exportadoras à suspensão de CBS/IBS",
+   "detalhe": "Pedido à Receita em processo eletrônico compartilhado com o CGIBS, sem documentos; anuência tácita de estados e municípios em 10 dias úteis; recurso em 10 dias úteis. Comerciais exportadoras com certificação OEA ficam habilitadas pelo próprio ato de 01/01 a 31/03/2027. Efeitos até 31/12/2027."
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 25: valor de mercado de locação gratuita ou abaixo do mercado e de direitos reais sobre imóveis",
+   "detalhe": "Percentual mensal sobre o valor de referência do CIB: 0,35% a 0,80% (residencial), 0,45% a 1,00% (não residencial) e 0,30% a 0,65% (rural). Direitos reais: usufruto temporário 33%, vitalício 50%/40%/33% conforme a idade, superfície 50%, domínio útil 83% do terreno. Revisão anual."
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 26: suspensão de CBS/IBS na nafta e outros insumos das centrais petroquímicas",
+   "detalhe": "Habilitação por estabelecimento, uso do insumo em até 6 meses e balanço de massa mensal; desvio de finalidade gera cobrança com juros e multa. Efeitos para fatos geradores a partir de 01/01/2027."
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Limite de retificação no Programa de Conformidade",
    "detalhe": "Critério do art. 2º, §1º do Ato Conjunto nº 5/2026."
   },
   {
    "data": "2027-01-01",
-   "titulo": "Simples Nacional entra; CBS substitui PIS/Cofins; IS em vigor",
-   "detalhe": "Também Duimp, NF-e monofásica e eventos transacionais da DeRE. No Simples, só a NFS-e (ISS geral, locações, condomínios, bens imateriais e demais serviços) passa a exigir IBS/CBS nesta data; os demais documentos ficaram para 01/03/2027 (Ato Conjunto nº 7). IBS segue em alíquota de teste. As alíquotas do IS fixadas pela MP 1.399 só produzem efeitos a partir de 02/02/2027."
+   "titulo": "Data original do início da cobrança de CBS e IS (adiado para 01/03/2027); notas passam a destacar as alíquotas reais",
+   "detalhe": "Continuam PIS/Cofins, IPI e IOF-Seguros até 28/02/2027. Os documentos fiscais já obrigados passam a destacar CBS de 10,4% e IBS de 0,1%, como teste e sem recolhimento. Começam os eventos transacionais da DeRE. O Simples não optante pelo regime regular só destaca a partir de 01/03 (Ato Conjunto nº 27). Comunicado RFB/CGIBS de 23/12/2026."
   },
   {
    "data": "2027-01-01",
    "titulo": "3ª onda de DF-e, 1ª parte (adiada de 01/12/2026)",
-   "detalhe": "NFS-e de bens imateriais, condomínios, locações e demais serviços fora da lista do ISS; NFGas; NFAg. Ato Conjunto RFB/CGIBS nº 7."
+   "detalhe": "NFS-e dos demais serviços fora da lista do ISS (alínea \"h\"), NFGas e NFAg. Locações, condomínios e bens imateriais saíram desta data e foram para 01/03/2027 (Ato Conjunto RFB/CGIBS nº 27, que alterou o nº 7); o Simples não optante pelo regime regular também."
   },
   {
    "data": "2027-01-01",
@@ -627,9 +664,9 @@
    "detalhe": "IN RFB nº 2.353 (DOU extra de 07/12/2026) substitui o Anexo da IN 2.198: Reidi, Reporto, RET e Repetro, entre outros, com CBS a partir de 01/2027; itens 174 a 211 também passam a ser informados."
   },
   {
-   "data": "2027-01-01",
-   "titulo": "Cashback Desconto da CBS nas contas de luz, água, esgoto, gás canalizado e telecom",
-   "detalhe": "Comunicado da Receita (dez/2026): vale para as faturas emitidas a partir de 01/01/2027, só em uso residencial e para o CPF indicado pela Receita. Teto de R$ 37,00 por documento fiscal e por serviço. O celular pré-pago fica com o Cashback Devolução. É uma regra provisória até sair um ato normativo definitivo."
+   "data": "2027-01-04",
+   "titulo": "Receita reabre o ambiente Beta da CBS para visualização e testes",
+   "detalhe": "Fechado em 14/12/2026; fecha de novo em meados de fevereiro para a operação definitiva de 01/03/2027. O Piloto segue aberto, com parada curta na virada do ano. Comunicado RFB/CGIBS de 23/12/2026."
   },
   {
    "data": "2027-01-15",
@@ -649,7 +686,7 @@
   {
    "data": "2027-02-02",
    "titulo": "Imposto Seletivo: alíquotas da MP 1.399 começam a produzir efeitos",
-   "detalhe": "Art. 40, III, da Lei nº 15.588/2026, que converteu a MP 1.399/2026 (art. 19)."
+   "detalhe": "Art. 40, III, da Lei nº 15.588/2026, que converteu a MP 1.399/2026 (art. 19). Com o adiamento, a cobrança e o destaque do IS só começam em 01/03/2027 (comunicado RFB/CGIBS de 23/12/2026)."
   },
   {
    "data": "2027-02-15",
@@ -657,14 +694,14 @@
    "detalhe": "Com os dados de janeiro/2027. Ato Conjunto RFB/CGIBS nº 7."
   },
   {
-   "data": "2027-02-26",
-   "titulo": "CBS de janeiro/2027: recolhimento do saldo estimado",
-   "detalhe": "Último dia útil de fevereiro (calendário nacional). Ato Conjunto RFB/CGIBS nº 15, art. 4º. Dispensado quem pagar o saldo integral nesta data."
+   "data": "2027-03-01",
+   "titulo": "Cashback da CBS e do IBS: vale para compras e serviços a partir de março de 2027 (adiado de 01/01)",
+   "detalhe": "Comunicado RFB/CGIBS de 23/12/2026: famílias do CadÚnico que cumprem os requisitos têm direito à devolução nas compras e serviços feitos a partir de março. As regras provisórias do Cashback Desconto divulgadas pela Receita em dezembro (contas residenciais de luz, água, esgoto, gás canalizado e telecom, teto de R$ 37,00 por documento) falavam em 01/01/2027."
   },
   {
    "data": "2027-03-01",
    "titulo": "3ª onda de DF-e, 2ª parte, e demais documentos do Simples Nacional",
-   "detalhe": "NFS-e de plataformas digitais, dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS, BP-e aéreo e semiurbano/metropolitano e NF-e ABI (adiados de 01/12/2026). Para optantes do Simples, início dos campos de IBS/CBS nos documentos que não são NFS-e de serviços em geral (adiado de 01/01/2027). Ato Conjunto RFB/CGIBS nº 7."
+   "detalhe": "NFS-e de plataformas digitais, dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS, BP-e aéreo e semiurbano/metropolitano e NF-e ABI (Ato Conjunto nº 7). Também NFS-e de locações, condomínios e bens imateriais, adiadas de 01/01/2027 pelo Ato Conjunto nº 27. Para o Simples não optante pelo regime regular, todos os documentos passam a exigir CBS/IBS nesta data."
   },
   {
    "data": "2027-03-01",
@@ -674,7 +711,12 @@
   {
    "data": "2027-03-01",
    "titulo": "CBS sobre combustíveis: novos valores da Portaria MF nº 3.543",
-   "detalhe": "Até lá, pela leitura literal, valem os valores da Portaria MF 3.074 (efeito desde 08/01/2027)."
+   "detalhe": "Portaria MF nº 3.543 (30/11/2026). Com o adiamento da cobrança da CBS para 01/03/2027, os valores da Portaria MF nº 3.074, que valeriam desde 08/01/2027, ficam sem período de aplicação, salvo ato em contrário."
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "Início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo",
+   "detalhe": "Data definitiva e improrrogável, segundo o comunicado RFB/CGIBS de 23/12/2026, em cumprimento ao acordo homologado no STF em 21/12/2026. Fim de PIS/Cofins e do IOF-Seguros em 28/02/2027."
   },
   {
    "data": "2027-03-22",
@@ -688,13 +730,18 @@
   },
   {
    "data": "2027-03-31",
-   "titulo": "CBS de janeiro/2027: recolhimento do saldo definitivo",
-   "detalhe": "Último dia útil do 2º mês seguinte ao da apuração. Ato Conjunto RFB/CGIBS nº 15, art. 3º, I."
+   "titulo": "Fim da habilitação provisória das comerciais exportadoras com certificação OEA",
+   "detalhe": "A partir de 01/04/2027 a suspensão de CBS/IBS depende de habilitação individual (Ato Conjunto RFB/CGIBS nº 24, art. 8º)."
   },
   {
    "data": "2027-04-05",
    "titulo": "Simples Nacional: conta gov.br prata ou ouro passa a ser exigida no acesso",
    "detalhe": "Art. 144-J da Resolução CGSN nº 140, incluído pela Resolução CGSN nº 199 (DOU extra de 22/12/2026): a autenticação na plataforma gov.br só é exigida a partir de 05/04/2027."
+  },
+  {
+   "data": "2027-04-16",
+   "titulo": "Apuração assistida: módulo definitivo de ajuste simplificado liberado",
+   "detalhe": "Referente ao primeiro período de apuração assistida (competência de março de 2027). O protótipo de treinamento sai no início de janeiro. Comunicado RFB/CGIBS de 23/12/2026."
   },
   {
    "data": "2027-04-26",
@@ -704,7 +751,7 @@
   {
    "data": "2027-04-30",
    "titulo": "IBS de janeiro a março/2027: recolhimento do saldo",
-   "detalhe": "Último dia útil de abril. Ato Conjunto RFB/CGIBS nº 15, art. 2º."
+   "detalhe": "Último dia útil de abril. Ato Conjunto RFB/CGIBS nº 15, art. 2º. Com o adiamento não há incidência nem recolhimento sobre janeiro e fevereiro (comunicado RFB/CGIBS de 23/12/2026); o ato ainda não foi ajustado."
   },
   {
    "data": "2027-05-31",
