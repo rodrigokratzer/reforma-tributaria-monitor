@@ -7,7 +7,7 @@
    "metodo": "inlabs",
    "http_status": null,
    "erro": null,
-   "total": 28,
+   "total": 33,
    "itens": [
     {
      "titulo": "PORTARIA STN/MF Nº 3.757, DE 18 DE DEZEMBRO DE 2026",
@@ -344,12 +344,72 @@
      "continuacao": false,
      "alerta": null,
      "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA MF Nº 3.788, DE 22 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=600&pagina=18",
+     "data": "2026-12-24",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+     "ementa": "Dispõe sobre os procedimentos para solicitação de ajustes nos cronogramas ou limites de pagamento dos órgãos do Poder Executivo federal.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA MF Nº 3.835, DE 24 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=601&pagina=1",
+     "data": "2026-12-24",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+     "ementa": "Altera, mediante redução e ampliação, os valores autorizados para pagamento de que tratam os Anexos II, III e VI do Decreto nº 12.846, de 12 de fevereiro de 2026, e redução a reserva financeira constituída no Decreto nº 13.177, de 30 de novembro de 2026, que dispõe sobre a programação orçamentária e",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA COANA Nº 221, DE 22 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=602&pagina=18",
+     "data": "2026-12-24",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenaç",
+     "ementa": "Dispõe sobre o monitoramento de veículos e unidades de carga no trânsito aduaneiro rodoviário de passagem.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=602&pagina=18",
+     "data": "2026-12-24",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Gestão Corporativa/Coordenação-Ge",
+     "ementa": "Altera a Portaria Cotec nº 54, de 8 de junho de 2017, que dispõe sobre as formas e critérios de segurança da informação para o acesso a dados da Secretaria da Receita Federal do Brasil (RFB) por órgãos convenentes ou por órgãos e entidades da Administração Pública Federal direta, autárquica e fundac",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "PORTARIA MF Nº 3.832, DE 24 DE DEZEMBRO DE 2026",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=602&pagina=18",
+     "data": "2026-12-24",
+     "fonte": "DOU DO1E",
+     "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+     "ementa": "Prorroga o valor unitário da subvenção econômica a ser paga aos beneficiários de que trata o art. 1º, da Medida Provisória nº 1.391, de 11 de setembro de 2026.",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
     }
    ],
    "diagnostico": {
-    "lidas": 6603,
+    "lidas": 6652,
     "forte": 4,
-    "revisar": 24
+    "revisar": 29
    }
   }
  ]
