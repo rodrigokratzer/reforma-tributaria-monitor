@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-24",
+ "turno": "noturna",
+ "manchete": "Salário mínimo de R$ 1.743 em 2027 sai em decreto: sobe o piso do INSS e também a contribuição mensal do MEI",
+ "em_30_segundos": [
+  "Salário mínimo vai a R$ 1.743 em 1º de janeiro, R$ 122 a mais. Aposentadoria e BPC no piso sobem junto; a contribuição do MEI ao INSS passa de R$ 81,05 para R$ 87,15 por mês.",
+  "Escala 5x2: o feriado de Natal e o de Ano Novo não contam como uma das duas folgas da semana. Quem trabalha no feriado ganha outra folga ou recebe em dobro.",
+  "Reforma tributária: tarde sem regra nova. A Receita abriu um canal para entidades de classe e o Conselho Federal de Contabilidade levarem dúvidas sobre a CBS.",
+  "Bolsa Família passa a ser pago em quatro dias úteis por mês, em vez de dez. Janeiro e fevereiro ainda têm uma distribuição de transição.",
+  "IPVA 2027 em São Paulo já pode ser consultado: 3% de desconto à vista em janeiro ou cinco parcelas sem desconto."
+ ],
+ "noticias": [
+  {
+   "chave": "c817bb51c04e701c",
+   "tema": "pessoas",
+   "titulo": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
+   "publicado_em": "2026-12-24T08:56:00-03:00",
+   "linha": "O decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027 foi publicado: são R$ 122 a mais que os R$ 1.621 de 2026, alta de 7,5%.",
+   "trecho": "O MEI (microempreendedor individual) paga 5% de contribuição ao INSS sobre o salário mínimo mais o imposto relativo ao tipo de atividade, se comércio, indústria, serviços ou transporte. Com o novo salário mínimo de R$ 1.743, o valor-base mensal, sem o adicional de imposto por atividade, sobe para R$ 87,15 mais os demais tributos.",
+   "por_que_importa": "Para quem recebe: aposentadoria e pensão do INSS no piso e o BPC passam a R$ 1.743, com o valor novo pago de 26 de janeiro a 6 de fevereiro. Para o MEI: a contribuição ao INSS sobe de R$ 81,05 para R$ 87,15 por mês, fora o imposto da atividade. Para quem tem funcionário no piso: o dia vale R$ 58,10 e a hora R$ 8,30 (jornada de 42 horas), e a hora vai a R$ 8,72 a partir de 16 de dezembro de 2027, com a jornada de 40 horas.",
+   "ideia_post": "\"O salário mínimo subiu. O que isso muda para quem é MEI?\" A contribuição mensal ao INSS sobe junto: de R$ 81,05 para R$ 87,15, mais o imposto da sua atividade. Para quem tem funcionário no piso, o salário de janeiro já é o novo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d58e8bac17fa56a7",
+   "tema": "empreendedor",
+   "titulo": "Escala 5x2: feriado conta como folga?",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/escala-5x2-feriado-conta-como-folga.ghtml",
+   "publicado_em": "2026-12-24T13:31:06-03:00",
+   "linha": "Na nova escala 5x2, o feriado de Natal e o de Ano Novo não podem ser contados como uma das duas folgas semanais do funcionário; trabalho no feriado dá direito a outra folga ou a pagamento em dobro.",
+   "trecho": "\"Se o feriado cair em um dia em que o empregado trabalharia, ele descansa no feriado e mantém as duas folgas da escala. Se o feriado coincide com uma folga já fixada na escala, não surge folga extra. Nesse caso, a remuneração do repouso e a do feriado não se acumulam. Se o empregado trabalhar no feriado, recebe outra folga ou o pagamento em dobro\", afirma Borges.",
+   "por_que_importa": "Vale para qualquer empresa com empregado, já nestas festas. Segundo a advogada ouvida pelo Valor, a empresa não pode remarcar a escala para a folga cair no feriado, e quem montou a escala antes de dezembro precisa provar que os dias foram definidos com antecedência e com rodízio real. Véspera de Natal e de Ano Novo não têm folga garantida: depende da convenção coletiva. Recesso de fim de ano é liberalidade da empresa ou férias coletivas, e não substitui as duas folgas.",
+   "ideia_post": "\"Meu funcionário folga no dia 25. Posso contar como uma das folgas da semana?\" Não, se a escala foi mexida para a folga cair ali. Explique a diferença entre feriado e folga semanal, e o que acontece com quem trabalha no feriado: outra folga ou pagamento em dobro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "736ed682fca91964",
+   "tema": "reforma",
+   "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+   "publicado_em": "2026-12-24",
+   "linha": "A Receita abriu um formulário para entidades de classe e o Conselho Federal de Contabilidade apresentarem dúvidas sobre a interpretação das regras da CBS, o novo imposto federal da reforma.",
+   "trecho": "As manifestações técnicas poderão subsidiar a edição de normas, orientações administrativas e procedimentos de harmonização interpretativa.",
+   "por_que_importa": "A empresa e o contador não enviam a dúvida direto: só entidades representativas de categorias econômicas e o Conselho Federal de Contabilidade podem usar o canal. Quem tem uma dúvida que se repete no setor deve levá-la à sua associação ou ao conselho de contabilidade antes de 1º de março de 2027, quando a cobrança começa. A Receita não informa prazo de resposta.",
+   "ideia_post": "\"Tenho uma dúvida sobre a reforma que ninguém sabe responder. Para quem eu pergunto?\" Agora existe um caminho oficial, mas ele passa pela entidade do seu setor ou pelo conselho de contabilidade. Pergunte ao seu contador se a sua dúvida já foi levada.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "4755a6705676470e",
+   "tema": "pessoas",
+   "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+   "publicado_em": "2026-12-24T12:52:38-03:00",
+   "linha": "O Bolsa Família passa a ser pago em quatro dias úteis por mês, a partir da terceira semana, em vez dos dez dias úteis de hoje.",
+   "trecho": "Segundo a portaria, publicada no Diário Oficial da União (DOU) dessa quarta-feira (23), os benefícios serão pagos mensalmente, ao longo de quatro dias úteis, a partir da terceira semana de cada mês, seguindo a ordem do último dígito do Número de Identificação Social (NIS) dos responsáveis familiares.",
+   "por_que_importa": "No calendário novo, o 1º dia paga NIS final 1 e 2; o 2º, finais 3, 4 e 5; o 3º, finais 6, 7 e 8; o 4º, finais 9 e 0. Nos dois primeiros meses de 2027 a distribuição é outra, de transição. Para o comércio de bairro, o dinheiro do benefício entra na praça em menos dias.",
+   "ideia_post": "\"Mudou o dia do Bolsa Família?\" Mudou a forma: quatro dias de pagamento por mês, pela ordem do final do NIS. Para o pequeno comércio: a semana do pagamento fica mais concentrada, e vale ajustar estoque e caixa para ela.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d90da095b41f86dc",
+   "tema": "pessoas",
+   "titulo": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/bancos-liberam-consulta-e-pagamento-do-ipva-2027-em-sao-paulo.shtml",
+   "publicado_em": "2026-12-24T15:24:00-03:00",
+   "linha": "O IPVA 2027 de São Paulo já pode ser consultado e pago antecipadamente em alguns bancos; à vista em janeiro tem 3% de desconto.",
+   "trecho": "O pagamento à vista em janeiro terá desconto de 3%, com vencimentos entre os dias 11 e 22, conforme o final da placa. Quem preferir parcelar poderá dividir o imposto em até cinco vezes, de janeiro a maio, sem desconto.",
+   "por_que_importa": "Só para veículos de São Paulo. A alíquota é de 4% do valor venal para carros de passeio, 2% para motos, caminhonetes de cabine simples e ônibus, e 1,5% para caminhões. Taxistas, motoristas de transporte escolar e pessoas com deficiência que têm isenção precisam quitar débitos no Cadin Estadual até 31 de dezembro, ou podem perder o benefício e pagar o imposto em 2027.",
+   "ideia_post": "\"IPVA à vista ou parcelado?\" Em São Paulo, à vista em janeiro dá 3% de desconto; parcelado em cinco vezes, nenhum. Vale comparar com o que o dinheiro renderia parado e com o aperto do caixa em janeiro. Para quem usa o carro no negócio, o alerta do Cadin vence dia 31.",
+   "origem": "rss"
+  },
+  {
+   "chave": "37b1e74f14a33545",
+   "tema": "pessoas",
+   "titulo": "Problemas na hora de viajar de avião no fim de ano? Entenda seus direitos e deveres",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/problemas-na-hora-de-viajar-de-aviao-no-fim-de-ano-entenda-seus-direitos-e-deveres.ghtml",
+   "publicado_em": "2026-12-24T16:43:48-03:00",
+   "linha": "Com as novas regras da Anac, quem tem voo atrasado em mais de 4 horas ou cancelado escolhe entre outro voo, reembolso integral ou outro meio de transporte; em overbooking há ainda compensação em dinheiro na hora.",
+   "trecho": "Ele tem todos os direitos acima, inclusive a reacomodação em voo de outra companhia, e mais uma compensação financeira imediata: 250 Direitos Especiais de Saque (DES) em voos domésticos, cerca de R$ 1.880, e 500 DES nos internacionais, cerca de R$ 3.760, pela cotação de 22 de dezembro de 2026.",
+   "por_que_importa": "Vale para quem viaja nestas festas. A partir de 4 horas de espera, a companhia deve dar hospedagem e transporte se houver pernoite, mesmo quando o atraso é por mau tempo. O reembolso integral sai em até sete dias, mas quem escolhe reembolso ou remarca para uma data de sua conveniência pode perder alimentação e hospedagem. Mala extraviada tem de ser devolvida em até 7 dias no voo doméstico. O advogado ouvido pelo Valor recomenda pedir o motivo por escrito e guardar as provas.",
+   "ideia_post": "\"Meu voo foi cancelado na véspera do Ano Novo. O que eu posso exigir?\" Três escolhas na hora: outro voo (até de outra companhia), dinheiro de volta ou outro transporte. E um detalhe que pouca gente sabe: se o avião decolou sem você, é embarque negado, com compensação em dinheiro na hora.",
+   "origem": "rss"
+  },
+  {
+   "chave": "c8bc29334d754c01",
+   "tema": "pessoas",
+   "titulo": "Projeto de Lei quer retirar de circulação notas de R$ 50, R$ 100 e R$ 200",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/24/projeto-de-lei-retirar-circulacao-notas-r-50-r-100-r-200.ghtm",
+   "publicado_em": "2026-12-24",
+   "linha": "Um projeto de lei apresentado na Câmara propõe retirar de circulação as notas de R$ 50, R$ 100 e R$ 200 em cerca de três anos; é só proposta, e o dinheiro de hoje continua valendo.",
+   "trecho": "A proposta ainda precisa passar pelo Congresso e não muda a validade atual do dinheiro.",
+   "por_que_importa": "O assunto deve circular nas redes como se já valesse. Não vale: é o projeto de lei 6814/26, do deputado Paulo Teixeira (PT-SP). Pelo texto, depois de aprovado, o Banco Central pararia de emitir essas notas em 180 dias, elas seguiriam válidas por mais dois anos e, nos últimos 180 dias, só poderiam ser depositadas ou trocadas em banco. Notas de até R$ 20 e moedas continuariam. Segundo dados do Banco Central citados pelo UOL, as três notas somam cerca de 93% do valor em circulação.",
+   "ideia_post": "\"Vão acabar com a nota de R$ 100?\" Calma: é um projeto de lei, não uma regra. Nada muda no dinheiro que está na sua carteira ou no caixa da loja. Bom gancho para falar de boato financeiro: antes de correr ao banco, veja se é lei ou só proposta.",
+   "origem": "rss"
+  },
+  {
+   "chave": "ff42154e0279f81d",
+   "tema": "pessoas",
+   "titulo": "Cesta de Natal fica próximo da estabilidade e sobe 0,25% em 2026, aponta Fipe",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/cesta-de-natal-fica-proximo-da-estabilidade-e-sobe-025-em-2026-aponta-fipe/",
+   "publicado_em": "2026-12-24T15:36:07-03:00",
+   "linha": "A cesta de Natal medida pela Fipe ficou quase no mesmo preço de 2025: alta de 0,25%, ou R$ 1,02.",
+   "trecho": "Em valores absolutos, o preço médio saiu de R$ 413,43 para R$ 414,45 entre os períodos de 2025 e 2026, uma diferença de apenas R$ 1,02 entre as segundas quadrissemanas de dezembro dos dois anos analisados.",
+   "por_que_importa": "A média esconde diferenças grandes. Fora da cesta, o filé mignon subiu 28,07%, a picanha 16,78% e o bacalhau 16,43%; o pernil com osso caiu 15,01% e, na cesta, o lombo de porco caiu 8,78% e o azeite 8,83%. Para a família e para quem vende comida pronta nas festas, trocar a proteína é o que mais mexe na conta.",
+   "ideia_post": "\"A ceia ficou mais cara ou não?\" Depende do que vai à mesa: a cesta quase não mudou, mas o filé mignon subiu 28% e o pernil caiu 15%, segundo a Fipe. Serve também para a ceia de Ano Novo: escolher a carne é escolher o tamanho da conta.",
+   "origem": "rss"
+  },
+  {
+   "chave": "290dcde1b5d46027",
+   "tema": "reforma",
+   "titulo": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml",
+   "publicado_em": "2026-12-24T10:04:13-03:00",
+   "linha": "Um levantamento do escritório Demarest conta 96 tópicos da reforma tributária ainda sem nenhuma regulamentação e outros 21 regulamentados só em parte.",
+   "trecho": "Apesar da edição de novos atos conjuntos entre a Receita Federal e o Comitê Gestor do IBS (CGIBS) nesta semana, ainda existem 96 tópicos totalmente pendentes de regulamentação, e outros 21 parcialmente regulamentados na reforma tributária, segundo um levantamento do Demarest.",
+   "por_que_importa": "A contagem é de um escritório de advocacia, não do governo. Ajuda a explicar por que a cobrança dos impostos novos foi adiada para 1º de março de 2027: boa parte das regras de detalhe ainda não saiu. Para o pequeno negócio, a mensagem é que orientações ainda vão mudar nos próximos dois meses.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 135
+}
