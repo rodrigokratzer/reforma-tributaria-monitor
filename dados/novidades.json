@@ -1,28 +1,7 @@
 {
- "data": "2026-12-24",
- "quantidade": 2,
- "itens": [
-  {
-   "primeira_vez": "2026-12-24",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-24T20:01:37Z"
-  },
-  {
-   "primeira_vez": "2026-12-24",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
-   "data": null,
-   "pasta_arquivo": null,
-   "alerta": null,
-   "visto_em": "2026-12-24T20:01:37Z"
-  }
- ],
+ "data": "2026-12-25",
+ "quantidade": 0,
+ "itens": [],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
