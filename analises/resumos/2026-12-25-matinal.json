@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-25",
+ "turno": "matinal",
+ "manchete": "Natal sem regra nova: Lula promete comida mais barata e ônibus grátis no fim de semana em 2027, e o subsídio do diesel ganha mais 30 dias",
+ "em_30_segundos": [
+  "Lula admitiu no pronunciamento de Natal que o custo de vida está alto e prometeu comida mais barata e transporte gratuito nos fins de semana em 2027. São promessas, sem data nem fonte de dinheiro definida.",
+  "O subsídio de R$ 2,12 por litro de diesel foi renovado por mais 30 dias a partir do dia 27. Ajuda a segurar o preço do frete.",
+  "Custo de vida na Grande São Paulo subiu 5,11% em 12 meses, e mais para quem ganha menos: 5,61% na classe D. Comida e conta de luz puxaram.",
+  "O JPMorgan projeta crescimento de 0,5% a 0,6% em 2027 e acha difícil os juros caírem. É projeção do banco, mas vale planejar o caixa com crédito caro.",
+  "Reforma tributária: nenhuma publicação oficial no feriado. A nota com os impostos novos em destaque começa em 1º de janeiro e a cobrança, em 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": "3d294d24d0503f50",
+   "tema": "pessoas",
+   "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+   "publicado_em": "2026-12-24T20:37:00-03:00",
+   "linha": "No pronunciamento de Natal, Lula admitiu que o custo de vida está alto, disse que a comida vai baratear em 2027 com o fim do imposto sobre a cesta básica e repetiu a promessa de transporte público gratuito nos fins de semana.",
+   "trecho": "No próximo ano começa a ser implantada a reforma tributária, com a unificação de três tributos federais em um. A incidência de tributação federal sobre produtos da cesta básica já é atualmente zerada, e o benefício maior só deverá ocorrer quando houver a unificação dos tributos regionais, o que tem previsão de ocorrer na virada da década.",
+   "por_que_importa": "São promessas, não medidas com data. Sobre a comida, a própria Folha pondera que o imposto federal da cesta básica já é zero hoje e que o alívio maior depende da troca dos impostos estaduais e municipais, prevista para a virada da década. Sobre a tarifa zero, a reportagem diz que a medida ainda não tem fonte de recursos clara e que os prefeitos rejeitam a proposta de pagá-la com emendas parlamentares.",
+   "ideia_post": "\"A comida vai ficar mais barata em 2027 por causa da reforma tributária?\" Explicar o que já é zero hoje (o imposto federal da cesta básica) e o que ainda falta mudar, sem prometer queda de preço que a regra não garante.",
+   "origem": "rss"
+  },
+  {
+   "chave": "492eae66df01ab06",
+   "tema": "empreendedor",
+   "titulo": "Governo renova auxílio a importadores de diesel por mais 30 dias",
+   "fonte": "Poder360 Economia",
+   "url": "https://www.poder360.com.br/poder-economia/governo-renova-auxilio-a-importadores-de-diesel-por-mais-30-dias/",
+   "publicado_em": "2026-12-25T00:17:51-03:00",
+   "linha": "O governo prorrogou por mais 30 dias, a partir de 27 de dezembro, o subsídio de R$ 2,12 por litro de diesel pago a produtores e importadores.",
+   "trecho": "O Ministério da Fazenda publicou, em edição extra do Diário Oficial da União de 5ª feira (24.dez.2026), a portaria que prorroga por mais 30 dias a subvenção econômica de R$ 2,12 reais por litro de óleo diesel para produtores e importadores do combustível.",
+   "por_que_importa": "O subsídio segura o preço do diesel na origem e, com ele, o custo do frete de quem transporta ou recebe mercadoria. A Portaria MF nº 3.832 vale por 30 dias contados de 27 de dezembro; depois disso, depende de nova prorrogação. O governo justifica a medida pela oscilação do preço internacional do petróleo.",
+   "ideia_post": "\"Por que o diesel não disparou?\" Tem um subsídio de R$ 2,12 por litro pago pelo governo, renovado de 30 em 30 dias. Quem depende de frete precisa saber que esse preço tem prazo de validade.",
+   "origem": "rss"
+  },
+  {
+   "chave": "342272f9317f1c36",
+   "tema": "pessoas",
+   "titulo": "Custo de vida em São Paulo sobe 5,11% em 12 meses, diz FecomercioSP",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/custo-de-vida-em-sao-paulo-sobe-511-em-12-meses-diz-fecomerciosp/",
+   "publicado_em": "2026-12-24T18:33:02-03:00",
+   "linha": "O custo de vida na Grande São Paulo subiu 5,11% em 12 meses até novembro, e pesou mais para quem ganha menos: 5,61% na classe D e 5,45% na classe E, segundo a FecomercioSP.",
+   "trecho": "O custo de vida na RMSP (Região Metropolitana de São Paulo) acumulou alta de 5,11% em 12 meses até novembro de 2026, com impacto maior sobre as famílias de menor renda.",
+   "por_que_importa": "A alimentação subiu 6,29% em 12 meses, com tomate e carnes entre os itens que mais pressionaram, e a habitação ficou acima da média por causa da conta de luz. Para 2027, a FecomercioSP diz que os preços vão depender principalmente dos alimentos e dos combustíveis.",
+   "ideia_post": "\"Por que a inflação parece maior no seu bolso do que no noticiário?\" Na Grande São Paulo, o custo de vida subiu mais para as classes D e E do que para a média, porque comida e moradia pesam mais no orçamento de quem ganha menos.",
+   "origem": "rss"
+  },
+  {
+   "chave": "501b77d69a3f3267",
+   "tema": "empreendedor",
+   "titulo": "As previsões pouco otimistas do JPMorgan para a economia brasileira em 2027",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-previsoes-pouco-otimistas-do-jpmorgan-para-a-economia-brasileira-em-2027/",
+   "publicado_em": "2026-12-24T20:15:35-03:00",
+   "linha": "O JPMorgan projeta crescimento de 0,5% a 0,6% para o Brasil em 2027, não descarta recessão e vê pouco espaço para o Banco Central cortar os juros.",
+   "trecho": "“É muito difícil para o Banco Central conseguir cortar a taxa de juros”, afirmou. Segundo ela, para que isso aconteça, o país precisa primeiro recuperar a credibilidade da política fiscal.",
+   "por_que_importa": "É projeção de um banco, não fato. Mas indica o cenário com que o pequeno negócio deve fazer as contas de 2027: venda mais fraca e crédito ainda caro. O banco projeta inflação de 5,5% no ano que vem e cita, entre as pressões sobre os preços, o El Niño nos alimentos, o fim da escala 6x1 nos serviços e o início da CBS.",
+   "ideia_post": "\"Vale pegar empréstimo em 2027 contando que os juros vão cair?\" Um dos maiores bancos do mundo acha difícil o Banco Central cortar a taxa tão cedo. Planeje o caixa com o juro de hoje.",
+   "origem": "rss"
+  },
+  {
+   "chave": "490b251d35eab159",
+   "tema": "pessoas",
+   "titulo": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/onde-investir/tesouro-selic-bolsa-ou-exterior-onde-investir-r-1-mil-em-2027/",
+   "publicado_em": "2026-12-25T05:00:00-03:00",
+   "linha": "Com a Selic em 13,75% ao ano, especialistas ouvidos pelo InfoMoney dizem que os primeiros R$ 1.000 devem ir para a reserva de emergência em aplicação que acompanha o CDI, e só depois de quitar cartão e cheque especial.",
+   "trecho": "O primeiro destino dos R$ 1.000, para Cabral, é a reserva de emergência. Só uma situação passa à frente dela: quem deve no cartão de crédito ou no cheque especial precisa quitar essa dívida antes de investir.",
+   "por_que_importa": "Segundo um dos especialistas, a aplicação com liquidez diária rende perto de 1% ao mês, antes do imposto, e com R$ 1.000 a diferença entre CDB de liquidez diária, Tesouro Selic e conta remunerada é de centavos por mês. Títulos longos pagam mais, mas quem vende antes do vencimento pode perder dinheiro.",
+   "ideia_post": "\"Sobrou R$ 1.000 do 13º. Onde colocar?\" Primeiro, quitar cartão e cheque especial. Depois, reserva de emergência em algo que renda pelo menos 100% do CDI e deixe sacar na hora.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0c4849bcb120a79a",
+   "tema": "pessoas",
+   "titulo": "Mega da Virada 2026 sorteia maior prêmio da história em uma semana; veja como apostar",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-sorteia-maior-premio-da-historia-em-uma-semana-veja-como-apostar/",
+   "publicado_em": "2026-12-25T03:10:44-03:00",
+   "linha": "A Mega da Virada deve pagar R$ 1 bilhão, segundo a estimativa da Caixa; a aposta simples custa R$ 6 e pode ser feita até as 22h de 31 de dezembro.",
+   "trecho": "A probabilidade de acertar as seis dezenas com uma aposta simples é de uma em 50.063.860.",
+   "por_que_importa": "O sorteio é em 1º de janeiro, às 11h, e o prêmio não acumula: se ninguém acertar as seis dezenas, o valor é dividido entre quem acertar cinco. No bolão, cada participante recebe um recibo de cota e retira a sua parte sozinho.",
+   "ideia_post": "\"Vai entrar no bolão da firma?\" Peça o seu recibo de cota: é ele que garante a sua parte. E lembre a conta: a chance da aposta simples é de uma em 50 milhões.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 49
+}
