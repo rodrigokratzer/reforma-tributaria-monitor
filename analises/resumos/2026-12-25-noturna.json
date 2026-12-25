@@ -1,0 +1,53 @@
+{
+ "data": "2026-12-25",
+ "turno": "noturna",
+ "manchete": "Licença-paternidade dobra para 10 dias em janeiro e o Bolsa Família passa a cair em quatro dias seguidos a partir de março",
+ "em_30_segundos": [
+  "A licença-paternidade sobe de cinco para dez dias em janeiro de 2027. Para quem tem carteira assinada, é a empresa que paga; MEI e autônomo recebem direto da Previdência.",
+  "O Bolsa Família muda de calendário: a partir de março, o pagamento sai em quatro dias seguidos, na terceira semana do mês, em vez de dez dias úteis.",
+  "Dia 26 é dia de troca de presente. Loja física não é obrigada a trocar por gosto ou tamanho; vale a política que ela mesma anunciou. Com defeito, o prazo é de 30 ou 90 dias.",
+  "Reforma tributária: nenhuma publicação oficial no feriado. A nota com os impostos novos em destaque começa em 1º de janeiro e a cobrança, em 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": "04d6bfe619eb900b",
+   "tema": "empreendedor",
+   "titulo": "Salário-paternidade será pago em 2027; veja quem pode receber e como solicitar",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/salario-paternidade-sera-pago-em-2027-veja-quem-pode-receber-e-como-solicitar/",
+   "publicado_em": "2026-12-25T09:37:24-03:00",
+   "linha": "A licença-paternidade passa de cinco para dez dias em janeiro de 2027, com salário-paternidade pago pela empresa a quem tem carteira assinada e pela Previdência às demais categorias, incluindo MEI e autônomo.",
+   "trecho": "O salário-paternidade começará a ser pago em janeiro de 2027, com a licença passando de cinco para dez dias.",
+   "por_que_importa": "Quem tem funcionário precisa se programar para dez dias de afastamento do pai, e a licença vai a 15 dias em 2028 e a 20 em 2029. Segundo a Exame, a empresa paga o empregado com carteira assinada e a Previdência paga direto os demais; não há número mínimo de contribuições, mas é preciso estar segurado no INSS. A matéria não informa o número do decreto nem como a empresa recupera o valor pago: vale confirmar com o contador antes do primeiro caso.",
+   "ideia_post": "\"Meu funcionário vai ser pai em janeiro. Quantos dias ele fica fora e quem paga?\" Dez dias a partir de 2027, pagos pela empresa a quem tem carteira assinada. E o MEI que vai ser pai também passa a ter direito, pedindo no Meu INSS.",
+   "origem": "rss"
+  },
+  {
+   "chave": "98fc07bd2e6526e0",
+   "tema": "pessoas",
+   "titulo": "Bolsa Família 2027: Calendário é reduzido para quatro dias a partir de março; veja datas",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-calendario-e-reduzido-para-quatro-dias-a-partir-de-marco-veja-datas/",
+   "publicado_em": "2026-12-25T11:50:03-03:00",
+   "linha": "A partir de março de 2027, o Bolsa Família deixa de ser pago ao longo de dez dias úteis e passa a sair em quatro dias seguidos, na terceira semana do mês, conforme o final do NIS.",
+   "trecho": "Beneficiários serão organizados em quatro grupos com saques previstos a partir da terceira semana do mês",
+   "por_que_importa": "Janeiro e fevereiro são de transição: os pagamentos vão de 18 a 21/01 e de 15 a 18/02. Em março, o primeiro mês do modelo novo, saem de 16 a 19/03. O valor mínimo por domicílio citado pela CNN é de R$ 691 por mês. Para o comércio de bairro, o dinheiro do benefício passa a chegar concentrado em poucos dias do mês.",
+   "ideia_post": "\"Seu cliente recebe Bolsa Família? O dia do pagamento vai mudar.\" A partir de março, o benefício cai em quatro dias seguidos, na terceira semana do mês. Quem vende no bairro pode ajustar estoque e promoção para essa semana.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f2a7201a772b361a",
+   "tema": "pessoas",
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "publicado_em": "2026-12-25T10:19:00-03:00",
+   "linha": "Na loja física, a troca de presente por gosto, tamanho ou cor não é obrigação: vale a política de cada loja. Com defeito, o consumidor tem 90 dias para reclamar de bem durável e 30 dias de bem não durável.",
+   "trecho": "Nesses casos, que envolvem tamanhos ou cores de roupas, por exemplo, cada empresa determina sua política de trocas.",
+   "por_que_importa": "Segundo a Agência Brasil, a loja precisa informar com clareza as próprias regras de troca, como prazo e exigência de nota fiscal. Na compra pela internet ou por telefone, o cliente pode devolver em até uma semana depois da entrega, sem justificar, e o frete da devolução fica com o vendedor. Se o defeito não for resolvido em 30 dias, o consumidor escolhe entre troca, dinheiro de volta ou abatimento no preço.",
+   "ideia_post": "\"A loja é obrigada a trocar o presente que não serviu?\" Na loja física, não: vale a regra que ela anunciou. Na compra online, o cliente pode devolver em até uma semana. Para o lojista, o recado é deixar a política de troca escrita e à vista.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 73
+}
