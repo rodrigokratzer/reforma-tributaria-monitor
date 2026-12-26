@@ -6,9 +6,25 @@
    "url": "https://g1.globo.com/rss/g1/economia/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 5,
+   "total": 6,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+     "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:06:27-03:00",
+     "ementa": "Presidente do Supremo Tribunal Fedreal (STF), ministro Edson Fachin Antonio Augusto/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso Master, antes de analisar o pedido da Procuradoria-Geral da República (PGR) para que a Presidência da Corte reassuma a condução das investigações. O prazo para manifestação é cinco dias, a contar de 7 de janeiro. Em 24 de dezembro, o procurador-geral da República, Paulo Gonet, pediu que Fachin reassuma de forma definitiva a relatoria e a supervisão de todos os processos…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T05:00:00-03:00",
+     "ementa": "Cartão-presente ou cesta? Entenda por que o presente físico vence na memória afetiva Crédito: Divulgação Quem ganhou um presente de Natal e não gostou da cor, do modelo ou do tamanho nem sempre tem direito de trocar o produto. 🎁 Pelo Código de Defesa do Consumidor (CDC), as lojas físicas não são obrigadas a aceitar trocas por preferência pessoal, quando o item não apresenta defeito. Nesses casos, a troca depende da política de cada estabelecimento. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 A situação muda quando a loja promete realizar a troca. Se a possibilidade estiver informada…"
+    },
     {
      "tipo": "noticia",
      "titulo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
@@ -40,14 +56,6 @@
      "data": "2026-12-25",
      "publicado_em": "2026-12-25T07:35:57-03:00",
      "ementa": "Galos de rinha resgatados reaprendem a conviver em Formiga (MG) Foto: Divulgação/Dênio Garcia O galo Espeto nasceu para ser poeta, mas logo nos primeiros meses de vida foi confinado numa gaiola, tratado com hormônios e ensinado a brigar para vencer rinhas. Os homens queriam ele forte, musculoso e bravo. Ao lado dele, outros galos também estavam engaiolados para matar ou morrer. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 🐓 A história dele é uma ficção contada no livro infantil \"Espeto: o galo poeta\", publicado em 2024 pela advogada Samylla Mól, especialista em direito animal. A obra…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T00:00:00-03:00",
-     "ementa": "O Bolsa Família é o principal programa federal de transferência de renda do Brasil, destinado a combater a pobreza e a extrema pobreza. Atualmente, famílias com renda mensal de até R$ 218 por pessoa podem solicitar o benefício. Lyon Santos/MDS O Bolsa Família vai ter um novo calendário de pagamentos em 2027. Os depósitos, que hoje se distribuem por dez dias úteis a cada mês, passam a ser feitos em quatro dias úteis seguidos a partir da terceira semana de cada mês. Com isso, as famílias devem receber o dinheiro em menos tempo. A ordem dos pagamentos continua definida pelo último dígito do…"
     }
    ]
   },
@@ -56,9 +64,89 @@
    "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
    "metodo": "rss",
    "http_status": 200,
-   "total": 33,
+   "total": 30,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "A ascensão, a queda e o retorno das máquinas de venda automática",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/a-ascensao-a-queda-e-o-retorno-das-maquinas-de-venda-automatica.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:47:00-03:00",
+     "ementa": "\"Retirada rápida\", diz o rótulo da caixa. Você pode escolher entre caramelos, doces de chocolate ou chiclete. Insira uma moeda de dez centavos e gire o botão. Tlim, tlém, tum -seu \"delicioso doce\" é liberado. Sem interação humana, sem complicação, satisfação instantânea. Leia mais (12/26/2026 - 16h47)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Preços reais de imóveis residenciais sofrem mais longa sequência de quedas desde 2008",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/precos-reais-de-imoveis-residenciais-sofrem-mais-longa-sequencia-de-quedas-desde-2008.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:16:00-03:00",
+     "ementa": "Os preços dos imóveis residenciais no mundo, em termos reais, atravessam sua mais longa sequência de quedas desde o início dos registros recentes, há quase duas décadas, à medida que o encarecimento do crédito e a alta da inflação pressionam o valor das propriedades. Leia mais (12/26/2026 - 16h16)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Olhando para trás e despedida",
+     "url": "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/olhando-para-tras-e-despedida.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:55:00-03:00",
+     "ementa": "Última coluna do ano, momento de fazer o balanço do que ocorreu em 2026. Na última coluna de 2025 escrevi: Leia mais (12/26/2026 - 14h55)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lula diz que vai voltar a Davos após ausência no terceiro mandato",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:31:00-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva (PT) afirmou que vai voltar a participar do Fórum Econômico Mundial, em Davos, na Suíça, para apresentar sua visão sobre o cenário internacional e a situação econômica brasileira. Leia mais (12/26/2026 - 12h31)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Vendas de vinhos sem álcool sobem 25% na Alemanha",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/vendas-de-vinhos-sem-alcool-sobem-25-na-alemanha.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:20:00-03:00",
+     "ementa": "Quando o vinicultor alemão Johannes Leitz começou a vender vinho sem álcool, em 2016, um concorrente apareceu em uma degustação com uma mamadeira e lhe disse que agora ele estava \"fazendo bebidas para crianças\". Leia mais (12/26/2026 - 12h20)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Reino Unido proibirá patrocínios esportivos por empresas de apostas sem licença",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/reino-unido-proibira-patrocinios-esportivos-por-empresas-de-apostas-sem-licenca.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:41:00-03:00",
+     "ementa": "O Reino Unido proibirá, a partir de agosto, que empresas de apostas sem licença britânica firmem acordos de patrocínio, enquanto ministros avançam com os planos para proteger consumidores de empresas não regulamentadas. Leia mais (12/26/2026 - 11h41)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como o fim das bets no Brasil impactou a vida de apostadores",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:16:00-03:00",
+     "ementa": "Mais de dois meses depois de o governo federal proibir as casas de apostas e os jogos online no Brasil, muitas pessoas que desenvolveram dependência em bets não interromperam o comportamento. Apesar da retirada das plataformas autorizadas do mercado, sites clandestinos, aplicativos e canais de divulgação nas redes sociais continuam oferecendo caminhos para quem quer apostar. Leia mais (12/26/2026 - 11h16)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia brasileira",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia-brasileira.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:09:00-03:00",
+     "ementa": "Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas. Todos os dias, às 7h, sai às ruas da cidade em busca de passageiros. Roda até as 13h, faz um intervalo para almoço e descanso e retoma as atividades das 16h até as 19h. Nos dias de calor, precisa lidar com o desconforto de usar calça jeans, camisa de manga longa, luvas, máscara, capacete e o colete da profissão. Leia mais (12/26/2026 - 10h09)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Ganhou presente e não deu certo? Veja os direitos na troca após o Natal",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/ganhou-presente-e-nao-deu-certo-veja-os-direitos-na-troca-apos-o-natal.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T08:00:00-03:00",
+     "ementa": "É comum que, após o Natal, consumidores voltem às lojas para trocar presentes que não serviram, não agradaram, vieram repetidos ou apresentaram algum defeito. Porém, cada situação tem uma regra, e nem toda troca é obrigatória. Leia mais (12/26/2026 - 08h00)"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
+     "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T07:00:00-03:00",
+     "ementa": "Após usar tecnologia para implementar a jornada 5x2 sem necessidade de contratações extraordinárias, a Pague Menos ampliou a medida ao adotar o que chama de superfolga, que são três dias consecutivos de descanso -sempre aos sábados, domingos e segundas-feiras- a cada seis semanas. Além disso, a empresa implementou a short friday, horário mais curto às sextas-feiras, na sede da companhia em Fortaleza (CE). Leia mais (12/26/2026 - 07h00)"
+    },
     {
      "tipo": "noticia",
      "titulo": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
@@ -218,110 +306,6 @@
      "data": "2026-12-25",
      "publicado_em": "2026-12-25T08:26:00-03:00",
      "ementa": "Os beneficiários do Bolsa Família já podem conferir o calendário de pagamentos para 2027. A partir de março, a distribuição das datas muda e o o calendário passa a concentrar os pagamentos em quatro dias úteis, a partir da terceira semana do mês. Leia mais (12/25/2026 - 08h26)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Os acertos e erros de nossas previsões para 2026",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/os-acertos-e-erros-de-nossas-previsoes-para-2026.shtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T04:00:00-03:00",
-     "ementa": "Encerramos o ano como começamos: com previsões. Um ano que começou com uma guerra pelo petróleo parece caminhar para terminar com a intensificação de uma guerra pelos chips. Leia mais (12/25/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "O que saber sobre a onda global de ataques cibernéticos impulsionados pela IA",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/o-que-saber-sobre-a-onda-global-de-ataques-ciberneticos-impulsionados-pela-ia.shtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T04:00:00-03:00",
-     "ementa": "Uma recente onda de ataques cibernéticos contra órgãos governamentais, empresas e infraestruturas críticas tem sido impulsionada por ferramentas de IA (inteligência artificial) que permitem a hackers invadir redes vulneráveis em poucas horas ou até mesmo minutos. Leia mais (12/25/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/careca-do-inss-e-ex-chefe-do-orgao-passam-de-400-dias-presos-e-defesas-alegam-tratamento-desigual.shtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T04:00:00-03:00",
-     "ementa": "Apesar de ter determinado a soltura de duas pessoas presas há mais de um ano no caso dos desvios em benefícios do INSS (Instituto Nacional do Seguro Social), o ministro André Mendonça, do STF (Supremo Tribunal Federal), mantém outros alvos detidos preventivamente (sem tempo determinado) há mais de 400 dias. Leia mais (12/25/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Quem foi o melhor CEO de 2026?",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/quem-foi-o-melhor-ceo-de-2026.shtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T04:00:00-03:00",
-     "ementa": "Houve pouco espaço para descanso no comando das grandes empresas neste ano. A guerra do presidente americano Donald Trump no Irã provocou um choque nos preços do petróleo. A concorrência chinesa e a imposição de novas tarifas tornaram ainda mais difícil fazer negócios pelo mundo. Leia mais (12/25/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "'Squishies', brinquedos de apertar, viram febre e desafiam fabricantes da Barbie e do Labubu",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/squishies-brinquedos-de-apertar-viram-febre-e-desafiam-fabricantes-da-barbie-e-do-labubu.shtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T04:00:00-03:00",
-     "ementa": "Bolinhas antiestresse acumulam poeira nas mesas de escritórios há anos, mas suas versões mais coloridas estão desaparecendo das prateleiras e se tornando a nova febre do setor de brinquedos. Leia mais (12/25/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Como a inteligência artificial está transformando a hierarquia das empresas",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/como-a-inteligencia-artificial-esta-transformando-a-hierarquia-das-empresas.shtml",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T04:00:00-03:00",
-     "ementa": "Pobres gerentes de nível intermediário. À medida que a IA (inteligência artificial) avança nas empresas americanas, CEOs estão repensando suas estruturas organizacionais. Os executivos têm recorrido a profissionais de recursos humanos ou contratado consultores externos para ajudá-los a definir a composição ideal de suas equipes. Leia mais (12/25/2026 - 04h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Crise interrompeu sonhos, e dívidas consomem renda de famílias em favela de PE",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/crise-interrompeu-sonhos-e-dividas-consomem-renda-de-familias-em-favela-de-pe.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T23:00:00-03:00",
-     "ementa": "Aos 28 anos, Luan Silva ganha pouco mais de um salário mínimo como entregador de um mercado no Suvaco da Cobra, comunidade pobre de Jaboatão dos Guararapes, vizinha ao Recife. É o único, entre os 40 integrantes das famílias Silva e Dumont, acompanhadas pela Folha há duas décadas, que tem emprego formal. Leia mais (12/24/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Concentrados em áreas urbanas, principais data centers do país enfrentam resistência local",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/concentrados-em-areas-urbanas-principais-data-centers-do-pais-enfrentam-resistencia-local.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T23:00:00-03:00",
-     "ementa": "Mais da metade (53%) dos 113 principais data centers do Brasil, entre complexos em operação e projetos, fica em áreas de urbanização densa, mostra cruzamento feito pela Folha a partir de dados do IBGE e do mercado livre de energia. Leia mais (12/24/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/ciclo-de-melhora-da-renda-e-queda-da-pobreza-da-sinais-de-esgotamento-e-ameaca-avanco-em-2027.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T23:00:00-03:00",
-     "ementa": "A família de Ronaldo e Sueli Dumont tinha nove integrantes há duas décadas. Hoje, são 31 pessoas, distribuídas entre filhos e netos. Na de Pedro e Micinéia Silva, o número passou de cinco para nove. Leia mais (12/24/2026 - 23h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T20:37:00-03:00",
-     "ementa": "O presidente Luiz Inácio Lula da Silva (PT) destacou, em pronunciamento de Natal veiculado nesta quinta-feira (24), o fim da escala 6x1 e a proibição das bets, mas reconheceu que o brasileiro é afetado pela alta do custo de vida. Os dois temas foram vitrine política de Lula nas eleições deste ano, ainda que a proibição das apostas esteja em aberto, à espera de deliberação do Congresso. Leia mais (12/24/2026 - 20h37)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T19:45:00-03:00",
-     "ementa": "O presidente do Banco do Japão, Kazuo Ueda, afirmou nesta quinta-feira (24) que a forte demanda global por IA (inteligência artificial) está pressionando a inflação doméstica e que os desdobramentos do setor estarão entre os principais fatores que determinarão o momento e o ritmo das próximas altas de juros. Leia mais (12/24/2026 - 19h45)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
-     "url": "https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T18:00:00-03:00",
-     "ementa": "É possível que seus investimentos superem a inflação todos os anos e, ainda assim, você esteja perdendo capacidade financeira para realizar seus objetivos. Isso ocorre porque os preços dos bens e serviços que você pretende adquirir no futuro não necessariamente evoluem no mesmo ritmo da inflação oficial. Leia mais (12/24/2026 - 18h00)"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.shtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T18:00:00-03:00",
-     "ementa": "Uma amarga batalha judicial de divórcio envolvendo o presidente de uma das maiores empresas da Coreia do Sul chegou ao fim depois que a Suprema Corte do país rejeitou seu recurso contra o acordo com sua ex-mulher. Leia mais (12/24/2026 - 18h00)"
     }
    ]
   },
@@ -330,9 +314,49 @@
    "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 10,
+   "total": 11,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Lula participará do Fórum Econômico Mundial, em Davos, após 20 anos",
+     "url": "https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:16:19-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva afirmou neste sábado, 26, que participará do Fórum Econômico Mundial em Davos, na Suíça, após uma ausência de 20 anos. “Estou voltando a Davos, ao Fórum Econômico Mundial, o fórum dos grã-finos”, afirmou Lula, em transmissão ao vivo organizada pelo deputado André Janones (Rede-MG). “Estou indo porque quero falar para eles sobre os efeitos das guerras no meio do povo pobre e da falta de liderança para liderar a paz no mundo. Quero falar também sobre como estão as coisas no Brasil.” A última vez que Lula esteve em Davos foi em 2007. À época, ele falou…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública",
+     "url": "https://www.estadao.com.br/economia/alckmin-sinaliza-que-coaf-deve-ficar-na-fazenda-ou-no-bc-e-nao-na-seguranca-publica/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:26:44-03:00",
+     "ementa": "BRASÍLIA - O vice-presidente da República, Geraldo Alckmin, sinalizou neste sábado, 26, que o Conselho de Controle de Atividades Financeiras (Coaf) deve ser vinculado ao Ministério da Fazenda ou ao Banco Central (BC), em vez de ficar com o Ministério da Segurança Pública, que ele próprio comandará a partir de 2027. “No mundo, o órgão está ligado ao Ministério da Fazenda ou ao Banco Central”, sinalizou em conversa com jornalistas. O posicionamento foi apresentado durante visita a uma concessionária de veículos no Distrito Federal. Alckmin, que acumula a função de ministro do Desenvolvimento…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "The Economist: Quem foi o melhor CEO de 2026?",
+     "url": "https://www.estadao.com.br/economia/the-economist-quem-foi-o-melhor-ceo-de-2026/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:00:00-03:00",
+     "ementa": "Este ano não houve trégua no topo da hierarquia corporativa. A guerra do presidente Donald Trump contra o Irã causou um choque nos preços do petróleo. A concorrência chinesa e novas tarifas só tornaram os negócios em todo o mundo mais difíceis. Para muitos chefes, 2026 também foi o ano em que a inteligência artificial passou a ser vista menos como uma oportunidade para aumentar a produtividade e mais como uma ameaça, já que hackers têm usado a tecnologia para prejudicar empresas de todos os tipos. Ainda assim, muitos CEOs estarão se sentindo bem neste período festivo. Pela quarta vez, a The…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Chefes criticam escolas por não preparar a Geração Z para o ambiente de trabalho, e jovens concordam",
+     "url": "https://www.estadao.com.br/economia/chefes-criticam-escolas-por-nao-preparar-a-geracao-z-para-o-ambiente-de-trabalho-e-jovens-concordam/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:55:15-03:00",
+     "ementa": "Os chefes têm reclamado que seus novos contratados da Geração Z não sabem como chegar na hora ou se comportar adequadamente no escritório — e estão culpando as escolas. Na verdade, segundo o Chartered Management Institute, metade dos gerentes reclamou que seus funcionários mais jovens não têm nenhuma noção de comportamentos adequados ao ambiente de trabalho. E isso é só o começo. Outros 43% afirmam que seus contratados mais jovens chegam com expectativas salariais e de trabalho irreais, enquanto 40% veem uma clara discrepância entre o que os jovens aprenderam em sala de aula e o que o…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como a MRV se tornou uma das principais forças do Minha Casa, Minha Vida em SP?",
+     "url": "https://www.estadao.com.br/economia/negocios/como-a-mrv-se-tornou-uma-das-principais-forcas-do-minha-casa-minha-vida-em-sp/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T05:30:00-03:00",
+     "ementa": "No ano em que o Minha Casa, Minha Vida já representa mais de 75% dos lançamentos na cidade de São Paulo, a incorporadora MRV deve fechar 2026 com 4.831 unidades lançadas na capital paulista. O número representa um crescimento de 23% em relação a 2025 e marca o recorde histórico da companhia, que nos últimos anos aumentou os investimentos na região. Essas unidades estão distribuídas em 10 novos empreendimentos. O último lançamento foi o prédio Nascente das Borboletas, no bairro planejado Sete Sóis Pirituba, maior projeto da companhia na história. Antes disso, a MRV lançou o Mirante do Farol…"
+    },
     {
      "tipo": "noticia",
      "titulo": "Brasil é um país energeticamente rico e não pode deixar esse cavalo passar",
@@ -380,38 +404,6 @@
      "data": "2026-12-25",
      "publicado_em": "2026-12-25T05:30:00-03:00",
      "ementa": "Nos últimos anos, a palavra “networking” encheu os corredores dos escritórios e acelerou uma corrida por quem marca mais cafés, acumula contatos e é mais adorado pela equipe. Mesmo assim, ainda tem muita gente que tem dificuldade em estreitar os laços no ambiente de trabalho. Fato é que é difícil chegar ao topo sem encarar esse processo. CEOs que construíram trajetórias de sucesso mostram que é possível estabelecer vínculos genuínos, que rendem oportunidades e até amizades. Mas tem de suar a camisa. O Estadão reuniu conselhos de lideranças de diversos setores para entender como elas…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Entre a mina e o ímã: País cria política para o setor, mas decisões estratégicas já estão em curso",
-     "url": "https://www.estadao.com.br/economia/entre-a-mina-e-o-ima-pais-cria-politica-para-o-setor-mas-decisoes-estrategicas-ja-estao-em-curso/",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T22:00:00-03:00",
-     "ementa": "Em 3 de setembro passado, a USA Rare Earth concluiu a combinação de negócios com o Grupo Serra Verde e passou a controlar a mina e a planta Pela Ema, em Goiás. Treze dias depois, o Brasil sancionou a Lei n.º 15.506, que cria a Política Nacional de Minerais Críticos e Estratégicos. As datas não provam que o País chegou tarde, mas mostram que decisões capazes de moldar a cadeia já estavam em curso quando os novos instrumentos entraram em vigor. A Serra Verde produz os quatro elementos magnéticos: neodímio, praseodímio, disprósio e térbio. A USA Rare Earth a apresenta como parte de uma…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "‘Gracias’, Brasil: Viva a amizade entre os povos",
-     "url": "https://www.estadao.com.br/economia/fabio-giambiagi/gracias-brasil-viva-a-amizade-entre-los-pueblos/",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T22:00:00-03:00",
-     "ementa": "Hoje, com espírito natalino, gostaria de compartilhar com os leitores um episódio familiar, com implicações filosóficas importantes. Em 2026, completaram-se 50 anos da chegada da minha família ao Brasil. Por conta disso, há pouco tempo, reunimos a família ampliada em torno da minha mãe, juntando primos(as) e tios(as) para uma pequena comemoração de celebração da vida, cinco décadas depois. Por um capricho do destino, em 1976, aquela família composta por nossos pais, com ascendência de sangue italiano por todos os lados da árvore genealógica, fruto da imigração dos séculos 19 e 20 que povoou a…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Captações externas devem somar até US$ 30 bi em 2027 e Panda Bond pode atrair empresas",
-     "url": "https://www.estadao.com.br/economia/coluna-da-broad/captacoes-externas-devem-somar-ate-us-30-bi-em-2027-e-panda-bond-pode-atrair-empresas/",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T21:50:00-03:00",
-     "ementa": "As captações externas devem começar 2027 de forma mais lenta, e a tradicional janela de janeiro, que costuma ser uma das mais fortes, pode ter poucos nomes brasileiros. Com os juros em alta nos Estados Unidos, incerteza geopolítica ainda elevada e dúvidas sobre a intensidade do ajuste fiscal do presidente Luiz Inácio Lula da Silva, a expectativa é que as empresas brasileiras aguardem mais alguns meses antes de emitirem títulos no exterior. Essa névoa, especialmente à relacionada à direção do próximo governo de Lula, impacta diretamente no custo das ofertas para as companhias. Não tem ajudado…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Bradesco testa tecnologia para integrar informações de contas a assistentes de IA",
-     "url": "https://www.estadao.com.br/economia/coluna-da-broad/bradesco-testa-tecnologia-para-integrar-informacoes-de-contas-a-assistentes-de-ia/",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T21:48:00-03:00",
-     "ementa": "O Bradesco revelou à Broadcast que está testando uma tecnologia para integrar sistemas de conta bancária aos assistentes de inteligência artificial do mercado, após Nubank e BTG Pactual terem lançado iniciativas semelhantes nesta semana. O banco, porém, deve dar um passo além: o cliente também poderá acessar informações de outras instituições financeiras via Open Finance. Na prática, o usuário conseguirá consultar saldos e extratos em plataformas de IA, mediante consentimento prévio. Segundo o Bradesco, o piloto está em operação para um grupo restrito de convidados.Os testes posicionam o…"
     }
    ]
   },
@@ -425,83 +417,83 @@
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "Patrão o viu como rival e o demitiu; hoje ele fatura R$ 150 milhões com eventos",
-     "url": "https://www.infomoney.com.br/business/grupo-pleno-demissao-origem/",
+     "titulo": "Cidade de São Paulo bate recorde de calor neste sábado com 37,2º",
+     "url": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o/",
      "data": "2026-12-26",
-     "publicado_em": "2026-12-26T05:00:00-03:00",
-     "ementa": "Leonardo Ferreira queria alugar o equipamento à empresa onde trabalhava, mas o chefe viu ali um concorrente; anos depois, ele comanda o Grupo Pleno The post Patrão o viu como rival e o demitiu; hoje ele fatura R$ 150 milhões com eventos appeared first on InfoMoney."
+     "publicado_em": "2026-12-26T16:41:17-03:00",
+     "ementa": "Segundo o Climatempo, em Interlagos, na zona sul, termômetros marcaram 37,2º The post Cidade de São Paulo bate recorde de calor neste sábado com 37,2º appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Da energia limpa às emissões: 5 boas notícias para o clima em 2026",
-     "url": "https://www.infomoney.com.br/mundo/cinco-boas-noticias-clima-2026-energia-limpa-emissoes/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T17:47:00-03:00",
-     "ementa": "Apesar dos impasses nas negociações climáticas globais, o ano deve registrar queda nas emissões de carbono, avanço da transição energética e crescimento dos investimentos sustentáveis The post Da energia limpa às emissões: 5 boas notícias para o clima em 2026 appeared first on InfoMoney."
+     "titulo": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
+     "url": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:33:46-03:00",
+     "ementa": "Nível do rio Paraguai atingiu a marca histórica de 9,09 metros (29,8 pés) neste sábado, em Assunção; país declarou estado de desastre climático em nível nacional The post Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
-     "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T17:25:38-03:00",
-     "ementa": "Capital paulista registra 36,6°C neste feriado; bloqueio atmosférico e El Niño ajudam a explicar a persistência das altas temperaturas The post Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor? appeared first on InfoMoney."
+     "titulo": "Vizinho que ajudou resgatar vítimas de incêndio em SC teve 26% do corpo queimado",
+     "url": "https://www.infomoney.com.br/brasil/vizinho-que-ajudou-resgatar-vitimas-de-incendio-em-sc-teve-26-do-corpo-queimado/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:21:57-03:00",
+     "ementa": "Homem teria sido responsável por ajudar a resgatar de três a cinco pessoas na casa de repouso, informou o Corpo de Bombeiros; estruturas de madeira e cilindros de oxigênio fizeram o fogo se alastrar rapidamente The post Vizinho que ajudou resgatar vítimas de incêndio em SC teve 26% do corpo queimado appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Rússia reabre ponte da Crimeia para carros durante trégua de Natal",
-     "url": "https://www.infomoney.com.br/mundo/russia-reabre-ponte-crimeia-carros-tregua-natal/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T17:07:00-03:00",
-     "ementa": "Retomada parcial do tráfego ocorre após danos provocados por ataques ucranianos; restrições ainda comprometem o transporte e a logística da região The post Rússia reabre ponte da Crimeia para carros durante trégua de Natal appeared first on InfoMoney."
+     "titulo": "Dois atletas do Palmeiras concorrem contra Messi no Rei da América; veja finalistas",
+     "url": "https://www.infomoney.com.br/esportes/dois-atletas-do-palmeiras-concorrem-contra-messi-no-rei-da-america-veja-finalistas/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:18:47-03:00",
+     "ementa": "Flaco López e Gustavo Gómez representam o clube brasileiro na 56ª The post Dois atletas do Palmeiras concorrem contra Messi no Rei da América; veja finalistas appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
-     "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T16:47:23-03:00",
-     "ementa": "Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney."
+     "titulo": "Paquistão fecha as operações da Al Jazeera por cobertura de ataque à mina da Barrick",
+     "url": "https://www.infomoney.com.br/mundo/paquistao-fecha-as-operacoes-da-al-jazeera-por-cobertura-de-ataque-a-mina-da-barrick/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:09:35-03:00",
+     "ementa": "Governo ficou irritado com a forma como a Al Jazeera ​\"retratou os terroristas como ‘combatentes’ e ‘separatistas’ em sua cobertura do ataque em Reko Diq\" The post Paquistão fecha as operações da Al Jazeera por cobertura de ataque à mina da Barrick appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Aos 6 anos, menino vê sua primeira grande árvore de Natal durante trégua na Ucrânia",
-     "url": "https://www.infomoney.com.br/mundo/tregua-ucrania-menino-primeira-grande-arvore-natal/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T16:30:19-03:00",
-     "ementa": "Após quase cinco anos de guerra, cessar-fogo permite que famílias de Zaporizhzhia voltem a celebrar o Natal nas ruas da cidade The post Aos 6 anos, menino vê sua primeira grande árvore de Natal durante trégua na Ucrânia appeared first on InfoMoney."
+     "titulo": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+     "url": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:06:17-03:00",
+     "ementa": "Lula havia anunciado o presidente nacional do PSD em transmissão ao vivo na manhã deste sábado (26) The post Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
-     "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T16:15:00-03:00",
-     "ementa": "Presidente do STF afirma que questão será analisada com “rigor jurídico”, após Paulo Gonet apontar risco de futuras nulidades nas investigações The post Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria appeared first on InfoMoney."
+     "titulo": "Bets não regulamentadas serão proibidas de patrocinar clubes da Premier League",
+     "url": "https://www.infomoney.com.br/business/bets-nao-regulamentadas-serao-proibidas-de-patrocinar-clubes-da-premier-league/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:59:48-03:00",
+     "ementa": "Medida entra em vigo em agosto de 2027 e afeta diretamente equipes como Chelsea, Aston Villa, Ipwich e Everton The post Bets não regulamentadas serão proibidas de patrocinar clubes da Premier League appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
-     "url": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T15:55:10-03:00",
-     "ementa": "Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial The post China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA appeared first on InfoMoney."
+     "titulo": "Marmita no trabalho: como novos hábitos de consumo inspiram a Seara",
+     "url": "https://www.infomoney.com.br/business/seara-marmitas-congeladas-habitos-consumo/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:59:25-03:00",
+     "ementa": "Busca por praticidade e receitas familiares levou a companhia a desenvolver uma linha de refeições congeladas com ingredientes conhecidos pelos consumidores The post Marmita no trabalho: como novos hábitos de consumo inspiram a Seara appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
-     "url": "https://www.infomoney.com.br/mundo/sheikh-hasina-ex-premie-bangladesh-retorno-pena-de-morte/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T15:30:09-03:00",
-     "ementa": "Sheikh Hasina pretende retornar na segunda-feira (28), segundo seu partido; governo exige extradição, e possibilidade de retorno aumenta a tensão política no país The post Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda appeared first on InfoMoney."
+     "titulo": "Iraque coloca forças de segurança do país em alerta máximo após ameaça de milícia",
+     "url": "https://www.infomoney.com.br/mundo/iraque-coloca-forcas-de-seguranca-do-pais-em-alerta-maximo-apos-ameaca-de-milicia/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:55:55-03:00",
+     "ementa": "Milícia Kataib Hezbollah ordenou que ‌as pessoas que moram perto da embaixada dos EUA em Bagdá se afastassem e ameaçou os parceiros de negócios do primeiro-ministro The post Iraque coloca forças de segurança do país em alerta máximo após ameaça de milícia appeared first on InfoMoney."
     },
     {
      "tipo": "noticia",
-     "titulo": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
-     "url": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T15:10:00-03:00",
-     "ementa": "Medida sobre o carvão antracitoso entra em vigor em janeiro de 2027, atinge Peru e China e prevê tratamento diferenciado para outros parceiros comerciais The post Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida appeared first on InfoMoney."
+     "titulo": "Congo afirma que número de mortos no surto de ebola ultrapassa 7 mil",
+     "url": "https://www.infomoney.com.br/mundo/congo-afirma-que-numero-de-mortos-no-surto-de-ebola-ultrapassa-7-mil/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:47:00-03:00",
+     "ementa": "Números divulgados pelo governo ⁠neste ‌sábado mostraram que o número de mortos subiu ⁠para 7.021, e os casos confirmados chegaram a quase 14.000 The post Congo afirma que número de mortos no surto de ebola ultrapassa 7 mil appeared first on InfoMoney."
     }
    ]
   },
@@ -510,9 +502,233 @@
    "url": "https://valor.globo.com/rss/valor",
    "metodo": "rss",
    "http_status": 200,
-   "total": 35,
+   "total": 58,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Mulheres devem ocupar menos de 30% dos ministérios de Lula 4; veja os nomes",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/26/mulheres-devem-ocupar-menos-de-30percent-dos-ministerios-de-lula-4-veja-os-nomes.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:36:35-03:00",
+     "ementa": "As negociações para a composição ministerial do quarto mandato do presidente Luiz Inácio Lula da Silva (PT) sinalizam para possibilidade de baixa representatividade feminina no primeiro escalão do governo. O número de mulheres em ministérios deve variar entre seis e 11 - de um total de 41 pastas. A proporção, se todas as cotadas forem confirmadas, seria de aproximadamente 27% de mulheres e 73% de homens. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Berço da Vasp em SP, Campo de Marte aposta em voos comerciais após 92 anos",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/26/bero-da-vasp-em-sp-campo-de-marte-aposta-em-voos-comerciais-aps-92-anos.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:21:55-03:00",
+     "ementa": "Quando o turboélice azul e branco de nove lugares correr pela pista na manhã deste domingo (27), o aeroporto Campo de Marte, na zona norte de São Paulo, retomará os voos comerciais com venda de passagens, 92 anos depois de pequenos aviões britânicos decolarem dali rumo ao interior paulista e a Minas Gerais, no início das operações da antiga Vasp (Viação Aérea São Paulo), em 1934. O primeiro aeroporto da capital paulista volta a apostar na aviação comercial de passageiros com a Azul Conecta, empresa de aviação regional do grupo Azul, que fará voos diários entre o Campo de Marte, Angra dos Reis…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Novo ministro de Lula, Kassab atuou nas gestões Dilma, Temer e Tarcísio",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/26/kassab-atuou-nas-gestoes-dilma-temer-e-tarcisio.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:54:38-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva confirmou neste sábado (26) o retorno de Gilberto Kassab ao Ministério das Cidades, pasta que o dirigente do PSD já comandou durante o mandato de Dilma Rousseff. A escolha leva para o primeiro escalão do governo um observador conceituado da cena política nacional, com experiência na articulação entre partidos de diferentes campos ideológicos e na interlocução com governos e lideranças de distintas correntes. Fundador do Partido Social Democrático (PSD), em 2011, Kassab construiu sua trajetória entre a gestão pública e a articulação política. Passou pela…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Rogers Communications afirma que incidente cibernético afetou clientes de internet e TV; dados foram acessados",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/26/rogers-communications-afirma-que-incidente-cibernetico-afetou-clientes-de-internet-e-tv-dados-foram-acessados.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:31:49-03:00",
+     "ementa": "A Rogers Communications do Canadá informou neste sábado (26) que identificou um incidente de segurança cibernética que afetou alguns de seus clientes de internet e televisão. Um terceiro pode ter obtido acesso a nomes, endereços, e-mails, números de telefone e de contas, afirmou um porta-voz da Rogers em comunicado enviado por e-mail. A empresa de telecomunicações e mídia afirmou que informações financeiras, como números de cartão de crédito, datas de nascimento ou senhas, não foram comprometidas. A Rogers imediatamente protegeu a plataforma e iniciou uma investigação sobre o acesso não…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Com temperatura elevada, Rio tem quarto dia com nível de Calor 5",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/26/com-temperatura-elevada-rio-tem-quarto-dia-com-nivel-de-calor-5.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T15:23:46-03:00",
+     "ementa": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44°C por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por dia. As temperaturas elevadas continuam e provocam estresse térmico. Segundo o Sistema Alerta Rio, neste sábado (26), a máxima prevista é de 41°C. Os ventos estarão fracos a moderados. Ontem (25), a cidade atingiu…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Nova Secretaria de Projetos Estratégicos terá atribuição de dar agilidade a iniciativas do governo, diz Lula",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/26/nova-secretaria-de-projetos-estratgicos-ter-atribuio-de-dar-agilidade-a-iniciativas-do-governo-diz-lula.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:14:30-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva (PT) disse, neste sábado (26), que a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania será responsável por \"dar agilidade\" às iniciativas do governo. A nova pasta, anunciada por Lula na quarta-feira (23), terá status de ministério e absorverá funções que hoje estão com a Casa Civil. “Nós temos um problema na máquina pública que é o seguinte, entre você pensar um projeto, fazer o projeto, aprovar, passar pelo crivo do Meio Ambiente, passar pelo crivo do Ministério Público, passar por todo o processo, muitas vezes leva um, dois…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Após 20 anos de fora, Lula diz que viajará ao Fórum Econômico Mundial, em Davos",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/26/aps-20-anos-de-fora-lula-diz-que-viajar-ao-frum-econmico-mundial-em-davos.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:48:50-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva (PT) disse, neste sábado (26), que vai voltar ao Fórum Econômico Mundial, em Davos, na Suíça, após 20 anos sem ir ao evento. O encontro, que ocorre anualmente e reúne chefes e Estados e lideranças dos setores públicos e privados, será entre os dias 18 e 22 de janeiro. A última participação do petista foi em 2007, primeiro ano do seu segundo mandato. A informação foi divulgada por Lula durante live realizada com o deputado federal André Janones (Rede-MG). \"Estou voltando a Davos. Estou indo lá\", disse o presidente da República. O chefe do Executivo…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Mercado global de seguros deve ser mais seletivo em 2027, diz Marsh",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/26/mercado-global-de-seguros-deve-ser-mais-seletivo-em-2027-diz-marsh.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:37:15-03:00",
+     "ementa": "O mercado global de seguros deve entrar em 2027 em uma nova etapa do ciclo de preços. Após nove trimestres consecutivos de queda, o setor começa a apresentar sinais de estabilização, enquanto seguradoras e resseguradoras tendem a adotar critérios mais rigorosos na avaliação e aceitação de riscos. A avaliação é da Marsh Risk Brasil, parte da corretora Marsh. No terceiro trimestre de 2026, os preços globais registraram redução média de 5%, segundo o relatório GIMI Q3. O movimento foi impulsionado pela maior oferta de capacidade, pelos bons resultados financeiros das seguradoras e pela entrada…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Ataque de drone dos houthis a escola no Iêmen deixa sete mortos e 60 feridos, diz governo",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-dos-houthis-a-escola-no-imen-deixa-sete-mortos-e-60-feridos-diz-governo.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:14:57-03:00",
+     "ementa": "Um ataque de drone dos houthis matou sete civis e feriu outras 60 pessoas neste sábado (26) em uma escola que abrigava pessoas deslocadas na cidade de Taiz, no centro do Iêmen, afirmou no X o porta-voz militar do governo iemenita reconhecido internacionalmente. O ataque ocorreu em meio à intensificação dos combates entre os houthis, alinhados ao Irã, e as forças do governo. O porta-voz militar Majed Abdullah Al-Nuzaily afirmou que os houthis continuam cometendo \"crimes contra civis em Taiz\". Segundo ele, o grupo também bombardeou bairros residenciais nas partes leste e oeste da cidade e…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Copacabana recebe show gratuito de samba neste sábado",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/26/copacabana-recebe-show-gratuito-de-samba-neste-sbado.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:09:59-03:00",
+     "ementa": "A Praia de Copacabana, no Rio, recebe neste sábado (26) um show gratuito de Zeca Pagodinho, Alcione e Jorge Aragão. A apresentação está marcada para as 19h30, e faz parte da programação de fim de ano da cidade. A expectativa é reunir cerca de 500 mil pessoas. Antes, a partir das 17h, haverá apresentações de DJ Tamy e Pretinho da Serrinha, com participação do rapper BK. O evento ocorre no intervalo entre o Natal e o Réveillon, período em que o Rio concentra parte do fluxo de turistas e das atividades do comércio e dos serviços. A estimativa da prefeitura é que as festas de fim de ano…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Fachin determina que Mendonça se manifeste sobre pedido da PGR para afastá-lo da relatoria do Master",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/26/fachin-determina-que-mendona-se-manifeste-sobre-pedido-da-pgr-para-afast-lo-da-relatoria-do-master.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:35:28-03:00",
+     "ementa": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, determinou neste sábado (26) que o ministro André Mendonça seja cientificado e apresente uma manifestação prévia sobre o pedido da Procuradoria-Geral da República (PGR) de mudança de relatoria do caso Master. No despacho, Fachin dá cinco dias para que Mendonça envie uma eventual manifestação. O prazo será contado a partir de 7 de janeiro de 2027, considerando o recesso. Segundo o presidente do Supremo, o encaminhamento não representa uma análise do requerimento apresentado pela PGR, mas é feito em atenção à garantia \"do juiz…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Bancos avançam no uso de IA agêntica, mas esbarram em desafios para ganhar escala, aponta Capgemini",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/26/bancos-avanam-no-uso-de-ia-agntica-mas-esbarram-em-desafios-para-ganhar-escala-aponta-capgemini.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:26:44-03:00",
+     "ementa": "Os bancos estão avançando na adoção de inteligência artificial (IA) agêntica, capaz de executar tarefas e tomar decisões com diferentes níveis de autonomia, mas ainda enfrentam dificuldades para levar essas aplicações a uma escala que envolva diferentes áreas das instituições. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lula confirma Kassab e Fátima Bezerra, e diz que está com 'quase todos os ministros escolhidos'",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:04:20-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) mais dois novos ministros: a governadora do Rio Grande do Norte, Fátima Bezerra (PT), assume o Ministério das Mulheres e o presidente do PSD, Gilberto Kassab, o Ministério das Cidades. Lula também disse que já escolheu \"quase todos\" os ministros do quarto mandato e que fará novos anúncios no \"Ano Novo\", entre os dias 31 de dezembro e 1º de janeiro. Leia mais: \"Eu já estou com quase todos os ministros escolhidos. Eu não posso anunciar por duas razões: eu preciso deixar alguma notícia para o Ano Novo, senão eu vou começar o…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lula presta solidariedade a famílias das vítimas de incêndio em lar de idosos e defende vistorias",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/26/lula-presta-solidariedade-a-familias-das-vitimas-de-incendio-em-lar-de-idosos.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:53:54-03:00",
+     "ementa": "O presidente Luiz Inácio Lula da Silva (PT) prestou solidariedade às famílias dos 14 mortos em incêndio que aconteceu em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina. Ele reforçou que o governo irá fiscalizar as casas de repouso com a criação do Ministério dos Direitos e Proteção à Pessoa Idoso. \"Deveríamos prestar solidariedade aos idosos e às idosas do Brasil pela tragédia que aconteceu em Santa Catarina onde 14 pessoas foram mortas por um incêndio que pegou na casa Lírio do Campo no bairro Perequê, em Porto Belo, no litoral de Santa Catarina\", declarou neste sábado…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Marcas antecipam planejamento para o carnaval 2027, com a novidade de ações regionalizadas",
+     "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/26/carnaval-2027-exige-planejamento-antecipado-e-acoes-regionais-das-marcas.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:17:59-03:00",
+     "ementa": "O planejamento das marcas para o Carnaval de 2027 começa cada vez mais cedo e vai além da compra de espaços em blocos e camarotes. Agências de live marketing e organizadores de eventos têm estruturado projetos que combinam experiências presenciais, serviços ao folião, influenciadores, produção de conteúdo e análise de dados para transformar a festa em uma plataforma de negócios. Outra frente é a regionalização das campanhas e a aproximação com a geração Z, que impõe novos desafios de linguagem e relacionamento com o público. Para Simone Malta, fundadora e CEO da Dot. Promo, agência de live…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Milícia iraquiana alerta moradores próximos à embaixada dos EUA para deixarem a região",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/26/milcia-iraquiana-alerta-moradores-prximos-embaixada-dos-eua-para-deixarem-a-regio.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:42:55-03:00",
+     "ementa": "A milícia Kataib Hezbollah, fortemente armada, alertou neste sábado (26) os moradores que vivem perto da embaixada dos Estados Unidos em Bagdá para que deixem a região. O grupo também ameaçou parceiros comerciais do primeiro-ministro Ali al-Zaidi, apoiado por Washington, que tenta conter a organização, respaldada pelo Irã, e ampliar o controle do Estado em um país marcado por divisões políticas. Pouco depois, o ministro do Interior, Yasser al-Maliki, determinou o envio de forças de segurança para diferentes pontos da capital. \"O Ministério do Interior ressalta que suas unidades de segurança…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:03:01-03:00",
+     "ementa": "A depreciação do câmbio brasileiro na segunda metade deste ano, devido à piora na percepção de risco fiscal, deixou o real mais barato frente ao dólar. Diante disso, a diretora de estratégia macro para a América Latina do Morgan Stanley, Ioana Zamfir, diz ver com bons olhos as apostas na moeda brasileira, embora avalie que os riscos fiscais possam levar o dólar novamente a patamares acima de R$ 6. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "STJ julgou quase 800 mil processos este ano",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/26/stj-julgou-quase-800-mil-processos-este-ano.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:00:00-03:00",
+     "ementa": "O Superior Tribunal de Justiça (STJ) recebeu 545.536 processos este ano, um aumento de 7,2% no número de novos casos em relação a 2025. Conforme as estatísticas oficiais do tribunal, foram realizados quase 800 mil julgamentos, incluindo a análise de recursos internos. Mais de 500 mil processos tiveram a tramitação concluída na Corte. Apesar dos esforços, no entanto, como a afetação de recursos repetitivos, que resolvem centenas e até milhares de processos semelhantes de uma vez só, o acervo de processos no STJ cresceu. Atualmente, há 359.258 ações tramitando no tribunal, o que representa um…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Sobe para 14 o número de mortos em incêndio em casa de repouso em SC",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/26/sobe-para-14-o-nmero-de-mortos-em-incndio-em-casa-de-repouso-em-sc.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T09:56:57-03:00",
+     "ementa": "Um incêndio matou 14 pessoas em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina, segundo o Corpo de Bombeiros Militar. A ocorrência foi registrada às 19h24 desta sexta-feira (25). Ainda de acordo com a corporação, oito pessoas foram resgatadas com vida. Elas foram encaminhadas para receber atendimento médico. A Casa de Repouso Lírio do Campo abriga idosos, muitos deles acamados. A Polícia Científica ainda não confirmou as identidades das vítimas. Vídeos que circulam nas redes sociais mostram grandes chamas destruírem o imóvel. \"Infelizmente, tratando-se de uma casa de…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "São Paulo pode atingir 37°C, novo recorde em sequência de dias mais quentes do ano",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/26/so-paulo-pode-atingir-37c-novo-recorde-em-sequncia-de-dias-mais-quentes-do-ano.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T09:36:54-03:00",
+     "ementa": "A massa de ar quente que cobre o Sudeste deve manter as temperaturas elevadas em São Paulo nos próximos dias, inclusive com chance de novos recordes de maior temperatura máxima do ano, segundo o CGE (Centro de Gerenciamento de Emergências Climáticas). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Rússia ataca Kiev após cessar-fogo de Natal",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/26/rssia-ataca-kiev-aps-cessar-fogo-de-natal.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T09:19:32-03:00",
+     "ementa": "A Rússia atacou a capital ucraniana, Kiev, com mísseis e drones pouco depois do fim de um cessar-fogo de 48 horas durante o Natal. Uma pessoa morreu, 13 ficaram feridas e partes da capital ficaram sem energia elétrica, segundo autoridades ucranianas. A primeira das três pausas nos combates previstas para o período de festas terminou às 18h01 em Brasília de sexta-feira, pouco mais de uma hora antes de o prefeito de Kiev, Vitali Klitschko, informar sobre o ataque. A Rússia também havia bombardeado a capital com mísseis pouco antes do início da primeira das três tréguas temporárias, na…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Ativos descontados abrem oportunidades para investir em 2027",
+     "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/26/ativos-descontados-abrem-oportunidades-para-investir-em-2027.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T09:00:03-03:00",
+     "ementa": "Para os investidores, o desafio em 2027 será identificar oportunidades em meio a um cenário de incertezas, para construir um portfólio com boa relação risco-retorno. Na renda variável, os preços estão atrativos após a forte queda pós-eleição. A renda fixa, com Selic a 13,75% ao ano, segue oferecendo retornos interessantes. Mesmo em ativos de maior risco, como as debêntures incentivadas, após meses com spreads amassados, há sinais de recuperação dos retornos. O desempenho dos ativos, contudo, segue dependendo de sinais da política fiscal. “O processo eleitoral mexeu com os preços dos ativos. A…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/26/ft-preos-do-petrleo-devem-cair-em-2027-com-retomada-de-exportaes-do-oriente-mdio.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T08:59:49-03:00",
+     "ementa": "Bancos de Wall Street esperam que os preços do petróleo caiam no próximo ano, prevendo que o fim do conflito no Oriente Médio desencadeará uma onda de oferta de petróleo bruto nos mercados globais. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Com vendas em queda, montadoras do Japão investem menos na China e repatriam mais dinheiro",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/26/com-vendas-em-queda-montadoras-do-japao-investem-menos-na-china-e-repatriam-mais-dinheiro.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T08:18:34-03:00",
+     "ementa": "A indústria automotiva japonesa repatriou 47,8 bilhões de ienes (US$ 295 milhões) a mais em investimentos na China do que investiu no país entre janeiro e junho — o maior saldo negativo já registrado. A desaceleração das vendas interrompeu a expansão e pressiona as montadoras a reestruturarem suas operações. O jornal “Nikkei” compilou dados sobre investimentos no setor de maquinário de transporte na China, com base em informações do balanço de pagamentos do Ministério das Finanças do Japão e do Banco do Japão. O resultado do primeiro semestre de 2026 equivale ao déficit total registrado em…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Os recados da S&P ao rebaixar o rating da Nvidia",
+     "url": "https://valor.globo.com/financas/intraday/post/2026/12/os-recados-da-sandp-ao-rebaixar-o-rating-da-nvidia.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T08:03:00-03:00",
+     "ementa": "O corte da nota de crédito da Nvidia pela S&P Global Ratings não foi tão surpreendente, mas gera um sinal de alerta no momento em que Wall Street volta a se aventurar no “trade” de inteligência artificial (IA) durante o rali de Natal. Na prática, o mercado já trabalhava com níveis mais elevados de credit default swap (CDS) — em torno de 130 pontos-base —, o que indicava já alguma precificação em torno de um possível rebaixamento. Ainda assim, alguns recados da agência ganham relevância diante da investida trilionária das big techs para financiar a infraestrutura de IA. Embora o rebaixamento…"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Foto intrigante da Primeira Guerra Mundial inspira o candidato belga ao Oscar 2027",
+     "url": "https://valor.globo.com/eu-e/noticia/2026/12/26/foto-intrigante-da-primeira-guerra-mundial-inspira-o-candidato-belga-ao-oscar-2027.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T08:00:00-03:00",
+     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Livros: Uma nova abordagem sobre a Revolução Francesa; a denúncia que causou a renúncia de um reitor sem ética",
+     "url": "https://valor.globo.com/eu-e/noticia/2026/12/26/livros-uma-nova-abordagem-sobre-a-revolucao-francesa-a-denuncia-que-causou-a-renuncia-de-um-reitor-sem-etica.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T08:00:00-03:00",
+     "ementa": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Como atingir o 'estado de fluxo' no trabalho",
+     "url": "https://valor.globo.com/carreira/noticia/2026/12/26/como-atingir-o-estado-de-fluxo-no-trabalho.ghtml",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T07:15:01-03:00",
+     "ementa": "No trabalho, o estado de fluxo é considerado por especialistas em produtividade como momentos de foco intenso – o profissional fica tão absorto em uma tarefa que o tempo parece desaparecer e possíveis distrações são descartadas naturalmente. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
+    },
     {
      "tipo": "noticia",
      "titulo": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
@@ -752,46 +968,6 @@
      "data": "2026-12-25",
      "publicado_em": "2026-12-25T06:00:00-03:00",
      "ementa": "Há poucos anos, a rotina de um engenheiro de software consistia, em grande parte, em passar horas ou até dias escrevendo códigos, corrigindo erros e submetendo o trabalho à revisão de colegas. Com o avanço dos agentes de inteligência artificial, essa dinâmica tem mudado – e provocado uma crise de identidade entre os profissionais da área. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/24/governadora-do-df-sanciona-lei-que-cria-de-estatal-para-assumir-obrigaes-do-brb.ghtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T20:59:11-03:00",
-     "ementa": "Celina Leão saciona lei que cria estatal para assumirobrigações do BRB Cristiano Mariz/Agência O Globo A governadora do Distrito Federal, Celina Leão (PP), sancionou a lei que autoriza a criação de uma empresa pública para assumir parte das obrigações do Banco de Brasília (BRB) e receber ativos decorrentes de operações com o Banco Master, além da contratação de crédito com a Caixa Econômica Federal e da vinculação de receitas do DF como garantia. A medida foi publicada em edição extra do Diário Oficial do Distrito Federal. O projeto de socorro ao BRB foi aprovado pela Câmara Legislativa do…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T20:45:27-03:00",
-     "ementa": "O presidente Luiz Inácio Lula da Silva afirmou, nesta quinta-feira (24), que o governo pretende implementar, a partir de 2027, a tarifa zero nos fins de semana em todo o transporte público do país, incluindo o metrô. Em meio à pressão popular diante do alto custo de vida, Lula também afirmou que os preços dos alimentos devem cair no próximo ano e garantiu que nenhum trabalhador perderá \"um único direito que seja\". \"Temos enormes desafios pela frente. Sei que o custo de vida ainda está alto, mas já adotamos medidas importantes para aliviar o orçamento das famílias\", disse o presidente, citando…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para contramedidas",
-     "url": "https://valor.globo.com/mundo/noticia/2026/12/24/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-contramedidas.ghtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T18:49:05-03:00",
-     "ementa": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira que sancionará uma legislação que endurece as restrições ao acesso da China a chips americanos avançados de inteligência artificial (IA), levando Pequim a ameaçar adotar medidas retaliatórias e aumentando a possibilidade de uma nova rodada de tensões comerciais entre as duas maiores economias do mundo. A legislação reforça os controles de exportação dos EUA sobre chips avançados e equipamentos para fabricação de semicondutores, em meio à intensificação do escrutínio sobre as operações da Nvidia, líder no mercado de…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/24/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-ita-em-subsidiria-de-distribuio.ghtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T18:08:16-03:00",
-     "ementa": "O conselho de administração da Equatorial aprovou acordo que prevê investimento de R$ 3,2 bilhões do Itaú Unibanco na Equatorial Distribuição, conforme a ata da reunião realizada na quarta-feira (24). Pelo acordo, o Itaú subscreverá 799.585.007 ações preferenciais classe “D” da Equatorial Distribuição, equivalentes a 14,0674% do capital social. A conclusão do investimento depende de determinadas condições previstas no acordo. O Itaú já é acionista da Equatorial Distribuição. A Equatorial também aprovou a transferência de sua participação de 77,38685% na Equatorial Alagoas para a Equatorial…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Atrasos e cancelamentos de voos provocam tumulto em Guarulhos na véspera de Natal",
-     "url": "https://valor.globo.com/empresas/noticia/2026/12/24/atrasos-e-cancelamentos-de-voos-provocam-tumulto-em-guarulhos-na-vspera-de-natal.ghtml",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T17:52:49-03:00",
-     "ementa": "Atrasos e cancelamentos de voos provocaram tumulto no Aeroporto Internacional de São Paulo, em Guarulhos, nesta quinta-feira (24), véspera de Natal, em meio ao aumento da movimentação de passageiros para as festas de fim de ano. Imagens divulgadas nas redes sociais mostram filas nos balcões de atendimento das companhias aéreas, discussões entre passageiros e funcionários e a presença de agentes da Polícia Federal no aeroporto. Os transtornos começaram ainda na quarta-feira (23), quando condições meteorológicas adversas afetaram as operações do aeroporto. Segundo balanço da GRU Airport…"
     }
    ]
   },
@@ -800,32 +976,64 @@
    "url": "https://www.cnnbrasil.com.br/feed/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 3,
+   "total": 7,
    "erro": null,
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "Jovens temem que IA está roubando seus empregos – e estudos mostram que eles têm razão",
-     "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/jovens-temem-que-ia-esta-roubando-seus-empregos-e-estudos-mostram-que-eles-tem-razao/",
+     "titulo": "Pagamentos em criptomoedas no Brasil saltam 113% em 2026, diz Binance",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/pagamentos-em-criptomoedas-no-brasil-saltam-113-em-2026-diz-binance/",
      "data": "2026-12-26",
-     "publicado_em": "2026-12-26T04:10:37-03:00",
-     "ementa": "Embora a devastação em massa do emprego não tenha se concretizado tendências de contratação impõem desafios urgentes a governos, empresas e à sociedade como um todo"
+     "publicado_em": "2026-12-26T15:30:09-03:00",
+     "ementa": "Resultado é impulsionado principalmente pela integração dos criptoativos aos meios de pagamento locais, como o Pix"
     },
     {
      "tipo": "noticia",
-     "titulo": "Ex-ministra de Dilma vai chefiar comunicação da Fazenda na gestão Trabuco",
-     "url": "https://www.cnnbrasil.com.br/economia/ex-ministra-de-dilma-vai-chefiar-comunicacao-da-fazenda-na-gestao-trabuco/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T16:49:37-03:00",
-     "ementa": "Helena Chagas comandou a Secretaria de Comunicação Social da Presidência entre 2011 e 2014 e atualmente integra a equipe da ApexBrasil"
+     "titulo": "Produção de robôs humanoides na China deve recorder e ultrapassar 100 mil em 2026",
+     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/producao-de-robos-humanoides-na-china-deve-recorder-e-ultrapassar-100-mil-em-2026/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:30:01-03:00",
+     "ementa": "No primeiro semestre de 2026, empresas chinesas apresentaram mais de 400 modelos"
     },
     {
      "tipo": "noticia",
-     "titulo": "Ações caem no Japão e na China com tensões sobre exportação de chips de IA",
-     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-caem-no-japao-e-na-china-no-pregao-de-natal/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T14:06:28-03:00",
-     "ementa": "Proposta restringe a venda de microchips avançados para a China e outros países considerados ameaças à indústria americana"
+     "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:31:41-03:00",
+     "ementa": "Serviço oferece planos pré-pagos de 10 GB a 35 GB e dispensa chip"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:09:32-03:00",
+     "ementa": "Embarcações levaram serviços previdenciários a 105 municípios; Amazonas concentrou a maior parcela dos atendimentos"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:08:11-03:00",
+     "ementa": "Medida beneficiará cerca de 4 milhões de contribuintes"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Isenção e desconto no IPTU: quem tem direito e como solicitar na prefeitura",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/isencao-e-desconto-no-iptu-quem-tem-direito-e-como-solicitar-na-prefeitura/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:00:51-03:00",
+     "ementa": "Aposentados, pensionistas, pessoas com deficiência e proprietários de imóveis de menor valor podem ter benefícios, mas os critérios variam conforme a legislação municipal."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Pix Automático e agendado: como organizar as contas de janeiro",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/pix-automatico-e-agendado-como-organizar-as-contas-de-janeiro/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:00:00-03:00",
+     "ementa": "Funcionalidades permitem programar pagamentos únicos ou recorrentes e ajudam a evitar atrasos no início do ano; veja as diferenças e como usar cada modalidade no planejamento financeiro"
     }
    ]
   },
@@ -834,7 +1042,7 @@
    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "metodo": "rss",
    "http_status": 200,
-   "total": 4,
+   "total": 2,
    "erro": null,
    "itens": [
     {
@@ -852,22 +1060,6 @@
      "data": "2026-12-25",
      "publicado_em": "2026-12-25T10:19:00-03:00",
      "ementa": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra. O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto intacta. Produtos com defeito Notícias relacionadas: Maioria dos consumidores deixa compras de Natal para a última semana. Compras de Natal de última hora exigem atenção contra golpes online.Em casos de…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T17:38:00-03:00",
-     "ementa": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de portaria publicada em edição extra do Diário Oficial. Os pagamentos serão feitos a partir da terceira semana de cada mês. As datas continuarão a ser atreladas ao Número de Identificação Social (NIS) dos responsáveis familiares. Notícias relacionadas: Trabalho temporário não implica…"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-     "data": "2026-12-24",
-     "publicado_em": "2026-12-24T17:17:00-03:00",
-     "ementa": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do quarto poço produtor, dois meses antes do prazo previsto inicialmente. A capacidade nominal de produção, no entanto, pode ser superada, como aconteceu com a P-78, também localizada em Búzios, em 30 de novembro. Notícias relacionadas: Campo de Búzios, da Petrobras, bate recordes…"
     }
    ]
   },
@@ -876,56 +1068,104 @@
    "url": "https://exame.com/feed/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 6,
+   "total": 12,
    "erro": null,
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "Cidade de São Paulo registra Natal mais quente em 83 anos",
-     "url": "https://exame.com/brasil/sao-paulo-registra-natal-mais-quente-em-83-anos/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T17:45:58-03:00",
-     "ementa": "Máxima de 36,6°C foi medida pelo Inmet no Mirante de Santana, na zona norte da capital"
+     "titulo": "Usar bebê reborn para conseguir vantagens pode gerar multa de até R$ 20 mil em Pernambuco",
+     "url": "https://exame.com/brasil/usar-bebe-reborn-para-conseguir-vantagens-pode-gerar-multa-de-ate-r-20-mil-em-pernambuco/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:55:50-03:00",
+     "ementa": "Lei promulgada pela Alepe prevê multas para quem utilizar bonecos hiper-realistas para simular a presença de crianças vivas em instituições públicas ou privadas."
     },
     {
      "tipo": "noticia",
-     "titulo": "São Paulo segue com 20 mil imóveis sem energia após chuvas na véspera de Natal",
-     "url": "https://exame.com/brasil/sao-paulo-segue-com-20-mil-imoveis-sem-energia-apos-chuvas-na-vespera-de-natal/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T16:58:56-03:00",
-     "ementa": "Falta de luz atingiu diferentes pontos da capital e da Grande São Paulo"
+     "titulo": "Fachin dá cinco dias para Mendonça se manifestar sobre relatoria do caso Master",
+     "url": "https://exame.com/brasil/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-relatoria-do-caso-master/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:17:11-03:00",
+     "ementa": "Presidente do STF vai analisar o pedido da PGR após o prazo para a manifestação do atual relator"
     },
     {
      "tipo": "noticia",
-     "titulo": "Nova variante da covid-19 já está presente em todas as regiões do Brasil",
-     "url": "https://exame.com/brasil/nova-variante-da-covid-19-ja-esta-presente-em-todas-as-regioes-do-brasil/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T16:45:31-03:00",
-     "ementa": "Linhagem já foi identificada em 17 estados e representa 66% das amostras analisadas pela Fiocruz; até o momento, não há evidências de aumento da gravidade da doença"
+     "titulo": "Mega da Virada: prêmio de R$ 1 bilhão pode colocar vencedor entre os mais ricos do Brasil",
+     "url": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-premio-bilionarios-forbes/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:53:55-03:00",
+     "ementa": "Na lista brasileira da Forbes, 14 nomes dividem a última posição com patrimônio estimado em R$ 1 bilhão, entre eles o fundador da Centauro"
     },
     {
      "tipo": "noticia",
-     "titulo": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
-     "url": "https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T14:59:05-03:00",
-     "ementa": "Pesquisa mostra que 32% avaliam o desempenho dos parlamentares como ruim ou péssimo; em 2022, 48% esperavam uma atuação positiva do Legislativo"
+     "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro. Veja quem tem direito",
+     "url": "https://exame.com/invest/minhas-financas/salario-paternidade-2027-quem-tem-direito/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:39:26-03:00",
+     "ementa": "MEIs, autônomos e desempregados com cobertura do INSS também poderão receber o benefício, que em 2027 vai cobrir dez dias de afastamento"
     },
     {
      "tipo": "noticia",
-     "titulo": "Após recorde de calor em SP, Sabesp faz apelo por economia de água",
-     "url": "https://exame.com/brasil/apos-recorde-de-calor-em-sp-sabesp-faz-apelo-por-economia-de-agua/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T14:26:48-03:00",
-     "ementa": "Na quinta-feira, 24, a capital paulista registrou 36,9°C, a maior temperatura do ano até agora e o terceiro recorde consecutivo em 2026"
+     "titulo": "Sua máquina de vendas ficou cara demais",
+     "url": "https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T14:22:53-03:00",
+     "ementa": "O anúncio encareceu, a prospecção em massa parou de render e o comprador chega decidido. O que muda na conquista de clientes"
     },
     {
      "tipo": "noticia",
-     "titulo": "O que aconteceu com o shopping na China que tem 350 lojas e zero clientes",
-     "url": "https://exame.com/mercado-imobiliario/operadora-shopping-chines-350-lojas-zero-clientes-receita-cai-25/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T11:00:32-03:00",
-     "ementa": "Prédio que ficou anos abandonado em Hangzhou virou estúdio de lives, mas operadora ainda perde receita"
+     "titulo": "Com Kassab e Fátima Bezerra, Lula chega a 20 ministros anunciados para o 4º mandato; veja lista",
+     "url": "https://exame.com/brasil/ministros-lula-quarto-mandato-2027/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:23:26-03:00",
+     "ementa": "Gilberto Kassab vai comandar o Ministério das Cidades e Fátima Bezerra assumirá o das Mulheres no quarto mandato de Lula"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lula anuncia Fátima Bezerra, ex-governadora do RN, como ministra das Mulheres",
+     "url": "https://exame.com/brasil/lula-anuncia-fatima-bezerra-ex-governadora-do-rn-como-ministra-da-mulher/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T13:09:58-03:00",
+     "ementa": "Presidente disse que deve anunciar todo o time de ministros entre os dias 31 de dezembro e 1º de janeiro de 2027"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lula confirma Gilberto Kassab no Ministério das Cidades",
+     "url": "https://exame.com/brasil/lula-confirma-gilberto-kassab-no-ministerio-das-cidades/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T12:50:13-03:00",
+     "ementa": "Presidente do PSD voltará à pasta que comandou no governo Dilma Rousseff. Lula também confirmou Fátima Bezerra no Ministério das Mulheres"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Lula anuncia que estará em Davos depois de 20 anos",
+     "url": "https://exame.com/brasil/lula-anuncia-que-estara-em-davos-depois-de-20-anos/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:57:44-03:00",
+     "ementa": "A última vez que Lula esteve em Davos foi em janeiro de 2007, no início de seu segundo mandato; o presidente também participou das edições de 2003 e 2005."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "'Vou anunciar novos ministros só no final do ano', diz Lula em live",
+     "url": "https://exame.com/brasil/vou-anunciar-novos-ministros-so-no-final-do-ano-diz-lula-em-live/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T11:53:59-03:00",
+     "ementa": "Segundo o presidente, os demais nomes devem ser divulgados em 31 de dezembro ou 1º de janeiro"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Elon Musk está a US$ 31 bilhões de voltar a ser trilionário",
+     "url": "https://exame.com/invest/mercados/elon-musk-esta-a-us-31-bilhoes-de-voltar-a-ser-trilionario/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:25:48-03:00",
+     "ementa": "Fortuna de US$ 969 bilhões supera a de Bezos, Zuckerberg e Larry Page somados; avanço da SpaceX voltou a impulsionar patrimônio do empresário"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Perdão de dívidas do INSS para 4 milhões de MEIs começa em janeiro; veja como consultar",
+     "url": "https://exame.com/brasil/perdao-de-dividas-do-inss-para-4-milhoes-de-meis-comeca-em-janeiro-veja-como-consultar/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T10:10:33-03:00",
+     "ementa": "Cancelamento será automático e gratuito para débitos vencidos até 13 de outubro de 2026"
     }
    ]
   },
@@ -937,6 +1177,78 @@
    "total": 15,
    "erro": null,
    "itens": [
+    {
+     "tipo": "noticia",
+     "titulo": "Medida Provisória reduz fatia de prêmio da Mega da Virada após fim das bets",
+     "url": "https://economiareal.uol.com.br/noticia/loterias/medida-provisoria-reduz-fatia-de-premio-da-mega-da-virada-apos-fim-das-bets-2371?utm_source=Feed%20UOL&utm_medium=site&xid=1618",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Fatia de prêmios cai de 43,79% para 41,68% da arrecadação; mesmo assim, estimativa da Caixa costuma ser superada no concurso especial"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Salário-paternidade inclui MEIs e desempregados; veja regras",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/salario-paternidade-inclui-meis-e-desempregados-veja-regras.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "O salário-paternidade poderá ser solicitado a partir de 1º de janeiro de 2027 por trabalhadores com cobertura da Previdência Social, informou o INSS (Instituto Nacional do Seguro Social)."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "MEI terá dívidas do INSS perdoadas, mas precisa cumprir condição",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/mei-tera-dividas-do-inss-perdoadas-mas-precisa-cumprir-condicao.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "O perdão de dívidas do MEI (microempreendedor individual) começará em 1º de janeiro de 2027 e poderá beneficiar cerca de 4 milhões de contribuintes, segundo a PGFN (Procuradoria-Geral da Fazenda Nacional)."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Governo flexibiliza prazos de metas ambientais para setor automotivo",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/governo-flexibiliza-prazos-metas-ambientais-setor-automotivo-programa-mover.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Sob a justificativa de mais mais tempo de adaptação à indústria automotiva nacional, o governo federal decidiu flexibilizar os prazos das exigências ambientais do programa Mobilidade Verde e Inovação (Mover), que oferece benefícios fiscais a montadoras e fabricantes de autopeças que investem em carros menos poluentes e tecnologias limpas."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Alckmin minimiza saída da Ford do Brasil: 'Entrou a BYD no lugar'",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/geraldo-alckmin-visita-a-concessionaria-jorlan-gwm.ghtm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "O vice-presidente Geraldo Alckmin minimizou a saída da Ford do Brasil e afirmou que a dinâmica da economia permitiu que a chinesa BYD ocupasse esse espaço no mercado nacional."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Por que ligar radar de avião no solo é risco para quem está à sua frente?",
+     "url": "https://economia.uol.com.br/colunas/todos-a-bordo/2026/12/26/por-que-ligar-radar-de-aviao-no-solo-e-risco-para-quem-esta-a-sua-frente.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Pense em um avião está estacionado no aeroporto, com os motores desligados. Se o radar meteorológico da aeronave for ligado, uma pessoa que estiver bem à sua frente pode morrer?"
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Ninguém quer ser chefe",
+     "url": "https://economia.uol.com.br/colunas/paulo-camargo/2026/12/26/ninguem-quer-ser-chefe.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "Este mês, dei uma palestra para uma empresa com sede em São Paulo e operações em todo o Brasil. No fim, fiz uma pergunta: \"Quem aqui está tendo dificuldade para preencher vagas de liderança?\" Quase todos levantaram a mão. Estávamos falando de vagas para coordenadores, supervisores e gerentes de loja."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Após caso Master, novas regras apertam bancos, fundos e previdência",
+     "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/26/apos-caso-master-novas-regras-apertam-bancos-fundos-e-previdencia.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "s brechas que Daniel Vorcaro explorou para captar dezenas de bilhões de reais em CDBs ficaram mais estreitas pouco mais de um ano após a liquidação do Banco Master. O Banco Central e o CMN (Conselho ..."
+    },
+    {
+     "tipo": "noticia",
+     "titulo": "Reforma tributária pode favorecer a indústria e elevar a carga dos serviços",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.htm",
+     "data": null,
+     "publicado_em": null,
+     "ementa": "reforma tributária sobre o consumo avança em 2027 com a entrada em vigor da CBS (Contribuição sobre Bens e Serviços), no lugar de PIS e Cofins, e das novas alíquotas do IBS (Imposto sobre Bens e Ser..."
+    },
     {
      "tipo": "noticia",
      "titulo": "Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas | Mônica Scaramuzzo",
@@ -984,78 +1296,6 @@
      "data": null,
      "publicado_em": null,
      "ementa": "Segundo o Global Ad Spend Forecasts, da Dentsu, os investimentos globais em publicidade devem alcançar US$ 1,16 trilhão em 2027. Os números apontam um crescimento de 6,3% no total, em relação a 2026."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Centauro é condenada a indenizar cliente por atraso em presentes de Natal em SP",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/justica-condena-centauro-a-pagar-r-2000-por-atraso-em-presentes-de-natal.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "A Justiça de São Paulo condenou a Centauro a indenizar uma cliente que recebeu depois do Natal camisetas compradas pela internet para presentear os sobrinhos em Sorocaba. A 2ª Vara do Juizado Especial Cível de Sorocaba informou ainda cabe recurso da decisão."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "decisão de comprar a casa própria enfrenta um cenário de crédito caro e retração na oferta de novos empreendimentos. Com a taxa básica de juros (Selic) em 13,75% ao ano e projeções de mercado aponta..."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas",
-     "url": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/25/credito-deve-ficar-mais-restrito-em-2027-e-pressionar-caixa-das-empresas.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O acesso ao crédito corporativo deve ficar ainda mais difícil para as empresas brasileiras em 2027. A combinação de juros elevados, desaceleração econômica e maior rigor dos bancos na concessão de empréstimos tendem a reduzir a disponibilidade de recursos, especialmente para companhias com alto endividamento e dificuldades de geração de caixa, de acordo com especialistas ouvidos pelo UOL."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Justiça encerra 'divórcio do século' e manda empresário pagar R$ 4 bilhões à ex-mulher",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/24/apos-disputa-de-9-anos-empresario-pagara-us-706-milhoes-em-divorcio.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "A Suprema Corte da Coreia do Sul encerrou uma disputa de divórcio de nove anos e confirmou que Chey Tae-won, presidente do Grupo SK, deve pagar US$ 706 milhões (aproximadamente R$ 4 bilhões) à ex-mulher, Roh Soh-yeong. As informações são da BBC Internacional."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Calendário do Bolsa Família 2027 é confirmado: veja datas e novas regras",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/24/calendario-do-bolsa-familia-2027-e-confirmado-veja-datas-e-novas-regras.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O governo federal confirmou que o Bolsa Família vai concentrar os pagamentos em quatro dias úteis por mês em 2027 e divulgou as datas nas quais os benefícios serão liberados."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Resultado da Lotofácil 3863: Veja números do sorteio desta quinta (24)",
-     "url": "https://economiareal.uol.com.br/noticia/loterias/resultado-da-lotofacil-3863-veja-numeros-do-sorteio-desta-quinta-24-2369?utm_source=Feed%20UOL&utm_medium=site&xid=1600",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "Sorteio da Lotofácil 3863 é nesta quinta (24 de dezembro), às 17h (horário de Brasília), com prêmio de R$ 2 milhões; veja resultado do concurso"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Ministério da Agricultura registra primeiro herbicida biológico do Brasil",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/24/ministerio-da-agricultura-registra-primeiro-bioherbicida-do-brasil.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O Ministério da Agricultura e Pecuária (Mapa) registrou o primeiro bioherbicida do Brasil, marcando a chegada de uma alternativa biológica inédita para o controle de plantas daninhas no país."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Bolsa Família vai concentrar pagamentos em 4 dias por mês",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/24/bolsa-familia-passa-de-dez-para-quatro-dias-de-pagamento-por-mes.ghtm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O pagamento do Bolsa Família será concentrado em quatro dias úteis por mês a partir de março de 2027, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome."
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "China pede diálogo com EUA sobre chips e confirma extensão da trégua comercial até julho/2027",
-     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/24/china-pede-dialogo-com-eua-sobre-chips-e-confirma-extensao-da-tregua-comercial-ate-julho2027.htm",
-     "data": null,
-     "publicado_em": null,
-     "ementa": "O Ministério das Relações Exteriores da China afirmou, nesta quinta-feira, 24, que espera que Pequim e os Estados Unidos \"se encontrem no meio do caminho\" em questões como a extensão da trégua comercial e a legislação americana aprovada pelo Congresso sobre chips. A declaração ocorre em meio aos esforços para estabilizar as relações econômicas entre os dois países."
     }
    ]
   },
@@ -1064,24 +1304,16 @@
    "url": "https://www.poder360.com.br/feed/",
    "metodo": "rss",
    "http_status": 200,
-   "total": 2,
+   "total": 1,
    "erro": null,
    "itens": [
     {
      "tipo": "noticia",
-     "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
-     "url": "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T23:01:26-03:00",
-     "ementa": "Prazos e condições variam conforme o local da compra e o motivo da devolução; lojas físicas não são obrigadas a trocar produtos sem defeito"
-    },
-    {
-     "tipo": "noticia",
-     "titulo": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
-     "url": "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/",
-     "data": "2026-12-25",
-     "publicado_em": "2026-12-25T22:23:31-03:00",
-     "ementa": "Medida beneficiará cerca de 4 milhões de pagadores de impostos; cancelamento dos débitos previdenciários será automático e gratuito"
+     "titulo": "Campo de Marte, em SP, retoma voos comerciais após 9 décadas",
+     "url": "https://www.poder360.com.br/poder-infra/campo-de-marte-em-sp-retoma-voos-comerciais-apos-9-decadas/",
+     "data": "2026-12-26",
+     "publicado_em": "2026-12-26T16:24:25-03:00",
+     "ementa": "Azul Conecta operará viagens para Angra dos Reis e Jacarepaguá durante o Réveillon e o Carnaval de 2027"
     }
    ]
   },
