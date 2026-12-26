@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-26",
+ "turno": "noturna",
+ "manchete": "Salário-paternidade pode ser pedido ao INSS a partir de 1º de janeiro, e vale também para MEI, autônomo e desempregado que ainda é segurado",
+ "em_30_segundos": [
+  "A partir de 1º de janeiro o pai pode pedir o salário-paternidade ao INSS: 10 dias em 2027, 15 em 2028 e 20 em 2029. Vale para MEI e autônomo, sem número mínimo de contribuições.",
+  "Presente de Natal que não serviu: loja física só é obrigada a trocar se o produto tiver defeito ou se ela prometeu a troca. Compra pela internet pode ser devolvida em até 7 dias.",
+  "Reforma tributária: nenhuma publicação oficial hoje. As notas saem com os impostos novos em destaque a partir de 1º de janeiro e a cobrança começa em 1º de março.",
+  "Mega da Virada: uma medida provisória reduziu de 43,79% para 41,68% a parte das apostas que vai para os prêmios. A Caixa mantém a estimativa de R$ 1 bilhão.",
+  "IPTU: não existe isenção nacional para aposentado ou idoso. Cada prefeitura define quem tem direito e, em muitos casos, é preciso pedir."
+ ],
+ "noticias": [
+  {
+   "chave": "ec260578c3d8e43c",
+   "tema": "empreendedor",
+   "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
+   "fonte": "INSS (notícia também na Exame e no UOL)",
+   "url": "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+   "publicado_em": "2026-12-26",
+   "linha": "O INSS passa a pagar, a partir de 1º de janeiro de 2027, uma renda ao pai durante o afastamento pelo nascimento ou adoção do filho, inclusive para MEI, autônomo e desempregado que ainda é segurado.",
+   "trecho": "O salário-paternidade não exige carência, ou seja, não é necessário ter um número mínimo de contribuições. Mas é preciso ter qualidade de segurado do INSS.",
+   "por_que_importa": "Segundo o INSS, o afastamento pago será de 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029 (este último conforme condições da lei). Para o MEI e o autônomo o valor é calculado com base nas contribuições à Previdência, e é obrigatório parar de trabalhar nos dias do benefício. Quem tem carteira assinada recebe pela empresa; os demais pedem no Meu INSS ou pelo 135, com a certidão de nascimento ou o termo de adoção ou de guarda. O benefício vem da Lei nº 15.371 e do Decreto nº 13.213, publicado em 23/12.",
+   "ideia_post": "\"Sou MEI e vou ser pai em 2027. Tenho direito a alguma coisa?\" Tem: o INSS paga o salário-paternidade, sem exigir número mínimo de contribuições. Mas tem condição: estar em dia como segurado e parar de trabalhar nos dias do benefício. Mostre o passo a passo no Meu INSS.",
+   "origem": "rss"
+  },
+  {
+   "chave": "2c8085a4b5dfaa99",
+   "tema": "pessoas",
+   "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+   "publicado_em": "2026-12-26T05:00:00-03:00",
+   "linha": "Loja física não é obrigada a trocar presente sem defeito, a não ser que tenha prometido a troca; com defeito, o fornecedor tem até 30 dias para resolver, e compra online pode ser devolvida em até 7 dias.",
+   "trecho": "A situação muda quando a loja promete realizar a troca. Se a possibilidade estiver informada em cartazes, etiquetas, notas fiscais, sites ou mesmo tiver sido anunciada verbalmente pelo vendedor, o estabelecimento é obrigado a cumprir o que ofereceu, nas condições divulgadas.",
+   "por_que_importa": "Vale para os dois lados do balcão. O consumidor sabe o que pode exigir: troca por gosto é cortesia, defeito é direito (30 dias para reclamar de item não durável, 90 dias de durável), e na compra pela internet o dinheiro volta inteiro, com o frete, se a desistência for comunicada em até 7 dias do recebimento. O lojista precisa cumprir a política de troca que anunciou, não pode criar exigência depois da venda nem recusar reclamação de defeito por falta de etiqueta ou embalagem; a falta da nota fiscal também não tira o direito, porque a compra pode ser provada de outras formas.",
+   "ideia_post": "\"A loja é obrigada a trocar o presente que não serviu?\" Na loja física, só se prometeu. Para o lojista: o que você escreveu no cartaz ou disse no caixa vira obrigação. Vale a pena revisar a política de troca antes da fila de janeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f7b0e1ce79547dca",
+   "tema": "pessoas",
+   "titulo": "Medida Provisória reduz fatia de prêmio da Mega da Virada após fim das bets",
+   "fonte": "UOL Economia (Economia Real)",
+   "url": "https://economiareal.uol.com.br/noticia/loterias/medida-provisoria-reduz-fatia-de-premio-da-mega-da-virada-apos-fim-das-bets-2371",
+   "publicado_em": "2026-12-26",
+   "linha": "A parte do dinheiro das apostas que vai para os prêmios das loterias de números caiu de 43,79% para 41,68%, e a regra deve valer para a Mega da Virada.",
+   "trecho": "A MP 1.407, publicada em 10 de dezembro, baixou essa fatia de 43,79% para 41,68% da arrecadação.",
+   "por_que_importa": "Segundo a matéria, a cada R$ 1 bilhão apostado, R$ 21,1 milhões deixam de ir para os prêmios e passam para entidades esportivas e para a Embratur, que perderam receita com a proibição das bets. A Caixa mantém a estimativa de R$ 1 bilhão para o sorteio de 1º de janeiro, valor que depende do volume de apostas. A aplicação da regra a este sorteio é contestada na Justiça, mas o pedido de urgência foi negado e o processo só anda depois do recesso. As apostas vão até as 22h de 31 de dezembro e a aposta simples custa R$ 6.",
+   "ideia_post": "\"O prêmio da Mega da Virada ficou menor?\" A fatia das apostas que vira prêmio encolheu por medida provisória. Bom gancho para falar de para onde vai cada real apostado, e de que loteria não é plano financeiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "af821386e55c7f7d",
+   "tema": "pessoas",
+   "titulo": "Isenção e desconto no IPTU: quem tem direito e como solicitar na prefeitura",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/isencao-e-desconto-no-iptu-quem-tem-direito-e-como-solicitar-na-prefeitura/",
+   "publicado_em": "2026-12-26T10:00:51-03:00",
+   "linha": "Aposentados, pensionistas, pessoas com deficiência e donos de imóveis de menor valor podem ter isenção ou desconto no IPTU, mas a regra é de cada município e muitas vezes depende de pedido.",
+   "trecho": "Não existe, porém, uma regra nacional que garanta o benefício a esses ou outros grupos. O IPTU é um tributo municipal, e cada prefeitura define quem pode solicitar a isenção, quais são os limites de renda e de valor do imóvel, os documentos necessários e os prazos para apresentar o pedido.",
+   "por_que_importa": "Os carnês de IPTU chegam em janeiro e quem tem direito pode deixar de pagar por não pedir. O caminho é o site da secretaria de Fazenda ou Finanças da prefeitura, conferindo limite de renda, valor venal, uso residencial e prazo do pedido. A matéria alerta que postagens dizendo que todo aposentado ou idoso tem isenção automática podem induzir ao erro.",
+   "ideia_post": "\"Aposentado não paga IPTU?\" Depende da cidade, e quase sempre precisa pedir. Ensine a procurar \"isenção de IPTU\" no site da prefeitura antes de o carnê vencer.",
+   "origem": "rss"
+  },
+  {
+   "chave": "847322a3530cd938",
+   "tema": "pessoas",
+   "titulo": "Pix Automático e agendado: como organizar as contas de janeiro",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/pix-automatico-e-agendado-como-organizar-as-contas-de-janeiro/",
+   "publicado_em": "2026-12-26T10:00:00-03:00",
+   "linha": "O Pix Agendado é programado por quem paga, para uma data futura; o Pix Automático é uma autorização para a empresa cobrar todo mês, inclusive valores que variam.",
+   "trecho": "Já o Pix Automático foi desenvolvido para pagamentos periódicos cobrados por empresas. Nesse caso, o consumidor concede uma autorização prévia para que as cobranças sejam realizadas automaticamente, sem precisar confirmar cada transação.",
+   "por_que_importa": "Janeiro junta IPVA, IPTU, matrícula e material escolar, e conta esquecida vira juros e multa. A matéria lembra dois cuidados: o Pix agendado pode não ser concluído se faltar saldo no dia, e no Pix Automático vale conferir o limite máximo autorizado e encerrar a autorização de assinatura que foi cancelada. Para o pequeno negócio que cobra mensalidade, o Pix Automático é uma forma de receber sem depender de o cliente lembrar.",
+   "ideia_post": "\"Qual a diferença entre Pix agendado e Pix automático?\" Um é você quem programa, o outro é a empresa que cobra com a sua autorização. Para quem vende por mensalidade: já ofereceu Pix Automático ao seu cliente?",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 84
+}
