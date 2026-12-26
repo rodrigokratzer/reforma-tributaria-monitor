@@ -1,0 +1,53 @@
+{
+ "data": "2026-12-26",
+ "turno": "matinal",
+ "manchete": "Perdão das dívidas do MEI com o INSS começa em 1º de janeiro, sem pedido e sem taxa, mas atrasar o DAS até junho faz a dívida voltar",
+ "em_30_segundos": [
+  "As dívidas do MEI com o INSS vencidas até 13 de outubro de 2026 serão zeradas a partir de 1º de janeiro, de forma automática e gratuita. São cerca de 4 milhões de beneficiados, segundo a PGFN.",
+  "Para não perder o perdão, o MEI que continua ativo precisa pagar o DAS em dia de janeiro a junho de 2027. Atrasou, a dívida volta a ser cobrada.",
+  "Cuidado com golpe: ninguém precisa pagar taxa, advogado ou contador para ter a dívida do MEI perdoada. Quem pedir dinheiro para \"liberar o benefício\" está mentindo.",
+  "Reforma tributária: nenhuma publicação oficial hoje. O número dois da Fazenda disse à Folha que a Receita estava pronta para janeiro e que os 60 dias a mais foram um gesto às empresas. A cobrança começa em 1º de março.",
+  "O emprego com carteira perdeu fôlego ao longo de 2026, segundo a Folha com base no Caged de outubro, e menos gente está pedindo demissão."
+ ],
+ "noticias": [
+  {
+   "chave": "f2cec0ccfc637f26",
+   "tema": "empreendedor",
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "publicado_em": "2026-12-25T17:05:00-03:00",
+   "linha": "As dívidas do MEI com o INSS vencidas até 13 de outubro de 2026 serão canceladas a partir de 1º de janeiro de 2027, com juros e multas, sem que o empreendedor precise pedir nada.",
+   "trecho": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).",
+   "por_que_importa": "Vale para a dívida já inscrita na Dívida Ativa e para a que ainda está na Receita. A PGFN recomenda esperar até 10 de janeiro para conferir no portal Regularize se o saldo foi zerado. Há duas pegadinhas: quem mantiver o MEI ativo precisa pagar o DAS em dia de janeiro a junho de 2027, senão perde o benefício e a dívida volta; e dívida em discussão na Justiça não é perdoada sozinha, o MEI precisa desistir do processo. O perdão vem da Lei Complementar 238/2026, a mesma que sobe o teto de faturamento do MEI para R$ 110 mil em 2027.",
+   "ideia_post": "\"Minha dívida do MEI some sozinha em janeiro?\" Some, sem pedir e sem pagar nada a ninguém. Mas tem uma condição que pouca gente sabe: o DAS de janeiro a junho precisa ser pago em dia, ou a dívida volta. E quem cobrar taxa para \"liberar o perdão\" é golpe.",
+   "origem": "rss"
+  },
+  {
+   "chave": "3d3b46a27b4dfe7d",
+   "tema": "reforma",
+   "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
+   "publicado_em": "2026-12-25T23:00:00-03:00",
+   "linha": "O secretário-executivo da Fazenda diz que a Receita estava pronta para começar a reforma em janeiro e que os 60 dias a mais foram dados para as empresas terminarem de se adaptar.",
+   "trecho": "O secretário-executivo do Ministério da Fazenda, Rogério Ceron, disse que a Receita Federal estava pronta para iniciar a implementação da reforma tributária em janeiro, mas o governo Lula decidiu conceder mais 60 dias de prazo para as empresas concluírem sua adaptação como um \"gesto\" aos setores econômicos e para evitar ruídos operacionais na transição.",
+   "por_que_importa": "É a leitura do governo sobre o adiamento: o prazo extra é para a empresa se ajustar, não porque o sistema atrasou. Na prática, nada muda nas datas já confirmadas pela Receita e pelo Comitê Gestor em 23/12: a nota sai com os impostos novos em destaque a partir de 1º de janeiro e a cobrança começa em 1º de março de 2027. É entrevista, não ato oficial; a matéria completa não pôde ser aberta e o resumo se apoia na abertura do texto.",
+   "ideia_post": "\"Ganhei dois meses na reforma tributária. Posso relaxar?\" O próprio governo diz que o prazo extra é para a empresa terminar de se preparar. Use janeiro e fevereiro para testar a nota fiscal com os impostos novos antes de a cobrança começar em março.",
+   "origem": "rss"
+  },
+  {
+   "chave": "da20dcd1d7a14132",
+   "tema": "pessoas",
+   "titulo": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+   "publicado_em": "2026-12-25T23:00:00-03:00",
+   "linha": "O mercado de trabalho formal perdeu força ao longo de 2026 e, com menos vagas, menos gente está pedindo demissão.",
+   "trecho": "A desaceleração do mercado de trabalho, que começou de forma tímida há pouco mais de um ano, intensificou-se ao longo de 2026, segundo os dados de emprego formal do Caged de outubro, que surpreenderam negativamente o governo do presidente Lula (PT).",
+   "por_que_importa": "Para quem pensa em trocar de emprego, o sinal é de mais cautela: fica mais difícil achar a próxima vaga. Para o pequeno negócio, tende a ficar menos difícil contratar e segurar funcionário. A matéria completa não pôde ser aberta, então o resumo fica na abertura do texto, sem os números do Caged.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 32
+}
