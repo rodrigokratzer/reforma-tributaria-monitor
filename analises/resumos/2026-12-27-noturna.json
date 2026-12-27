@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-27",
+ "turno": "noturna",
+ "manchete": "Autônomo que vai precisar do CNPJ técnico ganhou dois meses: segundo a Agência Brasil, a obrigação passou de 31 de dezembro para 1º de março",
+ "em_30_segundos": [
+  "CNPJ técnico: segundo a Agência Brasil, médicos, advogados, dentistas e outros autônomos que entram nos impostos novos têm até 1º de março de 2027 para se cadastrar, não mais 31 de dezembro. MEI não precisa fazer nada.",
+  "MEI: a partir de 1º de janeiro o teto de faturamento sobe de R$ 81 mil para R$ 110 mil por ano, com até dois empregados. Não é retroativo: 2026 segue no limite antigo.",
+  "O salário de dezembro tem de estar na conta até quinta-feira, 7 de janeiro. O sábado, dia 2, conta como dia útil para esse prazo.",
+  "Chuvas em Mato Grosso do Sul: o Banco do Brasil anunciou adiamento de parcelas para empresas e carência de até 180 dias no consignado para os atingidos. É preciso pedir ao banco.",
+  "Reforma tributária: nenhuma publicação oficial hoje. As notas saem com os impostos novos em destaque a partir de 1º de janeiro e a cobrança começa em 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": "e36c6668859be608",
+   "tema": "reforma",
+   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "publicado_em": "2026-12-27T15:24:00-03:00",
+   "linha": "Segundo a Agência Brasil, o adiamento da reforma levou de 31 de dezembro para 1º de março de 2027 a obrigação de o autônomo que será contribuinte dos novos impostos ter o CNPJ técnico.",
+   "trecho": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
+   "por_que_importa": "Vale para a pessoa física que trabalha por conta própria e passa a ser contribuinte de IBS e CBS; a matéria cita advogados, médicos, dentistas, psicólogos e terapeutas, e autônomos com faturamento acima de R$ 55 mil por ano. O cadastro é feito no gov.br (serviço Pessoa Física com Atividade Econômica), pede conta prata ou ouro e não transforma a pessoa em empresa. Quem é MEI segue com o CNPJ que já tem; para quem fatura até R$ 55 mil por ano, a exigência fica para 1º de janeiro de 2029. A data de 1º de março vem da reportagem: o painel ainda não leu ato oficial que a fixe.",
+   "ideia_post": "\"Sou autônomo, vou ter que abrir empresa em 2027?\" Não: o CNPJ técnico é só um cadastro, a pessoa continua pessoa física. Explique quem precisa, quem fica de fora (MEI, CLT, aposentado) e que, segundo a Agência Brasil, o prazo foi para 1º de março.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0c154dc8630eeae4",
+   "tema": "empreendedor",
+   "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/pmes-em-2027-juros-ainda-altos-e-novas-regras-pedem-planejamento-desde-ja/",
+   "publicado_em": "2026-12-27T10:30:06-03:00",
+   "linha": "O pequeno negócio entra em 2027 com previsão de economia fraca e juro ainda alto, e o MEI passa a poder faturar até R$ 110 mil por ano a partir de 1º de janeiro.",
+   "trecho": "A partir de 1º de janeiro, o teto de faturamento anual do Microempreendedor Individual (MEI) passa de R$81 mil para R$110 mil, podendo ter até dois empregados.",
+   "por_que_importa": "O Boletim Focus de 21 de dezembro, citado pela CNN, projeta para 2027 crescimento de 0,60% do PIB, inflação de 5,38% e Selic em 12,75% no fim do ano: crédito caro e cliente comparando preço. O teto novo do MEI não é retroativo, as vendas de 2026 seguem no limite antigo. A matéria recomenda projetar o caixa dos próximos meses e, antes de pegar empréstimo, comparar o Custo Efetivo Total e ver se a parcela cabe num mês fraco. A única fonte ouvida é o presidente de um banco digital para empresas (Cora).",
+   "ideia_post": "\"Passei de R$ 81 mil em 2026, o teto novo me salva?\" Não: o limite de R$ 110 mil vale para o faturamento a partir de 1º de janeiro, 2026 continua na regra antiga. Bom gancho para explicar o que muda no MEI em 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "9dfd6ca4eade0cae",
+   "tema": "pessoas",
+   "titulo": "Quando cai o quinto dia útil de janeiro de 2027? Veja a data",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/quando-cai-o-quinto-dia-util-de-janeiro-de-2027-veja-a-data/",
+   "publicado_em": "2026-12-27T08:00:54-03:00",
+   "linha": "O salário de dezembro tem de estar na conta do empregado até quinta-feira, 7 de janeiro, o quinto dia útil do mês.",
+   "trecho": "O quinto dia útil de janeiro de 2027 será na quinta-feira, dia 7.",
+   "por_que_importa": "Vale para quem tem carteira assinada e para quem paga a folha. Como 1º de janeiro é feriado, a contagem começa no sábado, dia 2: sábado conta, domingo e feriado não, inclusive feriado municipal. Quando o pagamento é por banco, o dinheiro precisa estar disponível até essa data. Aposentadoria e pensão do INSS seguem outro calendário.",
+   "ideia_post": "\"Até que dia o patrão pode pagar o salário de dezembro?\" Mostre o calendário de janeiro na tela e a pegadinha: sábado entra na conta, então o quinto dia útil é quinta, dia 7. Serve para o empregado e para o dono do negócio que fecha a folha.",
+   "origem": "rss"
+  },
+  {
+   "chave": "13f9cd19bc0de0e3",
+   "tema": "empreendedor",
+   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+   "publicado_em": "2026-12-27T11:00:00-03:00",
+   "linha": "O Banco do Brasil anunciou adiamento de parcelas de crédito para empresas e carência de até 180 dias no consignado para atingidos pelas chuvas do Natal em Mato Grosso do Sul.",
+   "trecho": "Para ajudar empresas afetadas a manter as atividades e reorganizar o fluxo de caixa, o BB prepara condições especiais para postergação de parcelas de operações de crédito. A medida contempla as linhas BB Capital de Giro Digital, BB Giro Empresa e BB Financiamento PJ.",
+   "por_que_importa": "É só para clientes do banco nas áreas atingidas de Mato Grosso do Sul, e as condições para empresas ainda não estão liberadas: saem depois dos procedimentos internos do banco. Para pessoas, a carência de até 180 dias no consignado depende de acerto com o empregador, e quem tem financiamento de imóvel pode pedir prazo maior, sujeito a análise. Produtor rural tem prorrogação simplificada do crédito rural e prioridade no Proagro.",
+   "ideia_post": "\"Minha loja alagou e a parcela do empréstimo vence agora. O que eu faço?\" Não deixe atrasar: procure o banco e peça o adiamento. Use o caso do BB em Mato Grosso do Sul para mostrar que, em calamidade, os bancos costumam abrir essa porta, mas é preciso pedir.",
+   "origem": "rss"
+  },
+  {
+   "chave": "eacdc0ce34cc0fb6",
+   "tema": "pessoas",
+   "titulo": "Brasileiro diminui gastos com VA e VR em restaurantes e aumenta em açougues, mostram dados da Caju",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/brasileiro-diminui-gastos-com-va-e-vr-em-restaurantes-e-aumenta-em-acougues-mostram-dados-da-caju/",
+   "publicado_em": "2026-12-27T13:20:16-03:00",
+   "linha": "Quem recebe vale-alimentação e vale-refeição está gastando menos em restaurante e mais em açougue, hortifrúti e mercearia, segundo dados da Caju.",
+   "trecho": "Na direção oposta, a participação de açougues, hortifrutis e mercearias passou de 14% para 18,4%, um avanço de 4,4 pontos percentuais. Além disso, esses estabelecimentos registraram alta de 35,1% no valor médio por compra, a maior entre as categorias analisadas.",
+   "por_que_importa": "Os dados são da base de 1,3 milhão de usuários da Caju, de janeiro a novembro de 2026: a fatia de restaurantes e lanchonetes caiu de 18,2% para 15,6% e o valor médio das compras subiu 7,5% sobre o mesmo período do ano anterior. Supermercados e atacadistas ainda ficam com 56% do dinheiro. Para o dono de restaurante é cliente a menos no almoço; para o açougue e a quitanda do bairro, vale a pena aceitar o cartão do benefício. É levantamento de uma empresa do setor, não dado oficial.",
+   "ideia_post": "\"Seu vale-refeição está acabando antes do fim do mês?\" O brasileiro está trocando o restaurante pela marmita, e os números mostram. Para o pequeno comércio: você já aceita vale-alimentação?",
+   "origem": "rss"
+  },
+  {
+   "chave": "346f3a94341b740e",
+   "tema": "empreendedor",
+   "titulo": "Decisão do STF abre caminho para agências de publicidade recuperarem créditos tributários",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/27/decisao-do-stf-abre-caminho-para-agencias-de-publicidade-recuperarem-creditos-tributarios.ghtml",
+   "publicado_em": "2026-12-27T07:00:00-03:00",
+   "linha": "O sindicato das agências de propaganda de São Paulo estima que cerca de 800 agências podem recuperar PIS e Cofins pagos a mais, depois que o STF tirou o ISS da base desses tributos.",
+   "trecho": "Cerca de 800 agências de publicidade no Estado de São Paulo podem se beneficiar da decisão do Supremo Tribunal Federal (STF) que excluiu o Imposto Sobre Serviços (ISS) da base de cálculo do PIS e da Cofins, estima o Sindicato das Agências de Propaganda do Estado de São Paulo (Sinapro-SP).",
+   "por_que_importa": "O assunto interessa a qualquer prestador de serviço que paga ISS e também PIS e Cofins, não só a agências: vale perguntar ao contador se a empresa tem valor a recuperar. O número de 800 é estimativa do sindicato, que conduz uma ação coletiva desde 2019. A matéria é para assinantes; aqui está só a abertura, sem os termos da decisão (quem pode pedir e de que período).",
+   "ideia_post": "\"Sua empresa de serviços pode ter pago imposto a mais?\" Explique em uma frase o que é imposto dentro da base de outro imposto e mande a pessoa levar a pergunta ao contador, sem prometer valor nem prazo.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 92
+}
