@@ -1,0 +1,54 @@
+{
+ "data": "2026-12-27",
+ "turno": "matinal",
+ "manchete": "DAS do MEI sobe em 2027: de R$ 88,15 a R$ 93,15 por mês, na guia que vence em fevereiro",
+ "em_30_segundos": [
+  "O DAS do MEI acompanha o novo salário mínimo de R$ 1.743 e passa a R$ 88,15 no comércio e na indústria, R$ 92,15 nos serviços e R$ 93,15 para quem faz os dois.",
+  "A guia que vence em 20 de janeiro ainda vem no valor antigo. O valor novo aparece na guia de janeiro, com vencimento em fevereiro.",
+  "Casa própria: segundo a Folha, o financiamento segue com juros altos em 2027 e as regras de uso da poupança mudaram. Quem depende de banco para imóvel de médio e alto padrão vai precisar de mais planejamento.",
+  "As incorporadoras pediram ao governo uma nova faixa do Minha Casa, Minha Vida para a classe média, com imóvel de até R$ 1,4 milhão. É só proposta: nada foi decidido.",
+  "Reforma tributária: nenhuma publicação oficial hoje. As notas saem com os impostos novos em destaque a partir de 1º de janeiro e a cobrança começa em 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": null,
+   "tema": "empreendedor",
+   "titulo": "DAS do MEI sobe para até R$ 93,15 por mês em 2027 com novo salário mínimo",
+   "fonte": "NN1 (valores também na Agência Sebrae, via Brasil 247)",
+   "url": "https://nn1.com.br/2026/12/26/das-do-mei-sobe-para-ate-r-93-15-por-mes-em-2027-com-novo-salario-minimo",
+   "publicado_em": "2026-12-26",
+   "linha": "Com o salário mínimo de R$ 1.743, a parte do INSS no DAS do MEI passa de R$ 81,05 para R$ 87,15, e a guia mensal fica entre R$ 88,15 e R$ 93,15.",
+   "trecho": "Com o novo mínimo, a parte do INSS sobe para R$ 87,15.",
+   "por_que_importa": "O DAS fica em R$ 88,15 para comércio e indústria, R$ 92,15 para serviços e R$ 93,15 para quem atua nas duas atividades; segundo a matéria, são R$ 6,10 a mais por mês. A guia que vence em 20 de janeiro é de dezembro e ainda vem no valor antigo; a primeira com o valor novo é a de janeiro, com vencimento em 22 de fevereiro, porque o dia 20 cai num sábado. Para o MEI Caminhoneiro, a Agência Sebrae informa parcela do INSS de R$ 209,16 (12% do mínimo). Lembrete que casa com a edição de ontem: quem teve dívida perdoada precisa pagar o DAS em dia de janeiro a junho.",
+   "ideia_post": "\"Quanto vou pagar de DAS em 2027?\" Mostre os três valores na tela e a pegadinha do calendário: a guia de 20 de janeiro ainda é a antiga, a nova chega em fevereiro.",
+   "origem": "busca"
+  },
+  {
+   "chave": "961bb7f130007d7d",
+   "tema": "pessoas",
+   "titulo": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml",
+   "publicado_em": "2026-12-26T23:00:00-03:00",
+   "linha": "O financiamento da casa própria entra em 2027 com juros ainda altos e regras novas de uso da poupança, o que pesa mais para quem depende de banco para comprar imóvel de médio e alto padrão.",
+   "trecho": "Com juros ainda elevados, famílias endividadas e mudanças nas regras de uso da poupança, a compra da casa própria exigirá mais planejamento e pesquisa, principalmente para quem depende de financiamento bancário para imóveis de médio e alto padrão.",
+   "por_que_importa": "Juro alto em financiamento de décadas muda muito o valor final do imóvel e o tamanho da parcela. Para quem planeja comprar em 2027, o recado da matéria é pesquisar em mais de um banco e chegar com entrada maior. A matéria é para assinantes; aqui está só a abertura, sem as taxas.",
+   "ideia_post": "\"Compro agora ou espero os juros caírem?\" Não existe resposta pronta, mas existe conta: simule a mesma casa em dois ou três bancos e compare o total pago, não só a parcela.",
+   "origem": "rss"
+  },
+  {
+   "chave": "23c8ee0109416b05",
+   "tema": "pessoas",
+   "titulo": "Incorporadoras querem Minha Casa, Minha Vida para imóvel de até R$ 1,4 milhão; entenda",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-querem-minha-casa-minha-vida-para-imovel-de-ate-r-14-milhao-entenda.shtml",
+   "publicado_em": "2026-12-26T23:00:00-03:00",
+   "linha": "A associação das incorporadoras propôs ao governo uma nova faixa do Minha Casa, Minha Vida para a classe média que não cabe nas regras atuais e não consegue financiar pelo crédito tradicional.",
+   "trecho": "A Abrainc (Associação Brasileira de Incorporadoras Imobiliárias) propôs ao governo federal uma nova faixa do Minha Casa, Minha Vida para atender famílias de classe média que não se enquadram nos critérios atuais do programa e enfrentam dificuldades para financiar a compra de imóveis pelo SBPE (Sistema Brasileiro de Poupança e Empréstimo).",
+   "por_que_importa": "É um pedido do setor, não uma regra: o governo não decidiu nada e não há data. Se andar, abre crédito mais barato para famílias que hoje pagam os juros do financiamento comum. O teto de R$ 1,4 milhão está no título da Folha; outras coberturas da mesma proposta, no começo de dezembro, falavam em R$ 1,2 milhão.",
+   "ideia_post": "\"Minha Casa, Minha Vida para imóvel de mais de R$ 1 milhão?\" Explique que é proposta das construtoras e que ninguém deve adiar ou antecipar compra contando com ela.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 27
+}
