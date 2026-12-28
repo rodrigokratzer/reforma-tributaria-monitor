@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-28",
+ "turno": "matinal",
+ "manchete": "Reforma adiada não dispensa a nota: em janeiro e fevereiro as empresas seguem destacando os impostos novos, sem pagar nada por eles",
+ "em_30_segundos": [
+  "Reforma tributária: a cobrança só começa em 1º de março, mas a nota fiscal continua saindo com os impostos novos em destaque em janeiro e fevereiro. O Simples que não optou pelo regime regular não muda nada até 28 de fevereiro.",
+  "LCI e LCA: títulos emitidos a partir de 1º de janeiro passam a pagar Imposto de Renda. Quem aplicar até quarta-feira, dia 30, ainda fica isento; o que você já tem não muda.",
+  "Bancos: as agências atendem o público só até quarta-feira, 30 de dezembro. Resolva antes o que depende de caixa ou gerente.",
+  "Carro popular: o IPI zero de modelos como Onix, Polo e Kwid vale até 31 de dezembro e pode haver dois meses sem o benefício. Ainda não há valor de aumento.",
+  "Escala 5x2: com a jornada de 42 horas, a conta do valor da hora mudou, e a hora extra fica mais cara para quem paga a folha."
+ ],
+ "noticias": [
+  {
+   "chave": "1085b5dc20c41949",
+   "tema": "reforma",
+   "titulo": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/",
+   "publicado_em": "2026-12-28T04:05:07-03:00",
+   "linha": "Mesmo com a cobrança adiada para 1º de março, as empresas continuam emitindo nota com CBS e IBS em destaque em janeiro e fevereiro, sem pagar os impostos novos.",
+   "trecho": "As empresas devem continuar emitindo os documentos fiscais com destaque da CBS e do IBS.",
+   "por_que_importa": "A partir de 1º de janeiro o destaque sai com as alíquotas reais, CBS de 10,4% e IBS de 0,1%, só como teste: até 28 de fevereiro não há recolhimento e continuam valendo PIS/Cofins, IPI, ICMS e ISS. Segundo a CNN, a empresa do Simples que não optou pelo regime regular não precisa mudar nada até 28 de fevereiro, e erro na nota não gera responsabilização nesse período para quem cumpre os requisitos do Programa de Conformidade. Bate com o comunicado da Receita e do Comitê Gestor de 23/12, já lido pelo painel; o julgamento no plenário do STF segue sem data.",
+   "ideia_post": "\"A reforma foi adiada, então posso esquecer a nota fiscal até março?\" Não: o imposto novo só é cobrado em março, mas a nota de quem já estava obrigado continua saindo com CBS e IBS em destaque. Explique a diferença entre destacar e pagar, e que o Simples que não optou pelo regime regular fica como está até 28 de fevereiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "6fc116e0616e5a16",
+   "tema": "pessoas",
+   "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/lcis-e-lcas-emitidas-ou-adquiridas-neste-ano-garantem-isencao-do-imposto-de-renda-entenda.shtml",
+   "publicado_em": "2026-12-27T23:00:00-03:00",
+   "linha": "LCI e LCA emitidas a partir de 1º de janeiro passam a pagar Imposto de Renda; quem aplicar até quarta-feira, dia 30, ainda leva o título isento.",
+   "trecho": "LCIs e LCAs (letras de crédito imobiliário e do agronegócio) emitidas a partir desta sexta-feira (1º) perdem a isenção do IR (Imposto de Renda). Isso significa que títulos emitidos e integralizados até esta quarta-feira (30), último dia útil de funcionamento de bancos e da B3 em 2026, seguem isentos.",
+   "por_que_importa": "Vale para quem guarda dinheiro nesses títulos, inclusive a reserva do pequeno negócio. A Lei nº 15.588, de 16 de dezembro, criou o IR de 5% sobre LCI e LCA emitidas a partir de 2027; as já emitidas continuam isentas. A matéria da Folha não abriu por aqui: o trecho é a abertura, sem os detalhes de prazo e resgate.",
+   "ideia_post": "\"Tenho dinheiro em LCI, vou começar a pagar imposto?\" O que você já tem continua isento; o imposto pega os títulos emitidos a partir de 1º de janeiro. Quem pretendia aplicar tem até quarta-feira, dia 30. Sem recomendar investimento: só explicar a regra e a data.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fcdbe26d760e2e60",
+   "tema": "pessoas",
+   "titulo": "Veja o horário de funcionamento dos bancos nos próximos dias",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-horario-de-funcionamento-dos-bancos-nos-proximos-dias.shtml",
+   "publicado_em": "2026-12-28T04:00:00-03:00",
+   "linha": "As agências bancárias atendem o público até quarta-feira, 30 de dezembro, último dia de expediente presencial de 2026.",
+   "trecho": "Neste fim de ano, as agências bancárias estarão abertas normalmente até o dia 30 de dezembro, último dia de 2026 para atendimento presencial ao público, com expediente para a realização de todas as operações bancárias.",
+   "por_que_importa": "Quem precisa resolver algo no caixa ou com o gerente (depósito em dinheiro, troco para o comércio, assinatura de contrato, saque maior) tem até quarta-feira. Para o dono de negócio, é a hora de conferir boletos e folha que vencem na virada do ano. A matéria da Folha não abriu por aqui: o trecho é a abertura, sem as regras para contas que vencem no dia 31.",
+   "ideia_post": "\"O banco abre no dia 31?\" Atendimento presencial só até quarta, dia 30. Faça uma lista rápida do que resolver antes: troco, depósito, boleto que vence na virada.",
+   "origem": "rss"
+  },
+  {
+   "chave": "858a94979f8c852b",
+   "tema": "pessoas",
+   "titulo": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
+   "publicado_em": "2026-12-27T19:03:00-03:00",
+   "linha": "O IPI zero dos carros do programa Carro Sustentável vale só até 31 de dezembro, e o imposto que entraria no lugar foi adiado para março: Onix, Polo, Kwid e outros podem ficar dois meses sem o benefício.",
+   "trecho": "Apesar da manutenção do regime tributário, o prazo específico estabelecido no decreto do Carro Sustentável termina neste mês.",
+   "por_que_importa": "A matéria lista versões de Onix e Onix Plus, Polo, Kwid, HB20 e HB20S, Mobi e Argo; nem toda configuração entra no programa. Em janeiro e fevereiro segue valendo o IPI, e o Imposto Seletivo, que prevê alíquota zero para o carro com registro de versão sustentável, só começa em 1º de março. Não há número: a matéria não diz qual alíquota voltaria nem quanto o preço subiria, e fala em \"eventual\" volta do imposto. Depende de o governo prorrogar o decreto.",
+   "ideia_post": "\"Vai comprar carro popular zero? O preço pode mudar em janeiro.\" Explique o buraco de dois meses entre o fim do IPI zero e o imposto novo, e que ainda pode sair prorrogação. Sem cravar aumento: a matéria não traz valor.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b2df275337306557",
+   "tema": "empreendedor",
+   "titulo": "Entenda como fica o pagamento das horas extras com a escala 5x2",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-das-horas-extras-com-a-escala-5x2.shtml",
+   "publicado_em": "2026-12-28T04:00:00-03:00",
+   "linha": "Com a jornada passando de 44 para 42 horas semanais na escala 5x2, muda a conta do valor da hora trabalhada e, com ela, o valor da hora extra.",
+   "trecho": "O divisor utilizado para chegar ao valor da hora trabalhada mudou por meio de decreto do governo federal, confirmado pelo STF (Supremo Tribunal Federal).",
+   "por_que_importa": "Para quem tem empregado, o custo da hora extra muda porque o mesmo salário passa a ser dividido por menos horas; para o trabalhador, a hora extra passa a valer mais. É assunto para fechar com o contador antes da próxima folha. A matéria da Folha não abriu por aqui: o trecho é a abertura, sem o divisor novo, o exemplo de cálculo nem a data em que passa a valer.",
+   "ideia_post": "\"Com a escala 5x2, quanto vale a minha hora extra?\" Explique a lógica: mesmo salário, menos horas no mês, hora mais cara. Para o dono do negócio: revise a folha com o contador antes de combinar hora extra.",
+   "origem": "rss"
+  },
+  {
+   "chave": "43f10b87fccafdf2",
+   "tema": "empreendedor",
+   "titulo": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/credito-vai-desacelerar-em-2027-em-meio-a-juros-e-inadimplencia-elevados-dizem-bancos.shtml",
+   "publicado_em": "2026-12-28T04:00:00-03:00",
+   "linha": "Os bancos esperam emprestar em ritmo mais lento em 2027: a projeção de crescimento do crédito caiu de 7,1% para 6,9%.",
+   "trecho": "Segundo projeções de 18 instituições financeiras ouvidas pela Febraban (Federação Brasileira de Bancos) entre 15 e 18 de dezembro, o estoque de crédito do sistema financeiro deverá ter uma expansão de 6,9% no próximo ano. Em novembro, esperava-se uma alta de 7,1%.",
+   "por_que_importa": "Os motivos apontados são juros altos, economia mais fraca e inadimplência elevada. Na prática, banco mais seletivo: quem vai precisar de capital de giro ou de empréstimo em 2027 deve esperar mais exigência e pesquisar em mais de uma instituição. É projeção dos bancos, não dado oficial. A matéria da Folha não abriu por aqui: o trecho é a abertura.",
+   "ideia_post": "\"Vai precisar de empréstimo para o negócio em 2027?\" Os próprios bancos dizem que vão emprestar em ritmo menor. Dica prática: organize o caixa e a documentação agora e compare o custo total em mais de um banco.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f6c869d12d212ebb",
+   "tema": "empreendedor",
+   "titulo": "Confira o calendário de feriados nacionais de 2027 e quais os direitos dos trabalhadores",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/confira-o-calendario-de-feriados-nacionais-de-2027-e-quais-os-direitos-dos-trabalhadores.shtml",
+   "publicado_em": "2026-12-28T04:00:00-03:00",
+   "linha": "2027 terá dez feriados nacionais, sete em dia útil e três no sábado.",
+   "trecho": "O ano de 2027 terá dez feriados nacionais. Sete caem em dias úteis e três, no sábado. Serão dois dias úteis a mais do que em 2026, quando nove dos dez feriados caíram em dias úteis.",
+   "por_que_importa": "Para o comércio e os serviços, é a base do planejamento de escala, folga e venda do ano; para quem trabalha, são menos feriados em dia de semana do que em 2026. A matéria da Folha não abriu por aqui: o trecho é a abertura, sem a lista de datas nem as regras de pagamento de quem trabalha no feriado.",
+   "ideia_post": "\"Já montou o calendário do seu negócio para 2027?\" Dez feriados nacionais, três deles no sábado. Bom gancho para falar de escala, folga e promoções planejadas com antecedência.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 57
+}
