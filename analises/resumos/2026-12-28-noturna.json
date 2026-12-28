@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-28",
+ "turno": "noturna",
+ "manchete": "Banco Central aperta as regras do empréstimo oferecido na hora do Pix, no dia em que a inadimplência bate recorde",
+ "em_30_segundos": [
+  "Pix: o banco só vai poder oferecer empréstimo na hora do pagamento se você autorizar antes, e a primeira oferta só aparece 24 horas depois. Vale a partir de 1º de julho de 2027.",
+  "Dívidas: a inadimplência bateu recorde em novembro (5,2%) e o juro médio do rotativo do cartão está em 452,4% ao ano, segundo o Banco Central.",
+  "Reforma tributária: mesmo com a cobrança adiada para março, 80,3% das notas já saem com a CBS em destaque; uma em cada cinco empresas ainda não destaca em nenhuma.",
+  "Juros: o mercado espera inflação de 5,38% e Selic de 12,75% no fim de 2027. Crédito segue caro o ano que vem inteiro.",
+  "Virada do ano: conta que vence em 1º de janeiro pode ser paga na segunda, dia 4, sem juros. Banco só atende até quarta, dia 30."
+ ],
+ "noticias": [
+  {
+   "chave": "6f71b07f47a03303",
+   "tema": "pessoas",
+   "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/",
+   "publicado_em": "2026-12-28T15:49:13-03:00",
+   "linha": "O Banco Central criou regras para o empréstimo oferecido na hora de fazer um Pix: o banco só pode oferecer se o cliente autorizar antes, e a primeira oferta só aparece 24 horas depois.",
+   "trecho": "Pelas novas regras, o usuário deverá habilitar expressamente o recebimento de ofertas desse tipo. A primeira proposta só poderá ser apresentada pelo menos 24 horas depois da autorização.",
+   "por_que_importa": "Os bancos têm de aplicar as mudanças a partir de 1º de julho de 2027. Antes de contratar, o cliente terá de ver o valor do crédito, as parcelas, o custo total em reais e o CET, e o empréstimo não pode aparecer com mais destaque do que pagar com o saldo da conta. A mesma atualização trata da cobrança que aceita Pix ou boleto, para reduzir pagamento em duplicidade, e do Pix Automático em conta-salário, que depende de autorização do titular.",
+   "ideia_post": "\"Você foi pagar um Pix e o app ofereceu parcelar?\" Isso é empréstimo, com juros. Mostre o que o banco vai ser obrigado a informar a partir de julho de 2027 e o que já dá para fazer hoje: olhar o custo total antes de aceitar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "b60179796c63823a",
+   "tema": "pessoas",
+   "titulo": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+   "publicado_em": "2026-12-28T08:55:20-03:00",
+   "linha": "A inadimplência no crédito bateu recorde em novembro, 5,2%, e o rotativo do cartão já soma R$ 425 bilhões no ano, com juro médio de 452,4% ao ano, segundo o Banco Central.",
+   "trecho": "De acordo com a autoridade monetária, a taxa de inadimplência média total registrada pelos bancos nas operações de crédito subiu de 5,1% em outubro para 5,2% em novembro.",
+   "por_que_importa": "Entre as pessoas físicas o atraso acima de 90 dias subiu de 6,1% para 6,3%, o maior da série; entre as empresas ficou em 3,3%. As dívidas das famílias chegaram a 50,1% da renda anual em outubro. O rotativo, usado por quem não paga a fatura inteira, é o crédito mais caro do mercado, e a partir de julho de 2027 os bancos terão de reduzir aos poucos o limite de quem recorre a ele com frequência.",
+   "ideia_post": "\"Pagou só o mínimo da fatura em dezembro?\" O juro médio do rotativo passou de 450% ao ano. Explique o que é o rotativo, por que ele vira bola de neve e que, a partir de julho, quem usa sempre pode ter o limite do cartão reduzido.",
+   "origem": "rss"
+  },
+  {
+   "chave": "25d98e755d62e720",
+   "tema": "reforma",
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "publicado_em": "2026-12-28T12:27:00-03:00",
+   "linha": "Mesmo com a cobrança adiada para março, cresceu a parcela de notas fiscais que já saem com a CBS em destaque: 80,3% dos documentos dos últimos 30 dias, segundo o painel da Receita.",
+   "trecho": "No acumulado de 30 dias até a madrugada deste domingo, 57,2% destacavam a CBS em 100% das notas, de um total de 1,54 milhão de estabelecimentos fornecedores, 22,7% destacavam em parte dos documentos e 20% não destacavam.",
+   "por_que_importa": "Uma em cada cinco empresas que emitem nota ainda não destaca o imposto novo em nenhuma, e outras 22,7% só em parte. Em 4 de dezembro, 49% destacavam em todas as notas; agora são 57,2%. O destaque continua obrigatório em janeiro e fevereiro, já com CBS de 10,4% e IBS de 0,1%, e a cobrança começa em 1º de março. Os números são do painel da Receita, citados pela Agência Brasil.",
+   "ideia_post": "\"Sua empresa está nos 20% que ainda não destacam a CBS na nota?\" A cobrança ficou para março, mas a nota já tem de sair certa. Dois meses para ajustar o sistema emissor com o contador, sem pagar nada a mais por isso.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e8a1f973e7eded48",
+   "tema": "pessoas",
+   "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+   "publicado_em": "2026-12-28T15:13:00-03:00",
+   "linha": "No último boletim Focus do ano, o mercado espera inflação de 5,21% em 2026 e de 5,38% em 2027, com a Selic em 13,75% hoje e 12,75% no fim do ano que vem.",
+   "trecho": "A previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55.",
+   "por_que_importa": "É projeção de bancos e consultorias, não dado oficial. A leitura para o bolso: preços subindo acima do teto da meta (4,5%) nos dois anos, economia crescendo pouco em 2027 e juros ainda altos, ou seja, crédito caro para a família e para o capital de giro do pequeno negócio durante todo o ano que vem.",
+   "ideia_post": "\"Os juros vão cair em 2027?\" Pouco, pela aposta do mercado: de 13,75% para 12,75% ao ano. Para quem tem dívida ou pensa em financiar, vale mais renegociar e comparar taxas agora do que esperar o juro baixar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "17539f406b5bea96",
+   "tema": "reforma",
+   "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+   "publicado_em": "2026-12-28T05:00:00-03:00",
+   "linha": "O imposto do pecado, que entra no lugar do IPI sobre bebidas, cigarros e carros, começa a ser cobrado em 1º de março, e as alíquotas de 2027 foram desenhadas para ficar perto do que já se paga hoje.",
+   "trecho": "Inicialmente prevista para 2 de fevereiro de 2027, a cobrança foi adiada para 1º de março. O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou no dia 21 o acordo para adiar o início da reforma tributária.",
+   "por_que_importa": "A matéria dá o exemplo da cerveja: IPI básico de 3,9% hoje, Imposto Seletivo de 4,2%. O especialista ouvido pelo g1 diz que isso não significa aumento de 4,2% no preço: o efeito depende da base de cálculo, dos créditos ao longo da cadeia e de quanto a empresa repassa, e pode haver produto mais caro, estável ou mais barato. As alíquotas de 2028 dependem de projeto que o governo envia até 31 de maio de 2027. A data de março vem do acordo homologado no STF, que ainda vai ao plenário.",
+   "ideia_post": "\"A cerveja vai ficar mais cara em 2027?\" Resposta honesta: ainda não dá para cravar. O imposto novo troca o IPI a partir de março, com alíquota parecida. Bom gancho para o dono de bar, restaurante ou adega: acompanhe a tabela do fornecedor antes de mexer no cardápio.",
+   "origem": "rss"
+  },
+  {
+   "chave": "abf49e3b702ddd52",
+   "tema": "pessoas",
+   "titulo": "Veja o que abre e fecha durante o feriado de ano novo",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/28/veja-o-que-abre-e-fecha-durante-o-feriado-de-ano-novo.htm",
+   "publicado_em": "2026-12-28",
+   "linha": "Conta ou carnê com vencimento em 1º de janeiro pode ser pago na segunda-feira, dia 4, sem juros; os bancos não abrem nos dias 31 e 1º.",
+   "trecho": "Todas as agências bancárias do país fecham no dia 1º. Carnês e contas com vencimento na data podem ser pagos no dia 4 de janeiro, sem cobrança de juros.",
+   "por_que_importa": "O último dia de atendimento nos bancos é quarta-feira, 30. As agências do INSS abrem no dia 31 até as 13h e voltam no dia 4. Os Correios não atendem nem entregam nos dias 31 e 1º. Para o comércio: lotéricas em geral funcionam no dia 31 até as 14h, e o comércio de rua não abre no feriado.",
+   "ideia_post": "\"Minha conta vence no dia 1º, vou pagar juros?\" Não: paga na segunda, dia 4, sem acréscimo. Um reel rápido de serviço com o que abre e fecha na virada: banco, INSS, Correios e lotérica.",
+   "origem": "rss"
+  },
+  {
+   "chave": "ce510832ca14a885",
+   "tema": "empreendedor",
+   "titulo": "Vale-cultura já pode ser usado em eventos esportivos",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
+   "publicado_em": "2026-12-28T14:32:22-03:00",
+   "linha": "O vale-cultura, benefício de R$ 50 por mês que a empresa pode dar ao empregado, passou a valer também para ingressos de eventos esportivos.",
+   "trecho": "O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco salários mínimos. Antes, o valor só poderia ser usado na compra de produtos e serviços culturais. Com a publicação da nova lei, também será possível usar o vale para eventos esportivos.",
+   "por_que_importa": "A mudança vem da Lei 15.596, de 23/12/2026, depois que o Congresso derrubou o veto. O benefício é facultativo para a empresa; de quem ganha até cinco salários mínimos, ela pode descontar até 10% do valor (R$ 5) na folha. O saldo acumula e não tem prazo de validade.",
+   "ideia_post": "\"Sabia que dá para ir ao estádio com o vale-cultura?\" Para o trabalhador, é uso novo de um benefício que acumula. Para o dono do negócio, é lembrar que o vale existe e é opcional: converse com o contador sobre como oferecer.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 169
+}
