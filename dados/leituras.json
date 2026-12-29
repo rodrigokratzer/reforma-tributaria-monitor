@@ -5644,6 +5644,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "94d048d6a890e627": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 3416,
+  "lido_em": "2026-12-29T20:01:37Z",
+  "origem": "html",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "94ff278c2db8ac3b": {
   "chars": 3349,
   "lido_em": "2026-10-05T12:24:06Z",
