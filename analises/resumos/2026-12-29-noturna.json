@@ -1,0 +1,132 @@
+{
+ "data": "2026-12-29",
+ "turno": "noturna",
+ "manchete": "Governo planeja devolver aos poucos o imposto da gasolina a partir de janeiro, e a licença-paternidade de 10 dias começa na sexta",
+ "em_30_segundos": [
+  "Gasolina: o governo planeja reduzir o desconto de imposto federal de R$ 0,89 para R$ 0,79 por litro a partir de janeiro, segundo a Folha. Ainda não há decreto.",
+  "Licença-paternidade: sobe de 5 para 10 dias a partir de 1º de janeiro. A empresa paga o salário e o INSS reembolsa; MEI e autônomo também passam a ter direito.",
+  "Primeiro emprego: nova lei reduz o FGTS e corta de 20% para 10% o INSS patronal na contratação de jovem de 18 a 29 anos. O corte do INSS não vale para MEI nem Simples.",
+  "Trabalho e aluguel: desemprego cai a 5%, o menor da série, com renda média recorde de R$ 3.843; o IGP-M, índice de muitos contratos de aluguel, fecha 2026 em 6,73%.",
+  "Reforma tributária: a Receita explicou como a exportadora se habilita para comprar sem CBS e IBS. Quem tem certificação OEA entra automaticamente até 31 de março."
+ ],
+ "noticias": [
+  {
+   "chave": "f9489e9dc8cd1bd8",
+   "tema": "pessoas",
+   "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
+   "publicado_em": "2026-12-29T12:32:00-03:00",
+   "linha": "O governo planeja reduzir o desconto de imposto federal da gasolina de R$ 0,89 para R$ 0,79 por litro a partir de janeiro, segundo a Folha.",
+   "trecho": "O governo Luiz Inácio Lula da Silva (PT) planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma pessoa da área econômica.",
+   "por_que_importa": "É o primeiro número da retirada gradual noticiada de manhã, mas ainda é apuração com fonte do governo: não há ato publicado. Hoje PIS/Cofins (R$ 0,79) e Cide (R$ 0,10) da gasolina estão zerados. Os subsídios ao etanol e ao diesel seguem em vigor, diz a matéria.",
+   "ideia_post": "\"A gasolina vai subir em janeiro?\" O plano do governo é devolver o imposto aos poucos, começando por uma parte pequena do desconto. Para quem roda a trabalho, o recado é acompanhar o decreto e refazer a conta do custo por quilômetro quando ele sair.",
+   "origem": "rss"
+  },
+  {
+   "chave": "3115f0a270eca1d8",
+   "tema": "empreendedor",
+   "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+   "publicado_em": "2026-12-29T05:00:00-03:00",
+   "linha": "A licença-paternidade passa de 5 para 10 dias a partir de 1º de janeiro; a empresa paga o salário e é reembolsada pelo INSS.",
+   "trecho": "Na prática, a empresa continuará pagando o salário do trabalhador durante o afastamento e receberá posteriormente o reembolso do Instituto Nacional do Seguro Social (INSS).",
+   "por_que_importa": "Vale já para os nascimentos e adoções a partir de sexta, dia 1º. O prazo sobe para 15 dias em 2028 e 20 dias em 2029. O pai não pode ser demitido sem justa causa do início da licença até um mês depois da volta. O direito passa a alcançar também autônomos, empregados domésticos e MEIs.",
+   "ideia_post": "\"Meu funcionário vai ser pai em janeiro: quantos dias ele fica fora e quem paga?\" Dez dias, com estabilidade de um mês na volta, e o INSS reembolsa a empresa. E um segundo gancho: o MEI que vira pai também passa a ter direito.",
+   "origem": "rss"
+  },
+  {
+   "chave": "3c771bbd0dd9a1f5",
+   "tema": "empreendedor",
+   "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+   "publicado_em": "2026-12-29T14:12:42-03:00",
+   "linha": "Entrou em vigor a lei do contrato de primeiro emprego: quem contrata jovem de 18 a 29 anos sem experiência formal paga menos FGTS e metade da contribuição patronal ao INSS.",
+   "trecho": "A contribuição previdenciária patronal também será reduzida de 20% para 10% da remuneração dos trabalhadores contratados nessa modalidade. O benefício não se aplica aos microempreendedores individuais (MEIs) nem às empresas optantes pelo Simples Nacional.",
+   "por_que_importa": "A Lei 15.601 vale desde 29/12, depois que o Congresso derrubou o veto. O FGTS cai de 8% para 2% nas microempresas, 4% nas empresas de pequeno porte e 6% nas demais. Contrato de 6 a 24 meses, só para vaga nova e limitado a 10% do quadro. O desconto na contribuição patronal não vale para MEI nem para empresa do Simples.",
+   "ideia_post": "\"Dá para contratar jovem pagando menos encargo?\" Dá, mas com letras miúdas: a vaga tem que ser nova, o jovem precisa estar estudando ou já formado, e o corte no INSS patronal não chega a quem está no Simples. Bom tema para explicar quem ganha de fato com a lei.",
+   "origem": "rss"
+  },
+  {
+   "chave": "94d048d6a890e627",
+   "tema": "reforma",
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "publicado_em": "2026-12-29",
+   "linha": "A Receita explicou como a empresa exportadora se habilita para comprar sem pagar CBS e IBS: quem tem certificação OEA entra automaticamente até 31 de março de 2027.",
+   "trecho": "As empresas comerciais exportadoras certificadas até 31/12/2026 no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA), com patrimônio líquido igual ou superior a R$ 1 milhão e que atendam aos demais requisitos aplicáveis, estarão habilitadas de 1º de janeiro a 31 de março de 2027, sem necessidade de requerimento prévio.",
+   "por_que_importa": "Atinge a comercial exportadora e a indústria que compra produto agropecuário para exportar, e quem vende para elas. A partir de 1º de abril de 2027 só vale a habilitação pedida à Receita, e o pedido já pode ser feito em 1º de janeiro. A indústria que compra do produtor rural não tem habilitação automática: sem o pedido, a compra vem com o imposto.",
+   "ideia_post": "Para o pequeno produtor ou fabricante que vende para trading: \"seu cliente exportador está habilitado?\" Se não estiver, a nota sai com CBS e IBS. Vale perguntar antes de fechar o preço de 2027.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "60cbe24fdb708a27",
+   "tema": "pessoas",
+   "titulo": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+   "publicado_em": "2026-12-29T09:00:23-03:00",
+   "linha": "O desemprego caiu para 5% no trimestre até novembro, o menor da série do IBGE, e a renda média do trabalho chegou a R$ 3.843, recorde.",
+   "trecho": "O rendimento real habitual de todos os trabalhos ficou em R$ 3.843, o maior da série histórica. O valor ficou estável em relação ao trimestre anterior e cresceu 2,8% na comparação anual (mais R$ 103).",
+   "por_que_importa": "São 103,8 milhões de pessoas ocupadas e 5,5 milhões procurando trabalho. Para quem emprega, é mercado apertado: mais difícil contratar e segurar funcionário. A informalidade segue em 37,4% dos ocupados, 38,8 milhões de pessoas, e 26,1 milhões trabalham por conta própria.",
+   "ideia_post": "\"Por que está tão difícil contratar?\" Com o desemprego em 5%, o menor já medido, o pequeno negócio disputa gente com todo mundo. Ângulo: o que oferecer além de salário quando falta mão de obra.",
+   "origem": "rss"
+  },
+  {
+   "chave": "811ccef99031ed47",
+   "tema": "pessoas",
+   "titulo": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+   "publicado_em": "2026-12-29T08:08:04-03:00",
+   "linha": "O IGP-M, a chamada inflação do aluguel, fechou 2026 em alta de 6,73%, depois de cair 1,05% em 2025.",
+   "trecho": "Em dezembro, o indicador avançou 0,43% e acumulou uma alta de 6,73% no ano, segundo dados divulgados nesta terça-feira (29) pela Fundação Getulio Vargas (FGV).",
+   "por_que_importa": "Contrato de aluguel, residencial ou comercial, corrigido pelo IGP-M e com aniversário em janeiro pode ser reajustado por esse índice. Segundo o g1, o reajuste depende do índice previsto no contrato e do mês de referência, e muitos contratos migraram para o IPCA.",
+   "ideia_post": "\"Seu aluguel vai subir quanto em 2027?\" Abra o contrato e veja qual índice está escrito lá: IGP-M ou IPCA. Para o lojista, é hora de negociar com o dono do imóvel antes do aniversário do contrato.",
+   "origem": "rss"
+  },
+  {
+   "chave": "013941a692c9f1a4",
+   "tema": "empreendedor",
+   "titulo": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
+   "fonte": "Folha Mercado",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/inadimplencia-em-empresas-atinge-maior-nivel-em-uma-decada-em-meio-a-juros-elevados.shtml",
+   "publicado_em": "2026-12-29T08:48:00-03:00",
+   "linha": "A Serasa conta 9,5 milhões de empresas com dívida em atraso, somando R$ 254 bilhões em outubro, o maior nível desde 2016.",
+   "trecho": "As dívidas empresariais em atraso no país somavam R$ 254 bilhões em outubro, distribuídas entre 9,5 milhões de devedores, segundo os dados mais recentes da Serasa Experian, atingindo o maior nível desde o início da série histórica, em 2016.",
+   "por_que_importa": "A matéria, do Financial Times publicada pela Folha, liga o quadro aos juros: a Selic está em 13,75% ao ano. A economista-chefe da Serasa diz não ver melhora em 2027. Para o pequeno negócio, significa crédito caro e mais risco de calote de cliente e fornecedor.",
+   "ideia_post": "\"Sua empresa está entre as 9,5 milhões com conta atrasada?\" Gancho para falar de renegociação antes de a dívida virar bola de neve e de cuidado ao vender a prazo para outra empresa em 2027.",
+   "origem": "rss"
+  },
+  {
+   "chave": "22bf2ae10932a519",
+   "tema": "pessoas",
+   "titulo": "Mudança de regra pode reduzir prêmio da Mega da Virada em R$ 40 mi; entenda a disputa",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/",
+   "publicado_em": "2026-12-29T15:51:33-03:00",
+   "linha": "Uma medida provisória de 10 de dezembro reduziu a fatia das loterias destinada a prêmios; o InfoMoney estima cerca de R$ 40,6 milhões a menos no prêmio principal da Mega da Virada.",
+   "trecho": "Uma mudança nas regras de distribuição dos recursos arrecadados pelas loterias federais, feita no início de dezembro, pode reduzir em aproximadamente R$ 40,6 milhões o prêmio principal da Mega da Virada deste ano, estimado em R$ 1 bilhão.",
+   "por_que_importa": "A MP 1.407/2026 baixou de 43,79% para 41,68% a parcela da arrecadação que vai para prêmios e imposto de renda, e mandou a diferença para o esporte e a Embratur. O valor é simulação feita com a arrecadação de 2025, não desconto sobre o R$ 1 bilhão anunciado. As chances de ganhar não mudam, e a Justiça negou o pedido de urgência contra a regra.",
+   "ideia_post": "\"De cada R$ 100 apostados na Mega da Virada, quanto volta em prêmio?\" Menos da metade, e a fatia diminuiu em dezembro. Um reel leve de fim de ano sobre para onde vai o dinheiro da aposta.",
+   "origem": "rss"
+  },
+  {
+   "chave": "108c0d9b193e1a8b",
+   "tema": "pessoas",
+   "titulo": "Educação financeira passa a ser tema obrigatório nas escolas",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+   "publicado_em": "2026-12-29T14:18:07-03:00",
+   "linha": "Educação financeira virou conteúdo obrigatório nos ensinos fundamental e médio, por lei publicada em 29/12.",
+   "trecho": "Com a Lei 15.607, de 2026, o tema será incluído na Lei de Diretrizes e Bases da Educação (LDB), o que torna o ensino obrigatório.",
+   "por_que_importa": "Não haverá matéria nova nem carga horária mínima: o tema entra dentro das disciplinas que já existem, segundo a Agência Senado. Não mexe no bolso de imediato, mas é pauta do perfil.",
+   "ideia_post": "\"O que você gostaria de ter aprendido sobre dinheiro na escola?\" Agora é lei. Bom gancho para uma série de fim de ano com o básico: juros do cartão, reserva e separar o dinheiro da empresa do dinheiro da casa.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 204
+}
