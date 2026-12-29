@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-29",
+ "turno": "matinal",
+ "manchete": "Gasolina deve voltar a pagar imposto federal aos poucos: o desconto de R$ 0,89 por litro vence na quinta, dia 31",
+ "em_30_segundos": [
+  "Gasolina: o governo vai começar a retirar aos poucos o desconto de imposto federal, segundo o UOL. O benefício vence em 31 de dezembro e hoje vale R$ 0,89 por litro.",
+  "Multas de trânsito: a partir de 1º de janeiro o aviso chega pelo aplicativo CNH do Brasil, e o prazo corre mesmo que você não abra a mensagem.",
+  "Conta de luz: a CCEE projeta bandeira verde, sem cobrança extra, durante 2027. Só um dos cenários prevê bandeira amarela em outubro e novembro.",
+  "Pequeno varejo: com a Selic em 13,75%, analistas esperam mais recuperações judiciais e lojas fechando em 2027. O mercado já projeta recessão técnica no fim de 2026.",
+  "Reforma tributária: nenhum ato novo hoje. Entidades de tecnologia dizem que 37 de 38 pendências levadas ao governo seguem sem resposta, a três dias de a nota mudar."
+ ],
+ "noticias": [
+  {
+   "chave": "c71b82d9ae98015f",
+   "tema": "pessoas",
+   "titulo": "Governo dará início à retirada gradual da desoneração da gasolina",
+   "fonte": "UOL Economia",
+   "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/28/governo-dara-inicio-a-retirada-gradual-da-desoneracao-da-gasolina.htm",
+   "publicado_em": "2026-12-28",
+   "linha": "O governo vai começar a retirar aos poucos o desconto de impostos federais sobre a gasolina, segundo a coluna de Jéssica Sant'Ana no UOL; o benefício atual vence em 31 de dezembro.",
+   "trecho": "O governo dará início à retirada gradual da desoneração dos impostos federais que incidem sobre a gasolina, segundo apurou a coluna com fontes do governo.",
+   "por_que_importa": "Ainda não há ato publicado nem valor por etapa: é apuração da coluna com fontes do governo, e a matéria completa não pôde ser aberta. O que está em jogo: o decreto 13.200 zerou PIS/Cofins e Cide da gasolina até 31/12/2026, o que representa R$ 0,89 por litro, segundo a Agência Estado (O Povo, 11/12). Quanto disso chega à bomba depende também do petróleo, do câmbio e das margens de distribuidoras e postos, lembra o Times Brasil (24/12).",
+   "ideia_post": "\"A gasolina vai subir em janeiro?\" O desconto de imposto federal acaba no dia 31 e o governo fala em devolver o imposto aos poucos. Para quem roda a trabalho (entregador, motorista de app, representante), vale refazer a conta do custo por quilômetro assim que sair o decreto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d6395d19de1e240d",
+   "tema": "pessoas",
+   "titulo": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+   "publicado_em": "2026-12-29T03:00:19-03:00",
+   "linha": "A partir de 1º de janeiro, o aviso de multa de trânsito deixa de ir pelo correio e passa a chegar pelo aplicativo CNH do Brasil.",
+   "trecho": "A partir de 1º de janeiro de 2027, os motoristas cadastrados no aplicativo CNH do Brasil deixarão de receber pelo correio os avisos de infrações e multas de trânsito.",
+   "por_que_importa": "A mudança vem da Lei 14.440, de 2022. O risco é perder prazo sem saber: segundo o Diário do Pará (26/12), o motorista é considerado notificado 30 dias depois de a informação entrar no sistema, mesmo sem abrir o aviso, e a carta só continua para quem pedir. O desconto de 40% na multa não é automático: exige adesão ao sistema de notificação eletrônica antes da autuação, reconhecer a infração, abrir mão de defesa e recurso e pagar até o vencimento. O g1 fala em motoristas cadastrados no aplicativo; o Diário do Pará, em regra para todos.",
+   "ideia_post": "\"Você pode levar uma multa e nem ficar sabendo.\" A partir de 1º de janeiro o aviso vai para o aplicativo, e o prazo corre do mesmo jeito. Para quem tem carro ou moto no nome da empresa, ou frota de entrega: alguém precisa olhar o app toda semana.",
+   "origem": "rss"
+  },
+  {
+   "chave": "55e8ec7f0d3d6cca",
+   "tema": "empreendedor",
+   "titulo": "Juros apertam caixa e reforçam cenário de risco ao varejo em 2027; analistas alertam para recuperações e fechamento de operações",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-apertam-caixa-e-reforcam-cenario-de-risco-ao-varejo-em-2027-analistas-alertam-para-recuperacoes-e-fechamento-de-operacoes/",
+   "publicado_em": "2026-12-29T03:48:55-03:00",
+   "linha": "Com a Selic em 13,75% e o consumidor comprando menos, analistas ouvidos pela CNN esperam mais recuperações judiciais, renegociações de dívida e fechamento de lojas no varejo em 2027.",
+   "trecho": "Os analistas ouvidos pelo CNN Money não têm perspectivas positivas para o novo ano que chega.",
+   "por_que_importa": "O varejo apanha nas duas pontas: o cliente parcela menos e a loja paga caro para financiar estoque e rolar dívida. Segundo a consultoria RGF, citada na matéria, o setor fechou setembro de 2026 com 1.024 empresas em recuperação judicial, 18% a mais que um ano antes. Os mais expostos, dizem os analistas, são os que viram o ano com pouco caixa, dívida alta e vencimentos nos próximos meses; o maior risco está no primeiro semestre.",
+   "ideia_post": "\"Varejo vive de crédito\", diz um dos analistas. Pergunta para o dono de loja: quanto do seu caixa de janeiro já está comprometido com parcela de empréstimo e fornecedor? Um reel sobre olhar o caixa depois de pagar a dívida, não só o faturamento.",
+   "origem": "rss"
+  },
+  {
+   "chave": "5dffb2c5c9b9a4c7",
+   "tema": "pessoas",
+   "titulo": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee/",
+   "publicado_em": "2026-12-28T22:54:14-03:00",
+   "linha": "A Câmara de Comercialização de Energia Elétrica projeta bandeira verde, sem cobrança extra na conta de luz, durante 2027 e até o início de 2028.",
+   "trecho": "Bandeira verde pode durar até o início de 2028, mas um dos cenários prevê acionamento da amarela em outubro e novembro",
+   "por_que_importa": "É projeção da CCEE, não decisão: a bandeira de cada mês é definida pela Aneel. No cenário menos favorável, a bandeira amarela aparece em outubro e novembro de 2027, com cobrança de R$ 1,885 a cada 100 kWh consumidos, e volta ao verde em dezembro. Para a casa e para o pequeno comércio, significa um ano sem esse adicional na conta, se as chuvas ajudarem.",
+   "ideia_post": "\"A conta de luz vai dar trégua em 2027?\" Pela projeção de quem acompanha o preço da energia, sim: bandeira verde quase o ano todo. Bom momento para explicar o que é a bandeira e por que ela não mexe no resto da conta.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f49edd6d9ccde48e",
+   "tema": "reforma",
+   "titulo": "Entidades apontam 37 pendências ainda em aberto na reforma tributária",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/entidades-apontam-37-pendencias-ainda-em-aberto-na-reforma-tributaria.shtml",
+   "publicado_em": "2026-12-29T04:00:00-03:00",
+   "linha": "Um relatório de entidades do setor de tecnologia diz que 37 das 38 pendências da reforma tributária levadas aos órgãos responsáveis continuam sem solução.",
+   "trecho": "Um relatório inédito elaborado por entidades do setor de tecnologia aponta que 37 das 38 pendências da reforma tributária apresentadas aos órgãos responsáveis seguem em aberto, sendo que algumas precisam ser resolvidas ainda em 2026.",
+   "por_que_importa": "É a conta de quem faz os sistemas emissores de nota, não posição oficial, e a matéria completa não pôde ser aberta para ver a lista. Na prática: a três dias de as notas passarem a destacar os impostos novos com as alíquotas reais, parte das respostas de que o seu sistema depende ainda não saiu. A cobrança só começa em 1º de março; janeiro e fevereiro servem para testar.",
+   "ideia_post": "\"Seu sistema de nota fiscal está pronto para 2027?\" Nem as empresas de software têm todas as respostas. O recado para o dono do negócio: pergunte ao fornecedor do sistema e ao contador o que muda na sua nota em janeiro, enquanto ainda não vale dinheiro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "55490fe049a9ce60",
+   "tema": "pessoas",
+   "titulo": "Mercado refaz projeções e passa a ver ‘recessão técnica’ no Brasil no fim deste ano",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/mercado-projecoes-recessao-tecnica/",
+   "publicado_em": "2026-12-28T18:00:00-03:00",
+   "linha": "Depois da queda de 0,4% do PIB no terceiro trimestre, economistas passaram a projetar novo recuo, de 0,2%, no quarto: dois trimestres seguidos de queda, a chamada recessão técnica.",
+   "trecho": "As projeções registradas por agentes de mercado no sistema de expectativas do Banco Central (BC) desde a semana retrasada indicam um recuo de 0,2% no quarto trimestre.",
+   "por_que_importa": "É projeção de mercado; o número oficial do quarto trimestre só sai com o IBGE. Para quem vende, o sinal é de cliente mais apertado no começo de 2027, somado a juro alto e inadimplência recorde. Hora de ser conservador em estoque e em venda a prazo.",
+   "ideia_post": "\"O que é recessão técnica e o que ela muda na sua vida?\" Dois trimestres seguidos de economia encolhendo. Traduza para o dia a dia: menos venda, mais atraso de cliente, crédito mais difícil.",
+   "origem": "rss"
+  },
+  {
+   "chave": "88c87339475e3bae",
+   "tema": "empreendedor",
+   "titulo": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
+   "fonte": "Agência Câmara Economia",
+   "url": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+   "publicado_em": "2026-12-28T19:01:00-03:00",
+   "linha": "A Lei Complementar 242 deixa os incentivos à cultura, ao audiovisual e ao esporte fora do corte de benefícios fiscais e tira o dinheiro de projetos culturais da receita bruta do Simples.",
+   "trecho": "A norma também exclui esses recursos do cálculo da receita bruta para fins do Simples Nacional.",
+   "por_que_importa": "Vale a partir de 1º de janeiro de 2027: o recurso recebido para financiar projeto cultural fica livre de Imposto de Renda e CSLL e não conta para o limite do Simples; a remuneração de quem executa o projeto continua tributada. A lei saiu no Diário Oficial de 18/12 e já estava no painel. Na passagem aérea, vale a alíquota do dia da emissão do bilhete, mesmo em remarcação.",
+   "ideia_post": "\"Produtor cultural no Simples: o dinheiro do edital entra no seu faturamento?\" A partir de 2027, o recurso do projeto não conta para o limite do Simples. O cachê de quem trabalha no projeto, sim.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 101
+}
