@@ -721,8 +721,15 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 5,
+   "total": 6,
    "itens": [
+    {
+     "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
@@ -767,8 +774,15 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 21,
+   "total": 22,
    "itens": [
+    {
+     "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",

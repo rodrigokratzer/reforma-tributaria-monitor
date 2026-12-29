@@ -1,7 +1,18 @@
 {
  "data": "2026-12-29",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 1,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-29",
+   "fonte": "RFB - Noticias 2026",
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-29T20:01:27Z"
+  }
+ ],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",
