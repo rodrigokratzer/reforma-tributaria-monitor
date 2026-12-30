@@ -18,6 +18,20 @@
      "alerta": null
     },
     {
+     "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+     "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e CGIBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma",
+     "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
      "data": null,
@@ -65,20 +79,6 @@
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
-    },
-    {
-     "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-     "url": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-     "url": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
     }
    ]
   },
@@ -89,7 +89,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 25,
+   "total": 27,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -225,44 +225,58 @@
      "alerta": null
     },
     {
-     "titulo": "RESOLUÇÃO CGIBS Nº 19, DE 12 DE NOVEMBRO DE 2026 (.pdf 481,30 KBytes)",
+     "titulo": "RESOLUÇÃO CGIBS Nº 19, DE 12 DE NOVEMBRO DE 2026",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/12101846-resolucao-cgibs-n-19-de-12-de-novembro-de-2026.pdf",
      "data": "2026-11-12",
      "pasta_arquivo": "2026-11",
      "alerta": null
     },
     {
-     "titulo": "RESOLUÇÃO CGIBS Nº 20, DE 17 DE NOVEMBRO DE 2026 (.pdf 518,67 KBytes)",
+     "titulo": "RESOLUÇÃO CGIBS Nº 20, DE 17 DE NOVEMBRO DE 2026",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/17165820-resoluc-a-o-cgibs-n-20-de-17-de-novembro-de-2026.pdf",
      "data": "2026-11-17",
      "pasta_arquivo": "2026-11",
      "alerta": null
     },
     {
-     "titulo": "Resolucao 21 2026 CGIBS Comissao de Etica (.pdf 814,32 KBytes)",
+     "titulo": "RESOLUÇÃO CGIBS Nº 21, DE 30 DE NOVEMBRO DE 2026",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf",
-     "data": null,
+     "data": "2026-11-30",
      "pasta_arquivo": "2026-11",
      "alerta": null
     },
     {
-     "titulo": "Resolucao 22 2026 CGIBS Alterações Orçamentárias v2 (.pdf 531,23 KBytes)",
+     "titulo": "RESOLUÇÃO CGIBS Nº 22, DE 30 DE NOVEMBRO DE 2026",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf",
-     "data": null,
+     "data": "2026-11-30",
      "pasta_arquivo": "2026-11",
      "alerta": null
     },
     {
-     "titulo": "Resolucao CGIBS n 23 2026 (.pdf 589,21 KBytes)",
+     "titulo": "RESOLUÇÃO CGIBS Nº 23, DE 02 DE DEZEMBRO DE 2026",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
-     "data": null,
+     "data": "2026-12-02",
      "pasta_arquivo": "2026-12",
      "alerta": null
     },
     {
-     "titulo": "Resolucao CGIBS n 24 2026 (.pdf 502,80 KBytes)",
+     "titulo": "RESOLUÇÃO CGIBS Nº 24, DE 02 DE DEZEMBRO DE 2026",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
-     "data": null,
+     "data": "2026-12-02",
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 25, DE 30 DE DEZEMBRO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf",
+     "data": "2026-12-30",
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "RESOLUÇÃO CGIBS Nº 26, DE 30 DE DEZEMBRO DE 2026",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf",
+     "data": "2026-12-30",
      "pasta_arquivo": "2026-12",
      "alerta": null
     }
@@ -735,8 +749,29 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 6,
+   "total": 7,
    "itens": [
+    {
+     "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comunicado Conjunto RFB/CGIBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
@@ -764,20 +799,6 @@
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
-    },
-    {
-     "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
     }
    ]
   },
@@ -788,8 +809,29 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 22,
+   "total": 23,
    "itens": [
+    {
+     "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Comunicado Conjunto RFB/CGIBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
     {
      "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
@@ -926,20 +968,6 @@
     {
      "titulo": "Receita Federal, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaque de CBS/IBS em documentos fiscais",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "RFB e CGIBS alinham próximos passos da implementação da Reforma e reforçam compromisso com a conformidade tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-e-reforcam-compromisso-com-a-conformidade-tributaria",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "A Receita Federal divulga a atualização dos números referentes às solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
