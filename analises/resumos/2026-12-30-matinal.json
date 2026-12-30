@@ -1,0 +1,143 @@
+{
+ "data": "2026-12-30",
+ "turno": "matinal",
+ "manchete": "MEI entra em 2027 com teto de R$ 110 mil e perdão de dívidas federais; na reforma, o prazo para corrigir notas foi esticado até 28 de fevereiro",
+ "em_30_segundos": [
+  "MEI: a partir de sexta, 1º de janeiro, o limite de faturamento sobe para R$ 110 mil no ano, dá para ter dois empregados e dívidas federais antigas são perdoadas.",
+  "Reforma tributária: quem recebeu aviso de erro nas notas com os impostos novos ganhou até 28 de fevereiro para corrigir. O prazo acabava amanhã.",
+  "Abono PIS/Pasep: hoje é o último dia para sacar o de 2026. Há 239.683 saques pendentes, R$ 263,3 milhões parados na Caixa e no Banco do Brasil.",
+  "Nota fiscal em 2027: regra publicada confirma CBS de 10,4% e IBS de 0,1% no documento a partir de sexta. Em janeiro e fevereiro é só demonstração, sem pagamento.",
+  "Crédito: o Banco Central cortou de 7,7% para 5,7% a previsão de crescimento do crédito a empresas em 2027. A taxa média está em 25% ao ano."
+ ],
+ "noticias": [
+  {
+   "chave": "71b33ac0a8e67336",
+   "tema": "empreendedor",
+   "titulo": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+   "publicado_em": "2026-12-30T03:00:00-03:00",
+   "linha": "A partir de sexta, 1º de janeiro, o MEI pode faturar mais no ano, contratar até dois empregados e tem dívidas com o governo federal perdoadas.",
+   "trecho": "A partir de 1º de janeiro, entram em vigor novas regras que aumentam o limite anual de faturamento da categoria, permitem a contratação de mais funcionários em determinadas atividades e preveem o perdão de algumas dívidas com o governo federal.",
+   "por_que_importa": "O teto do MEI passa a R$ 110 mil em 2027, com até dois empregados (Resolução CGSN nº 198). Segundo o portal Viva (22/10), o perdão vale para débitos federais constituídos até 13 de outubro de 2026, é automático e exige manter o DAS em dia nos seis meses seguintes; dívida com banco, ICMS e ISS ficam de fora. A matéria do g1 não pôde ser aberta; os detalhes vêm dessas duas fontes.",
+   "ideia_post": "\"Estourei o limite do MEI em 2026, e agora?\" Quem passou do teto em até 20% continua MEI; acima disso e até R$ 110 mil, precisa pedir nova opção em janeiro. E um segundo reel: \"minha dívida do DAS some sozinha?\" Some, mas só a federal, e com a condição de pagar o boleto em dia daqui para frente.",
+   "origem": "rss"
+  },
+  {
+   "chave": "43825678fcd084e6",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 28: Programa de Conformidade de 2026 estendido até 28 de fevereiro de 2027",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+   "publicado_em": "2026-12-29",
+   "linha": "Quem recebeu aviso do Fisco sobre erro nas notas com IBS e CBS ganhou até 28 de fevereiro de 2027 para corrigir; o prazo acabava amanhã, 31 de dezembro.",
+   "trecho": "Art. 2º O prazo previsto no art. 2º, § 1º, inciso III, do Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026, para promover a retificação das inconsistências comunicadas pela administração tributária, fica fixado em 28 de fevereiro de 2027.",
+   "por_que_importa": "O programa que protege a empresa em fase de adaptação às novas notas passa a valer também em janeiro e fevereiro, enquanto durar a decisão do STF que adiou a cobrança para 1º de março. A proteção depende de três coisas além da correção: emitir cada vez mais notas com os campos certos, responder às intimações no prazo e ter contador indicado.",
+   "ideia_post": "\"Errei o imposto novo na nota. Vou ser multado?\" Em janeiro e fevereiro, quem está no programa e vem corrigindo não é punido. O recado para o dono do negócio: confirme com o contador se ele está indicado como responsável e se há aviso pendente da Receita.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "ca62c39abc045bbf",
+   "tema": "pessoas",
+   "titulo": "Prazo do PIS/Pasep termina nesta quarta com 239 mil saques pendentes; veja como consultar e receber",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/prazo-do-pispasep-termina-nesta-quarta-com-239-mil-saques-pendentes-veja-como-consultar-e-receber.shtml",
+   "publicado_em": "2026-12-30T04:00:00-03:00",
+   "linha": "Hoje, 30 de dezembro, é o último dia para sacar o abono salarial PIS/Pasep de 2026; 239.683 saques seguem pendentes, somando R$ 263,3 milhões.",
+   "trecho": "O prazo para sacar o abono salarial do PIS/Pasep de 2026 termina nesta quarta-feira (30), com 239.683 saques ainda pendentes. Segundo o MTE (Ministério do Trabalho e Emprego), cerca de R$ 263,3 milhões estão disponíveis na Caixa Econômica Federal e no Banco do Brasil.",
+   "por_que_importa": "Tem direito quem trabalhou com carteira por pelo menos 30 dias em 2024, ganhou em média até R$ 2.766 por mês e está inscrito no PIS/Pasep há cinco anos ou mais, segundo o ABC do ABC (24/12). A consulta é pelo aplicativo Carteira de Trabalho Digital ou pelo telefone 158. O saque é na Caixa (PIS) ou no Banco do Brasil (Pasep).",
+   "ideia_post": "\"Você pode ter dinheiro parado e o prazo acaba hoje.\" Reel rápido de utilidade: abra o aplicativo Carteira de Trabalho Digital, toque em Benefícios e veja se há abono de 2026 no seu nome. Vale avisar os funcionários também.",
+   "origem": "rss"
+  },
+  {
+   "chave": "637610e966ee1228",
+   "tema": "reforma",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 29: alíquotas da CBS e do IBS para 2027",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+   "publicado_em": "2026-12-29",
+   "linha": "Saiu a regra com os impostos novos que aparecem na nota em 2027: CBS de 10,4% e IBS de 0,1%, metade para o estado e metade para o município.",
+   "trecho": "Art. 4º Em relação aos fatos geradores que ocorrerem de 1º de janeiro a 31 de dezembro de 2027, o IBS será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento), e à alíquota municipal de 0,05% (cinco centésimos por cento).",
+   "por_que_importa": "É o número que o sistema emissor de nota precisa ter a partir de sexta, 1º de janeiro. Em janeiro e fevereiro os valores só aparecem na nota, sem pagamento; a cobrança começa em 1º de março, segundo o comunicado da Receita e do Comitê Gestor de 23/12. O ato também define as alíquotas de bancos, incorporadoras, loteadoras e aluguel de imóveis no regime optativo.",
+   "ideia_post": "\"Apareceu um imposto novo de 10,4% na minha nota. Estou pagando mais?\" Ainda não: em janeiro e fevereiro é só demonstração, e PIS e Cofins continuam. Bom gancho para explicar a diferença entre imposto destacado e imposto cobrado.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "3acb1be4c8fa5c8b",
+   "tema": "empreendedor",
+   "titulo": "Crédito para empresas deve crescer menos que o previsto em 2027 e seguir caro",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/business/credito-para-empresas-deve-crescer-menos-em-2027-e-permanecer-caro/",
+   "publicado_em": "2026-12-30T05:00:00-03:00",
+   "linha": "O Banco Central cortou de 7,7% para 5,7% a previsão de crescimento do crédito a empresas em 2027, e o empréstimo segue caro.",
+   "trecho": "Banco Central ainda vê alta no volume de empréstimos, mas cortou a projeção de 7,7% para 5,7%",
+   "por_que_importa": "A taxa média do crédito livre para empresas foi de 25% ao ano em novembro, e o capital de giro de até um ano custava 25,2% em outubro, segundo o BC. A Selic está parada em 13,75%. Para uma professora do Insper ouvida na matéria, o aperto dos bancos pega mais os pequenos e médios negócios, que têm menos garantia.",
+   "ideia_post": "\"Vai ficar mais fácil pegar empréstimo em 2027?\" Não é o que o Banco Central projeta. Ângulo para o dono do negócio: antes de pedir capital de giro a 25% ao ano, veja se a margem do que você vende paga esse juro.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d0a212eba07469b4",
+   "tema": "pessoas",
+   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+   "publicado_em": "2026-12-29T17:33:00-03:00",
+   "linha": "O Tesouro diz que será preciso retirar os subsídios aos combustíveis, mas não deu data; a conta das subvenções chegou a R$ 52,1 bilhões em 2026.",
+   "trecho": "O secretário não apresentou uma data para a retirada dos incentivos.",
+   "por_que_importa": "É a continuação da pauta da gasolina: segundo a Agência Brasil, o secretário do Tesouro disse que caberá à nova equipe econômica decidir quando reduzir a ajuda. O diesel respondeu por 93% dos R$ 52,1 bilhões pagos até 27 de dezembro. Até agora não há decreto sobre o imposto da gasolina em janeiro.",
+   "ideia_post": "\"Quem paga a gasolina mais barata?\" Todo mundo, pelo Orçamento: foram R$ 52,1 bilhões em 2026. Bom para explicar por que o desconto não dura para sempre e por que quem roda a trabalho deve se preparar.",
+   "origem": "rss"
+  },
+  {
+   "chave": "2aa94cc64c20c06e",
+   "tema": "empreendedor",
+   "titulo": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
+   "publicado_em": "2026-12-29T20:08:16-03:00",
+   "linha": "Saiu o primeiro CNPJ com letras, para uma unidade do Banco do Brasil; quem já tem empresa aberta não muda de número.",
+   "trecho": "Segundo a Instrução Normativa RFB nº 2.229, a mudança não afeta empresas já abertas, apenas os novos cadastros.",
+   "por_que_importa": "A Receita criou o formato porque as combinações só com números estavam se esgotando, diz o Valor. O efeito prático é em sistema e cadastro: quem vende para outras empresas vai começar a receber CNPJ com letras de clientes e fornecedores novos, e planilha ou programa que só aceita número precisa de ajuste.",
+   "ideia_post": "\"Meu CNPJ vai mudar?\" Não. Mas o do seu próximo cliente pode vir com letras. Teste hoje se o seu sistema de nota e o seu cadastro aceitam.",
+   "origem": "rss"
+  },
+  {
+   "chave": "22a3bdf0328a7eb8",
+   "tema": "pessoas",
+   "titulo": "Pagamento do INSS de janeiro: veja calendário e datas",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/30/pagamento-do-inss-de-janeiro-veja-calendario-e-datas.ghtml",
+   "publicado_em": "2026-12-30T00:00:00-03:00",
+   "linha": "O INSS paga o benefício de janeiro a partir do dia 25 para quem recebe até um salário mínimo; acima disso, a partir de 1º de fevereiro.",
+   "trecho": "O pagamento do INSS de janeiro de 2027 começa no dia 25 para os beneficiários que recebem até um salário mínimo. Os depósitos seguem até 5 de fevereiro de 2027, conforme o número final do benefício.",
+   "por_que_importa": "É o primeiro pagamento do ano para aposentados e pensionistas. A data de cada um depende do número final do benefício.",
+   "origem": "rss"
+  },
+  {
+   "chave": "f348543642ec7657",
+   "tema": "empreendedor",
+   "titulo": "Governo divulga calendário oficial de feriados nacionais e pontos facultativos em 2027",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/governo-confirma-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027/",
+   "publicado_em": "2026-12-29T18:12:23-03:00",
+   "linha": "2027 terá dez feriados nacionais, sete deles em dia útil, segundo a portaria do governo federal publicada em 29/12.",
+   "trecho": "Ao todo, serão dez feriados nacionais e dez dias de ponto facultativo, dos quais dois serão restritos a Brasília (DF).",
+   "por_que_importa": "A portaria vale para os órgãos federais, mas os feriados nacionais são os mesmos para o comércio. Caem em dia útil, entre outros, 26 de março (sexta), 21 de abril (quarta), 7 de setembro e 12 de outubro (terças) e 15 de novembro (segunda). Carnaval, em 8 e 9 de fevereiro, é ponto facultativo, não feriado nacional. Três feriados caem no sábado.",
+   "ideia_post": "\"Quantos dias sua loja vai fechar em 2027?\" Sete feriados nacionais em dia útil, com duas terças que puxam emenda. Hora de montar a escala e planejar promoção em volta das datas.",
+   "origem": "rss"
+  },
+  {
+   "chave": "9ed5697aa8c026bc",
+   "tema": "empreendedor",
+   "titulo": "Shopping centers batem recorde no Natal de 2026 e movimentam R$ 6,83 bilhões",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/29/shopping-centers-batem-recorde-no-natal-de-2026-e-movimentam-r-683-bilhes.ghtml",
+   "publicado_em": "2026-12-29T20:45:05-03:00",
+   "linha": "Os shoppings venderam R$ 6,83 bilhões na semana do Natal, 14,6% a mais que em 2025, segundo a associação do setor.",
+   "trecho": "Os shopping centers brasileiros registraram o maior volume de vendas de sua história durante o período natalino de 2026, somando R$ 6,83 bilhões entre 18 e 24 de dezembro, com crescimento de 14,6% na comparação com o mesmo período de 2025.",
+   "por_que_importa": "Os números são da Abrasce, a associação dos shoppings. O gasto médio por compra quase não mexeu: R$ 222,02, alta de 0,5% sobre o ano anterior.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 170
+}

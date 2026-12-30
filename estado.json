@@ -1,6 +1,6 @@
 {
  "_leia_me": "Camada curada do painel (prazos, pendencias, linha do tempo). O scraper NAO mexe aqui. A analise de cada ciclo propoe atualizacoes em dados/estado_proposta.json, que scripts/atualizar_estado.py valida e aplica (historico em dados/estado_mudancas.json). Edicao manual continua valendo.",
- "atualizado_em": "2026-12-24",
+ "atualizado_em": "2026-12-30",
  "prazos_destaque": [
   {
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
@@ -12,13 +12,13 @@
    "rotulo": "Notas com CBS de 10,4% e IBS de 0,1% (teste, sem recolhimento); entram demais serviços fora da lista do ISS, NFGas e NFAg",
    "data": "2027-01-01",
    "status": "warning",
-   "nota": "Comunicado RFB/CGIBS de 23/12: cronograma de documentos mantido, destaque com as alíquotas reais a partir de 01/01, sem cobrança até 28/02. O Ato Conjunto nº 27 (DOU extra 23/12) tirou desta data locações, condomínios, bens imateriais e o Simples não optante pelo regime regular: ficam para 01/03/2027"
+   "nota": "Comunicado RFB/CGIBS de 23/12: cronograma de documentos mantido, destaque com as alíquotas reais a partir de 01/01, sem cobrança até 28/02. O Ato Conjunto nº 29 (29/12) confirma as alíquotas de 2027: CBS de 10,4% (referência de 10,5% menos 0,1 ponto) e IBS de 0,05% estadual + 0,05% municipal. O Ato Conjunto nº 27 (DOU extra 23/12) tirou desta data locações, condomínios, bens imateriais e o Simples não optante pelo regime regular: ficam para 01/03/2027"
   },
   {
    "rotulo": "Início da cobrança da CBS (no lugar de PIS/Cofins) e das novas alíquotas do IBS — adiado de 01/01 pelo STF",
    "data": "2027-03-01",
    "status": "critical",
-   "nota": "Confirmado em comunicado conjunto da Receita e do CGIBS (23/12/2026): início definitivo e improrrogável em 01/03/2027. Até 28/02 valem PIS/Cofins, IPI e IOF-Seguros, com as escriturações atuais. O Programa de Conformidade de 2026 será prorrogado até 28/02 e o crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS (atos ainda não publicados). Referendo do plenário do STF pendente, depois do recesso. CBS destacada na nota: 10,4%; IBS: 0,1%"
+   "nota": "Confirmado em comunicado conjunto da Receita e do CGIBS (23/12/2026): início definitivo e improrrogável em 01/03/2027. Até 28/02 valem PIS/Cofins, IPI e IOF-Seguros, com as escriturações atuais. O Programa de Conformidade de 2026 foi estendido a janeiro e fevereiro, com retificação das inconsistências até 28/02/2027 (Ato Conjunto nº 28, de 29/12). O crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS (ato ainda não publicado). Referendo do plenário do STF pendente, depois do recesso. CBS destacada na nota: 10,4%; IBS: 0,1% (Ato Conjunto nº 29)"
   },
   {
    "rotulo": "Simples 2027: informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
@@ -48,7 +48,7 @@
   },
   {
    "item": "Atos de ajuste ao adiamento da cobrança para 01/03/2027",
-   "situacao": "O comunicado RFB/CGIBS de 23/12/2026 promete para os próximos dias os ajustes nos atos normativos e técnicos já publicados. Já saiu o Ato Conjunto nº 27 (documentos fiscais). Faltam: a prorrogação do Programa de Conformidade de 2026 até 28/02/2027; o ajuste da instrução normativa para usar na CBS o crédito de PIS/Cofins de janeiro e fevereiro; o calendário de recolhimento do Ato Conjunto nº 15, que ainda fala em CBS e IBS de janeiro; as datas das portarias de combustíveis; e qualquer orientação sobre as regras do Simples Nacional de 2027 (Resoluções CGSN nº 196 e 199), que o comunicado não cita.",
+   "situacao": "O comunicado RFB/CGIBS de 23/12/2026 prometeu os ajustes nos atos normativos e técnicos já publicados. Já saíram o Ato Conjunto nº 27 (documentos fiscais) e o Ato Conjunto nº 28, de 29/12 (Programa de Conformidade de 2026 estendido até 28/02/2027). Faltam: o ajuste da instrução normativa para usar na CBS o crédito de PIS/Cofins de janeiro e fevereiro; o calendário de recolhimento do Ato Conjunto nº 15, que ainda fala em CBS e IBS de janeiro; as datas das portarias de combustíveis; e qualquer orientação sobre as regras do Simples Nacional de 2027 (Resoluções CGSN nº 196 e 199), que o comunicado não cita. O Ato Conjunto nº 29 (alíquotas de 2027) fala em fatos geradores de 01/01 a 31/12/2027 e não menciona o adiamento.",
    "prazo": null,
    "status": "serious"
   },
@@ -66,13 +66,13 @@
   },
   {
    "item": "Mecânica de adesão ao Programa de Conformidade",
-   "situacao": "Para 2026 vale o Ato Conjunto nº 5, com retificação até 31/12/2026 como critério. O comunicado RFB/CGIBS de 23/12/2026 anuncia que esse programa será prorrogado até 28/02/2027, sem responsabilização por erros (inclusive na alíquota destacada) para quem cumpre os requisitos, em especial o aumento contínuo de notas com destaque correto; o ato da prorrogação ainda não foi publicado. Para 2027, o Ato Conjunto nº 9 (DOU 02/12/2026) prevê enquadramento automático no PNCT para todo contribuinte do IBS/CBS, salvo recusa expressa.",
-   "prazo": "2026-12-31",
+   "situacao": "O Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026, estendeu o programa de 2026 (Ato Conjunto nº 5) ao período de 01/01 a 28/02/2027, enquanto durarem os efeitos da decisão do STF que adiou a cobrança, e fixou em 28/02/2027 o prazo para retificar as inconsistências comunicadas pelo Fisco (antes 31/12/2026). Os demais critérios continuam: aumento contínuo de notas com os campos de IBS/CBS corretos, resposta às intimações no prazo e contador indicado. Para 2027, o Ato Conjunto nº 9 (DOU 02/12/2026) prevê enquadramento automático no PNCT para todo contribuinte do IBS/CBS, salvo recusa expressa; o Ato nº 28 não diz como os dois programas convivem em janeiro e fevereiro.",
+   "prazo": "2027-02-28",
    "status": "warning"
   },
   {
    "item": "Alíquota de referência definitiva do IBS/CBS",
-   "situacao": "Para a CBS de 2027 está resolvido: a Resolução do Senado nº 61, promulgada em 10/12 e publicada no DOU de 11/12/2026, fixa a alíquota de referência em 10,5% e o redutor das compras públicas em 39,7% (o TCU havia calculado 11,3%). Para o IBS, a Resolução CGIBS nº 14 traz proposta de 0,1% para 2027. A alíquota de referência do regime pleno segue sem resolução; os 27,91% divulgados são estimativa, não norma.",
+   "situacao": "Para 2027 está resolvido. CBS: a Resolução do Senado nº 61 (DOU de 11/12/2026) fixa a alíquota de referência em 10,5% e o redutor das compras públicas em 39,7%; o Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026, manda aplicar essa alíquota reduzida em 0,1 ponto percentual (10,4%) na falta de lei específica. IBS: o mesmo ato fixa a cobrança em 0,05% estadual mais 0,05% municipal para os fatos geradores de 2027 e traz as alíquotas agregadas dos serviços financeiros, do FGTS e dos regimes imobiliários. A alíquota de referência do regime pleno segue sem resolução; os 27,91% divulgados são estimativa, não norma.",
    "prazo": null,
    "status": "serious"
   },
@@ -634,9 +634,19 @@
    "detalhe": "Habilitação por estabelecimento, uso do insumo em até 6 meses e balanço de massa mensal; desvio de finalidade gera cobrança com juros e multa. Efeitos para fatos geradores a partir de 01/01/2027."
   },
   {
+   "data": "2026-12-29",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 28: Programa de Conformidade de 2026 estendido até 28/02/2027",
+   "detalhe": "Aplica o Ato Conjunto nº 5 ao período de 01/01 a 28/02/2027, enquanto durarem os efeitos da decisão do STF que adiou a cobrança, e leva de 31/12/2026 para 28/02/2027 o prazo de retificação das inconsistências comunicadas pelo Fisco. Em vigor na publicação."
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 29: alíquotas da CBS e do IBS de 2027",
+   "detalhe": "CBS: alíquota de referência de 10,5% reduzida em 0,1 ponto (10,4%) na falta de lei específica. IBS: 0,05% estadual + 0,05% municipal. Alíquotas agregadas: serviços financeiros 10,85% (8,85% quando há ISS), FGTS 1%, incorporação no regime especial 2,08% e 0,53%, loteamento e locação de imóveis 3,65%. Redutor de 39,7% nas compras públicas. Combustíveis: o IBS pago pode ser deduzido da CBS."
+  },
+  {
    "data": "2026-12-31",
-   "titulo": "Limite de retificação no Programa de Conformidade",
-   "detalhe": "Critério do art. 2º, §1º do Ato Conjunto nº 5/2026."
+   "titulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
+   "detalhe": "Res. CGSN nº 196 (DOU 24/11), art. 144-C. Inclui parcelas não vencidas; a partir de 2027 a receita vale na emissão da nota"
   },
   {
    "data": "2027-01-01",
@@ -692,6 +702,11 @@
    "data": "2027-02-15",
    "titulo": "DeRE — primeira entrega da relação de deduções (D-1121) e dos cotistas de fundos (D-2102)",
    "detalhe": "Com os dados de janeiro/2027. Ato Conjunto RFB/CGIBS nº 7."
+  },
+  {
+   "data": "2027-02-28",
+   "titulo": "Limite de retificação no Programa de Conformidade",
+   "detalhe": "Prorrogado de 31/12/2026 pelo Ato Conjunto RFB/CGIBS nº 28 (art. 2º), que estendeu o programa de 2026 (Ato Conjunto nº 5) a janeiro e fevereiro de 2027. É o prazo para retificar as inconsistências comunicadas pela administração tributária."
   },
   {
    "data": "2027-03-01",

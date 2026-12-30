@@ -1,1 +1,17 @@
-{"data": "2026-12-29", "turno": "noturna", "situacao": "publicada", "acoes": 0, "gerado_em": "2026-12-29T20:04:08Z", "resumo_curto": "1 novidade da reforma, nenhuma exige ação: Receita orienta exportadoras sobre a suspensão de CBS/IBS; 203 notícias lidas, gasolina deve perder parte do desconto em janeiro"}
+{
+ "data": "2026-12-30",
+ "turno": "matinal",
+ "situacao": "publicada",
+ "acoes": 1,
+ "gerado_em": "2026-12-30T08:54:17Z",
+ "resumo_curto": "2 novidades da reforma, 1 exige ação: prazo de retificação do Programa de Conformidade vai para 28/02; saem as alíquotas de 2027 (CBS 10,4%, IBS 0,1%); 168 notícias lidas",
+ "painel_atualizado": [
+  "Programa de Conformidade de 2026 prorrogado: retificação das inconsistências comunicadas pelo Fisco passa de 31/12/2026 para 28/02/2027 (Ato Conjunto RFB/CGIBS nº 28)",
+  "Limite de retificação no Programa de Conformidade movido de 31/12/2026 para 28/02/2027 (Ato Conjunto RFB/CGIBS nº 28)",
+  "Ato Conjunto RFB/CGIBS nº 28 (29/12/2026): Programa de Conformidade de 2026 vale também em janeiro e fevereiro de 2027",
+  "Ato Conjunto RFB/CGIBS nº 29 (29/12/2026): alíquotas de 2027 confirmadas, CBS de 10,4% e IBS de 0,05% estadual + 0,05% municipal",
+  "Alíquotas de 2027 resolvidas pelo Ato Conjunto RFB/CGIBS nº 29: CBS de 10,4% e IBS de 0,1%; segue em aberto só a alíquota do regime pleno",
+  "Atos de ajuste ao adiamento: saiu a prorrogação do Programa de Conformidade (Ato Conjunto nº 28); seguem faltando o crédito de PIS/Cofins de janeiro e fevereiro, o calendário de recolhimento e as portarias de combustíveis",
+  "Notas dos cards de 01/01 e 01/03/2027 atualizadas com a prorrogação do Programa de Conformidade até 28/02/2027 (Ato Conjunto nº 28) e as alíquotas de 2027 (Ato Conjunto nº 29)"
+ ]
+}

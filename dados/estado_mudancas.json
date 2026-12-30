@@ -1,5 +1,62 @@
 [
  {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Programa de Conformidade de 2026 prorrogado: retificação das inconsistências comunicadas pelo Fisco passa de 31/12/2026 para 28/02/2027 (Ato Conjunto RFB/CGIBS nº 28)",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "Limite de retificação no Programa de Conformidade movido de 31/12/2026 para 28/02/2027 (Ato Conjunto RFB/CGIBS nº 28)",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 28 (29/12/2026): Programa de Conformidade de 2026 vale também em janeiro e fevereiro de 2027",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 29 (29/12/2026): alíquotas de 2027 confirmadas, CBS de 10,4% e IBS de 0,05% estadual + 0,05% municipal",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Alíquotas de 2027 resolvidas pelo Ato Conjunto RFB/CGIBS nº 29: CBS de 10,4% e IBS de 0,1%; segue em aberto só a alíquota do regime pleno",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Atos de ajuste ao adiamento: saiu a prorrogação do Programa de Conformidade (Ato Conjunto nº 28); seguem faltando o crédito de PIS/Cofins de janeiro e fevereiro, o calendário de recolhimento e as portarias de combustíveis",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Notas dos cards de 01/01 e 01/03/2027 atualizadas com a prorrogação do Programa de Conformidade até 28/02/2027 (Ato Conjunto nº 28) e as alíquotas de 2027 (Ato Conjunto nº 29)",
+  "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+  "em": "2026-12-30-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Prazo \"Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro\" (31/12) incluído na linha do tempo",
+  "fonte": "",
+  "em": "2026-12-30-matinal",
+  "auto": true
+ },
+ {
   "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "Notas de locação, condomínio e bens imateriais e todos os documentos do Simples não optante pelo regime regular adiados de 01/01 para 01/03/2027 (Ato Conjunto RFB/CGIBS nº 27); em 01/01 as notas passam a destacar CBS de 10,4% e IBS de 0,1%, ainda como teste",
@@ -1342,61 +1399,5 @@
   "descricao": "Receita Federal divulga novo balanço de opção pelo Simples/IBS-CBS em 06/10",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-1",
   "em": "2026-10-06-matinal"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Regra de validação VC02-14 da NF-e (referenciamento de devolução) prorrogada de 05/10 para 03/11/2026 (NT 2025.002-RTC v1.52)",
-  "fonte": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HXPO8VLbh4o=",
-  "em": "2026-10-05-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Informe Técnico 2025.002 v1.70 cria novos códigos de classificação tributária (autônomos, bagagens, remessas internacionais, regimes especiais)",
-  "fonte": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=h9o7idH%20OcI=",
-  "em": "2026-10-05-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Nota Técnica 2026.010 define novo leiaute do DANFE para exibir IBS/CBS/IS, com produção em 01/12/2026",
-  "fonte": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ugn4MYF5PLg=",
-  "em": "2026-10-05-noturna"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "removido",
-  "descricao": "Prazo da noventena do Imposto Seletivo (03/10) venceu sem lei; o marco segue registrado na linha do tempo, mas sai dos cards de contagem regressiva",
-  "fonte": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=05/10/2026&jornal=515&pagina=50",
-  "em": "2026-10-05-matinal"
- },
- {
-  "secao": "pendencias",
-  "tipo": "alterado",
-  "descricao": "Pendência 'Alíquotas do Imposto Seletivo' atualizada: a noventena venceu em 03/10/2026 sem lei ordinária ou MP publicada, risco real de o IS não entrar em vigor em 01/01/2027 como previsto",
-  "fonte": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=05/10/2026&jornal=515&pagina=50",
-  "em": "2026-10-05-matinal"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Portaria Conjunta MF/CGIBS nº 14/2026 fixa a metodologia de cálculo das alíquotas de IBS/CBS para combustíveis (CBS a partir de 2027, IBS a partir de 2029)",
-  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=05/10/2026&jornal=515&pagina=50",
-  "em": "2026-10-05-matinal"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "alterado",
-  "descricao": "Nota do prazo da opção pelo Simples Nacional 2027 (15/10) atualizada com o balanço de 02/10: 441.825 pedidos, 277.755 indeferidos (~63%)",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-02-noturna"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "alterado",
-  "descricao": "Nota do prazo do regime regular do IBS/CBS (30/10) atualizada com o balanço de 02/10: 840.516 solicitações recebidas",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-02-noturna"
  }
 ]
