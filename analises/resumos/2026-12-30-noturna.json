@@ -1,0 +1,118 @@
+{
+ "data": "2026-12-30",
+ "turno": "noturna",
+ "manchete": "Simples Nacional entra em 2027 com as tabelas de 2026 até fevereiro, mas o fim do regime de caixa vale a partir de amanhã",
+ "em_30_segundos": [
+  "Simples Nacional: em janeiro e fevereiro o imposto é calculado pelas tabelas de 2026. As mudanças da reforma tributária ficam para 1º de março.",
+  "Atenção para quem está no Simples e paga imposto só quando recebe do cliente: o regime de caixa acaba amanhã, 31 de dezembro, e o que está por receber entra na conta de dezembro.",
+  "Split payment, que separa o imposto na hora do pagamento, começa aos poucos em 2027, opcional e só entre empresas. Venda ao consumidor fica de fora.",
+  "LCI e LCA compradas a partir de sexta, 1º de janeiro, pagam 5% de Imposto de Renda sobre o rendimento. As que você já tem continuam isentas.",
+  "O Brasil fechou 12.751 vagas com carteira em novembro, o primeiro mês negativo do ano. Comércio e serviços ainda contrataram."
+ ],
+ "noticias": [
+  {
+   "chave": "cc30ce6375580a03",
+   "tema": "reforma",
+   "titulo": "Resolução CGSN nº 200: mudanças do Simples Nacional ligadas ao IBS e à CBS ficam suspensas até 28 de fevereiro de 2027",
+   "fonte": "DOU DO1E",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=19",
+   "publicado_em": "2026-12-29",
+   "linha": "Quem está no Simples Nacional continua pagando em janeiro e fevereiro de 2027 pelas tabelas de 2026; as mudanças da reforma ficam para 1º de março.",
+   "trecho": "Art. 1º Fica suspensa, no período de 1º de janeiro a 28 de fevereiro de 2027, a eficácia dos dispositivos das Resoluções CGSN nº 186, 190, 196 e 199, todas de 2026, que determinam a alteração dos regimes de tributação em decorrência da implementação da cobrança do IBS e da CBS",
+   "por_que_importa": "O boleto do Simples de janeiro e de fevereiro é calculado como hoje. Mas uma mudança não foi adiada: o regime de caixa acaba em 31 de dezembro. Quem paga o imposto só quando recebe do cliente terá de incluir em dezembro tudo o que ainda tem a receber, e a partir de janeiro paga pela nota emitida. Quem escolheu o regime regular dos impostos novos não precisa escolher de novo; os efeitos começam em 1º de março.",
+   "ideia_post": "\"O Simples mudou ou não mudou em janeiro?\" Mudou pouco: a tabela é a mesma de 2026 até fevereiro. O alerta é para quem vende a prazo e paga imposto só quando recebe: isso acaba amanhã, e o que está por receber entra na conta de dezembro. Pergunte ao contador quanto isso pesa no boleto de janeiro.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "84d6ca5345d9d173",
+   "tema": "reforma",
+   "titulo": "Comunicado conjunto RFB/CGIBS: split payment terá implementação gradual a partir de 2027",
+   "fonte": "RFB - Noticias 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+   "publicado_em": "2026-12-30",
+   "linha": "O split payment, que separa o imposto na hora do pagamento, começa aos poucos em 2027, será opcional e só vale entre empresas.",
+   "trecho": "Sua utilização será opcional e restrita às operações entre empresas (B2B), sem aplicação às vendas de bens e serviços para consumidores finais pessoas físicas.",
+   "por_que_importa": "Quem vende para o consumidor final não muda nada no caixa: o dinheiro da venda continua entrando inteiro. Segundo a Receita e o Comitê Gestor, a primeira etapa só termina em 2028, e a expectativa é que os principais bancos ofereçam a função no segundo semestre de 2027. A cobrança dos impostos novos começa em 1º de março do mesmo jeito, e o governo diz que não cobrará taxa pelo uso.",
+   "ideia_post": "\"O banco vai ficar com parte da minha venda no Pix?\" Em 2027, não: o mecanismo começa opcional e só entre empresas. Bom gancho para desmontar o boato de imposto novo sobre o Pix: o comunicado diz que não cria tributo nem cobra sobre transferência.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "a5f77213ca9a665d",
+   "tema": "pessoas",
+   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "publicado_em": "2026-12-30T08:06:00-03:00",
+   "linha": "LCI e LCA novas deixam de ser isentas: a partir de sexta, 1º de janeiro, o rendimento paga 5% de Imposto de Renda.",
+   "trecho": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos.",
+   "por_que_importa": "Vale também para CRI, CRA e LIG. Segundo a Agência Brasil, o imposto é retido na fonte e só sobre o ganho; títulos emitidos e pagos até 31 de dezembro de 2026 continuam isentos até o vencimento. No exemplo da matéria, R$ 50 mil que rendem R$ 6 mil pagam R$ 300 de imposto. A regra vem da Lei nº 15.588/2026.",
+   "ideia_post": "\"Minha LCI vai começar a pagar imposto?\" A que você já tem, não. A próxima, sim: 5%. Ainda é menos que os 15% a 22,5% do CDB, então a conta é comparar o rendimento depois do imposto, não fugir do produto.",
+   "origem": "rss"
+  },
+  {
+   "chave": "4d239d78f75a6c14",
+   "tema": "empreendedor",
+   "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+   "publicado_em": "2026-12-30T12:08:00-03:00",
+   "linha": "O Brasil fechou 12.751 vagas com carteira em novembro, o primeiro mês negativo de 2026; comércio e serviços contrataram, construção e indústria demitiram.",
+   "trecho": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026. Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro.",
+   "por_que_importa": "Pelos dados do Caged citados pela Agência Brasil, o comércio abriu 55.969 vagas e os serviços, 29.232; a construção fechou 41.933, a indústria 36.691 e a agropecuária 19.323. O salário médio de admissão foi de R$ 2.414,72, queda de 0,65% sobre outubro. O desemprego medido pelo IBGE segue em 5%, o menor da série.",
+   "ideia_post": "\"Está difícil contratar ou está difícil manter?\" Os dois: o desemprego está no menor nível da série e, mesmo assim, novembro fechou vagas. Para o pequeno negócio, é um retrato de mão de obra disputada com economia esfriando.",
+   "origem": "rss"
+  },
+  {
+   "chave": "032ad2143c704590",
+   "tema": "pessoas",
+   "titulo": "Multas de trânsito deixam de chegar pelos Correios como regra a partir de 1º de janeiro",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/multas-de-transito-deixam-de-chegar-pelos-correios-como-regra-a-partir-de-1o-de-janeiro.shtml",
+   "publicado_em": "2026-12-30T08:00:00-03:00",
+   "linha": "A partir de sexta, 1º de janeiro, a multa de trânsito é avisada por meio eletrônico; carta pelos Correios, só para quem pedir.",
+   "trecho": "As notificações de multas de trânsito passam a ser feitas por meio eletrônico em todo o país a partir desta sexta-feira (1º). O envio de carta pelos Correios deixará de ser a regra e fica restrito a proprietários de veículos e condutores que pedirem para receber os avisos por esse meio.",
+   "por_que_importa": "Quem não acompanha o aviso eletrônico pode só ficar sabendo da multa mais tarde. Pesa mais para quem tem veículo no nome da empresa ou roda a trabalho. A matéria da Folha não pôde ser aberta; a informação vem da linha fina publicada pelo jornal.",
+   "ideia_post": "\"A multa não chega mais em casa.\" Reel de utilidade: confira hoje se o seu cadastro de motorista e o do carro da empresa estão com e-mail e celular certos.",
+   "origem": "rss"
+  },
+  {
+   "chave": "368b91e7d5d15d65",
+   "tema": "empreendedor",
+   "titulo": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
+   "publicado_em": "2026-12-30T09:03:26-03:00",
+   "linha": "Dia 31 de dezembro não é feriado: no setor privado, é a empresa que decide se abre e até que horas.",
+   "trecho": "Atenção: dia 31 de dezembro não é um feriado. A data, no entanto, é considerada ponto facultativo a partir das 14h.",
+   "por_que_importa": "O ponto facultativo vale para o serviço público. Segundo o g1, não existe obrigação legal de suspender o expediente, e a lei trabalhista não garante folga automática nesse dia. Quem tem funcionário pode manter o horário normal ou liberar mais cedo por decisão própria. A matéria não pôde ser aberta inteira; a informação vem do resumo publicado pelo portal.",
+   "ideia_post": "\"Posso abrir a loja no dia 31? Preciso pagar em dobro?\" Não é feriado, então é dia normal de trabalho. Dia 1º de janeiro, sim, é feriado nacional.",
+   "origem": "rss"
+  },
+  {
+   "chave": "44d1fbc6835eb811",
+   "tema": "pessoas",
+   "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+   "publicado_em": "2026-12-30T12:54:00-03:00",
+   "linha": "Trabalhador rural contratado por safra não perde mais o Bolsa Família por causa do salário da colheita.",
+   "trecho": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família.",
+   "por_que_importa": "A regra está na Lei nº 15.600, promulgada depois que o Congresso derrubou o veto presidencial, segundo a Agência Brasil. O empregador também fica dispensado de informar o contrato de safra no eSocial para esse fim, até existir campo próprio.",
+   "ideia_post": "\"Se eu assinar a carteira na safra, perco o Bolsa Família?\" Não mais. Vale explicar para quem colhe e para o produtor que contrata na colheita.",
+   "origem": "rss"
+  },
+  {
+   "chave": "9b2363e3edce9058",
+   "tema": "pessoas",
+   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "publicado_em": "2026-12-30T07:14:00-03:00",
+   "linha": "A Receita paga hoje, 30 de dezembro, o lote da malha fina de dezembro: R$ 498,5 milhões para 141.594 contribuintes.",
+   "trecho": "A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote também contempla restituições residuais de anos anteriores.",
+   "por_que_importa": "Recebe quem caiu na malha fina e regularizou a pendência. Segundo a Agência Brasil, R$ 332,27 milhões vão para contribuintes com prioridade legal.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 214
+}

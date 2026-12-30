@@ -6,7 +6,7 @@
    "rotulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
    "data": "2026-12-31",
    "status": "serious",
-   "nota": "Res. CGSN nº 196 (DOU 24/11), art. 144-C. Inclui parcelas não vencidas; a partir de 2027 a receita vale na emissão da nota"
+   "nota": "Res. CGSN nº 196 (DOU 24/11), art. 144-C. Inclui parcelas não vencidas; a partir de 2027 a receita vale na emissão da nota. Mantido: a Res. CGSN nº 200 (DOU extra 29/12) suspendeu as outras mudanças do Simples até 28/02/2027, mas não o fim do regime de caixa"
   },
   {
    "rotulo": "Notas com CBS de 10,4% e IBS de 0,1% (teste, sem recolhimento); entram demais serviços fora da lista do ISS, NFGas e NFAg",
@@ -18,13 +18,13 @@
    "rotulo": "Início da cobrança da CBS (no lugar de PIS/Cofins) e das novas alíquotas do IBS — adiado de 01/01 pelo STF",
    "data": "2027-03-01",
    "status": "critical",
-   "nota": "Confirmado em comunicado conjunto da Receita e do CGIBS (23/12/2026): início definitivo e improrrogável em 01/03/2027. Até 28/02 valem PIS/Cofins, IPI e IOF-Seguros, com as escriturações atuais. O Programa de Conformidade de 2026 foi estendido a janeiro e fevereiro, com retificação das inconsistências até 28/02/2027 (Ato Conjunto nº 28, de 29/12). O crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS (ato ainda não publicado). Referendo do plenário do STF pendente, depois do recesso. CBS destacada na nota: 10,4%; IBS: 0,1% (Ato Conjunto nº 29)"
+   "nota": "Confirmado em comunicado conjunto da Receita e do CGIBS (23/12/2026): início definitivo e improrrogável em 01/03/2027. Até 28/02 valem PIS/Cofins, IPI e IOF-Seguros, com as escriturações atuais. O Programa de Conformidade de 2026 foi estendido a janeiro e fevereiro, com retificação das inconsistências até 28/02/2027 (Ato Conjunto nº 28, de 29/12). O crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS (ato ainda não publicado). Referendo do plenário do STF pendente, depois do recesso. CBS destacada na nota: 10,4%; IBS: 0,1% (Ato Conjunto nº 29). No Simples Nacional, janeiro e fevereiro seguem com as tabelas e regras de 2026 (Res. CGSN nº 200)"
   },
   {
    "rotulo": "Simples 2027: informar receita e folha de dezembro/2026 no módulo Receitas Anteriores à Opção (PGDAS-D)",
    "data": "2027-01-20",
    "status": "warning",
-   "nota": "Para quem entra no Simples em 01/01/2027 e não esteve no regime o ano todo em 2026 (inclui desenquadrados do Simei). Sem manifestação, valem os valores pré-preenchidos (RFB, 16/12)"
+   "nota": "Para quem entra no Simples em 01/01/2027 e não esteve no regime o ano todo em 2026 (inclui desenquadrados do Simei). Sem manifestação, valem os valores pré-preenchidos (RFB, 16/12). A Res. CGSN nº 200 manteve a opção com efeitos em 01/01/2027 e não alterou este prazo; ela suspende até 28/02 os novos períodos de cálculo da receita e da folha de 12 meses"
   },
   {
    "rotulo": "Imposto Seletivo: início da cobrança — adiado pelo STF",
@@ -36,7 +36,7 @@
    "rotulo": "Notas de locação, condomínio e bens imateriais e documentos do Simples não optante pelo regime regular passam a exigir CBS/IBS",
    "data": "2027-03-01",
    "status": "serious",
-   "nota": "Adiados de 01/01/2027 pelo Ato Conjunto RFB/CGIBS nº 27 (DOU extra 23/12/2026). Na mesma data: plataformas digitais, BP-e aéreo e semiurbano e NF-e ABI (Ato Conjunto nº 7)"
+   "nota": "Adiados de 01/01/2027 pelo Ato Conjunto RFB/CGIBS nº 27 (DOU extra 23/12/2026). Na mesma data: plataformas digitais, BP-e aéreo e semiurbano e NF-e ABI (Ato Conjunto nº 7). No Simples, a cobrança de CBS/IBS, as novas tabelas e os efeitos da opção pelo regime regular também começam em 01/03/2027 (Res. CGSN nº 200)"
   }
  ],
  "pendencias": [
@@ -48,7 +48,7 @@
   },
   {
    "item": "Atos de ajuste ao adiamento da cobrança para 01/03/2027",
-   "situacao": "O comunicado RFB/CGIBS de 23/12/2026 prometeu os ajustes nos atos normativos e técnicos já publicados. Já saíram o Ato Conjunto nº 27 (documentos fiscais) e o Ato Conjunto nº 28, de 29/12 (Programa de Conformidade de 2026 estendido até 28/02/2027). Faltam: o ajuste da instrução normativa para usar na CBS o crédito de PIS/Cofins de janeiro e fevereiro; o calendário de recolhimento do Ato Conjunto nº 15, que ainda fala em CBS e IBS de janeiro; as datas das portarias de combustíveis; e qualquer orientação sobre as regras do Simples Nacional de 2027 (Resoluções CGSN nº 196 e 199), que o comunicado não cita. O Ato Conjunto nº 29 (alíquotas de 2027) fala em fatos geradores de 01/01 a 31/12/2027 e não menciona o adiamento.",
+   "situacao": "O comunicado RFB/CGIBS de 23/12/2026 prometeu os ajustes nos atos normativos e técnicos já publicados. Já saíram o Ato Conjunto nº 27 (documentos fiscais), o Ato Conjunto nº 28, de 29/12 (Programa de Conformidade de 2026 estendido até 28/02/2027) e a Resolução CGSN nº 200 (DOU extra de 29/12), que suspende de 01/01 a 28/02/2027 as mudanças do Simples Nacional ligadas à cobrança do IBS e da CBS (Resoluções nº 186, 190, 196 e 199) e mantém o fim do regime de caixa, a opção pelo Simples e o sublimite único. A ANEEL começou a retificar despachos tarifários para manter PIS/Cofins na conta de energia até 28/02/2027 (DOU de 30/12). Faltam: o ajuste da instrução normativa para usar na CBS o crédito de PIS/Cofins de janeiro e fevereiro; o calendário de recolhimento do Ato Conjunto nº 15, que ainda fala em CBS e IBS de janeiro; e as datas das portarias de combustíveis. O Ato Conjunto nº 29 (alíquotas de 2027) fala em fatos geradores de 01/01 a 31/12/2027 e não menciona o adiamento.",
    "prazo": null,
    "status": "serious"
   },
@@ -78,7 +78,7 @@
   },
   {
    "item": "Regulamentação operacional do split payment",
-   "situacao": "Os Atos Técnicos Conjuntos RFB/CGIBS nº 4/2026 (habilitação de participantes e redes) e nº 5/2026 (operação, integração, tempos e segurança) detalham como bancos e processadoras se habilitam. O Ato Técnico Conjunto nº 17 (DOU 21/12/2026) aprovou as novas versões da documentação da Plataforma Pública (Guia Introdutório 1.0.0, Manual de Integração e OpenAPI 1.2.0, Manuais de Operações, Segurança e Tempos 1.1.0); correções de erro material e de redação passam a sair sem novo ato. A NT 2026.006 define como o emissor vincula a NF-e à transação de pagamento (grupo YC e evento 110300), em produção desde 14/12/2026. Falta regulamentar a liquidação em si e o cronograma de ativação em 2027.",
+   "situacao": "Comunicado conjunto da Receita e do CGIBS (coletado em 30/12/2026) define o desenho da primeira etapa: implantação gradual a partir de 2027, com conclusão prevista para 2028, uso opcional e restrito às operações entre empresas, sem aplicação às vendas a consumidor pessoa física. Os testes de integração dos prestadores de serviços de pagamento com a Plataforma Pública correm desde 15/10/2026, e a expectativa é que as principais instituições financeiras ofereçam a funcionalidade no segundo semestre de 2027. O início da cobrança em 01/03/2027 e o direito a crédito não dependem do split: valem as outras modalidades de extinção do débito, inclusive o recolhimento pelo adquirente. Base técnica já publicada: Atos Técnicos Conjuntos nº 4 e nº 5/2026 (habilitação, redes, operação, integração, tempos e segurança), nº 17 (novas versões da documentação, DOU 21/12/2026) e NT 2026.006 (vínculo da NF-e com a transação de pagamento, em produção desde 14/12/2026). Falta o ato que regulamenta a liquidação e fixa as datas de cada etapa; o comunicado não é norma.",
    "prazo": null,
    "status": "warning"
   },
@@ -644,6 +644,16 @@
    "detalhe": "CBS: alíquota de referência de 10,5% reduzida em 0,1 ponto (10,4%) na falta de lei específica. IBS: 0,05% estadual + 0,05% municipal. Alíquotas agregadas: serviços financeiros 10,85% (8,85% quando há ISS), FGTS 1%, incorporação no regime especial 2,08% e 0,53%, loteamento e locação de imóveis 3,65%. Redutor de 39,7% nas compras públicas. Combustíveis: o IBS pago pode ser deduzido da CBS."
   },
   {
+   "data": "2026-12-29",
+   "titulo": "Resolução CGSN nº 200: Simples Nacional segue com as regras de 2026 em janeiro e fevereiro de 2027",
+   "detalhe": "Aprovada em 28/12, DOU extra de 29/12/2026, em vigor na publicação. Suspende de 01/01 a 28/02/2027 os dispositivos das Resoluções CGSN nº 186, 190, 196 e 199 ligados à cobrança do IBS e da CBS: tabelas novas, créditos, conceito ampliado de receita bruta, novos períodos de RBT12 e FS12, segregação de receitas, efeitos da opção pelo regime regular e mudanças de IPI e PIS/Cofins. Não suspende o fim do regime de caixa, a opção pelo Simples, a opção pelo regime regular em si nem o sublimite único."
+  },
+  {
+   "data": "2026-12-30",
+   "titulo": "Receita e CGIBS: split payment começa em etapas, opcional e só entre empresas",
+   "detalhe": "Comunicado conjunto (coletado em 30/12/2026): primeira etapa gradual a partir de 2027, com conclusão prevista para 2028; sem aplicação às vendas a consumidor pessoa física; expectativa de oferta pelas principais instituições financeiras no segundo semestre de 2027. Não altera o início da cobrança em 01/03/2027 nem o direito a crédito. É comunicado, não norma."
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Simples no regime de caixa: saldo a receber em 31/12/2026 entra na base de dezembro",
    "detalhe": "Res. CGSN nº 196 (DOU 24/11), art. 144-C. Inclui parcelas não vencidas; a partir de 2027 a receita vale na emissão da nota"
@@ -732,6 +742,11 @@
    "data": "2027-03-01",
    "titulo": "Início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo",
    "detalhe": "Data definitiva e improrrogável, segundo o comunicado RFB/CGIBS de 23/12/2026, em cumprimento ao acordo homologado no STF em 21/12/2026. Fim de PIS/Cofins e do IOF-Seguros em 28/02/2027."
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "Simples Nacional: passam a valer as regras com IBS e CBS suspensas pela Resolução CGSN nº 200",
+   "detalhe": "Cobrança do IBS e da CBS no Simples e créditos, tabelas novas (Anexos XVIII a XXIII da LC 214), conceito ampliado de receita bruta, novos períodos de RBT12 e FS12, segregação de receitas, efeitos da opção pelo regime regular feita de 01/09 a 30/10/2026 e mudanças de IPI e PIS/Cofins. A suspensão vai de 01/01 a 28/02/2027 (art. 1º)."
   },
   {
    "data": "2027-03-22",
