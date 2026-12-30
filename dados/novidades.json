@@ -1,16 +1,26 @@
 {
- "data": "2026-12-29",
- "quantidade": 1,
+ "data": "2026-12-30",
+ "quantidade": 2,
  "itens": [
   {
-   "primeira_vez": "2026-12-29",
-   "fonte": "RFB - Noticias 2026",
-   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "primeira_vez": "2026-12-30",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 28 (29 12) DOU (.pdf 638,05 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
    "data": null,
-   "pasta_arquivo": null,
+   "pasta_arquivo": "2026-12",
    "alerta": null,
-   "visto_em": "2026-12-29T20:01:27Z"
+   "visto_em": "2026-12-30T08:48:30Z"
+  },
+  {
+   "primeira_vez": "2026-12-30",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 29 (29 12) DOU (.pdf 648,76 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-30T08:48:30Z"
   }
  ],
  "fontes_com_erro": [
