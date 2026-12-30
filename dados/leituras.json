@@ -2687,6 +2687,16 @@
   "status": "lido",
   "tentativas": 0
  },
+ "43825678fcd084e6": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 2622,
+  "lido_em": "2026-12-30T08:48:38Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
  "445e999ffbbc703d": {
   "chars": 7944,
   "lido_em": "2026-12-18T20:02:00Z",
@@ -3974,6 +3984,16 @@
   "anexos_falhos": [],
   "chars": 37431,
   "lido_em": "2026-11-12T20:02:32Z",
+  "origem": "pdf",
+  "paginas_ocr": 0,
+  "status": "lido",
+  "tentativas": 1
+ },
+ "637610e966ee1228": {
+  "anexos": [],
+  "anexos_falhos": [],
+  "chars": 10697,
+  "lido_em": "2026-12-30T08:48:38Z",
   "origem": "pdf",
   "paginas_ocr": 0,
   "status": "lido",
