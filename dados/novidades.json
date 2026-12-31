@@ -1,7 +1,68 @@
 {
  "data": "2026-12-31",
- "quantidade": 0,
- "itens": [],
+ "quantidade": 6,
+ "itens": [
+  {
+   "primeira_vez": "2026-12-31",
+   "fonte": "CGIBS - Noticias",
+   "titulo": "Produção (beta) recebe os eventos transacionais em 01/01, e documentação técnica chega à versão 1.4.1",
+   "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+   "data": null,
+   "pasta_arquivo": null,
+   "alerta": null,
+   "visto_em": "2026-12-31T20:01:58Z"
+  },
+  {
+   "primeira_vez": "2026-12-31",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 30 (30 12) 261231 110537 (.pdf 355,85 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-31T20:01:58Z"
+  },
+  {
+   "primeira_vez": "2026-12-31",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 31 (30 12) 261231 110524 (.pdf 371,49 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-31T20:01:58Z"
+  },
+  {
+   "primeira_vez": "2026-12-31",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 32 (30 12) DOUpdf 261231 110511 (.pdf 345,26 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111009-ato-conjunto-rfb-cgibs-32-30-12-doupdf-261231-110511.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-31T20:01:58Z"
+  },
+  {
+   "primeira_vez": "2026-12-31",
+   "fonte": "CGIBS - Atos Conjuntos",
+   "titulo": "Ato Conjunto RFB CGIBS 33 (30 12 261231 110456 (.pdf 386,63 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111013-ato-conjunto-rfb-cgibs-33-30-12-261231-110456.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-31T20:01:58Z"
+  },
+  {
+   "primeira_vez": "2026-12-31",
+   "fonte": "CGIBS - Atos Tecnicos Conj.",
+   "titulo": "ATC 18 2026 DeRE assinado assinado 261231 101840 (.pdf 915,98 KBytes)",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf",
+   "data": null,
+   "pasta_arquivo": "2026-12",
+   "alerta": null,
+   "visto_em": "2026-12-31T20:01:58Z"
+  }
+ ],
  "fontes_com_erro": [
   "Portal NF-e - Informes/NTs",
   "Portal NF-e - Atos RFB/CGIBS",

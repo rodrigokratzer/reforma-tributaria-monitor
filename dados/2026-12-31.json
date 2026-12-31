@@ -8,11 +8,18 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 10,
+   "total": 9,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
      "url": "https://www.cgibs.gov.br/",
+     "data": null,
+     "pasta_arquivo": null,
+     "alerta": null
+    },
+    {
+     "titulo": "Produção (beta) recebe os eventos transacionais em 01/01, e documentação técnica chega à versão 1.4.1",
+     "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
@@ -62,20 +69,6 @@
     {
      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
      "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-     "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-     "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
@@ -289,7 +282,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 30,
+   "total": 34,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -500,6 +493,34 @@
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 30 (30 12) 261231 110537 (.pdf 355,85 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 31 (30 12) 261231 110524 (.pdf 371,49 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 32 (30 12) DOUpdf 261231 110511 (.pdf 345,26 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111009-ato-conjunto-rfb-cgibs-32-30-12-doupdf-261231-110511.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "Ato Conjunto RFB CGIBS 33 (30 12 261231 110456 (.pdf 386,63 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111013-ato-conjunto-rfb-cgibs-33-30-12-261231-110456.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
     }
    ]
   },
@@ -510,7 +531,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 15,
+   "total": 16,
    "itens": [
     {
      "titulo": "CGIBS - Comitê Gestor do IBS",
@@ -613,6 +634,13 @@
     {
      "titulo": "Acesse a NT 2025 002 v1 61 RTC NF e IBS CBS IS ATC 16 CGIBS e RFB (1) (.pdf 2,01 MBytes)",
      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf",
+     "data": null,
+     "pasta_arquivo": "2026-12",
+     "alerta": null
+    },
+    {
+     "titulo": "ATC 18 2026 DeRE assinado assinado 261231 101840 (.pdf 915,98 KBytes)",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf",
      "data": null,
      "pasta_arquivo": "2026-12",
      "alerta": null
@@ -749,7 +777,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 7,
+   "total": 6,
    "itens": [
     {
      "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
@@ -792,13 +820,6 @@
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
-    },
-    {
-     "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
     }
    ]
   },
@@ -809,7 +830,7 @@
    "http_status": null,
    "erro": null,
    "erro_browser": null,
-   "total": 22,
+   "total": 20,
    "itens": [
     {
      "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
@@ -947,20 +968,6 @@
     {
      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-     "data": null,
-     "pasta_arquivo": null,
-     "alerta": null
-    },
-    {
-     "titulo": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs",
      "data": null,
      "pasta_arquivo": null,
      "alerta": null
