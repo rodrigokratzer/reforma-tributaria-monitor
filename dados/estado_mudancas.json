@@ -1,5 +1,61 @@
 [
  {
+  "secao": "prazos_destaque",
+  "tipo": "alterado",
+  "descricao": "Card de 01/03/2027 atualizado: Ato Conjunto nº 30 leva para 01/03 o CNPJ obrigatório da pessoa física contribuinte e a IN RFB nº 2.359 adia para a mesma data a nova retenção na fonte de IR e CSLL",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=612&pagina=6",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "pendencias",
+  "tipo": "alterado",
+  "descricao": "Atos de ajuste ao adiamento: saíram o Ato Conjunto nº 30 (datas de imóveis, automóvel para pessoa com deficiência, seguros e CNPJ da pessoa física) e a IN RFB nº 2.359; seguem faltando o crédito de PIS/Cofins de janeiro e fevereiro, o calendário de recolhimento e as portarias de combustíveis",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=612&pagina=6",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Conjunto RFB/CGIBS nº 30 (DOU extra de 30/12/2026): datas de quatro atos conjuntos passam de 31/12 e 01/01 para 28/02 e 01/03/2027",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=612&pagina=6",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "IN RFB nº 2.359: a nova instrução da retenção na fonte de IR e CSLL (IN 2.356) só entra em vigor em 01/03/2027",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=612&pagina=6",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Atos Conjuntos RFB/CGIBS nº 31, 32 e 33: combustíveis medidos a 20 °C, pagamento posterior na importação por OEA e recolhimento de CBS/IBS das remessas internacionais",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=612&pagina=6",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Ato Técnico Conjunto nº 18 aprova a versão 1.4.1 da documentação da DeRE",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=602&pagina=21",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Comitê de Harmonização das Administrações Tributárias (CHAT) instalado pela Resolução CHAT nº 1",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=602&pagina=20",
+  "em": "2026-12-31-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "01/03/2027: pessoa física contribuinte de IBS/CBS passa a precisar de CNPJ (adiado de 01/01 pelo Ato Conjunto nº 30)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=612&pagina=6",
+  "em": "2026-12-31-matinal"
+ },
+ {
   "secao": "linha_do_tempo",
   "tipo": "incluido",
   "descricao": "Resolução CGSN nº 200 (DOU extra de 29/12/2026): no Simples Nacional, janeiro e fevereiro de 2027 seguem com as tabelas e regras de 2026; mudanças ligadas ao IBS e à CBS ficam para 01/03/2027",
@@ -1343,61 +1399,5 @@
   "descricao": "Marcos de 30/10 e 31/10 atualizados com a confirmação sem prorrogação e a discussão das cooperativas",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro",
   "em": "2026-10-29-noturna"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "alterado",
-  "descricao": "Nota do prazo de opção pelo regime regular do IBS/CBS (30/10) atualizada com o balanço de 16/10: 917.331 pedidos de regime regular, 657.753 pelo Simples Nacional (401.146 indeferidos)",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-16-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Receita Federal atualiza balanço de opção pelo Simples/IBS-CBS em 16/10 (917.331 regime regular; 657.753 Simples Nacional, 401.146 indeferidos, prazo já encerrado)",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-16-noturna"
- },
- {
-  "secao": "pendencias",
-  "tipo": "incluido",
-  "descricao": "Nova pendência: TCU manda o Dnit ajustar o Sicro (custos referenciais de obras públicas) para excluir o IBS/CBS recuperável como crédito, com plano de ação em 30 dias (Acórdão 2770/2026)",
-  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/10/2026&jornal=515&pagina=165",
-  "em": "2026-10-16-matinal"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "TCU determina ao Dnit que adeque o Sicro ao não cumulativo do IBS/CBS (Acórdão 2770/2026-TCU-Plenário)",
-  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/10/2026&jornal=515&pagina=165",
-  "em": "2026-10-16-matinal"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "removido",
-  "descricao": "Prazo de opção pelo Simples Nacional 2027 (15/10) venceu hoje; sai dos cards de destaque, mas o marco continua na linha do tempo",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-3",
-  "em": "2026-10-15-noturna"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "alterado",
-  "descricao": "Nota do prazo de opção pelo regime regular do IBS/CBS (30/10) atualizada com o balanço de 15/10: 891.294 solicitações pelo regime regular, 549.144 pelo Simples Nacional (234.454 deferidas)",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-3",
-  "em": "2026-10-15-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Novo balanço da Receita Federal (15/10) sobre opção pelo Simples/IBS-CBS adicionado à linha do tempo, na mesma série dos balanços anteriores (02/10, 06/10, 08/10)",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-3",
-  "em": "2026-10-15-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Decreto 13.133 e Portaria MF 3.074 divulgam as primeiras alíquotas específicas (R$/litro ou kg) da CBS sobre combustíveis, com efeito a partir de 08/01/2027",
-  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/10/2026&jornal=601&pagina=2",
-  "em": "2026-10-10-matinal"
  }
 ]

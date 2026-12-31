@@ -1,16 +1,18 @@
 {
- "data": "2026-12-30",
- "turno": "noturna",
+ "data": "2026-12-31",
+ "turno": "matinal",
  "situacao": "publicada",
- "acoes": 1,
- "gerado_em": "2026-12-30T20:06:10Z",
- "resumo_curto": "2 novidades da reforma, 1 exige ação: Simples segue com as tabelas de 2026 em janeiro e fevereiro, mas o regime de caixa acaba em 31/12; split payment começa opcional e só entre empresas",
+ "acoes": 2,
+ "gerado_em": "2026-12-31T08:07:02Z",
+ "resumo_curto": "6 novidades da reforma, 2 exigem ação: CNPJ da pessoa física e nova retenção de IR/CSLL ficam para 01/03; saem regras de combustíveis, importação OEA e remessas",
  "painel_atualizado": [
-  "Resolução CGSN nº 200 (DOU extra de 29/12/2026): no Simples Nacional, janeiro e fevereiro de 2027 seguem com as tabelas e regras de 2026; mudanças ligadas ao IBS e à CBS ficam para 01/03/2027",
-  "01/03/2027: passam a valer no Simples Nacional as regras com IBS e CBS suspensas pela Resolução CGSN nº 200",
-  "Fim do regime de caixa do Simples em 31/12/2026 confirmado: a Resolução CGSN nº 200 não suspendeu essa regra; notas dos cards de 31/12, 20/01 e 01/03 atualizadas com a suspensão das demais mudanças do Simples até 28/02/2027",
-  "Atos de ajuste ao adiamento: saiu a orientação para o Simples Nacional (Resolução CGSN nº 200) e a ANEEL começou a retificar despachos tarifários; seguem faltando o crédito de PIS/Cofins de janeiro e fevereiro, o calendário de recolhimento e as portarias de combustíveis",
-  "Split payment: Receita e CGIBS comunicam primeira etapa gradual a partir de 2027, opcional e só entre empresas, com conclusão prevista para 2028; falta o ato com as datas de cada etapa",
-  "Comunicado conjunto RFB/CGIBS: split payment começa em etapas a partir de 2027, opcional e restrito às operações entre empresas"
+  "Card de 01/03/2027 atualizado: Ato Conjunto nº 30 leva para 01/03 o CNPJ obrigatório da pessoa física contribuinte e a IN RFB nº 2.359 adia para a mesma data a nova retenção na fonte de IR e CSLL",
+  "Atos de ajuste ao adiamento: saíram o Ato Conjunto nº 30 (datas de imóveis, automóvel para pessoa com deficiência, seguros e CNPJ da pessoa física) e a IN RFB nº 2.359; seguem faltando o crédito de PIS/Cofins de janeiro e fevereiro, o calendário de recolhimento e as portarias de combustíveis",
+  "Ato Conjunto RFB/CGIBS nº 30 (DOU extra de 30/12/2026): datas de quatro atos conjuntos passam de 31/12 e 01/01 para 28/02 e 01/03/2027",
+  "IN RFB nº 2.359: a nova instrução da retenção na fonte de IR e CSLL (IN 2.356) só entra em vigor em 01/03/2027",
+  "Atos Conjuntos RFB/CGIBS nº 31, 32 e 33: combustíveis medidos a 20 °C, pagamento posterior na importação por OEA e recolhimento de CBS/IBS das remessas internacionais",
+  "Ato Técnico Conjunto nº 18 aprova a versão 1.4.1 da documentação da DeRE",
+  "Comitê de Harmonização das Administrações Tributárias (CHAT) instalado pela Resolução CHAT nº 1",
+  "01/03/2027: pessoa física contribuinte de IBS/CBS passa a precisar de CNPJ (adiado de 01/01 pelo Ato Conjunto nº 30)"
  ]
 }
