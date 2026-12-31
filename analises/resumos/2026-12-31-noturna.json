@@ -1,0 +1,93 @@
+{
+ "data": "2026-12-31",
+ "turno": "noturna",
+ "manchete": "Gasolina perde R$ 0,10 do desconto de imposto na virada do ano, e o MEI começa 2027 com dívida do INSS perdoada e boleto mensal mais caro",
+ "em_30_segundos": [
+  "Gasolina: o desconto de tributos federais continua até 31 de janeiro, mas cai de R$ 0,89 para R$ 0,79 por litro na refinaria.",
+  "MEI com dívida de INSS vencida até 13 de outubro de 2026: o perdão é automático a partir de amanhã, sem pedido nem taxa. Desconfie de quem cobrar.",
+  "O boleto mensal do MEI sobe: a parte do INSS vai de R$ 81,05 para R$ 87,15, com o salário mínimo de R$ 1.743.",
+  "Bolsa Família, BPC e benefícios do INSS: a exigência de biometria ficou para depois de 30 de junho de 2027.",
+  "Reforma tributária: a cobrança só começa em março, mas bancos, seguradoras e planos de saúde já passam a informar cada operação ao Fisco a partir de amanhã."
+ ],
+ "noticias": [
+  {
+   "chave": "b3a6b84e149b3897",
+   "tema": "pessoas",
+   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+   "publicado_em": "2026-12-31T11:52:00-03:00",
+   "linha": "O governo manteve até 31 de janeiro o desconto de tributos federais na gasolina, mas cortou R$ 0,10: o abatimento passa de R$ 0,89 para R$ 0,79 por litro de gasolina A.",
+   "trecho": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União, o desconto teve redução de R$ 0,10 por litro.",
+   "por_que_importa": "O imposto federal sobre a gasolina vendida pelas refinarias fica R$ 0,10 por litro mais alto na virada do ano; a matéria não estima quanto disso chega à bomba. O etanol segue com PIS/Cofins zerado e a subvenção de R$ 2,12 por litro do diesel foi renovada por mais 30 dias. O desconto da gasolina tem data para acabar: 31 de janeiro.",
+   "ideia_post": "\"A gasolina vai subir em janeiro?\" O desconto de imposto continua, mas ficou R$ 0,10 menor por litro na refinaria e só está garantido até 31 de janeiro. Para quem faz entrega ou roda com carro de aplicativo, vale refazer a conta do combustível do mês.",
+   "origem": "rss"
+  },
+  {
+   "chave": "fca7b3a0284cd98c",
+   "tema": "empreendedor",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "publicado_em": "2026-12-31T14:06:00-03:00",
+   "linha": "A partir de 1º de janeiro, as dívidas de contribuição previdenciária do MEI com a União vencidas até 13/10/2026 começam a ser perdoadas automaticamente, sem pedido nem taxa.",
+   "trecho": "A remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos.",
+   "por_que_importa": "Vale para dívida inscrita ou não na Dívida Ativa, e ninguém precisa pedir, pagar taxa ou contratar intermediário: a PGFN alerta para golpes. Quem mantém o MEI ativo precisa pagar em dia o DAS de janeiro a junho de 2027, sob risco de perder o perdão. A PGFN estima cerca de 4 milhões de contribuintes beneficiados e recomenda esperar até 10 de janeiro para conferir a baixa no portal Regularize.",
+   "ideia_post": "\"Recebi mensagem cobrando taxa para liberar o perdão da dívida do MEI. É verdade?\" Não: o perdão é automático e gratuito. O que o MEI precisa fazer é outra coisa: pagar o DAS em dia de janeiro a junho para não perder o benefício.",
+   "origem": "rss"
+  },
+  {
+   "chave": "da060c4976ce19c2",
+   "tema": "empreendedor",
+   "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+   "publicado_em": "2026-12-31T05:00:00-03:00",
+   "linha": "A contribuição mensal do MEI ao INSS sobe de R$ 81,05 para R$ 87,15 em 2027 (de R$ 194,52 para R$ 209,16 no MEI caminhoneiro), puxada pelo salário mínimo de R$ 1.743.",
+   "trecho": "A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, acompanhando o aumento do salário mínimo para R$ 1.743.",
+   "por_que_importa": "São R$ 6,10 a mais por mês para o MEI em geral e R$ 14,64 a mais para o MEI caminhoneiro, porque a contribuição é de 5% e de 12% do salário mínimo. O reajuste vale a partir da competência de janeiro de 2027.",
+   "ideia_post": "\"Quanto o MEI vai pagar por mês em 2027?\" A parte do INSS sobe para R$ 87,15 porque acompanha o salário mínimo. Bom momento para lembrar que o boleto em dia é o que garante aposentadoria e auxílio, e agora também o perdão das dívidas antigas.",
+   "origem": "rss"
+  },
+  {
+   "chave": "2b8bfe3c91d73180",
+   "tema": "reforma",
+   "titulo": "DeRE: bancos, seguradoras, planos de saúde e apostas passam a informar ao Fisco cada operação a partir de 1º de janeiro",
+   "fonte": "CGIBS - Noticias",
+   "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+   "publicado_em": "2026-12-31",
+   "linha": "O ambiente de produção da declaração dos regimes específicos passa a receber amanhã os eventos por operação, com os primeiros prazos de envio em 10 e 14 de janeiro; não há recolhimento até 28/02/2027.",
+   "trecho": "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir desta sexta-feira (1º/01/2027), o ambiente de Produção (Beta) da Declaração de Regimes Específicos (DeRE) passa a receber os eventos periódicos transacionais. A data é a mesma do início da obrigatoriedade desses eventos.",
+   "por_que_importa": "A obrigação é das instituições financeiras, instituições de pagamento, seguradoras, planos de saúde e casas de apostas, não do pequeno negócio. Elas passam a informar, operação por operação, quem contratou, a base de cálculo e os tributos. O adiamento da cobrança para 1º de março não mexeu nesse calendário.",
+   "ideia_post": "\"A reforma foi adiada, então nada muda em janeiro?\" Muda: a cobrança ficou para março, mas as obrigações de informar continuam no calendário. A partir de amanhã, banco, maquininha e plano de saúde começam a reportar cada operação com a identificação do cliente.",
+   "origem": "oficial"
+  },
+  {
+   "chave": "fa31b196baeefa7f",
+   "tema": "pessoas",
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "publicado_em": "2026-12-31T15:47:00-03:00",
+   "linha": "O governo ampliou até 30 de junho de 2027 a dispensa do cadastro biométrico para pedir, manter e renovar benefícios sociais e previdenciários.",
+   "trecho": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários.",
+   "por_que_importa": "Alcança quem pede salário-maternidade, salário-paternidade, benefício por incapacidade, pensão por morte e seguro-desemprego, quem tem direito ao abono salarial, famílias do Bolsa Família e quem já recebe o BPC. Segundo o Ministério da Gestão, o caminho para regularizar é a Carteira de Identidade Nacional, com primeira via gratuita; a partir de 1º de julho de 2028 só a biometria dela será aceita.",
+   "ideia_post": "\"Vou perder o Bolsa Família ou o BPC por falta de biometria?\" Não agora: o prazo foi ampliado até 30 de junho de 2027. Dá tempo de tirar a nova carteira de identidade, que é gratuita na primeira via.",
+   "origem": "rss"
+  },
+  {
+   "chave": "ce0e10efa4a881e9",
+   "tema": "pessoas",
+   "titulo": "Novas regras da aposentadoria pelo INSS começam a valer em 2027. Veja o que muda",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/31/novas-regras-da-aposentadoria-pelo-inss-comecam-a-valer-em-2027-veja-o-que-mudou.ghtml",
+   "publicado_em": "2026-12-31T09:00:01-03:00",
+   "linha": "As regras de transição da aposentadoria do INSS ficam mais exigentes a partir de 1º de janeiro: 94 pontos para mulheres e 104 para homens, ou idade mínima de 60 e 65 anos.",
+   "trecho": "Em 2027, serão necessários 94 pontos para mulheres e 104 para homens, na regra dos pontos.",
+   "por_que_importa": "Quem está perto de se aposentar pela regra de transição precisa refazer a conta: na idade mínima progressiva, a exigência em 2027 é de 60 anos para mulheres e 65 para homens, além do tempo mínimo de contribuição. A matéria completa não abriu nesta edição; os números são os da abertura do texto.",
+   "ideia_post": "\"Faltava pouco para eu me aposentar. Mudou alguma coisa na virada do ano?\" Mudou a régua das regras de transição, que sobe todo ano. Vale simular de novo no Meu INSS antes de fazer o pedido.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 139
+}

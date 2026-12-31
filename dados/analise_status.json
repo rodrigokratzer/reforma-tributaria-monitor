@@ -1,18 +1,12 @@
 {
  "data": "2026-12-31",
- "turno": "matinal",
+ "turno": "noturna",
  "situacao": "publicada",
- "acoes": 2,
- "gerado_em": "2026-12-31T08:07:02Z",
- "resumo_curto": "6 novidades da reforma, 2 exigem ação: CNPJ da pessoa física e nova retenção de IR/CSLL ficam para 01/03; saem regras de combustíveis, importação OEA e remessas",
+ "acoes": 1,
+ "gerado_em": "2026-12-31T20:06:45Z",
+ "resumo_curto": "1 novidade da reforma e exige ação: DeRE recebe os eventos por operação a partir de 01/01, com primeiros prazos em 10 e 14/01; os outros 10 itens são atos já analisados e edital de concurso",
  "painel_atualizado": [
-  "Card de 01/03/2027 atualizado: Ato Conjunto nº 30 leva para 01/03 o CNPJ obrigatório da pessoa física contribuinte e a IN RFB nº 2.359 adia para a mesma data a nova retenção na fonte de IR e CSLL",
-  "Atos de ajuste ao adiamento: saíram o Ato Conjunto nº 30 (datas de imóveis, automóvel para pessoa com deficiência, seguros e CNPJ da pessoa física) e a IN RFB nº 2.359; seguem faltando o crédito de PIS/Cofins de janeiro e fevereiro, o calendário de recolhimento e as portarias de combustíveis",
-  "Ato Conjunto RFB/CGIBS nº 30 (DOU extra de 30/12/2026): datas de quatro atos conjuntos passam de 31/12 e 01/01 para 28/02 e 01/03/2027",
-  "IN RFB nº 2.359: a nova instrução da retenção na fonte de IR e CSLL (IN 2.356) só entra em vigor em 01/03/2027",
-  "Atos Conjuntos RFB/CGIBS nº 31, 32 e 33: combustíveis medidos a 20 °C, pagamento posterior na importação por OEA e recolhimento de CBS/IBS das remessas internacionais",
-  "Ato Técnico Conjunto nº 18 aprova a versão 1.4.1 da documentação da DeRE",
-  "Comitê de Harmonização das Administrações Tributárias (CHAT) instalado pela Resolução CHAT nº 1",
-  "01/03/2027: pessoa física contribuinte de IBS/CBS passa a precisar de CNPJ (adiado de 01/01 pelo Ato Conjunto nº 30)"
+  "DeRE: primeiros prazos dos eventos transacionais em 10/01 (arranjos de pagamento), 14/01 (demais eventos) e 06/02/2027 (D-2252, seguros), conforme comunicado do CGIBS e da Receita",
+  "DeRE 1.4.1 (Ato Técnico Conjunto nº 18): CGIBS e Receita informam que não há evento nem campo novo, só regras de validação (9 incluídas, 42 alteradas, 1 retirada); produção recebe os eventos transacionais desde 01/01/2027"
  ]
 }

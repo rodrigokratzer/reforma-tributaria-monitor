@@ -1,5 +1,19 @@
 [
  {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "DeRE: primeiros prazos dos eventos transacionais em 10/01 (arranjos de pagamento), 14/01 (demais eventos) e 06/02/2027 (D-2252, seguros), conforme comunicado do CGIBS e da Receita",
+  "fonte": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+  "em": "2026-12-31-noturna"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "alterado",
+  "descricao": "DeRE 1.4.1 (Ato Técnico Conjunto nº 18): CGIBS e Receita informam que não há evento nem campo novo, só regras de validação (9 incluídas, 42 alteradas, 1 retirada); produção recebe os eventos transacionais desde 01/01/2027",
+  "fonte": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+  "em": "2026-12-31-noturna"
+ },
+ {
   "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "Card de 01/03/2027 atualizado: Ato Conjunto nº 30 leva para 01/03 o CNPJ obrigatório da pessoa física contribuinte e a IN RFB nº 2.359 adia para a mesma data a nova retenção na fonte de IR e CSLL",
@@ -1384,20 +1398,6 @@
   "tipo": "incluido",
   "descricao": "Balanço de 29/10: 1 milhão de opções pelo regime regular do IBS/CBS; prazo de 30/10 mantido",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-29-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Prazo de cancelamento da opção pelo regime regular (20/12) incluído na linha do tempo",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-29-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "alterado",
-  "descricao": "Marcos de 30/10 e 31/10 atualizados com a confirmação sem prorrogação e a discussão das cooperativas",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro",
   "em": "2026-10-29-noturna"
  }
 ]

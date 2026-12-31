@@ -671,7 +671,7 @@
   {
    "data": "2026-12-30",
    "titulo": "Ato Técnico Conjunto nº 18: DeRE versão 1.4.1",
-   "detalhe": "Manual de Orientação do Usuário, especificação técnica dos eventos e regras de validação (Anexo II) na versão 1.4.1, em gov.br/sped e cgibs.gov.br. Ato de 23/12, DOU extra de 30/12/2026, em vigor na publicação."
+   "detalhe": "Manual de Orientação do Usuário, especificação técnica dos eventos e regras de validação (Anexo II) na versão 1.4.1, em gov.br/sped e cgibs.gov.br. Ato de 23/12, DOU extra de 30/12/2026, em vigor na publicação. Segundo o CGIBS e a Receita (31/12), não há evento novo nem mudança nos campos transmitidos: nove regras de validação incluídas, 42 alteradas e uma retirada; o Anexo I (Tabelas) segue na 1.4.0."
   },
   {
    "data": "2026-12-30",
@@ -686,7 +686,7 @@
   {
    "data": "2027-01-01",
    "titulo": "Data original do início da cobrança de CBS e IS (adiado para 01/03/2027); notas passam a destacar as alíquotas reais",
-   "detalhe": "Continuam PIS/Cofins, IPI e IOF-Seguros até 28/02/2027. Os documentos fiscais já obrigados passam a destacar CBS de 10,4% e IBS de 0,1%, como teste e sem recolhimento. Começam os eventos transacionais da DeRE. O Simples não optante pelo regime regular só destaca a partir de 01/03 (Ato Conjunto nº 27). Comunicado RFB/CGIBS de 23/12/2026."
+   "detalhe": "Continuam PIS/Cofins, IPI e IOF-Seguros até 28/02/2027. Os documentos fiscais já obrigados passam a destacar CBS de 10,4% e IBS de 0,1%, como teste e sem recolhimento. Começam os eventos transacionais da DeRE, já recebidos na Produção (Beta), com primeiros prazos em 10/01 e 14/01. O Simples não optante pelo regime regular só destaca a partir de 01/03 (Ato Conjunto nº 27). Comunicado RFB/CGIBS de 23/12/2026."
   },
   {
    "data": "2027-01-01",
@@ -714,6 +714,16 @@
    "detalhe": "Fechado em 14/12/2026; fecha de novo em meados de fevereiro para a operação definitiva de 01/03/2027. O Piloto segue aberto, com parada curta na virada do ano. Comunicado RFB/CGIBS de 23/12/2026."
   },
   {
+   "data": "2027-01-10",
+   "titulo": "DeRE — primeiro prazo dos eventos transacionais de arranjos de pagamento (D-2241 e D-2242)",
+   "detalhe": "Operações de 1º a 05/01/2027. Prazo em dias corridos, sem prorrogação quando cai em dia não útil (Ato Conjunto nº 12, art. 174). Comunicado CGIBS/RFB coletado em 31/12/2026."
+  },
+  {
+   "data": "2027-01-14",
+   "titulo": "DeRE — primeiro prazo dos demais eventos transacionais (exceto o D-2252)",
+   "detalhe": "Operações de 1º a 07/01/2027: serviços por preço e tarifas, crédito e valores mobiliários, antecipação de recebíveis, arrendamento, seguros e previdência (D-2251), planos de saúde (D-3201) e apostas (D-4201). Comunicado CGIBS/RFB coletado em 31/12/2026."
+  },
+  {
    "data": "2027-01-15",
    "titulo": "DeRE — entrega dos eventos periódicos de dezembro/2026",
    "detalhe": "Segundo e último período de apuração da DeRE em 2026 (comunicado CGIBS/RFB de 15/12/2026). Os valores totalizados de 2026 são informativos, sem recolhimento de IBS/CBS para quem cumpre as obrigações acessórias."
@@ -732,6 +742,11 @@
    "data": "2027-02-02",
    "titulo": "Imposto Seletivo: alíquotas da MP 1.399 começam a produzir efeitos",
    "detalhe": "Art. 40, III, da Lei nº 15.588/2026, que converteu a MP 1.399/2026 (art. 19). Com o adiamento, a cobrança e o destaque do IS só começam em 01/03/2027 (comunicado RFB/CGIBS de 23/12/2026)."
+  },
+  {
+   "data": "2027-02-06",
+   "titulo": "DeRE — primeiro prazo do evento D-2252 (seguros, adquirentes contribuintes)",
+   "detalhe": "Operações de 1º a 31/01/2027. Comunicado CGIBS/RFB coletado em 31/12/2026."
   },
   {
    "data": "2027-02-15",
