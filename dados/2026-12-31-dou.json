@@ -7,7 +7,7 @@
    "metodo": "inlabs",
    "http_status": null,
    "erro": null,
-   "total": 76,
+   "total": 81,
    "itens": [
     {
      "titulo": "PORTARIA CGAUT/SUSEP nº 327, de 29 De DEZEMBRO de 2026",
@@ -920,12 +920,72 @@
      "continuacao": false,
      "alerta": null,
      "pasta_arquivo": null
+    },
+    {
+     "titulo": "18.8 O candidato que desejar corrigir o nome fornecido durante o processo de inscrição deverá entregar requerimento de s...",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=608&pagina=67",
+     "data": "2026-12-31",
+     "fonte": "DOU DO3E",
+     "orgao": "Presidência da República/Advocacia-Geral da União",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "DIREITO TRIBUTÁRIO: 1 O Estado e o poder de tributar. 2 Direito tributário: conceito e princípios. Tributo: conceito e e...",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=608&pagina=70",
+     "data": "2026-12-31",
+     "fonte": "DOU DO3E",
+     "orgao": "Presidência da República/Advocacia-Geral da União",
+     "ementa": "",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "DIREITO ADMINISTRATIVO EIXO TEMÁTICO CONTEÚDO PROGRAMÁTICO Conceito e Princípios Fundamentais Fontes do Direito Administ...",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=608&pagina=40",
+     "data": "2026-12-31",
+     "fonte": "DOU DO3E",
+     "orgao": "Presidência da República/Advocacia-Geral da União",
+     "ementa": "",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "18.8 O candidato que desejar corrigir o nome fornecido durante o processo de inscrição deverá entregar requerimento de s...",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=608&pagina=20",
+     "data": "2026-12-31",
+     "fonte": "DOU DO3E",
+     "orgao": "Presidência da República/Advocacia-Geral da União",
+     "ementa": "",
+     "balde": "forte",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
+    },
+    {
+     "titulo": "GRUPO I DIREITO FINANCEIRO E ECONÔMICO EIXO TEMÁTICO: Eixo I - Fundamentos do Direito Financeiro e finanças públicas CON...",
+     "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=608&pagina=22",
+     "data": "2026-12-31",
+     "fonte": "DOU DO3E",
+     "orgao": "Presidência da República/Advocacia-Geral da União",
+     "ementa": "",
+     "balde": "revisar",
+     "continuacao": false,
+     "alerta": null,
+     "pasta_arquivo": null
     }
    ],
    "diagnostico": {
-    "lidas": 6235,
-    "forte": 46,
-    "revisar": 30
+    "lidas": 6294,
+    "forte": 49,
+    "revisar": 32
    }
   }
  ]
