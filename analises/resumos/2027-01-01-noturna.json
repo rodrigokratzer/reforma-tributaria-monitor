@@ -1,0 +1,106 @@
+{
+ "data": "2027-01-01",
+ "turno": "noturna",
+ "manchete": "Cartão de crédito tem regra nova desde hoje: o banco passa a vigiar o rotativo, e quem vive nele perde limite a partir de julho",
+ "em_30_segundos": [
+  "Cartão de crédito: quem financiar três faturas no rotativo em seis meses terá o limite travado e reduzido a partir de 1º de julho. Vale para pessoa e para empresa.",
+  "Pacote fiscal em vigor: corte de 20% nos benefícios tributários federais. O Simples Nacional ficou de fora.",
+  "Bolsa Família de janeiro sai de 18 a 21; a partir de março o pagamento passa de dez para quatro dias seguidos.",
+  "Golpe com voz ou vídeo falso de parente pedindo dinheiro atinge mais jovens de 18 a 24 anos do que idosos, diz pesquisa.",
+  "Reforma tributária: nenhuma publicação oficial nova nesta tarde de feriado. As notas seguem destacando CBS e IBS como teste; a cobrança começa em 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": "bf36bf630c06f842",
+   "tema": "pessoas",
+   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+   "publicado_em": "2027-01-01T12:01:00-03:00",
+   "linha": "Desde hoje os bancos passam a olhar o uso do rotativo do cartão em todas as instituições; a partir de 1º de julho, quem vive no rotativo terá o limite travado e reduzido aos poucos.",
+   "trecho": "A medida alcança pessoas físicas e jurídicas que tenham financiado, por meio do crédito rotativo, o saldo de três ou mais faturas vencidas nos seis meses anteriores, em meses distintos.",
+   "por_que_importa": "Vale para o cartão da pessoa e o da empresa. Quem entrar no critério fica sem aumento de limite e com redução gradual até pagar seis faturas seguidas por inteiro ou quitar todo o saldo do rotativo. O banco tem de avisar antes. Segundo a Agência Brasil, não há corte automático por um único atraso nem redução de limite já em janeiro. A regra é uma resolução do Banco Central de novembro.",
+   "ideia_post": "\"Meu limite do cartão vai cair?\" Em janeiro, não. Mas o banco já começou a enxergar o seu rotativo em todos os cartões. Quem financiar três faturas em seis meses entra na lista de corte a partir de julho, e isso vale também para o cartão da empresa. Dá tempo de sair do rotativo antes.",
+   "origem": "rss"
+  },
+  {
+   "chave": "eeb4cc28a3c8d340",
+   "tema": "empreendedor",
+   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "fonte": "Agência Brasil Economia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+   "publicado_em": "2027-01-01T09:31:00-03:00",
+   "linha": "O pacote fiscal aprovado no fim de 2026 começa a valer: corte de 20% nos benefícios tributários federais, imposto novo para big techs e bancos e IR de 5% sobre investimentos que eram isentos.",
+   "trecho": "A lei complementar acrescenta uma redução linear de 10 pontos percentuais aos cortes anteriores, totalizando 20%.",
+   "por_que_importa": "O corte vale desde hoje para o Imposto de Renda e a partir de 1º de março para PIS, Cofins, CSLL e IPI. Simples Nacional e Zona Franca de Manaus ficam preservados, segundo a Agência Brasil. A matéria lista ainda a Cide-Digital de 5% sobre a receita das grandes empresas de tecnologia, a CSLL dos bancos de 20% para 25% e a fatia da União nas contribuições do Sistema S de 3,5% para 7%; o governo estima R$ 15,1 bilhões extras em 2027 com os aumentos de tributos.",
+   "ideia_post": "\"O pacote fiscal mexe no meu negócio?\" Se você é do Simples, o corte de benefícios não pega você. Se é do lucro presumido e fatura alto, ou usa algum incentivo federal, o imposto de renda já mudou hoje e o resto muda em março.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cf097a082bbf687a",
+   "tema": "pessoas",
+   "titulo": "Bolsa Família 2027: Veja calendário completo de pagamentos e datas para janeiro",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-veja-calendario-completo-de-pagamentos-e-datas-para-janeiro/",
+   "publicado_em": "2027-01-01T09:41:33-03:00",
+   "linha": "O Bolsa Família de janeiro começa a ser pago no dia 18, e a partir de março o pagamento encolhe de dez para quatro dias úteis seguidos.",
+   "trecho": "O calendário de pagamentos do Bolsa Família será reorganizado a partir de março de 2027, com a redução do período de repasses de dez para quatro dias úteis consecutivos.",
+   "por_que_importa": "Em janeiro: NIS final 1 recebe em 18/01, final 2 em 19/01, final 3 em 20/01 e todos os demais em 21/01. Fevereiro paga de 15 a 18. De março em diante são quatro grupos (finais 1 e 2; 3, 4 e 5; 6, 7 e 8; 9 e 0), em dias seguidos a partir da terceira semana do mês. Para o comércio de bairro, o movimento de quem recebe o benefício fica concentrado em menos dias.",
+   "ideia_post": "\"Mudou o dia do Bolsa Família?\" Mudou o desenho: em vez de dez dias de pagamento, quatro. Vale mostrar a data de janeiro por final do NIS e avisar o pequeno comerciante: o dinheiro do bairro entra mais junto, na terceira semana do mês.",
+   "origem": "rss"
+  },
+  {
+   "chave": "e4d0e570f1c0ebf0",
+   "tema": "pessoas",
+   "titulo": "Jovens de 18 a 24 anos são mais vítimas de golpes com IA do que idosos, diz pesquisa",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/jovens-de-18-a-24-anos-sao-mais-vitimas-de-golpes-com-ia-do-que-idosos-diz-pesquisa/",
+   "publicado_em": "2027-01-01T14:59:37-03:00",
+   "linha": "Pesquisa da fintech meutudo diz que quase 20% dos jovens de 18 a 24 anos já caíram em golpe com inteligência artificial, mais do que entre quem tem 60 anos ou mais.",
+   "trecho": "Entre os jovens que relataram experiências ou tentativas de fraude envolvendo a si mesmos ou pessoas próximas, os golpes mais citados são aqueles que utilizam áudios ou vídeos falsos para simular familiares pedindo dinheiro, mencionados por 31,04% dos entrevistados.",
+   "por_que_importa": "Os números são da pesquisa da meutudo divulgada pela CNN: 19,98% dos jovens de 18 a 24 anos e 17,86% das pessoas com 60 anos ou mais dizem já ter sido vítimas. Depois do áudio ou vídeo falso de parente vêm o falso atendente de banco, do INSS ou de empresa (21,49%) e o perfil falso de relacionamento (20,75%). A matéria não traz valores perdidos.",
+   "ideia_post": "\"Sua mãe te mandou um áudio pedindo Pix. Era ela mesmo?\" O golpe da voz clonada pega mais jovem do que idoso, segundo a pesquisa. Gancho prático: combinar uma palavra-chave em família e sempre ligar de volta antes de transferir.",
+   "origem": "rss"
+  },
+  {
+   "chave": "7ff4b6ccc5148586",
+   "tema": "pessoas",
+   "titulo": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2027/01/01/aneel-marca-fiscalizao-presencial-no-rio-de-janeiro-aps-quedas-de-energia.ghtml",
+   "publicado_em": "2027-01-01T10:37:36-03:00",
+   "linha": "A Aneel vai fiscalizar a Light presencialmente de 5 a 7 de janeiro, depois dos apagões que deixaram dezenas de milhares de clientes sem luz no Rio na virada do ano.",
+   "trecho": "A Agência Nacional de Energia Elétrica (Aneel) informou que realizará fiscalização presencial no Rio de Janeiro entre 5 e 7 de janeiro.",
+   "por_que_importa": "Segundo o Valor, cerca de 46 mil clientes da área de concessão estavam sem energia nesta sexta, quase 40 mil na cidade do Rio, boa parte na zona sul. A agência diz que apura as responsabilidades e abriu processo de fiscalização. A duração dos cortes pesa no cálculo da tarifa: quanto pior o indicador, maior o desconto no reajuste do ano seguinte. As matérias não tratam de ressarcimento ao consumidor.",
+   "ideia_post": "\"Fiquei sem luz no réveillon e perdi mercadoria. E agora?\" Para bar, restaurante e mercadinho, apagão é prejuízo direto. O gancho é o que guardar desde já: protocolo da reclamação na distribuidora, fotos e notas do que estragou.",
+   "origem": "rss"
+  },
+  {
+   "chave": "a8812e265b242392",
+   "tema": "pessoas",
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/",
+   "publicado_em": "2027-01-01T12:15:15-03:00",
+   "linha": "A Petrobras baixou em 20,9% o preço do querosene de aviação vendido às distribuidoras, R$ 1,41 a menos por litro, a partir de hoje.",
+   "trecho": "O preço médio de venda de querosene de aviação às distribuidoras tem uma redução de R$ 1,41 por litro em relação ao mês anterior.",
+   "por_que_importa": "O querosene é um dos principais custos das companhias aéreas, mas a queda não chega sozinha à passagem: as distribuidoras formam o preço final do combustível, e a matéria não fala em tarifa. A redução vem depois de aumentos seguidos, ligados às tensões no Oriente Médio e entre Rússia e Ucrânia.",
+   "ideia_post": "\"O combustível do avião caiu 20%. A passagem vai cair?\" Não há promessa disso. Serve para explicar por que o preço do bilhete não acompanha na hora o preço do combustível.",
+   "origem": "rss"
+  },
+  {
+   "chave": "345b762aec262e22",
+   "tema": "pessoas",
+   "titulo": "Estímulos do governo esbarram em dívidas e não impulsionam o consumo",
+   "fonte": "Estadão Economia",
+   "url": "https://www.estadao.com.br/economia/estimulos-do-governo-esbarram-em-dividas-e-nao-impulsionam-o-consumo/",
+   "publicado_em": "2027-01-01T05:30:00-03:00",
+   "linha": "Economistas ouvidos pelo Estadão dizem que o dinheiro extra dos estímulos do governo está indo para pagar dívida, não para o consumo, e que os bancos seguram o crédito por medo de calote.",
+   "trecho": "Os estímulos do governo à demanda não impulsionaram o crescimento do Produto Interno Bruto (PIB) porque, segundo economistas, as famílias têm priorizado o uso dos novos recursos para pagar dívidas e estão perto do limite de endividamento.",
+   "por_que_importa": "Para quem vende, o recado é de ano apertado: cliente endividado, juros ainda altos e crédito mais difícil. São projeções de bancos e consultorias, não dados oficiais: Santander e XP falam em crescimento de 0,3% do PIB em 2027, e a pesquisa citada pelo jornal aponta queda no terceiro e no quarto trimestres.",
+   "ideia_post": "\"Por que o cliente sumiu mesmo com mais dinheiro circulando?\" Porque o dinheiro novo está pagando boleto atrasado. Ângulo para o pequeno negócio: em ano de cliente endividado, cuidado redobrado com venda fiada e prazo longo.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 96
+}

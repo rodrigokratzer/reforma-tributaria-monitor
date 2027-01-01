@@ -1,13 +1,8 @@
 {
  "data": "2027-01-01",
- "turno": "matinal",
- "situacao": "publicada",
+ "turno": "noturna",
+ "situacao": "sem_novidade",
  "acoes": 0,
- "gerado_em": "2027-01-01T08:09:33Z",
- "resumo_curto": "3 novidades da reforma, nenhuma exige ação: lista de 875 medicamentos com alíquota zero de IBS/CBS, lista de insumos de defensivos com redução de 60% e instrução da Receita sobre o corte de 20% nos benefícios",
- "painel_atualizado": [
-  "Prazo vencido sai dos destaques: saldo a receber do Simples no regime de caixa em 31/12/2026 (o marco segue na linha do tempo)",
-  "Publicadas as listas de medicamentos com alíquota zero de IBS/CBS (875 princípios ativos) e de insumos de defensivos com redução de 60% (Portarias Conjuntas MF/CGIBS nº 20 e nº 19, DOU extra de 31/12)",
-  "IN RFB nº 2.360: lucro presumido calcula o 1º trimestre de 2027 com acréscimo de 20% no IRPJ e, na CSLL, 10% em janeiro e fevereiro e 20% em março"
- ]
+ "gerado_em": "2027-01-01T20:06:00Z",
+ "resumo_curto": "Nenhuma publicação oficial nova na tarde do feriado; 96 notícias lidas, 7 no resumo do dia"
 }
