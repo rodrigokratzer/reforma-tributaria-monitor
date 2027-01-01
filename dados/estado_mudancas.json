@@ -1,5 +1,26 @@
 [
  {
+  "secao": "prazos_destaque",
+  "tipo": "removido",
+  "descricao": "Prazo vencido sai dos destaques: saldo a receber do Simples no regime de caixa em 31/12/2026 (o marco segue na linha do tempo)",
+  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+  "em": "2027-01-01-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "Publicadas as listas de medicamentos com alíquota zero de IBS/CBS (875 princípios ativos) e de insumos de defensivos com redução de 60% (Portarias Conjuntas MF/CGIBS nº 20 e nº 19, DOU extra de 31/12)",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=602&pagina=39",
+  "em": "2027-01-01-matinal"
+ },
+ {
+  "secao": "linha_do_tempo",
+  "tipo": "incluido",
+  "descricao": "IN RFB nº 2.360: lucro presumido calcula o 1º trimestre de 2027 com acréscimo de 20% no IRPJ e, na CSLL, 10% em janeiro e fevereiro e 20% em março",
+  "fonte": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=602&pagina=60",
+  "em": "2027-01-01-matinal"
+ },
+ {
   "secao": "linha_do_tempo",
   "tipo": "incluido",
   "descricao": "DeRE: primeiros prazos dos eventos transacionais em 10/01 (arranjos de pagamento), 14/01 (demais eventos) e 06/02/2027 (D-2252, seguros), conforme comunicado do CGIBS e da Receita",
@@ -1376,27 +1397,6 @@
   "secao": "prazos_destaque",
   "tipo": "incluido",
   "descricao": "Novo prazo: cancelamento da opção pelo regime regular do IBS/CBS até 20/12/2026 (Receita Federal)",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-29-noturna"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "alterado",
-  "descricao": "Cooperativas: ampliação do prazo de 31/10 para 30/11 em discussão (RFB/CGIBS), ainda sem ato — vale 31/10",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro",
-  "em": "2026-10-29-noturna"
- },
- {
-  "secao": "pendencias",
-  "tipo": "incluido",
-  "descricao": "Pendência: formalização da prorrogação do prazo das cooperativas para 30/11",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro",
-  "em": "2026-10-29-noturna"
- },
- {
-  "secao": "linha_do_tempo",
-  "tipo": "incluido",
-  "descricao": "Balanço de 29/10: 1 milhão de opções pelo regime regular do IBS/CBS; prazo de 30/10 mantido",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
   "em": "2026-10-29-noturna"
  }
