@@ -176,6 +176,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "036312d0d922eff5": {
+  "chars": 2143,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "036649dd229c570a": {
   "anexos": [],
   "anexos_falhos": [],
@@ -775,6 +782,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "13966ebb13449fc8": {
+  "chars": 1171,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "139f121f6e63acd0": {
   "chars": 22249,
   "lido_em": "2026-12-15T08:01:49Z",
@@ -978,6 +992,13 @@
   "paginas_ocr": 0,
   "status": "lido",
   "tentativas": 1
+ },
+ "16afb52dee55f609": {
+  "chars": 3063,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
  },
  "16b12ed0716361ae": {
   "chars": 3047,
@@ -2070,6 +2091,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "2fb759b561abcf26": {
+  "chars": 7522,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "2fc03a7a129e1d20": {
   "chars": 887,
   "lido_em": "2026-11-30T20:01:47Z",
@@ -2304,6 +2332,13 @@
  "3778c7f67fcf10a1": {
   "chars": 1104,
   "lido_em": "2026-11-04T08:03:19Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "3790ee269222622f": {
+  "chars": 4535,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -2859,6 +2894,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "4428a44744917c0a": {
+  "chars": 7979,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "445e999ffbbc703d": {
   "chars": 7944,
   "lido_em": "2026-12-18T20:02:00Z",
@@ -3260,6 +3302,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "4e187ec916736efd": {
+  "chars": 6923,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "4e38e786b0b07c15": {
   "chars": 33021,
   "lido_em": "2026-11-04T08:03:19Z",
@@ -3305,6 +3354,13 @@
  "4fb20462551ed2ac": {
   "chars": 4428,
   "lido_em": "2026-12-31T08:01:34Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "4fdffa60e3d4f3d8": {
+  "chars": 10206,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -4449,6 +4505,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "683314a8df8b31de": {
+  "chars": 1202,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "687a6807c8ddfcf4": {
   "chars": 746,
   "lido_em": "2026-12-28T08:01:33Z",
@@ -5082,6 +5145,13 @@
  "7ccbd6edabc2f1e2": {
   "chars": 834,
   "lido_em": "2026-10-16T08:03:06Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "7d1dcf09bfc5be82": {
+  "chars": 8437,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -5817,6 +5887,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "8f57ddab72e1e03c": {
+  "chars": 7732,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "8f715dd74a899f41": {
   "chars": 8633,
   "lido_em": "2026-11-12T08:02:31Z",
@@ -5945,6 +6022,13 @@
  "926a9dfafbd9b122": {
   "chars": 1353,
   "lido_em": "2026-11-30T20:01:47Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "92bd8c4587f08735": {
+  "chars": 8289,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -6247,6 +6331,13 @@
   "chars": 936,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "9a847f9457c3d2a4": {
+  "chars": 7444,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
@@ -6728,6 +6819,13 @@
  "a7a57cd3819fb203": {
   "chars": 9755,
   "lido_em": "2026-12-18T20:02:00Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "a7e88f7c6852e809": {
+  "chars": 7917,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -7214,6 +7312,13 @@
   "paginas_ocr": 0,
   "status": "lido",
   "tentativas": 1
+ },
+ "b64e0a509cfaa6b0": {
+  "chars": 9356,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
  },
  "b663edbb66f08c4c": {
   "chars": 1386,
@@ -7801,6 +7906,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "c568a53fea986a8c": {
+  "chars": 8112,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "c589c53768ada9b2": {
   "chars": 1150,
   "lido_em": "2026-10-06T08:03:07Z",
@@ -8311,6 +8423,13 @@
   "status": "lido",
   "tentativas": 1
  },
+ "d1417c227597ff31": {
+  "chars": 21483,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "d18bb33abd540373": {
   "anexos": [
    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
@@ -8549,6 +8668,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "d87c4359a3d8a8ac": {
+  "chars": 7883,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "d90cbf9c941b3008": {
   "chars": 1170,
   "lido_em": "2026-12-23T20:01:53Z",
@@ -8608,6 +8734,13 @@
  "d9d44c6c56a0036a": {
   "chars": 1313,
   "lido_em": "2026-12-10T20:01:39Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "da312c1a37e342b4": {
+  "chars": 4789,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -9021,9 +9154,23 @@
   "status": "lido",
   "tentativas": 0
  },
+ "e45f0f4887a96c5f": {
+  "chars": 6358,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "e4975e847b135021": {
   "chars": 61056,
   "lido_em": "2026-12-05T08:01:36Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "e58c8722c4b3f0d7": {
+  "chars": 67335,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -9185,6 +9332,13 @@
  "ecc22551944b3755": {
   "chars": 49579,
   "lido_em": "2026-10-05T12:33:59Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "ed03079235d9f1ab": {
+  "chars": 7161,
+  "lido_em": "2027-01-01T08:02:14Z",
   "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
@@ -9649,6 +9803,13 @@
   "status": "lido",
   "tentativas": 0
  },
+ "f8f89f3d1fa1d7b8": {
+  "chars": 10307,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
+  "status": "lido",
+  "tentativas": 0
+ },
  "f8f9d90a6d3ee036": {
   "chars": 1317,
   "lido_em": "2026-12-01T08:02:02Z",
@@ -9834,6 +9995,13 @@
   "chars": 208,
   "lido_em": "2026-10-05T12:24:06Z",
   "origem": "coleta",
+  "status": "lido",
+  "tentativas": 0
+ },
+ "fd7b0a63658a13fe": {
+  "chars": 10212,
+  "lido_em": "2027-01-01T08:02:14Z",
+  "origem": "inlabs",
   "status": "lido",
   "tentativas": 0
  },
