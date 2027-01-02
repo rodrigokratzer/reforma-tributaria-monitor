@@ -1,0 +1,106 @@
+{
+ "data": "2027-01-02",
+ "turno": "matinal",
+ "manchete": "Salário de dezembro tem de cair até quinta, dia 7; abono do PIS/Pasep começa em 15 de fevereiro e a guerra no Irã volta a pressionar o petróleo",
+ "em_30_segundos": [
+  "Salário de dezembro: o quinto dia útil é quinta-feira, 7 de janeiro. Sábado conta na contagem, o feriado do dia 1º não.",
+  "Abono do PIS/Pasep de 2027 começa a ser pago em 15 de fevereiro e vai até 16 de agosto, para quem trabalhou com carteira em 2025.",
+  "Imposto de Renda 2027: quem somou até R$ 60 mil de rendimentos tributáveis em 2026 fica isento na declaração; com duas fontes de renda, a soma pode gerar imposto.",
+  "EUA e Israel voltaram a atacar o Irã; o petróleo já tinha subido 7% na quinta e o mercado reabre no domingo à noite. Sem reajuste de combustível anunciado no Brasil.",
+  "Reforma tributária: nenhuma publicação oficial nova neste sábado. A cobrança dos novos impostos começa em 1º de março."
+ ],
+ "noticias": [
+  {
+   "chave": "b2793520c3ea6bd0",
+   "tema": "empreendedor",
+   "titulo": "Quando é o quinto dia útil de janeiro? Saiba quando o salário deverá ser pago",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/quinto-dia-util-janeiro-2027/",
+   "publicado_em": "2027-01-02T05:00:00-03:00",
+   "linha": "O salário de dezembro tem de estar na conta do funcionário até quinta-feira, 7 de janeiro: o feriado do dia 1º não conta, mas o sábado conta.",
+   "trecho": "O quinto dia útil de janeiro de 2027 cai na quinta-feira, dia 7.",
+   "por_que_importa": "Vale para quem emprega com carteira e paga por mês. Na contagem da matéria, sábado (2) é o primeiro dia útil, domingo fica fora, e feriado estadual ou municipal pode mudar a data. No pagamento pelo banco, o dinheiro precisa estar disponível até o dia 7. O salário pago agora ainda segue o valor de 2026; o mínimo de R$ 1.743 aparece no pagamento de fevereiro.",
+   "ideia_post": "\"Até que dia eu tenho que pagar o salário em janeiro?\" Até quinta, dia 7. O detalhe que confunde: sábado conta como dia útil para o salário, mas o banco não funciona. Quem deixa para a última hora precisa olhar o calendário antes.",
+   "origem": "rss"
+  },
+  {
+   "chave": "d7db67093f0a0767",
+   "tema": "pessoas",
+   "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+   "fonte": "g1 Economia",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+   "publicado_em": "2027-01-02T00:00:00-03:00",
+   "linha": "O abono salarial do PIS/Pasep de 2027, de até um salário mínimo, começa a ser pago em 15 de fevereiro e vai até 16 de agosto.",
+   "trecho": "Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 agosto, conforme calendário divulgado nesta quarta-feira (9) pelo Ministério do Trabalho e Emprego (MTE).",
+   "por_que_importa": "O benefício vai para trabalhadores da iniciativa privada (PIS) e servidores públicos (Pasep) que trabalharam pelo menos 30 dias no ano-base, que é 2025. A matéria do g1 não abriu nesta edição; o trecho é o da abertura do texto, e o calendário por mês de nascimento e o limite de renda estão lá.",
+   "ideia_post": "\"Tenho direito ao PIS este ano?\" Quem trabalhou com carteira em 2025 pode ter. O pagamento começa em 15 de fevereiro. Gancho: mostrar onde consultar e lembrar que o valor depende de quantos meses a pessoa trabalhou no ano-base.",
+   "origem": "rss"
+  },
+  {
+   "chave": "615329d7834a4f40",
+   "tema": "pessoas",
+   "titulo": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
+   "publicado_em": "2027-01-02T05:00:00-03:00",
+   "linha": "A declaração do Imposto de Renda de 2027 será a primeira com a isenção até R$ 5 mil por mês: quem somou até R$ 60 mil de rendimentos tributáveis em 2026 fica isento no ajuste anual.",
+   "trecho": "Terão direito à isenção aqueles que acumularam até R$ 60 mil nesses rendimentos.",
+   "por_que_importa": "Entre R$ 60.000,01 e R$ 88.200 no ano a redução é gradual; acima disso não há redutor. Quem tem duas fontes de renda pode passar do limite na soma e ter imposto a pagar, e a matéria avisa que as restituições tendem a ser menores. Para o dono de empresa, inclusive do Simples: dividendos acima de R$ 50 mil no mês por empresa têm retenção de 10% desde janeiro de 2026, e quem soma mais de R$ 600 mil no ano entra no imposto mínimo, com alíquota de até 10%. A Receita ainda não divulgou o prazo nem os limites de obrigatoriedade.",
+   "ideia_post": "\"Ganho menos de R$ 5 mil. Preciso me preocupar com o IR este ano?\" Se você tem um emprego só, provavelmente não paga. Mas com dois empregos ou um bico registrado, a soma do ano pode passar do limite e gerar imposto na declaração. Vale somar tudo o que entrou em 2026 antes de março.",
+   "origem": "rss"
+  },
+  {
+   "chave": "44af684500571056",
+   "tema": "pessoas",
+   "titulo": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
+   "fonte": "CNN Brasil Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataques-ao-ira-ameacam-provocar-novo-salto-do-petroleo-alem-de-ciclo-de-hostilidades-crescentes-em-toda-regiao-dizem-analistas/",
+   "publicado_em": "2027-01-01T23:26:38-03:00",
+   "linha": "Estados Unidos e Israel voltaram a atacar o Irã na noite de sexta, e analistas esperam nova alta do petróleo, que já tinha subido 7% na quinta, para US$ 90,33 o barril.",
+   "trecho": "No geral, isso é, obviamente, um fator de forte alta para o petróleo.",
+   "por_que_importa": "O mercado de petróleo está fechado pelo feriado e reabre na noite de domingo. Um analista ouvido pela CNN fala em alta de US$ 5 por barril, e em US$ 100 se a infraestrutura de energia da região for atingida; são projeções, não fato. A matéria não trata do Brasil nem de preço na bomba, e não há anúncio de reajuste aqui. É o assunto a acompanhar na semana para quem depende de frete e combustível.",
+   "ideia_post": "\"A guerra lá longe vai mexer na gasolina aqui?\" Ainda não há reajuste anunciado. O que dá para explicar: o barril já subiu antes mesmo dos ataques, o mercado reabre no domingo à noite, e é o preço do barril que pressiona diesel, frete e, depois, a prateleira.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0e0f30d51f64131d",
+   "tema": "pessoas",
+   "titulo": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/financas/noticia/2027/01/01/brb-segue-com-pix-fora-do-ar-pelo-3-dia-seguido-aps-ocorrncia-de-segurana.ghtml",
+   "publicado_em": "2027-01-01T18:59:10-03:00",
+   "linha": "Clientes do BRB, o Banco de Brasília, estão há três dias sem conseguir enviar Pix, depois de uma ocorrência de segurança; receber já voltou ao normal.",
+   "trecho": "Segundo o banco, o recebimento de pagamentos pelo sistema já foi normalizado, mas as transferências continuam suspensas.",
+   "por_que_importa": "Quem tem conta no BRB, pessoa ou empresa, recebe mas não consegue pagar por Pix, em plena semana de salário, aluguel e boletos de início de mês. O banco informou na quarta (30) uma ocorrência de segurança \"restrita ao ambiente interno da instituição\". A matéria não abriu por inteiro nesta edição; o trecho é o da abertura do texto, e não há ali previsão de volta.",
+   "ideia_post": "\"E se o Pix do seu banco sair do ar por três dias?\" Aconteceu com um banco inteiro. Gancho para o pequeno negócio: ter conta em mais de uma instituição e uma reserva fora do banco principal não é luxo, é plano B para pagar fornecedor e funcionário.",
+   "origem": "rss"
+  },
+  {
+   "chave": "cd5a9707dd7cb6dd",
+   "tema": "pessoas",
+   "titulo": "Reajuste de benefício do INSS acima do mínimo será conhecido no dia 12",
+   "fonte": "Folha Mercado",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/reajuste-de-beneficio-do-inss-acima-do-minimo-sera-conhecido-no-dia-12.shtml",
+   "publicado_em": "2027-01-01T17:55:00-03:00",
+   "linha": "Quem recebe do INSS mais que o salário mínimo só vai saber o reajuste de 2027 no dia 12; o valor novo começa a ser pago a partir de 1º de fevereiro.",
+   "trecho": "O reajuste das aposentadorias do INSS acima do salário mínimo em 2027 entra em vigor na competência de janeiro de 2027, com pagamentos a partir de 1º de fevereiro de 2027, conforme o final do benefício, mas o percentual ainda não foi definido.",
+   "por_que_importa": "Quem ganha o piso já tem o valor definido: R$ 1.743, o novo salário mínimo. Para os demais aposentados e pensionistas, o percentual ainda não saiu. A matéria da Folha não abriu nesta edição; o trecho é o da abertura do texto.",
+   "ideia_post": "\"Minha aposentadoria vai subir quanto?\" Para quem ganha acima do mínimo, a resposta sai no dia 12, e o dinheiro novo só entra em fevereiro. Vale avisar: o aumento de quem ganha mais que o piso não é o mesmo do salário mínimo.",
+   "origem": "rss"
+  },
+  {
+   "chave": "0bed7cc6864883cc",
+   "tema": "pessoas",
+   "titulo": "O que você precisa para vender um carro pelo celular e sem reconhecer firma",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/minhas-financas/o-que-voce-precisa-para-vender-um-carro-pelo-celular-e-sem-reconhecer-firma/",
+   "publicado_em": "2027-01-02T05:00:00-03:00",
+   "linha": "Comprador e vendedor de carro já podem assinar a transferência pelo aplicativo CNH do Brasil, com conta Gov.br e biometria facial, sem pagar reconhecimento de firma em cartório.",
+   "trecho": "O serviço utiliza a conta Gov.br e a biometria facial para confirmar a identidade das partes.",
+   "por_que_importa": "Vale para pessoa física com conta Gov.br prata ou ouro, documento digital do veículo e Detran que já ofereça o serviço; a matéria não lista os estados. Economiza o cartório, mas as taxas de transferência do Detran continuam. A assinatura não encerra o processo: o comprador ainda faz vistoria, quita débitos e tem 30 dias para transferir, e o vendedor deve conferir se a comunicação de venda foi registrada para não responder por multas depois.",
+   "ideia_post": "\"Dá para vender o carro sem ir ao cartório?\" Em parte do país, sim, pelo celular. O cuidado que ninguém conta: assinar no aplicativo não é transferir. Enquanto a comunicação de venda não aparece no Detran, a multa do novo dono ainda pode cair no seu nome.",
+   "origem": "rss"
+  }
+ ],
+ "lidas": 41
+}

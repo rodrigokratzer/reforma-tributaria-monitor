@@ -104,6 +104,11 @@
   "motivo": "portaria SUSEP de autorização, sem ementa; regulação de seguros, sem relação com a reforma",
   "em": "retroativa-2026-09-30"
  },
+ "0057a73b2ffd7453": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "00581d959bf78b73": {
   "veredito": "ruido",
   "motivo": "realocação de cargo comissionado interno na CVM, sem relação com a reforma",
@@ -3644,6 +3649,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-27-matinal"
  },
+ "0bed7cc6864883cc": {
+  "veredito": "relevante",
+  "motivo": "venda de carro pelo app com Gov.br, sem firma em cartório; cuidados do vendedor",
+  "em": "2027-01-02-matinal"
+ },
  "0beeefad713e894b": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -4278,6 +4288,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-noturna"
+ },
+ "0e0f30d51f64131d": {
+  "veredito": "relevante",
+  "motivo": "BRB há três dias sem envio de Pix após ocorrência de segurança",
+  "em": "2027-01-02-matinal"
  },
  "0e101ec0b1b7acee": {
   "veredito": "ruido",
@@ -9944,6 +9959,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-21-noturna"
  },
+ "20538c7b6ae88c87": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "2055a51761f4201a": {
   "veredito": "ruido",
   "motivo": "revogação de portaria interna da Alfândega de São Paulo; sem relação com a reforma",
@@ -15369,6 +15389,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-matinal"
  },
+ "31b58cf0f3f4bdf7": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "31b62fb50395cb16": {
   "veredito": "ruido",
   "motivo": "Susep homologa eleição de administradores de seguradora; sem relação com a reforma",
@@ -20314,6 +20339,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-matinal"
  },
+ "42aa4d1a4fcffbea": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "42ac751815c1a522": {
   "veredito": "contexto",
   "motivo": "Decreto estadual indica representantes de RR no Conselho Superior do CGIBS; ato de governança.",
@@ -20428,6 +20458,11 @@
   "veredito": "relevante",
   "motivo": "Receita estuda livrar de multa quem usar a calculadora oficial do imposto novo",
   "em": "2026-11-18-noturna"
+ },
+ "4306a68eeaffcee3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "43095c7348168d9d": {
   "veredito": "ruido",
@@ -20749,6 +20784,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-05-noturna"
  },
+ "441043273de071e1": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "4413319d2e7d5ccc": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -20963,6 +21003,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-17-noturna"
+ },
+ "44af684500571056": {
+  "veredito": "relevante",
+  "motivo": "ataques ao Irã e alta do petróleo: pressão sobre combustíveis a acompanhar",
+  "em": "2027-01-02-matinal"
  },
  "44b4112faa32f8c7": {
   "veredito": "ruido",
@@ -21304,6 +21349,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "45e7659e0bb75443": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "45eac6af225cea5c": {
   "veredito": "ruido",
   "motivo": "Solucao de consulta sobre presuncao de IRPJ/CSLL em servicos de saude, imposto sobre a renda",
@@ -21628,6 +21678,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-03-noturna"
+ },
+ "474daa223b1d50eb": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "474f336b730a32b9": {
   "veredito": "ruido",
@@ -22233,6 +22288,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-noturna"
+ },
+ "49a1a0161c80c1b3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "49a65270b940cf3c": {
   "veredito": "ruido",
@@ -23339,6 +23399,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
  },
+ "4d626ef13e12fe91": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "4d669afc642a0c44": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -24233,6 +24298,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-20-matinal"
+ },
+ "502bd65400f76b3b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "502e324c1880d1cd": {
   "veredito": "ruido",
@@ -27169,6 +27239,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-08-matinal"
  },
+ "598c6b2507933dfe": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "59a49704982e7bdd": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -29599,6 +29674,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-17-noturna"
  },
+ "615329d7834a4f40": {
+  "veredito": "relevante",
+  "motivo": "declaração do IR 2027: isenção até R$ 60 mil no ano, dividendos e imposto mínimo",
+  "em": "2027-01-02-matinal"
+ },
  "615597afca811161": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -30459,6 +30539,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-noturna"
  },
+ "6436909fa7b8f874": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "6438a55af547ea6f": {
   "veredito": "ruido",
   "motivo": "página institucional genérica sobre a NF-e, sem relação com a reforma",
@@ -31303,6 +31388,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-28-noturna"
+ },
+ "67222410c932693b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "67265f46e15d772f": {
   "veredito": "ruido",
@@ -32889,6 +32979,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-10-matinal"
  },
+ "6c8072668061f5b4": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "6c809c5f21519261": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -32898,6 +32993,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
+ },
+ "6c940e61f2c23d9e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "6c9e75b8846aca31": {
   "veredito": "ruido",
@@ -33208,6 +33308,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-29-matinal"
+ },
+ "6df6060ca4ca2ad6": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "6df89b85e9ffa7dd": {
   "veredito": "ruido",
@@ -33673,6 +33778,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-01-noturna"
+ },
+ "6f6ac56ce1100a02": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "6f707ed95e7ee21a": {
   "veredito": "ruido",
@@ -34538,6 +34648,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
+ },
+ "7251dd97bb304d07": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "72540aef45caddbf": {
   "veredito": "ruido",
@@ -38119,6 +38234,11 @@
   "motivo": "Solução de consulta sobre o Perse (IRPJ, CSLL, PIS/Cofins), não trata de IBS/CBS",
   "em": "2026-12-02-matinal"
  },
+ "7e79f3623ad8bfce": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "7e7a805b0cbb8965": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -38423,6 +38543,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-10-noturna"
+ },
+ "7f5f1f4ca88015f2": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "7f63745a4f3a55e4": {
   "veredito": "ruido",
@@ -42799,6 +42924,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-27-noturna"
  },
+ "8e5512fdb09b871e": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "8e61e4cef38cf952": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -43213,6 +43343,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-18-matinal"
+ },
+ "90228220e2ea2b5b": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "9023229293096ab9": {
   "veredito": "ruido",
@@ -46574,6 +46709,11 @@
   "motivo": "eleição e posse de diretores do CGIBS; ato interno de governança, sem efeito externo",
   "em": "retroativa-2026-09-30"
  },
+ "9bc85fb58db5e487": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "9bcaabd2001cdc65": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -46713,6 +46853,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
+ },
+ "9c5efe6f6829af82": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "9c6f291ce1dec68e": {
   "veredito": "ruido",
@@ -47663,6 +47808,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-19-noturna"
+ },
+ "9f6d5e98dc415bf3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "9f708e2f1f2e26a0": {
   "veredito": "ruido",
@@ -51194,6 +51344,11 @@
   "motivo": "Atualiza modelo do Comprovante de Inscrição e Situação Cadastral do CNPJ, questão cadastral",
   "em": "retroativa-2026-09-30"
  },
+ "ac66008a519505c2": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "ac6a70e58647af8f": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -52894,6 +53049,11 @@
   "motivo": "aprova NT 2025.002 v1.60, eventos e DANFE da reforma para NF-e/NFC-e e confirmação de embarque do BP-e",
   "em": "2026-12-05-matinal"
  },
+ "b2793520c3ea6bd0": {
+  "veredito": "relevante",
+  "motivo": "prazo do salário de dezembro: quinto dia útil é 07/01, sábado conta",
+  "em": "2027-01-02-matinal"
+ },
  "b27d17fbd4ed9b3f": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -54069,6 +54229,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "b68bb5c04af56f24": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "b697b46938e13f41": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -54263,6 +54428,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-25-noturna"
+ },
+ "b78456ac879e3d57": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "b789d355634b8454": {
   "veredito": "ruido",
@@ -54758,6 +54928,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-12-noturna"
+ },
+ "b923c4de7acce8f3": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "b924e412a61afeb6": {
   "veredito": "ruido",
@@ -60769,6 +60944,11 @@
   "motivo": "Consulta sobre lucro presumido em serviços de saúde; sem relação com a reforma.",
   "em": "retroativa-2026-09-30"
  },
+ "cd5a9707dd7cb6dd": {
+  "veredito": "relevante",
+  "motivo": "reajuste do INSS acima do mínimo sai dia 12; pagamento a partir de 01/02",
+  "em": "2027-01-02-matinal"
+ },
  "cd5c0720983d8bc8": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -63913,6 +64093,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-23-matinal"
+ },
+ "d7db67093f0a0767": {
+  "veredito": "relevante",
+  "motivo": "calendário do abono PIS/Pasep 2027: pagamentos de 15/02 a 16/08",
+  "em": "2027-01-02-matinal"
  },
  "d7e0a3b0e22d364b": {
   "veredito": "ruido",
@@ -68209,6 +68394,11 @@
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-30-noturna"
  },
+ "e5e65ab7f28c862c": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
+ },
  "e5f7a4b2db9666df": {
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
@@ -68923,6 +69113,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-11-24-matinal"
+ },
+ "e802bbd390563651": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "e802f2856ad25abf": {
   "veredito": "ruido",
@@ -71383,6 +71578,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-25-noturna"
+ },
+ "f0cd2405e40e824e": {
+  "veredito": "ruido",
+  "motivo": "mesmo fato do Pix do BRB, já no resumo pela matéria do Valor",
+  "em": "2027-01-02-matinal"
  },
  "f0d3b039321ee2fc": {
   "veredito": "ruido",
@@ -75253,6 +75453,11 @@
   "veredito": "ruido",
   "motivo": "não selecionada para o resumo",
   "em": "2026-12-15-noturna"
+ },
+ "fe1ca9a47b73f4ae": {
+  "veredito": "ruido",
+  "motivo": "não selecionada para o resumo",
+  "em": "2027-01-02-matinal"
  },
  "fe22056223602d12": {
   "veredito": "ruido",

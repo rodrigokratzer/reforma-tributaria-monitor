@@ -1,8 +1,11 @@
 {
- "data": "2027-01-01",
- "turno": "noturna",
+ "data": "2027-01-02",
+ "turno": "matinal",
  "situacao": "sem_novidade",
  "acoes": 0,
- "gerado_em": "2027-01-01T20:06:00Z",
- "resumo_curto": "Nenhuma publicação oficial nova na tarde do feriado; 96 notícias lidas, 7 no resumo do dia"
+ "gerado_em": "2027-01-02T08:05:10Z",
+ "resumo_curto": "Nenhuma publicação oficial nova; 41 notícias lidas, 7 no resumo do dia",
+ "painel_atualizado": [
+  "Card de 01/01/2027 (notas com CBS de 10,4% e IBS de 0,1% em teste; NFS-e dos demais serviços, NFGas e NFAg) saiu dos destaques por já ter ocorrido; o marco segue na linha do tempo"
+ ]
 }

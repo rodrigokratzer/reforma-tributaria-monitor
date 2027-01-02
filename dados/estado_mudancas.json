@@ -2,6 +2,13 @@
  {
   "secao": "prazos_destaque",
   "tipo": "removido",
+  "descricao": "Card de 01/01/2027 (notas com CBS de 10,4% e IBS de 0,1% em teste; NFS-e dos demais serviços, NFGas e NFAg) saiu dos destaques por já ter ocorrido; o marco segue na linha do tempo",
+  "fonte": "",
+  "em": "2027-01-02-matinal"
+ },
+ {
+  "secao": "prazos_destaque",
+  "tipo": "removido",
   "descricao": "Prazo vencido sai dos destaques: saldo a receber do Simples no regime de caixa em 31/12/2026 (o marco segue na linha do tempo)",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
   "em": "2027-01-01-matinal"
@@ -1390,13 +1397,6 @@
   "secao": "prazos_destaque",
   "tipo": "alterado",
   "descricao": "Opção pelo regime regular do IBS/CBS (30/10): Receita confirma que não haverá prorrogação; 1.000.142 opções até 29/10",
-  "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
-  "em": "2026-10-29-noturna"
- },
- {
-  "secao": "prazos_destaque",
-  "tipo": "incluido",
-  "descricao": "Novo prazo: cancelamento da opção pelo regime regular do IBS/CBS até 20/12/2026 (Receita Federal)",
   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs",
   "em": "2026-10-29-noturna"
  }
